@@ -1,0 +1,109 @@
+{
+  "java": {
+    "nativeutil": "nmmp <clinit>/classesInit0 -> no-op; 146 restored methods stay Dalvik",
+    "d.b0": "offline 200; license -> remain=INT_MAX, expiry=2100-01-01, token=OFFLINE-BUILD-2027",
+    "d.f": "offline 200; activation code ignored; license installed",
+    "d.Z": "expiry/token gate removed; shell launcher unchanged",
+    "d.i": "ProgressDialog factory -> null (Android 16 BadTokenException compatibility)",
+    "d.v": "returns 2100-01-01 epoch millis",
+    "MainActivity.M": "remote update check disabled",
+    "MainActivity.onResume": "crashReport upload removed; binder poll retained"
+  },
+  "classes_dex": {
+    "size": 2267184,
+    "sha256": "535a54985ceefb0560e4560993001129cbd98f9ca4a0619b31c3c3fc5c08bf56",
+    "smali_files": 2255
+  },
+  "native_chmp4": {
+    "input_sha256": "fa378837282b8b5f8436e5e977cc2bf443c7c4953b5fae4b5b48eaf3d7e3dd37",
+    "output_sha256": "771fc7af190df6393c0648adbbebf933c61a2e5fccec893a1abcf1d00f961a84",
+    "change": "curlHttpPost entry tail-calls std::string(const char*) and returns fixed code=200 JSON; no curl/IPC/network path"
+  },
+  "native_libchmp4": {
+    "input_sha256": "810f7f82b0033bc4c91f5f8afa534e75df60626dfabbd69a0a2630ddc23bb629",
+    "output_sha256": "f1fc5491ee318cceda4e2dd2aa0c0c4f08fdaa8b6b53943ebf374e9c512061df",
+    "change": "license helper returns 1; transaction-6 handler skips RSA-derived 32-byte copy/free but keeps its success-path time bookkeeping; native remaining-time gate -> unconditional valid"
+  },
+  "native_patches": [
+    {
+      "file": "CHMP4-1364",
+      "va": "0x3848b8",
+      "offset": "0x3848b8",
+      "old_word": "d10303ff",
+      "new_word": "10000041",
+      "old_bytes": "ff0303d1",
+      "new_bytes": "41000010"
+    },
+    {
+      "file": "CHMP4-1364",
+      "va": "0x3848bc",
+      "offset": "0x3848bc",
+      "old_word": "a9077bfd",
+      "new_word": "17fffab1",
+      "old_bytes": "fd7b07a9",
+      "new_bytes": "b1faff17"
+    },
+    {
+      "file": "CHMP4-1364",
+      "va": "0x3848c0",
+      "offset": "0x3848c0",
+      "old_bytes": "(curl body bytes)",
+      "new_bytes": "fake JSON string, NUL-terminated"
+    },
+    {
+      "file": "libCHMP4-1364.so",
+      "va": "0x21a74",
+      "offset": "0x21a74",
+      "old_word": "a9ba7bfd",
+      "new_word": "52800020",
+      "old_bytes": "fd7bbaa9",
+      "new_bytes": "20008052"
+    },
+    {
+      "file": "libCHMP4-1364.so",
+      "va": "0x21a78",
+      "offset": "0x21a78",
+      "old_word": "a9016ffc",
+      "new_word": "d65f03c0",
+      "old_bytes": "fc6f01a9",
+      "new_bytes": "c0035fd6"
+    },
+    {
+      "file": "libCHMP4-1364.so",
+      "va": "0x1f12c",
+      "offset": "0x1f12c",
+      "old_word": "f94037e0",
+      "new_word": "4a160294",
+      "old_bytes": "e03740f9",
+      "new_bytes": "9402164a"
+    },
+    {
+      "file": "libCHMP4-1364.so",
+      "va": "0x1f130",
+      "offset": "0x1f130",
+      "old_word": "90000368",
+      "new_word": "14000006",
+      "old_bytes": "68030090",
+      "new_bytes": "06000014"
+    },
+    {
+      "file": "libCHMP4-1364.so",
+      "va": "0x1d5e4",
+      "offset": "0x1d5e4",
+      "old_word": "5400028a",
+      "new_word": "14000014",
+      "old_bytes": "8a020054",
+      "new_bytes": "14000014"
+    }
+  ],
+  "output": {
+    "apk": "C:\\Users\\admin\\Desktop\\安卓相机源码\\com.telegram.a1064-2.0.40-reverse\\dist\\stage1\\com.telegram.a1064-2.0.40-offline.apk",
+    "size": 20694857,
+    "sha256": "dcd783c105019576750a5d8304790172f157c357f961a0049da00c5c8aa08ee6",
+    "v2_digest": "6ab03b9688109eeb00ce5a803fd34de2bfbc0bd80b9ec1e1033a0c16ff2375fe",
+    "v2_block_bytes": 1880,
+    "package": "com.telegram.a1064",
+    "versionName": "2.0.40",
+    "versionCode": 20329
+  }
+}

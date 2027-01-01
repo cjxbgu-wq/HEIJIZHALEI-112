@@ -98,6 +98,182 @@ def java_patches(stage_smali: Path, evidence: dict) -> None:
     )
     native.write_text(text, encoding="utf-8", newline="\n")
 
+    # ---- Root shell discovery (real-device issue: granted Root but app still
+    # asks for an "su path") ------------------------------------------------
+    # The vendor libsu clone scans only System.getenv("PATH").  KernelSU,
+    # APatch and Magisk-family managers commonly keep su in manager-specific
+    # directories, so a granted package can still fall back to a non-root
+    # shell.  Try the known absolute paths first, also accept absolute paths
+    # added through s2.b.i()/w.a(), and return the absolute path for PATH hits.
+    w = stage_smali / "t2" / "w.smali"
+    text = w.read_text(encoding="utf-8")
+    text = replace_method(
+        text,
+        "public static f()Ljava/lang/String;",
+        """.method public static f()Ljava/lang/String;
+    .registers 8
+
+    const/16 v0, 0xe
+    new-array v0, v0, [Ljava/lang/String;
+
+    const/4 v1, 0x0
+    const-string v2, "/data/adb/ksu/bin/su"
+    aput-object v2, v0, v1
+    const/4 v1, 0x1
+    const-string v2, "/data/adb/ap/bin/su"
+    aput-object v2, v0, v1
+    const/4 v1, 0x2
+    const-string v2, "/data/adb/magisk/su"
+    aput-object v2, v0, v1
+    const/4 v1, 0x3
+    const-string v2, "/data/adb/apatch/su"
+    aput-object v2, v0, v1
+    const/4 v1, 0x4
+    const-string v2, "/system/bin/su"
+    aput-object v2, v0, v1
+    const/4 v1, 0x5
+    const-string v2, "/system/xbin/su"
+    aput-object v2, v0, v1
+    const/4 v1, 0x6
+    const-string v2, "/sbin/su"
+    aput-object v2, v0, v1
+    const/4 v1, 0x7
+    const-string v2, "/su/bin/su"
+    aput-object v2, v0, v1
+    const/16 v1, 0x8
+    const-string v2, "/vendor/bin/su"
+    aput-object v2, v0, v1
+    const/16 v1, 0x9
+    const-string v2, "/debug_ramdisk/su"
+    aput-object v2, v0, v1
+    const/16 v1, 0xa
+    const-string v2, "/odm/bin/su"
+    aput-object v2, v0, v1
+    const/16 v1, 0xb
+    const-string v2, "/product/bin/su"
+    aput-object v2, v0, v1
+    const/16 v1, 0xc
+    const-string v2, "/data/local/bin/su"
+    aput-object v2, v0, v1
+    const/16 v1, 0xd
+    const-string v2, "/apex/com.android.runtime/bin/su"
+    aput-object v2, v0, v1
+
+    array-length v1, v0
+    const/4 v2, 0x0
+
+    :loop_abs
+    if-ge v2, v1, :after_abs
+    aget-object v3, v0, v2
+    new-instance v4, Ljava/io/File;
+    invoke-direct {v4, v3}, Ljava/io/File;-><init>(Ljava/lang/String;)V
+    invoke-virtual {v4}, Ljava/io/File;->canExecute()Z
+    move-result v5
+    if-eqz v5, :next_abs
+    return-object v3
+
+    :next_abs
+    add-int/lit8 v2, v2, 0x1
+    goto :loop_abs
+
+    :after_abs
+    sget-object v0, Lt2/w;->c:Ljava/util/List;
+    invoke-interface {v0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+    move-result-object v0
+
+    :loop_list
+    invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
+    move-result v1
+    if-eqz v1, :scan_path
+    invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+    move-result-object v1
+    check-cast v1, Ljava/lang/String;
+    const-string v2, "/"
+    invoke-virtual {v1, v2}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+    move-result v2
+    if-eqz v2, :loop_list
+    new-instance v3, Ljava/io/File;
+    invoke-direct {v3, v1}, Ljava/io/File;-><init>(Ljava/lang/String;)V
+    invoke-virtual {v3}, Ljava/io/File;->canExecute()Z
+    move-result v3
+    if-eqz v3, :loop_list
+    return-object v1
+
+    :scan_path
+    const-string v0, "PATH"
+    invoke-static {v0}, Ljava/lang/System;->getenv(Ljava/lang/String;)Ljava/lang/String;
+    move-result-object v0
+    if-nez v0, :fallback
+    const-string v1, ":"
+    invoke-virtual {v0, v1}, Ljava/lang/String;->split(Ljava/lang/String;)[Ljava/lang/String;
+    move-result-object v0
+    array-length v1, v0
+    const/4 v2, 0x0
+
+    :loop_dirs
+    if-ge v2, v1, :fallback
+    aget-object v3, v0, v2
+    sget-object v4, Lt2/w;->c:Ljava/util/List;
+    invoke-interface {v4}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+    move-result-object v4
+
+    :loop_names
+    invoke-interface {v4}, Ljava/util/Iterator;->hasNext()Z
+    move-result v5
+    if-eqz v5, :next_dir
+    invoke-interface {v4}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+    move-result-object v5
+    check-cast v5, Ljava/lang/String;
+    new-instance v6, Ljava/io/File;
+    invoke-direct {v6, v3, v5}, Ljava/io/File;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-virtual {v6}, Ljava/io/File;->canExecute()Z
+    move-result v7
+    if-eqz v7, :loop_names
+    invoke-virtual {v6}, Ljava/io/File;->getAbsolutePath()Ljava/lang/String;
+    move-result-object v0
+    return-object v0
+
+    :next_dir
+    add-int/lit8 v2, v2, 0x1
+    goto :loop_dirs
+
+    :fallback
+    const-string v0, "su"
+    return-object v0
+.end method""",
+    )
+    w.write_text(text, encoding="utf-8", newline="\n")
+
+    splash = stage_smali / "com" / "nvshen" / "chmp4" / "SplashActivity.smali"
+    text = splash.read_text(encoding="utf-8")
+    text = replace_once(
+        text,
+        """    const-wide/16 v1, 0xa
+
+    invoke-virtual {v0, v1, v2}, Ls2/b$a;->c(J)Ls2/b$a;""",
+        """    const-wide/16 v1, 0x3c
+
+    invoke-virtual {v0, v1, v2}, Ls2/b$a;->c(J)Ls2/b$a;""",
+        "Splash root-prompt timeout",
+    )
+    text = replace_once(
+        text,
+        """    invoke-static {v0, v2, v3}, Landroid/system/Os;->setenv(Ljava/lang/String;Ljava/lang/String;Z)V
+
+    invoke-virtual {v1}, Ljava/io/File;->getName()Ljava/lang/String;""",
+        """    invoke-static {v0, v2, v3}, Landroid/system/Os;->setenv(Ljava/lang/String;Ljava/lang/String;Z)V
+
+    invoke-virtual {v1}, Ljava/io/File;->getAbsolutePath()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {v0}, Ls2/b;->i(Ljava/lang/String;)V
+
+    invoke-virtual {v1}, Ljava/io/File;->getName()Ljava/lang/String;""",
+        "Splash custom su path registration",
+    )
+    splash.write_text(text, encoding="utf-8", newline="\n")
+
     d = stage_smali / "com" / "nvshen" / "chmp4" / "d.smali"
     text = d.read_text(encoding="utf-8")
 
@@ -264,6 +440,8 @@ def java_patches(stage_smali: Path, evidence: dict) -> None:
         "d.v": "returns 2100-01-01 epoch millis",
         "MainActivity.M": "remote update check disabled",
         "MainActivity.onResume": "crashReport upload removed; binder poll retained",
+        "t2.w.f": "root discovery: KSU/APatch/Magisk and common su paths, absolute-path candidates, absolute PATH hits",
+        "SplashActivity": "root prompt timeout 10s -> 60s; custom su file path registered directly",
     }
 
 

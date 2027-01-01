@@ -258,12 +258,18 @@ def main() -> int:
             ("Lcom/nvshen/chmp4/MainActivity;", "M"),
             ("Lcom/nvshen/chmp4/MainActivity;", "onResume"),
             ("Lcom/nmmedit/protect/NativeUtil;", "classesInit0"),
+            ("Lt2/w;", "f"),
+            ("Lcom/nvshen/chmp4/SplashActivity;", "<clinit>"),
+            ("Lcom/nvshen/chmp4/SplashActivity;", "I"),
         ]:
             methods = [m for m in d.get_class(cn).get_methods() if m.get_name() == mn]
             v.check(
                 bool(methods) and all(m.get_code() is not None for m in methods),
                 f"DEX method has code: {cn.split('/')[-1]}.{mn}",
             )
+        strings = set(d.get_strings())
+        v.check("/data/adb/ksu/bin/su" in strings, "DEX contains KernelSU su probe path")
+        v.check("/data/adb/ap/bin/su" in strings, "DEX contains APatch su probe path")
     except ImportError:
         v.check(False, "androguard installed (needed for DEX method checks)")
 

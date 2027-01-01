@@ -1,0 +1,34 @@
+package com.google.android.material.snackbar;
+
+import android.view.MotionEvent;
+import android.view.View;
+import androidx.coordinatorlayout.widget.CoordinatorLayout;
+import com.google.android.material.behavior.SwipeDismissBehavior;
+
+/* JADX INFO: loaded from: C:\Users\admin\Desktop\安卓相机源码\_work_target\unmmp_out\classes_restored.dex */
+public class a {
+
+    /* JADX INFO: renamed from: a, reason: collision with root package name */
+    private e.b f3187a;
+
+    public a(SwipeDismissBehavior<?> swipeDismissBehavior) {
+        swipeDismissBehavior.K(0.1f);
+        swipeDismissBehavior.J(0.6f);
+        swipeDismissBehavior.L(0);
+    }
+
+    public boolean a(View view) {
+        return view instanceof d;
+    }
+
+    public void b(CoordinatorLayout coordinatorLayout, View view, MotionEvent motionEvent) {
+        int actionMasked = motionEvent.getActionMasked();
+        if (actionMasked == 0) {
+            if (coordinatorLayout.C(view, (int) motionEvent.getX(), (int) motionEvent.getY())) {
+                e.b().e(this.f3187a);
+            }
+        } else if (actionMasked == 1 || actionMasked == 3) {
+            e.b().f(this.f3187a);
+        }
+    }
+}

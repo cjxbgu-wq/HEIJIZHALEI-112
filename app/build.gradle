@@ -9,7 +9,9 @@ android {
 
     defaultConfig {
         applicationId "com.telegram.a1064"
-        minSdk 25
+        // The source-built MediaCodec/FFmpeg player uses ASharedMemory (API 26)
+        // and AMediaFormat/AMediaCodec buffer-format APIs (API 28).
+        minSdk 28
         targetSdk 30
         versionCode 20329
         versionName "2.0.40"

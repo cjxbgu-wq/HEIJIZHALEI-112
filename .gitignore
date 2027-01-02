@@ -3,3 +3,9 @@ __pycache__/
 build-work/
 dist/stage1/offline-unsigned.apk
 dist/stage1/work/
+.gradle/
+app/build/
+build/
+local.properties
+.idea/
+*.iml

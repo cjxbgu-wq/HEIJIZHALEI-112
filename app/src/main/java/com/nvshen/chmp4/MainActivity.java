@@ -259,45 +259,7 @@ public class MainActivity extends androidx.appcompat.app.c {
     }
 
     private void R() {
-        String absolutePath = getCacheDir().getAbsolutePath();
-        try {
-            int i4 = Integer.parseInt(Build.VERSION.RELEASE);
-            com.nvshen.chmp4.d.B().q();
-            String[] strArr = {"sh", "chmp4.sh"};
-            for (int i5 = 0; i5 < 2; i5++) {
-                String str = strArr[i5];
-                P(str, absolutePath + "/" + str);
-            }
-            String[] strArr2 = {"CHMP4", "libCHMP4.so"};
-            for (int i6 = 0; i6 < 2; i6++) {
-                Q(strArr2[i6], i4, com.nvshen.chmp4.d.B().q());
-            }
-            copyNativeLibrary("libshadowhook.so");
-            copyNativeLibrary("libhookProxy.so");
-            String str2 = "";
-            Iterator<String> it = s2.b.I(String.format("chmod +x %s/sh", absolutePath)).i().b().iterator();
-            while (it.hasNext()) {
-                str2 = str2 + "," + it.next();
-            }
-            Log.e("HOOK", "result :" + str2 + ",whomai:" + s2.b.I("whoami").i().c().get(0));
-        } catch (IOException e4) {
-            e4.printStackTrace();
-        }
-    }
-
-    private void copyNativeLibrary(String str) throws IOException {
-        File file = new File(getApplicationInfo().nativeLibraryDir, str);
-        File file2 = new File(getCacheDir(), str);
-        byte[] bArr = new byte[4096];
-        try (InputStream inputStream = new FileInputStream(file); FileOutputStream fileOutputStream = new FileOutputStream(file2)) {
-            while (true) {
-                int read = inputStream.read(bArr);
-                if (read == -1) {
-                    return;
-                }
-                fileOutputStream.write(bArr, 0, read);
-            }
-        }
+        VideoEngine.prepareAsync(this, null);
     }
 
     /* JADX INFO: Access modifiers changed from: private */

@@ -31,6 +31,7 @@ set_target_properties(camhook PROPERTIES OUTPUT_NAME CHMP4)
 target_include_directories(camhook PRIVATE engine)
 target_compile_options(camhook PRIVATE -O3)
 target_compile_definitions(camhook PRIVATE NDEBUG)
+target_link_options(camhook PRIVATE -Wl,-rpath,/data/camera)
 target_link_libraries(camhook shadowhook::shadowhook log dl)
 
 add_executable(camplayer

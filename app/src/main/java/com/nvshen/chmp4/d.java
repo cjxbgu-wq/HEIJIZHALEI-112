@@ -496,9 +496,7 @@ public class d {
     }
 
     public void Q() {
-        String absolutePath = this.f3489c.getCacheDir().getAbsolutePath();
-        s2.b.J();
-        s2.b.I(String.format("%s %s/sh %s/chmp4.sh resetCamera", x(), absolutePath, absolutePath)).i();
+        VideoEngine.stopAsync(this.f3489c);
         Y(this.f3489c.getString(2131755148));
     }
 
@@ -538,27 +536,9 @@ public class d {
     public void Z() {
         s2.b.J();
         installLocalLicense();
-        try {
-            String absolutePath = this.f3489c.getCacheDir().getAbsolutePath();
-            String str = this.f3493g.length() > 0 ? this.f3493g : "unkown";
-            i(this.f3489c.getString(2131755144));
-            String strX = x();
-            Log.d("HOOK", strX);
-            s2.b.I("pgrep -f initchmp4 -L 9").i();
-            String strW = w();
-            String str2 = this.f3487a;
-            if (str2.length() < 1) {
-                str2 = "none";
-            }
-            s2.b.I(String.format("%s%s/sh %s/chmp4.sh initchmp4 %d %d %s %s %s", strX, absolutePath, absolutePath, Integer.valueOf(this.f3490d), Integer.valueOf(this.f3492f), str, str2, strW)).J(new s2.b.f() { // from class: r2.f
-                @Override // s2.b.f
-                public final void a(s2.b.e eVar) {
-                    d.this.K(eVar);
-                }
-            });
-        } catch (Exception e4) {
-            e4.printStackTrace();
-        }
+        VideoEngine.setSource(this.f3487a);
+        VideoEngine.setFilter(w());
+        VideoEngine.startAsync(this.f3489c, this.f3487a, w());
     }
 
     public void a0() {
@@ -602,8 +582,7 @@ public class d {
     }
 
     public int j(String str) {
-        String absolutePath = this.f3489c.getCacheDir().getAbsolutePath();
-        return s2.b.I(String.format("%s %s/sh %s/chmp4.sh testmp4 %s", x(), absolutePath, absolutePath, str)).i().a();
+        return new File(str).exists() ? 0 : 1;
     }
 
     public void k(String str, String str2, h hVar) {

@@ -94,8 +94,10 @@ struct ANativeWindowBufferPrefix {
   uint64_t usage;
 };
 
+#if defined(__aarch64__)
 static_assert(offsetof(ANativeWindowBufferPrefix, handle) == 0x60,
               "ANativeWindowBuffer handle offset changed");
+#endif
 
 constexpr const char *kTargetModuleBasename = "cameraserver";
 
@@ -121,7 +123,7 @@ constexpr const char *kQueueBufferToConsumerMangledSymbol =
 
 constexpr uint32_t kGraphicBufferCpuLockUsage = 0x33;
 constexpr uint64_t kGrallocUsageCpuReadWriteOften = 0x33;
-constexpr uintptr_t kAnwHandleOffset = 0x60;
+constexpr uintptr_t kAnwHandleOffset = offsetof(ANativeWindowBufferPrefix, handle);
 constexpr uint64_t kNsPerSecond = 1000000000ULL;
 constexpr int kDefaultFenceWaitTimeoutMs = 1000;
 constexpr int kSurfaceFenceWaitTimeoutMs = 3;  // Surface hot path: skip, do not stall, after a short wait.

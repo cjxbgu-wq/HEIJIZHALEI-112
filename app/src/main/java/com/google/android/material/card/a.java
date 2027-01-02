@@ -1,6 +1,4 @@
 package com.google.android.material.card;
-
-import android.R;
 import android.content.res.ColorStateList;
 import android.graphics.drawable.Drawable;
 import android.os.Build;
@@ -16,10 +14,10 @@ import m0.j;
 public class a extends pkg_j.a implements Checkable, n {
 
     /* JADX INFO: renamed from: n, reason: collision with root package name */
-    private static final int[] f2863n = {R.attr.state_checkable};
+    private static final int[] f2863n = {android.R.attr.state_checkable};
 
     /* JADX INFO: renamed from: o, reason: collision with root package name */
-    private static final int[] f2864o = {R.attr.state_checked};
+    private static final int[] f2864o = {android.R.attr.state_checked};
 
     /* JADX INFO: renamed from: p, reason: collision with root package name */
     private static final int[] f2865p = {b.f4954v};

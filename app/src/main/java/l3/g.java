@@ -128,7 +128,7 @@ public final class g {
         }
     }
 
-    static final class d extends e3.g implements d3.a<List<? extends X509Certificate>> {
+    final class d extends e3.g implements d3.a<List<? extends X509Certificate>> {
 
         /* JADX INFO: renamed from: d, reason: collision with root package name */
         final /* synthetic */ List<Certificate> f4662d;

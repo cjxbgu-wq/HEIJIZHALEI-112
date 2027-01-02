@@ -1,6 +1,4 @@
 package androidx.recyclerview.widget;
-
-import android.R;
 import android.animation.LayoutTransition;
 import android.annotation.SuppressLint;
 import android.content.Context;
@@ -145,7 +143,7 @@ public class RecyclerView extends ViewGroup implements pkg_y.i {
     final c0 mViewFlinger;
     private final androidx.recyclerview.widget.p.b mViewInfoProcessCallback;
     final androidx.recyclerview.widget.p mViewInfoStore;
-    private static final int[] NESTED_SCROLLING_ATTRS = {R.attr.nestedScrollingEnabled};
+    private static final int[] NESTED_SCROLLING_ATTRS = {android.R.attr.nestedScrollingEnabled};
     static final boolean FORCE_INVALIDATE_DISPLAY_LIST = false;
     static final boolean ALLOW_SIZE_IN_UNSPECIFIED_SPEC = true;
     static final boolean POST_UPDATES_ON_ANIMATION = true;

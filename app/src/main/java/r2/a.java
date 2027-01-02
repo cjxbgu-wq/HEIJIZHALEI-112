@@ -1,6 +1,4 @@
 package r2;
-
-import android.R;
 import android.app.Activity;
 import android.app.AlertDialog;
 import android.app.Dialog;
@@ -362,7 +360,7 @@ public class a extends Fragment implements View.OnClickListener {
         @Override // androidx.fragment.app.c
         public Dialog p1(Bundle bundle) {
             Fragment fragmentA = A();
-            return new AlertDialog.Builder(i()).setMessage("R.string.request_permission").setPositiveButton(R.string.ok, new b(fragmentA)).setNegativeButton(R.string.cancel, new DialogInterfaceOnClickListenerC0074a(fragmentA)).create();
+            return new AlertDialog.Builder(i()).setMessage("R.string.request_permission").setPositiveButton(android.R.string.ok, new b(fragmentA)).setNegativeButton(android.R.string.cancel, new DialogInterfaceOnClickListenerC0074a(fragmentA)).create();
         }
     }
 
@@ -395,7 +393,7 @@ public class a extends Fragment implements View.OnClickListener {
         @Override // androidx.fragment.app.c
         public Dialog p1(Bundle bundle) {
             androidx.fragment.app.d dVarI = i();
-            return new AlertDialog.Builder(dVarI).setMessage(n().getString("message")).setPositiveButton(R.string.ok, new DialogInterfaceOnClickListenerC0075a(dVarI)).create();
+            return new AlertDialog.Builder(dVarI).setMessage(n().getString("message")).setPositiveButton(android.R.string.ok, new DialogInterfaceOnClickListenerC0075a(dVarI)).create();
         }
     }
 
@@ -443,8 +441,7 @@ public class a extends Fragment implements View.OnClickListener {
                                     string = uriInsert.toString();
                                     outputStream = outputStreamOpenOutputStream;
                                 } catch (IOException e4) {
-                                    e = e4;
-                                    e.printStackTrace();
+                                    e4.printStackTrace();
                                     if (outputStreamOpenOutputStream == null) {
                                         return null;
                                     }
@@ -452,7 +449,6 @@ public class a extends Fragment implements View.OnClickListener {
                                     return null;
                                 }
                             } catch (Throwable th) {
-                                th = th;
                                 outputStream2 = outputStreamOpenOutputStream;
                                 if (outputStream2 != null) {
                                     try {
@@ -464,14 +460,12 @@ public class a extends Fragment implements View.OnClickListener {
                                 throw th;
                             }
                         } catch (IOException e6) {
-                            e = e6;
                             outputStreamOpenOutputStream = null;
                         } catch (Throwable th2) {
-                            th = th2;
                             if (outputStream2 != null) {
                                 outputStream2.close();
                             }
-                            throw th;
+                            throw th2;
                         }
                     } else {
                         string = null;
@@ -499,9 +493,8 @@ public class a extends Fragment implements View.OnClickListener {
                             absolutePath = file.getAbsolutePath();
                         } catch (IOException e8) {
                             fileOutputStream = fileOutputStream4;
-                            e = e8;
                             try {
-                                e.printStackTrace();
+                                e8.printStackTrace();
                                 if (fileOutputStream == null) {
                                     return null;
                                 }
@@ -519,13 +512,11 @@ public class a extends Fragment implements View.OnClickListener {
                                 }
                                 throw th;
                             }
-                        } catch (Throwable th4) {
-                            fileOutputStream2 = fileOutputStream4;
-                            th = th4;
+                                     fileOutputStream2 = fileOutputStream4;
                             if (fileOutputStream2 != null) {
                                 fileOutputStream2.close();
                             }
-                            throw th;
+                            throw th4;
                         }
                     } else {
                         absolutePath = null;
@@ -539,10 +530,8 @@ public class a extends Fragment implements View.OnClickListener {
                     }
                     return absolutePath;
                 } catch (IOException e11) {
-                    e = e11;
                     fileOutputStream = null;
                 } catch (Throwable th5) {
-                    th = th5;
                 }
                 return null;
             } catch (IOException e12) {
@@ -897,7 +886,7 @@ public class a extends Fragment implements View.OnClickListener {
         } else {
             androidx.fragment.app.d dVarI = i();
             if (dVarI != null) {
-                new AlertDialog.Builder(dVarI).setMessage("thank you").setPositiveButton(R.string.ok, (DialogInterface.OnClickListener) null).show();
+                new AlertDialog.Builder(dVarI).setMessage("thank you").setPositiveButton(android.R.string.ok, (DialogInterface.OnClickListener) null).show();
             }
         }
     }

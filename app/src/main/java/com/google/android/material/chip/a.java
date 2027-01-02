@@ -1,6 +1,4 @@
 package com.google.android.material.chip;
-
-import android.R;
 import android.annotation.TargetApi;
 import android.content.Context;
 import android.content.res.ColorStateList;
@@ -32,7 +30,7 @@ import y0.d;
 import z0.b;
 
 public class a extends g implements Drawable.Callback, h.b {
-    private static final int[] I0 = {R.attr.state_enabled};
+    private static final int[] I0 = {android.R.attr.state_enabled};
     private static final ShapeDrawable J0 = new ShapeDrawable(new OvalShape());
     private ColorStateList A;
     private int[] A0;
@@ -535,7 +533,7 @@ public class a extends g implements Drawable.Callback, h.b {
             this.f2925s0 = colorForState5;
             zOnStateChange = true;
         }
-        boolean z5 = g1(getState(), R.attr.state_checked) && this.S;
+        boolean z5 = g1(getState(), android.R.attr.state_checked) && this.S;
         if (this.f2926t0 == z5 || this.U == null) {
             z4 = false;
         } else {

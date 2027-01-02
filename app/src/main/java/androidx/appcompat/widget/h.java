@@ -1,6 +1,4 @@
 package androidx.appcompat.widget;
-
-import android.R;
 import android.content.Context;
 import android.util.AttributeSet;
 import android.view.ActionMode;
@@ -11,13 +9,13 @@ import android.widget.CheckedTextView;
 public class h extends CheckedTextView {
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private static final int[] f1001c = {R.attr.checkMark};
+    private static final int[] f1001c = {android.R.attr.checkMark};
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
     private final y f1002b;
 
     public h(Context context, AttributeSet attributeSet) {
-        this(context, attributeSet, R.attr.checkedTextViewStyle);
+        this(context, attributeSet, android.R.attr.checkedTextViewStyle);
     }
 
     public h(Context context, AttributeSet attributeSet, int i4) {

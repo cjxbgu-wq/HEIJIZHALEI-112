@@ -19,7 +19,7 @@ public interface d {
         void h();
     }
 
-    void a(a0 a0Var);
+    void a(a0 a0Var) throws IOException;
 
     u b();
 
@@ -27,15 +27,15 @@ public interface d {
 
     void cancel();
 
-    b4.e0 d(a0 a0Var, long j4);
+    b4.e0 d(a0 a0Var, long j4) throws IOException;
 
     void e();
 
-    g0 f(c0 c0Var);
+    g0 f(c0 c0Var) throws IOException;
 
-    c0.a g(boolean z4);
+    c0.a g(boolean z4) throws IOException;
 
     a h();
 
-    long i(c0 c0Var);
+    long i(c0 c0Var) throws IOException;
 }

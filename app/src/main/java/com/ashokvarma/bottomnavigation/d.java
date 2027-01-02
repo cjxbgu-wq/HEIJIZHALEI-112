@@ -1,6 +1,4 @@
 package com.ashokvarma.bottomnavigation;
-
-import android.R;
 import android.animation.ValueAnimator;
 import android.content.Context;
 import android.content.res.ColorStateList;
@@ -127,19 +125,19 @@ abstract class d extends FrameLayout {
         this.f2566r.setSelected(false);
         if (this.f2561m) {
             StateListDrawable stateListDrawable = new StateListDrawable();
-            stateListDrawable.addState(new int[]{R.attr.state_selected}, this.f2559k);
+            stateListDrawable.addState(new int[]{android.R.attr.state_selected}, this.f2559k);
             stateListDrawable.addState(new int[]{-16842913}, this.f2560l);
             stateListDrawable.addState(new int[0], this.f2560l);
             this.f2566r.setImageDrawable(stateListDrawable);
         } else {
             if (z4) {
                 drawable = this.f2559k;
-                int[][] iArr = {new int[]{R.attr.state_selected}, new int[]{-16842913}, new int[0]};
+                int[][] iArr = {new int[]{android.R.attr.state_selected}, new int[]{-16842913}, new int[0]};
                 int i4 = this.f2555g;
                 colorStateList = new ColorStateList(iArr, new int[]{this.f2554f, i4, i4});
             } else {
                 drawable = this.f2559k;
-                int[][] iArr2 = {new int[]{R.attr.state_selected}, new int[]{-16842913}, new int[0]};
+                int[][] iArr2 = {new int[]{android.R.attr.state_selected}, new int[]{-16842913}, new int[0]};
                 int i5 = this.f2555g;
                 colorStateList = new ColorStateList(iArr2, new int[]{this.f2556h, i5, i5});
             }

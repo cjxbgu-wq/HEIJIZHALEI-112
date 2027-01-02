@@ -175,21 +175,19 @@ public final class h implements l3.e, Cloneable {
                             }
                             qVarK = hVar.l().k();
                         } catch (Throwable th2) {
-                            th = th2;
                             hVar.f();
                             if (!z4) {
-                                IOException iOException = new IOException("canceled due to " + th);
-                                u2.b.a(iOException, th);
+                                IOException iOException = new IOException("canceled due to " + th2);
+                                u2.b.a(iOException, th2);
                                 this.f5692b.b(hVar, iOException);
                             }
-                            throw th;
+                            throw th2;
                         }
                     } catch (IOException e6) {
                         z4 = false;
                         e4 = e6;
                     } catch (Throwable th3) {
                         z4 = false;
-                        th = th3;
                     }
                     qVarK.e(this);
                     threadCurrentThread.setName(name);
@@ -221,7 +219,7 @@ public final class h implements l3.e, Cloneable {
         }
     }
 
-    public static final class c extends b4.c {
+    public final class c extends b4.c {
         c() {
         }
 
@@ -482,20 +480,18 @@ public final class h implements l3.e, Cloneable {
                 IOException iOExceptionW = w(e4);
                 e3.f.c(iOExceptionW, "null cannot be cast to non-null type kotlin.Throwable");
                 throw iOExceptionW;
-            } catch (Throwable th) {
-                th = th;
+            } catch (Throwable e4) {
                 z4 = true;
                 if (!z4) {
                     w(null);
                 }
-                throw th;
+                throw e4;
             }
-        } catch (Throwable th2) {
-            th = th2;
+        
             if (!z4) {
                 w(null);
             }
-            throw th;
+            throw th2;
         }
     }
 

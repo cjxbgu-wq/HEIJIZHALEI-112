@@ -1,6 +1,4 @@
 package com.google.android.material.chip;
-
-import android.R;
 import android.annotation.SuppressLint;
 import android.annotation.TargetApi;
 import android.content.Context;
@@ -52,10 +50,10 @@ public class Chip extends g implements com.google.android.material.chip.a.Interf
     private static final Rect f2872v = new Rect();
 
     /* JADX INFO: renamed from: w, reason: collision with root package name */
-    private static final int[] f2873w = {R.attr.state_selected};
+    private static final int[] f2873w = {android.R.attr.state_selected};
 
     /* JADX INFO: renamed from: x, reason: collision with root package name */
-    private static final int[] f2874x = {R.attr.state_checkable};
+    private static final int[] f2874x = {android.R.attr.state_checkable};
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
     private com.google.android.material.chip.a f2875e;

@@ -69,7 +69,6 @@ public final class j0 extends j {
                 try {
                     hVarA.close();
                 } catch (Throwable th2) {
-                    th = th2;
                 }
             }
         } catch (Throwable th3) {
@@ -81,7 +80,6 @@ public final class j0 extends j {
                 }
             }
             fVarB = null;
-            th = th3;
         }
         if (th != null) {
             throw th;

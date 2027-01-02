@@ -150,15 +150,13 @@ final class b0 {
                         }
                         return line;
                     } catch (IOException e5) {
-                        e = e5;
                         bufferedReader = bufferedReader2;
-                        e.printStackTrace();
+                        e5.printStackTrace();
                         if (bufferedReader == null) {
                             return "";
                         }
                         bufferedReader.close();
                     } catch (Throwable th) {
-                        th = th;
                         bufferedReader = bufferedReader2;
                         if (bufferedReader != null) {
                             try {
@@ -170,10 +168,8 @@ final class b0 {
                         throw th;
                     }
                 } catch (IOException e7) {
-                    e = e7;
                 }
             } catch (Throwable th2) {
-                th = th2;
             }
         } catch (IOException e8) {
             e8.printStackTrace();

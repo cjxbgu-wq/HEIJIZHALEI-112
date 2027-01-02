@@ -370,10 +370,9 @@ public final class b implements n.b, r3.d.a {
                     this.f5623b.r().remove(this);
                     return aVar;
                 } catch (IOException e4) {
-                    e = e4;
-                    this.f5633l.h(this.f5623b, c().d(), c().b(), null, e);
-                    this.f5632k.c(c(), this.f5623b, e);
-                    n.a aVar2 = new n.a(this, null, e, 2, null);
+                    this.f5633l.h(this.f5623b, c().d(), c().b(), null, e4);
+                    this.f5632k.c(c(), this.f5623b, e4);
+                    n.a aVar2 = new n.a(this, null, e4, 2, null);
                     this.f5623b.r().remove(this);
                     if (!z4 && (socket2 = this.f5635n) != null) {
                         m3.s.f(socket2);
@@ -381,7 +380,6 @@ public final class b implements n.b, r3.d.a {
                     return aVar2;
                 }
             } catch (Throwable th) {
-                th = th;
                 this.f5623b.r().remove(this);
                 if (!z4 && (socket = this.f5635n) != null) {
                     m3.s.f(socket);
@@ -389,16 +387,14 @@ public final class b implements n.b, r3.d.a {
                 throw th;
             }
         } catch (IOException e5) {
-            e = e5;
             z4 = false;
         } catch (Throwable th2) {
-            th = th2;
             z4 = false;
             this.f5623b.r().remove(this);
             if (!z4) {
                 m3.s.f(socket);
             }
-            throw th;
+            throw th2;
         }
     }
 
@@ -464,14 +460,13 @@ public final class b implements n.b, r3.d.a {
                                     this.f5633l.A(this.f5623b, this.f5637p);
                                     bVar = bVarQ;
                                 } catch (IOException e4) {
-                                    e = e4;
                                     z4 = false;
-                                    this.f5633l.h(this.f5623b, c().d(), c().b(), null, e);
-                                    this.f5632k.c(c(), this.f5623b, e);
-                                    if (this.f5622a.C() && q.a(e)) {
+                                    this.f5633l.h(this.f5623b, c().d(), c().b(), null, e4);
+                                    this.f5632k.c(c(), this.f5623b, e4);
+                                    if (this.f5622a.C() && q.a(e4)) {
                                         bVar2 = bVarQ;
                                     }
-                                    n.a aVar = new n.a(this, bVar2, e);
+                                    n.a aVar = new n.a(this, bVar2, e4);
                                     this.f5623b.r().remove(this);
                                     if (!z4) {
                                         socket3 = this.f5636o;
@@ -507,14 +502,13 @@ public final class b implements n.b, r3.d.a {
                             this.f5623b.r().remove(this);
                             return aVar2;
                         } catch (IOException e5) {
-                            e = e5;
                             bVarQ = bVar;
-                            this.f5633l.h(this.f5623b, c().d(), c().b(), null, e);
-                            this.f5632k.c(c(), this.f5623b, e);
+                            this.f5633l.h(this.f5623b, c().d(), c().b(), null, e5);
+                            this.f5632k.c(c(), this.f5623b, e5);
                             if (this.f5622a.C()) {
                                 bVar2 = bVarQ;
                             }
-                            n.a aVar3 = new n.a(this, bVar2, e);
+                            n.a aVar3 = new n.a(this, bVar2, e5);
                             this.f5623b.r().remove(this);
                             if (!z4) {
                                 socket3 = this.f5636o;
@@ -529,11 +523,9 @@ public final class b implements n.b, r3.d.a {
                             return aVar3;
                         }
                     } catch (IOException e6) {
-                        e = e6;
                         z4 = false;
                     }
                 } catch (Throwable th) {
-                    th = th;
                     this.f5623b.r().remove(this);
                     if (!z4) {
                         socket = this.f5636o;
@@ -548,7 +540,6 @@ public final class b implements n.b, r3.d.a {
                     throw th;
                 }
             } catch (Throwable th2) {
-                th = th2;
                 z4 = false;
                 this.f5623b.r().remove(this);
                 if (!z4) {
@@ -561,10 +552,9 @@ public final class b implements n.b, r3.d.a {
                         m3.s.f(socket2);
                     }
                 }
-                throw th;
+                throw th2;
             }
         } catch (IOException e7) {
-            e = e7;
             z4 = false;
             bVarQ = null;
         }

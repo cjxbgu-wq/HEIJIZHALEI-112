@@ -1,6 +1,4 @@
 package com.google.android.material.internal;
-
-import android.R;
 import android.content.Context;
 import android.os.Parcel;
 import android.os.Parcelable;
@@ -15,7 +13,7 @@ import pkg_y.p;
 public class CheckableImageButton extends m implements Checkable {
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    private static final int[] f3104g = {R.attr.state_checked};
+    private static final int[] f3104g = {android.R.attr.state_checked};
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
     private boolean f3105d;

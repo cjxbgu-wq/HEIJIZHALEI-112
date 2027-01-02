@@ -1,7 +1,6 @@
 package androidx.appcompat.app;
 
 import pkg_a.j;
-import android.R;
 import android.content.Context;
 import android.content.ContextWrapper;
 import android.content.res.TypedArray;
@@ -30,7 +29,7 @@ public class AppCompatViewInflater {
     private static final Class<?>[] f404b = {Context.class, AttributeSet.class};
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private static final int[] f405c = {R.attr.onClick};
+    private static final int[] f405c = {android.R.attr.onClick};
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
     private static final String[] f406d = {"android.widget.", "android.view.", "android.webkit."};

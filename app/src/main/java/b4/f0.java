@@ -31,20 +31,18 @@ final class f0 extends c {
             Logger logger2 = u.f2387a;
             level = Level.WARNING;
             sb = new StringBuilder();
-            th = e4;
             logger = logger2;
             sb.append("Failed to close timed out socket ");
             sb.append(this.f2336o);
-            logger.log(level, sb.toString(), th);
+            logger.log(level, sb.toString(), e4);
         } catch (Exception e5) {
             Logger logger3 = u.f2387a;
             level = Level.WARNING;
             sb = new StringBuilder();
-            th = e5;
             logger = logger3;
             sb.append("Failed to close timed out socket ");
             sb.append(this.f2336o);
-            logger.log(level, sb.toString(), th);
+            logger.log(level, sb.toString(), e5);
         }
     }
 

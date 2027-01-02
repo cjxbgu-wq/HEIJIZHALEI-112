@@ -17,7 +17,7 @@ final class e implements i3.c<g3.f> {
     /* JADX INFO: renamed from: d, reason: collision with root package name */
     private final d3.c<CharSequence, Integer, u2.g<Integer, Integer>> f4260d;
 
-    public static final class a implements Iterator<g3.f>, f3.a {
+    public final class a implements Iterator<g3.f>, f3.a {
 
         /* JADX INFO: renamed from: b, reason: collision with root package name */
         private int f4261b = -1;

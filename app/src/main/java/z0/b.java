@@ -1,6 +1,4 @@
 package z0;
-
-import android.R;
 import android.content.res.ColorStateList;
 import android.graphics.Color;
 import android.os.Build;
@@ -12,34 +10,34 @@ public class b {
     public static final boolean f6650a = true;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private static final int[] f6651b = {R.attr.state_pressed};
+    private static final int[] f6651b = {android.R.attr.state_pressed};
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private static final int[] f6652c = {R.attr.state_hovered, R.attr.state_focused};
+    private static final int[] f6652c = {android.R.attr.state_hovered, android.R.attr.state_focused};
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    private static final int[] f6653d = {R.attr.state_focused};
+    private static final int[] f6653d = {android.R.attr.state_focused};
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    private static final int[] f6654e = {R.attr.state_hovered};
+    private static final int[] f6654e = {android.R.attr.state_hovered};
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    private static final int[] f6655f = {R.attr.state_selected, R.attr.state_pressed};
+    private static final int[] f6655f = {android.R.attr.state_selected, android.R.attr.state_pressed};
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    private static final int[] f6656g = {R.attr.state_selected, R.attr.state_hovered, R.attr.state_focused};
+    private static final int[] f6656g = {android.R.attr.state_selected, android.R.attr.state_hovered, android.R.attr.state_focused};
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    private static final int[] f6657h = {R.attr.state_selected, R.attr.state_focused};
+    private static final int[] f6657h = {android.R.attr.state_selected, android.R.attr.state_focused};
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    private static final int[] f6658i = {R.attr.state_selected, R.attr.state_hovered};
+    private static final int[] f6658i = {android.R.attr.state_selected, android.R.attr.state_hovered};
 
     /* JADX INFO: renamed from: j, reason: collision with root package name */
-    private static final int[] f6659j = {R.attr.state_selected};
+    private static final int[] f6659j = {android.R.attr.state_selected};
 
     /* JADX INFO: renamed from: k, reason: collision with root package name */
-    private static final int[] f6660k = {R.attr.state_enabled, R.attr.state_pressed};
+    private static final int[] f6660k = {android.R.attr.state_enabled, android.R.attr.state_pressed};
 
     /* JADX INFO: renamed from: l, reason: collision with root package name */
     static final String f6661l = b.class.getSimpleName();

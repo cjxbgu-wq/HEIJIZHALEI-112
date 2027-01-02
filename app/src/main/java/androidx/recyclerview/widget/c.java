@@ -60,10 +60,10 @@ public class c extends m {
         @Override // java.lang.Runnable
         public void run() {
             for (j jVar : this.f1970b) {
-                c.this.S(jVar.f2004a, jVar.f2005b, jVar.f2006c, jVar.f2007d, jVar.f2008e);
+                androidx.recyclerview.widget.c.this.S(jVar.f2004a, jVar.f2005b, jVar.f2006c, jVar.f2007d, jVar.f2008e);
             }
             this.f1970b.clear();
-            c.this.f1964m.remove(this.f1970b);
+            androidx.recyclerview.widget.c.this.f1964m.remove(this.f1970b);
         }
     }
 
@@ -80,10 +80,10 @@ public class c extends m {
         public void run() {
             Iterator it = this.f1972b.iterator();
             while (it.hasNext()) {
-                c.this.R((i) it.next());
+                androidx.recyclerview.widget.c.this.R((i) it.next());
             }
             this.f1972b.clear();
-            c.this.f1965n.remove(this.f1972b);
+            androidx.recyclerview.widget.c.this.f1965n.remove(this.f1972b);
         }
     }
 
@@ -101,10 +101,10 @@ public class c extends m {
         public void run() {
             Iterator it = this.f1974b.iterator();
             while (it.hasNext()) {
-                c.this.Q((RecyclerView.d0) it.next());
+                androidx.recyclerview.widget.c.this.Q((RecyclerView.d0) it.next());
             }
             this.f1974b.clear();
-            c.this.f1963l.remove(this.f1974b);
+            androidx.recyclerview.widget.c.this.f1963l.remove(this.f1974b);
         }
     }
 
@@ -129,14 +129,14 @@ public class c extends m {
         public void onAnimationEnd(Animator animator) {
             this.f1977b.setListener(null);
             this.f1978c.setAlpha(1.0f);
-            c.this.G(this.f1976a);
-            c.this.f1968q.remove(this.f1976a);
-            c.this.V();
+            androidx.recyclerview.widget.c.this.G(this.f1976a);
+            androidx.recyclerview.widget.c.this.f1968q.remove(this.f1976a);
+            androidx.recyclerview.widget.c.this.V();
         }
 
         @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
         public void onAnimationStart(Animator animator) {
-            c.this.H(this.f1976a);
+            androidx.recyclerview.widget.c.this.H(this.f1976a);
         }
     }
 
@@ -165,14 +165,14 @@ public class c extends m {
         @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
         public void onAnimationEnd(Animator animator) {
             this.f1982c.setListener(null);
-            c.this.A(this.f1980a);
-            c.this.f1966o.remove(this.f1980a);
-            c.this.V();
+            androidx.recyclerview.widget.c.this.A(this.f1980a);
+            androidx.recyclerview.widget.c.this.f1966o.remove(this.f1980a);
+            androidx.recyclerview.widget.c.this.V();
         }
 
         @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
         public void onAnimationStart(Animator animator) {
-            c.this.B(this.f1980a);
+            androidx.recyclerview.widget.c.this.B(this.f1980a);
         }
     }
 
@@ -214,14 +214,14 @@ public class c extends m {
         @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
         public void onAnimationEnd(Animator animator) {
             this.f1988e.setListener(null);
-            c.this.E(this.f1984a);
-            c.this.f1967p.remove(this.f1984a);
-            c.this.V();
+            androidx.recyclerview.widget.c.this.E(this.f1984a);
+            androidx.recyclerview.widget.c.this.f1967p.remove(this.f1984a);
+            androidx.recyclerview.widget.c.this.V();
         }
 
         @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
         public void onAnimationStart(Animator animator) {
-            c.this.F(this.f1984a);
+            androidx.recyclerview.widget.c.this.F(this.f1984a);
         }
     }
 
@@ -248,14 +248,14 @@ public class c extends m {
             this.f1992c.setAlpha(1.0f);
             this.f1992c.setTranslationX(0.0f);
             this.f1992c.setTranslationY(0.0f);
-            c.this.C(this.f1990a.f1998a, true);
-            c.this.f1969r.remove(this.f1990a.f1998a);
-            c.this.V();
+            androidx.recyclerview.widget.c.this.C(this.f1990a.f1998a, true);
+            androidx.recyclerview.widget.c.this.f1969r.remove(this.f1990a.f1998a);
+            androidx.recyclerview.widget.c.this.V();
         }
 
         @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
         public void onAnimationStart(Animator animator) {
-            c.this.D(this.f1990a.f1998a, true);
+            androidx.recyclerview.widget.c.this.D(this.f1990a.f1998a, true);
         }
     }
 
@@ -282,14 +282,14 @@ public class c extends m {
             this.f1996c.setAlpha(1.0f);
             this.f1996c.setTranslationX(0.0f);
             this.f1996c.setTranslationY(0.0f);
-            c.this.C(this.f1994a.f1999b, false);
-            c.this.f1969r.remove(this.f1994a.f1999b);
-            c.this.V();
+            androidx.recyclerview.widget.c.this.C(this.f1994a.f1999b, false);
+            androidx.recyclerview.widget.c.this.f1969r.remove(this.f1994a.f1999b);
+            androidx.recyclerview.widget.c.this.V();
         }
 
         @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
         public void onAnimationStart(Animator animator) {
-            c.this.D(this.f1994a.f1999b, false);
+            androidx.recyclerview.widget.c.this.D(this.f1994a.f1999b, false);
         }
     }
 

@@ -1,6 +1,4 @@
 package com.google.android.material.button;
-
-import android.R;
 import android.content.Context;
 import android.content.res.ColorStateList;
 import android.content.res.TypedArray;
@@ -28,10 +26,10 @@ import y0.c;
 public class MaterialButton extends f implements Checkable, n {
 
     /* JADX INFO: renamed from: p, reason: collision with root package name */
-    private static final int[] f2829p = {R.attr.state_checkable};
+    private static final int[] f2829p = {android.R.attr.state_checkable};
 
     /* JADX INFO: renamed from: q, reason: collision with root package name */
-    private static final int[] f2830q = {R.attr.state_checked};
+    private static final int[] f2830q = {android.R.attr.state_checked};
 
     /* JADX INFO: renamed from: r, reason: collision with root package name */
     private static final int f2831r = j.f5042h;

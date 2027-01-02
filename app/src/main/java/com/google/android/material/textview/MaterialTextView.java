@@ -1,6 +1,4 @@
 package com.google.android.material.textview;
-
-import android.R;
 import android.content.Context;
 import android.content.res.Resources;
 import android.content.res.TypedArray;
@@ -13,7 +11,7 @@ import y0.c;
 
 public class MaterialTextView extends z {
     public MaterialTextView(Context context, AttributeSet attributeSet) {
-        this(context, attributeSet, R.attr.textViewStyle);
+        this(context, attributeSet, android.R.attr.textViewStyle);
     }
 
     public MaterialTextView(Context context, AttributeSet attributeSet, int i4) {

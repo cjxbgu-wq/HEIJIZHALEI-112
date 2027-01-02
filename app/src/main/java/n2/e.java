@@ -1,6 +1,4 @@
 package n2;
-
-import android.R;
 import android.app.Activity;
 import android.app.Application;
 import android.content.Context;
@@ -100,7 +98,7 @@ public class e<X extends e<?>> implements Runnable, f.a {
         this.f5339l = new Runnable() { // from class: n2.b
             @Override // java.lang.Runnable
             public final void run() {
-                this.f5325b.L();
+                n2.e.this.L();
             }
         };
         this.f5329b = context;
@@ -111,7 +109,7 @@ public class e<X extends e<?>> implements Runnable, f.a {
         layoutParams.height = -2;
         layoutParams.width = -2;
         layoutParams.format = -3;
-        layoutParams.windowAnimations = R.style.Animation.Toast;
+        layoutParams.windowAnimations = android.R.style.Animation_Toast;
         layoutParams.packageName = context.getPackageName();
         this.f5332e.flags = 40;
     }
@@ -121,7 +119,7 @@ public class e<X extends e<?>> implements Runnable, f.a {
         s(16);
         view.setClickable(true);
         view.setOnClickListener(new g(this, aVar));
-        return this;
+        return (X) this;
     }
 
     /* JADX INFO: Access modifiers changed from: private */
@@ -143,7 +141,7 @@ public class e<X extends e<?>> implements Runnable, f.a {
     /* JADX WARN: Multi-variable type inference failed */
     public X A(int i4, Drawable drawable) {
         ((ImageView) f(i4)).setImageDrawable(drawable);
-        return this;
+        return (X) this;
     }
 
     /* JADX WARN: Multi-variable type inference failed */
@@ -152,7 +150,7 @@ public class e<X extends e<?>> implements Runnable, f.a {
             this.f5332e.layoutInDisplayCutoutMode = i4;
             p();
         }
-        return this;
+        return (X) this;
     }
 
     public X C(int i4, a<? extends View> aVar) {
@@ -167,7 +165,7 @@ public class e<X extends e<?>> implements Runnable, f.a {
             s(40);
         }
         p();
-        return this;
+        return (X) this;
     }
 
     /* JADX WARN: Multi-variable type inference failed */
@@ -175,27 +173,27 @@ public class e<X extends e<?>> implements Runnable, f.a {
         this.f5332e.softInputMode = i4;
         s(8);
         p();
-        return this;
+        return (X) this;
     }
 
     /* JADX WARN: Multi-variable type inference failed */
     public X G(int i4) {
         this.f5332e.systemUiVisibility = i4;
         p();
-        return this;
+        return (X) this;
     }
 
     /* JADX WARN: Multi-variable type inference failed */
     public X H(int i4, CharSequence charSequence) {
         ((TextView) f(i4)).setText(charSequence);
-        return this;
+        return (X) this;
     }
 
     /* JADX WARN: Multi-variable type inference failed */
     public X I(int i4) {
         this.f5332e.type = i4;
         p();
-        return this;
+        return (X) this;
     }
 
     /* JADX WARN: Multi-variable type inference failed */
@@ -205,10 +203,10 @@ public class e<X extends e<?>> implements Runnable, f.a {
         m(new Runnable() { // from class: n2.c
             @Override // java.lang.Runnable
             public final void run() {
-                this.f5326b.l();
+                n2.e.this.l();
             }
         });
-        return this;
+        return (X) this;
     }
 
     public void K() {
@@ -276,7 +274,7 @@ public class e<X extends e<?>> implements Runnable, f.a {
         WindowManager.LayoutParams layoutParams = this.f5332e;
         layoutParams.flags = i4 | layoutParams.flags;
         p();
-        return this;
+        return (X) this;
     }
 
     public void e() {
@@ -379,7 +377,7 @@ public class e<X extends e<?>> implements Runnable, f.a {
         WindowManager.LayoutParams layoutParams = this.f5332e;
         layoutParams.flags = (~i4) & layoutParams.flags;
         p();
-        return this;
+        return (X) this;
     }
 
     /* JADX WARN: Multi-variable type inference failed */
@@ -394,7 +392,7 @@ public class e<X extends e<?>> implements Runnable, f.a {
             s(2);
         }
         p();
-        return this;
+        return (X) this;
     }
 
     public X u(int i4) {
@@ -441,7 +439,7 @@ public class e<X extends e<?>> implements Runnable, f.a {
             }
         }
         p();
-        return this;
+        return (X) this;
     }
 
     /* JADX WARN: Multi-variable type inference failed */
@@ -459,7 +457,7 @@ public class e<X extends e<?>> implements Runnable, f.a {
             this.f5338k = new f(this.f5329b.getResources().getConfiguration());
         }
         this.f5338k.a(this.f5329b, this);
-        return this;
+        return (X) this;
     }
 
     /* JADX WARN: Multi-variable type inference failed */
@@ -469,7 +467,7 @@ public class e<X extends e<?>> implements Runnable, f.a {
             r(this);
             o(this, this.f5334g);
         }
-        return this;
+        return (X) this;
     }
 
     /* JADX WARN: Multi-variable type inference failed */
@@ -479,10 +477,10 @@ public class e<X extends e<?>> implements Runnable, f.a {
         m(new Runnable() { // from class: n2.d
             @Override // java.lang.Runnable
             public final void run() {
-                this.f5327b.k();
+                n2.e.this.k();
             }
         });
-        return this;
+        return (X) this;
     }
 
     public X z(int i4, int i5) {

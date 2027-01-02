@@ -81,13 +81,11 @@ public final class z implements e {
                 e0Var.F(dVar, dVar.c0());
             }
         } catch (Throwable th2) {
-            th = th2;
         }
         try {
             this.f2396b.close();
         } catch (Throwable th3) {
-            if (th == null) {
-                th = th3;
+            if (th3 == null) {
             }
         }
         this.f2398d = true;

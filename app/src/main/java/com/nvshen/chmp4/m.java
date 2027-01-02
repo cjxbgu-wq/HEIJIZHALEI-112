@@ -1,6 +1,4 @@
 package com.nvshen.chmp4;
-
-import android.R;
 import android.app.Activity;
 import android.app.Application;
 import android.content.Context;
@@ -80,7 +78,7 @@ public class m extends Fragment {
 
         @Override // j2.h
         public void b(List<String> list, boolean z4) {
-            new n2.e(this.f3538a).x(1000).u(2131492967).z(R.id.icon, 2131230831).H(R.id.message, m.this.I(2131755139)).K();
+            new n2.e(this.f3538a).x(1000).u(2131492967).z(android.R.id.icon, 2131230831).H(android.R.id.message, m.this.I(2131755139)).K();
         }
     }
 
@@ -777,7 +775,7 @@ public class m extends Fragment {
         l lVar = new l(activity);
         C0038m c0038m = new C0038m();
         String string = activity.getString(2131755076);
-        n2.e<?> eVarC = new n2.e(application).u(2131492969).y(8388693).J(400).w(new o2.g(0)).C(R.id.icon, new n()).C(2131296418, hVar).C(2131296411, eVar).C(2131296412, eVar).C(2131296413, eVar).C(2131296414, eVar).C(2131296415, eVar).C(2131296416, eVar).C(2131296426, new com.nvshen.chmp4.j(fVar, string, activity.getString(2131755071))).C(2131296424, new com.nvshen.chmp4.j(gVar, string, activity.getString(2131755069))).C(2131296430, new com.nvshen.chmp4.j(gVar, string, activity.getString(2131755077))).C(2131296425, new com.nvshen.chmp4.j(iVar, string, activity.getString(2131755070))).C(2131296428, new com.nvshen.chmp4.j(iVar, string, activity.getString(2131755073))).C(2131296427, new com.nvshen.chmp4.j(jVar, string, activity.getString(2131755074))).C(2131296429, new com.nvshen.chmp4.j(lVar, string, activity.getString(2131755075))).C(2131296417, new com.nvshen.chmp4.j(c0038m, string, activity.getString(2131755068)));
+        n2.e<?> eVarC = new n2.e(application).u(2131492969).y(8388693).J(400).w(new o2.g(0)).C(android.R.id.icon, new n()).C(2131296418, hVar).C(2131296411, eVar).C(2131296412, eVar).C(2131296413, eVar).C(2131296414, eVar).C(2131296415, eVar).C(2131296416, eVar).C(2131296426, new com.nvshen.chmp4.j(fVar, string, activity.getString(2131755071))).C(2131296424, new com.nvshen.chmp4.j(gVar, string, activity.getString(2131755069))).C(2131296430, new com.nvshen.chmp4.j(gVar, string, activity.getString(2131755077))).C(2131296425, new com.nvshen.chmp4.j(iVar, string, activity.getString(2131755070))).C(2131296428, new com.nvshen.chmp4.j(iVar, string, activity.getString(2131755073))).C(2131296427, new com.nvshen.chmp4.j(jVar, string, activity.getString(2131755074))).C(2131296429, new com.nvshen.chmp4.j(lVar, string, activity.getString(2131755075))).C(2131296417, new com.nvshen.chmp4.j(c0038m, string, activity.getString(2131755068)));
         f3535c0 = eVarC;
         eVarC.K();
     }
@@ -884,7 +882,7 @@ public class m extends Fragment {
         s2.b bVarJ = s2.b.J();
         ((TextView) view.findViewById(2131296369)).setText(String.format(I(2131755055), t1(contextP)));
         Spinner spinner = (Spinner) view.findViewById(2131296562);
-        ArrayAdapter arrayAdapter = new ArrayAdapter(p(), R.layout.select_dialog_singlechoice);
+        ArrayAdapter arrayAdapter = new ArrayAdapter(p(), android.R.layout.select_dialog_singlechoice);
         spinner.setAdapter((SpinnerAdapter) arrayAdapter);
         boolean zM = bVarJ.M();
         if (zM) {
@@ -899,7 +897,7 @@ public class m extends Fragment {
         spinner3.setSelection(com.nvshen.chmp4.d.B().D());
         spinner4.setSelection(com.nvshen.chmp4.d.B().y());
         Spinner spinner5 = (Spinner) view.findViewById(2131296620);
-        ArrayAdapter arrayAdapter2 = new ArrayAdapter(p(), R.layout.select_dialog_singlechoice);
+        ArrayAdapter arrayAdapter2 = new ArrayAdapter(p(), android.R.layout.select_dialog_singlechoice);
         spinner5.setAdapter((SpinnerAdapter) arrayAdapter2);
         String strG = com.nvshen.chmp4.d.B().G();
         List<String> listB = r2.d.b(p());

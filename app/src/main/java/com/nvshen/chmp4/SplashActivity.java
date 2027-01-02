@@ -1,6 +1,4 @@
 package com.nvshen.chmp4;
-
-import android.R;
 import android.app.Activity;
 import android.content.Context;
 import android.content.DialogInterface;
@@ -144,7 +142,7 @@ public class SplashActivity extends androidx.appcompat.app.c {
             editText.setText(string);
         }
         androidx.appcompat.app.b.a aVar = new androidx.appcompat.app.b.a(this);
-        aVar.m(2131755174).h(2131755173).f(R.drawable.ic_dialog_alert).o(editText).d(false).i("×", new a());
+        aVar.m(2131755174).h(2131755173).f(android.R.drawable.ic_dialog_alert).o(editText).d(false).i("×", new a());
         aVar.k("✔", null);
         androidx.appcompat.app.b bVarA = aVar.a();
         bVarA.show();

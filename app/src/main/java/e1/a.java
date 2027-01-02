@@ -1,6 +1,4 @@
 package e1;
-
-import android.R;
 import android.content.Context;
 import android.content.res.TypedArray;
 import android.util.AttributeSet;
@@ -10,7 +8,7 @@ import m0.b;
 public class a {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static final int[] f3590a = {R.attr.theme, b.A};
+    private static final int[] f3590a = {android.R.attr.theme, b.A};
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
     private static final int[] f3591b = {b.f4950r};

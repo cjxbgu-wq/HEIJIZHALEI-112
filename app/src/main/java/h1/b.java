@@ -29,20 +29,16 @@ public final class b implements o {
                 eVarC = new i1.a().c(aVarA);
                 e = null;
             } catch (h e4) {
-                e = e4;
                 sVarArrB2 = sVarArrB;
-                hVar = e;
-                e = null;
+                hVar = e4;
+                e4 = null;
             } catch (m e5) {
-                e = e5;
                 sVarArrB2 = sVarArrB;
                 hVar = null;
             }
         } catch (h e6) {
-            e = e6;
             sVarArrB = null;
         } catch (m e7) {
-            e = e7;
             sVarArrB = null;
         }
         if (eVarC == null) {

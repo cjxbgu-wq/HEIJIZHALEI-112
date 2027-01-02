@@ -1,6 +1,4 @@
 package m2;
-
-import android.R;
 import android.content.Context;
 import android.graphics.drawable.Drawable;
 import android.graphics.drawable.GradientDrawable;
@@ -14,7 +12,7 @@ public class a implements d<View> {
     @Override // l2.d
     public View a(Context context) {
         TextView textView = new TextView(context);
-        textView.setId(R.id.message);
+        textView.setId(android.R.id.message);
         textView.setGravity(j(context));
         textView.setTextColor(i(context));
         textView.setTextSize(0, k(context));

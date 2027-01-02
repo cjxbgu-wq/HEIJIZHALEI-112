@@ -102,7 +102,7 @@ public class a {
     }
 
     static List<pkg_z.c.a> c(View view) {
-        List<pkg_z.c.a> list = (List) view.getTag(m.a.H);
+        List<pkg_z.c.a> list = (List) view.getTag(pkg_m.a.H);
         return list == null ? Collections.emptyList() : list;
     }
 
@@ -120,7 +120,7 @@ public class a {
 
     private boolean k(int i4, View view) {
         WeakReference weakReference;
-        SparseArray sparseArray = (SparseArray) view.getTag(m.a.I);
+        SparseArray sparseArray = (SparseArray) view.getTag(pkg_m.a.I);
         if (sparseArray == null || (weakReference = (WeakReference) sparseArray.get(i4)) == null) {
             return false;
         }
@@ -177,7 +177,7 @@ public class a {
         if (!zPerformAccessibilityAction) {
             zPerformAccessibilityAction = this.f6520a.performAccessibilityAction(view, i4, bundle);
         }
-        return (zPerformAccessibilityAction || i4 != m.a.f4882a) ? zPerformAccessibilityAction : k(bundle.getInt("ACCESSIBILITY_CLICKABLE_SPAN_ID", -1), view);
+        return (zPerformAccessibilityAction || i4 != pkg_m.a.f4882a) ? zPerformAccessibilityAction : k(bundle.getInt("ACCESSIBILITY_CLICKABLE_SPAN_ID", -1), view);
     }
 
     public void l(View view, int i4) {

@@ -1,6 +1,4 @@
 package androidx.appcompat.widget;
-
-import android.R;
 import android.annotation.SuppressLint;
 import android.graphics.PorterDuff;
 import android.graphics.Rect;
@@ -12,7 +10,7 @@ import android.graphics.drawable.ScaleDrawable;
 public class e0 {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static final int[] f976a = {R.attr.state_checked};
+    private static final int[] f976a = {android.R.attr.state_checked};
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
     private static final int[] f977b = new int[0];

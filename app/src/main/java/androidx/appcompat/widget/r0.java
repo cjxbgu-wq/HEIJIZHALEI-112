@@ -1,6 +1,4 @@
 package androidx.appcompat.widget;
-
-import android.R;
 import android.content.Context;
 import android.content.res.ColorStateList;
 import android.graphics.Color;
@@ -15,19 +13,19 @@ class r0 {
     static final int[] f1160b = {-16842910};
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    static final int[] f1161c = {R.attr.state_focused};
+    static final int[] f1161c = {android.R.attr.state_focused};
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    static final int[] f1162d = {R.attr.state_activated};
+    static final int[] f1162d = {android.R.attr.state_activated};
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    static final int[] f1163e = {R.attr.state_pressed};
+    static final int[] f1163e = {android.R.attr.state_pressed};
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    static final int[] f1164f = {R.attr.state_checked};
+    static final int[] f1164f = {android.R.attr.state_checked};
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    static final int[] f1165g = {R.attr.state_selected};
+    static final int[] f1165g = {android.R.attr.state_selected};
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
     static final int[] f1166h = {-16842919, -16842908};
@@ -44,7 +42,7 @@ class r0 {
             return colorStateListD.getColorForState(f1160b, colorStateListD.getDefaultColor());
         }
         TypedValue typedValueE = e();
-        context.getTheme().resolveAttribute(R.attr.disabledAlpha, typedValueE, true);
+        context.getTheme().resolveAttribute(android.R.attr.disabledAlpha, typedValueE, true);
         return c(context, i4, typedValueE.getFloat());
     }
 

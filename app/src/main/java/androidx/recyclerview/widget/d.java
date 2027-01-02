@@ -1,6 +1,4 @@
 package androidx.recyclerview.widget;
-
-import android.R;
 import android.animation.Animator;
 import android.animation.AnimatorListenerAdapter;
 import android.animation.ValueAnimator;
@@ -10,7 +8,7 @@ import android.graphics.drawable.StateListDrawable;
 import android.view.MotionEvent;
 
 class d extends RecyclerView.n implements RecyclerView.s {
-    private static final int[] D = {R.attr.state_pressed};
+    private static final int[] D = {android.R.attr.state_pressed};
     private static final int[] E = new int[0];
     int A;
     private final Runnable B;

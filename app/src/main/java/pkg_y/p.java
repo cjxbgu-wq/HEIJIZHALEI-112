@@ -42,7 +42,7 @@ public class p {
     private static boolean f6543d = false;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    private static final int[] f6544e = {m.a.f4883b, m.a.f4884c, m.a.f4895n, m.a.f4906y, m.a.B, m.a.C, m.a.D, m.a.E, m.a.F, m.a.G, m.a.f4885d, m.a.f4886e, m.a.f4887f, m.a.f4888g, m.a.f4889h, m.a.f4890i, m.a.f4891j, m.a.f4892k, m.a.f4893l, m.a.f4894m, m.a.f4896o, m.a.f4897p, m.a.f4898q, m.a.f4899r, m.a.f4900s, m.a.f4901t, m.a.f4902u, m.a.f4903v, m.a.f4904w, m.a.f4905x, m.a.f4907z, m.a.A};
+    private static final int[] f6544e = {pkg_m.a.f4883b, pkg_m.a.f4884c, pkg_m.a.f4895n, pkg_m.a.f4906y, pkg_m.a.B, pkg_m.a.C, pkg_m.a.D, pkg_m.a.E, pkg_m.a.F, pkg_m.a.G, pkg_m.a.f4885d, pkg_m.a.f4886e, pkg_m.a.f4887f, pkg_m.a.f4888g, pkg_m.a.f4889h, pkg_m.a.f4890i, pkg_m.a.f4891j, pkg_m.a.f4892k, pkg_m.a.f4893l, pkg_m.a.f4894m, pkg_m.a.f4896o, pkg_m.a.f4897p, pkg_m.a.f4898q, pkg_m.a.f4899r, pkg_m.a.f4900s, pkg_m.a.f4901t, pkg_m.a.f4902u, pkg_m.a.f4903v, pkg_m.a.f4904w, pkg_m.a.f4905x, pkg_m.a.f4907z, pkg_m.a.A};
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
     private static e f6545f = new e();
@@ -268,7 +268,7 @@ public class p {
         }
 
         static h a(View view) {
-            int i4 = m.a.M;
+            int i4 = pkg_m.a.M;
             h hVar = (h) view.getTag(i4);
             if (hVar != null) {
                 return hVar;
@@ -305,7 +305,7 @@ public class p {
         }
 
         private boolean e(View view, KeyEvent keyEvent) {
-            ArrayList arrayList = (ArrayList) view.getTag(m.a.N);
+            ArrayList arrayList = (ArrayList) view.getTag(pkg_m.a.N);
             if (arrayList == null) {
                 return false;
             }
@@ -480,7 +480,7 @@ public class p {
     }
 
     private static f<CharSequence> Q() {
-        return new c(m.a.K, CharSequence.class, 8, 28);
+        return new c(pkg_m.a.K, CharSequence.class, 8, 28);
     }
 
     public static boolean R(View view, int i4, Bundle bundle) {
@@ -527,11 +527,11 @@ public class p {
     }
 
     private static f<Boolean> Z() {
-        return new b(m.a.L, Boolean.class, 28);
+        return new b(pkg_m.a.L, Boolean.class, 28);
     }
 
     private static f<Boolean> a() {
-        return new d(m.a.J, Boolean.class, 28);
+        return new d(pkg_m.a.J, Boolean.class, 28);
     }
 
     public static void a0(View view, pkg_y.a aVar) {
@@ -658,7 +658,7 @@ public class p {
     }
 
     private static List<pkg_z.c.a> k(View view) {
-        int i4 = m.a.H;
+        int i4 = pkg_m.a.H;
         ArrayList arrayList = (ArrayList) view.getTag(i4);
         if (arrayList != null) {
             return arrayList;

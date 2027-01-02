@@ -17,7 +17,7 @@ public final class a0 implements f {
     /* JADX INFO: renamed from: d, reason: collision with root package name */
     public boolean f2295d;
 
-    public static final class a extends InputStream {
+    public final class a extends InputStream {
         a() {
         }
 

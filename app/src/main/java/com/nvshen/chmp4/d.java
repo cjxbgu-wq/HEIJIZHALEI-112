@@ -235,7 +235,6 @@ public class d {
                                 fileOutputStream.close();
                             }
                         } catch (Throwable th) {
-                            th = th;
                             inputStream = inputStreamI;
                             if (inputStream != null) {
                                 try {
@@ -258,7 +257,6 @@ public class d {
                     } catch (Exception unused2) {
                         fileOutputStream = null;
                     } catch (Throwable th2) {
-                        th = th2;
                         fileOutputStream = null;
                     }
                 } catch (IOException e8) {
@@ -267,7 +265,6 @@ public class d {
             } catch (Exception unused3) {
                 fileOutputStream = null;
             } catch (Throwable th3) {
-                th = th3;
                 fileOutputStream = null;
             }
         }

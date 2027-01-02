@@ -52,12 +52,10 @@ public class i {
                 a(inputStreamOpenRawResource);
                 return zD;
             } catch (Throwable th) {
-                th = th;
                 a(inputStreamOpenRawResource);
                 throw th;
             }
         } catch (Throwable th2) {
-            th = th2;
             inputStreamOpenRawResource = null;
         }
     }
@@ -80,24 +78,20 @@ public class i {
                         fileOutputStream2.write(bArr, 0, i4);
                     }
                 } catch (IOException e4) {
-                    e = e4;
                     fileOutputStream = fileOutputStream2;
-                    Log.e("TypefaceCompatUtil", "Error copying resource contents to temp file: " + e.getMessage());
+                    Log.e4("TypefaceCompatUtil", "Error copying resource contents to temp file: " + e4.getMessage());
                     a(fileOutputStream);
                     StrictMode.setThreadPolicy(threadPolicyAllowThreadDiskWrites);
                     return false;
                 } catch (Throwable th) {
-                    th = th;
                     fileOutputStream = fileOutputStream2;
                     a(fileOutputStream);
                     StrictMode.setThreadPolicy(threadPolicyAllowThreadDiskWrites);
                     throw th;
                 }
             } catch (IOException e5) {
-                e = e5;
             }
         } catch (Throwable th2) {
-            th = th2;
         }
     }
 

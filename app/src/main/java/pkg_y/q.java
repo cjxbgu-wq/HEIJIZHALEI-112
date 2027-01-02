@@ -1,6 +1,4 @@
 package pkg_y;
-
-import android.R;
 import android.content.Context;
 import android.content.res.Resources;
 import android.os.Build;
@@ -34,7 +32,7 @@ public final class q {
             }
         }
         TypedValue typedValue = new TypedValue();
-        if (context.getTheme().resolveAttribute(R.attr.listPreferredItemHeight, typedValue, true)) {
+        if (context.getTheme().resolveAttribute(android.R.attr.listPreferredItemHeight, typedValue, true)) {
             return typedValue.getDimension(context.getResources().getDisplayMetrics());
         }
         return 0.0f;

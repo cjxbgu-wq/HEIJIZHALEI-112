@@ -40,7 +40,7 @@ public final class j {
         }
     }
 
-    public static final class b extends p3.a {
+    public final class b extends p3.a {
         b(String str) {
             super(str, false, 2, null);
         }

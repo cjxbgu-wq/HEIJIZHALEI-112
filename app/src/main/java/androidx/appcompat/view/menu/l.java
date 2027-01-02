@@ -1,6 +1,4 @@
 package androidx.appcompat.view.menu;
-
-import android.R;
 import android.content.Context;
 import android.content.res.Resources;
 import android.view.Gravity;
@@ -169,7 +167,7 @@ final class l extends h implements PopupWindow.OnDismissListener, View.OnKeyList
         listViewK.setOnKeyListener(this);
         if (this.f729v && this.f711d.x() != null) {
             FrameLayout frameLayout = (FrameLayout) LayoutInflater.from(this.f710c).inflate(pkg_a.g.f109l, (ViewGroup) listViewK, false);
-            TextView textView = (TextView) frameLayout.findViewById(R.id.title);
+            TextView textView = (TextView) frameLayout.findViewById(android.R.id.title);
             if (textView != null) {
                 textView.setText(this.f711d.x());
             }

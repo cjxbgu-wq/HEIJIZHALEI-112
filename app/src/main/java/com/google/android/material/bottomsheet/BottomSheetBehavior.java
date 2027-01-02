@@ -1,6 +1,4 @@
 package com.google.android.material.bottomsheet;
-
-import android.R;
 import android.animation.ValueAnimator;
 import android.content.Context;
 import android.content.res.ColorStateList;
@@ -498,7 +496,7 @@ public class BottomSheetBehavior<V extends View> extends CoordinatorLayout.c<V> 
                 return;
             }
             TypedValue typedValue = new TypedValue();
-            context.getTheme().resolveAttribute(R.attr.colorBackground, typedValue, true);
+            context.getTheme().resolveAttribute(android.R.attr.colorBackground, typedValue, true);
             this.f2795i.setTint(typedValue.data);
         }
     }

@@ -1,6 +1,4 @@
 package androidx.core.widget;
-
-import android.R;
 import android.content.Context;
 import android.content.res.TypedArray;
 import android.graphics.Canvas;
@@ -34,7 +32,7 @@ import pkg_y.p;
 
 public class NestedScrollView extends FrameLayout implements l, pkg_y.i {
     private static final a B = new a();
-    private static final int[] C = {R.attr.fillViewport};
+    private static final int[] C = {android.R.attr.fillViewport};
     private b A;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
@@ -394,7 +392,7 @@ public class NestedScrollView extends FrameLayout implements l, pkg_y.i {
         if (this.f1369z == 0.0f) {
             TypedValue typedValue = new TypedValue();
             Context context = getContext();
-            if (!context.getTheme().resolveAttribute(R.attr.listPreferredItemHeight, typedValue, true)) {
+            if (!context.getTheme().resolveAttribute(android.R.attr.listPreferredItemHeight, typedValue, true)) {
                 throw new IllegalStateException("Expected theme to define listPreferredItemHeight.");
             }
             this.f1369z = typedValue.getDimension(context.getResources().getDisplayMetrics());

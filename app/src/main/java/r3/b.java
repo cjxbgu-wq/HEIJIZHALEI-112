@@ -56,13 +56,12 @@ public final class b implements w {
                             cVarH.s();
                             z4 = false;
                         } catch (IOException e4) {
-                            e = e4;
                             z4 = true;
-                            if (!(e instanceof t3.a)) {
-                                throw e;
+                            if (!(e4 instanceof t3.a)) {
+                                throw e4;
                             }
                             if (!cVarH.k()) {
-                                throw e;
+                                throw e4;
                             }
                         }
                     } else {
@@ -92,16 +91,14 @@ public final class b implements w {
                 }
                 e = null;
             } catch (IOException e5) {
-                e = e5;
-                if (!(e instanceof t3.a)) {
-                    throw e;
+                if (!(e5 instanceof t3.a)) {
+                    throw e5;
                 }
                 if (!cVarH.k()) {
-                    throw e;
+                    throw e5;
                 }
             }
         } catch (IOException e6) {
-            e = e6;
             responseBuilder = null;
         }
         c0.a Q = responseBuilder;

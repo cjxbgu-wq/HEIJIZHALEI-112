@@ -1,6 +1,4 @@
 package pkg_j;
-
-import android.R;
 import android.content.res.ColorStateList;
 import android.graphics.Rect;
 import android.view.View;
@@ -9,7 +7,7 @@ import android.widget.FrameLayout;
 public class a extends FrameLayout {
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    private static final int[] f4153h = {R.attr.colorBackground};
+    private static final int[] f4153h = {android.R.attr.colorBackground};
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
     private static final d f4154i;

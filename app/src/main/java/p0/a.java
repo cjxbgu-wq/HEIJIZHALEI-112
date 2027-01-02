@@ -1,6 +1,4 @@
 package p0;
-
-import android.R;
 import android.content.Context;
 import android.content.res.ColorStateList;
 import android.content.res.TypedArray;
@@ -18,7 +16,7 @@ public class a extends g {
     private static final int f5408g = j.f5046l;
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    private static final int[][] f5409h = {new int[]{R.attr.state_enabled, R.attr.state_checked}, new int[]{R.attr.state_enabled, -16842912}, new int[]{-16842910, R.attr.state_checked}, new int[]{-16842910, -16842912}};
+    private static final int[][] f5409h = {new int[]{android.R.attr.state_enabled, android.R.attr.state_checked}, new int[]{android.R.attr.state_enabled, -16842912}, new int[]{-16842910, android.R.attr.state_checked}, new int[]{-16842910, -16842912}};
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
     private ColorStateList f5410e;

@@ -1,6 +1,4 @@
 package androidx.appcompat.app;
-
-import android.R;
 import android.app.Activity;
 import android.app.Dialog;
 import android.app.UiModeManager;
@@ -753,7 +751,7 @@ class e extends androidx.appcompat.app.d implements androidx.appcompat.view.menu
     static {
         int i4 = Build.VERSION.SDK_INT;
         f423c0 = false;
-        f424d0 = new int[]{R.attr.windowBackground};
+        f424d0 = new int[]{android.R.attr.windowBackground};
         f425e0 = i4 <= 25;
     }
 
@@ -847,7 +845,7 @@ class e extends androidx.appcompat.app.d implements androidx.appcompat.view.menu
     }
 
     private void G() {
-        ContentFrameLayout contentFrameLayout = (ContentFrameLayout) this.f445w.findViewById(R.id.content);
+        ContentFrameLayout contentFrameLayout = (ContentFrameLayout) this.f445w.findViewById(android.R.id.content);
         View decorView = this.f429g.getDecorView();
         contentFrameLayout.b(decorView.getPaddingLeft(), decorView.getPaddingTop(), decorView.getPaddingRight(), decorView.getPaddingBottom());
         TypedArray typedArrayObtainStyledAttributes = this.f428f.obtainStyledAttributes(pkg_a.j.f259z0);
@@ -1040,7 +1038,7 @@ class e extends androidx.appcompat.app.d implements androidx.appcompat.view.menu
         }
         c1.c(viewGroup);
         ContentFrameLayout contentFrameLayout = (ContentFrameLayout) viewGroup.findViewById(pkg_a.f.f73b);
-        ViewGroup viewGroup2 = (ViewGroup) this.f429g.findViewById(R.id.content);
+        ViewGroup viewGroup2 = (ViewGroup) this.f429g.findViewById(android.R.id.content);
         if (viewGroup2 != null) {
             while (viewGroup2.getChildCount() > 0) {
                 View childAt = viewGroup2.getChildAt(0);
@@ -1048,7 +1046,7 @@ class e extends androidx.appcompat.app.d implements androidx.appcompat.view.menu
                 contentFrameLayout.addView(childAt);
             }
             viewGroup2.setId(-1);
-            contentFrameLayout.setId(R.id.content);
+            contentFrameLayout.setId(android.R.id.content);
             if (viewGroup2 instanceof FrameLayout) {
                 ((FrameLayout) viewGroup2).setForeground(null);
             }
@@ -1478,7 +1476,7 @@ class e extends androidx.appcompat.app.d implements androidx.appcompat.view.menu
     @Override // androidx.appcompat.app.d
     public void A(View view) {
         U();
-        ViewGroup viewGroup = (ViewGroup) this.f445w.findViewById(R.id.content);
+        ViewGroup viewGroup = (ViewGroup) this.f445w.findViewById(android.R.id.content);
         viewGroup.removeAllViews();
         viewGroup.addView(view);
         this.f430h.a().onContentChanged();
@@ -1492,7 +1490,7 @@ class e extends androidx.appcompat.app.d implements androidx.appcompat.view.menu
     @Override // androidx.appcompat.app.d
     public void B(View view, ViewGroup.LayoutParams layoutParams) {
         U();
-        ViewGroup viewGroup = (ViewGroup) this.f445w.findViewById(R.id.content);
+        ViewGroup viewGroup = (ViewGroup) this.f445w.findViewById(android.R.id.content);
         viewGroup.removeAllViews();
         viewGroup.addView(view, layoutParams);
         this.f430h.a().onContentChanged();
@@ -1924,7 +1922,7 @@ class e extends androidx.appcompat.app.d implements androidx.appcompat.view.menu
     @Override // androidx.appcompat.app.d
     public void c(View view, ViewGroup.LayoutParams layoutParams) {
         U();
-        ((ViewGroup) this.f445w.findViewById(R.id.content)).addView(view, layoutParams);
+        ((ViewGroup) this.f445w.findViewById(android.R.id.content)).addView(view, layoutParams);
         this.f430h.a().onContentChanged();
     }
 
@@ -2256,7 +2254,7 @@ class e extends androidx.appcompat.app.d implements androidx.appcompat.view.menu
     @Override // androidx.appcompat.app.d
     public void z(int i4) {
         U();
-        ViewGroup viewGroup = (ViewGroup) this.f445w.findViewById(R.id.content);
+        ViewGroup viewGroup = (ViewGroup) this.f445w.findViewById(android.R.id.content);
         viewGroup.removeAllViews();
         LayoutInflater.from(this.f428f).inflate(i4, viewGroup);
         this.f430h.a().onContentChanged();

@@ -1,6 +1,4 @@
 package com.google.android.material.datepicker;
-
-import android.R;
 import android.content.Context;
 import android.content.res.TypedArray;
 
@@ -16,7 +14,7 @@ public final class h<S> extends androidx.fragment.app.c {
     static final Object f2995m0 = "TOGGLE_BUTTON_TAG";
 
     static boolean s1(Context context) {
-        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(y0.b.c(context, m0.b.f4949q, g.class.getCanonicalName()), new int[]{R.attr.windowFullscreen});
+        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(y0.b.c(context, m0.b.f4949q, g.class.getCanonicalName()), new int[]{android.R.attr.windowFullscreen});
         boolean z4 = typedArrayObtainStyledAttributes.getBoolean(0, false);
         typedArrayObtainStyledAttributes.recycle();
         return z4;

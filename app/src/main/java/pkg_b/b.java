@@ -9,7 +9,7 @@ import android.view.View;
 import android.view.ViewGroup;
 import androidx.appcompat.app.d;
 
-public class b extends Dialog implements b.a {
+public class b extends Dialog implements pkg_b.a {
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
     private d f2124b;

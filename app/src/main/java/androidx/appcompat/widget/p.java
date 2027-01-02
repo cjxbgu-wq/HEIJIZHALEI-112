@@ -1,6 +1,4 @@
 package androidx.appcompat.widget;
-
-import android.R;
 import android.content.Context;
 import android.content.res.ColorStateList;
 import android.graphics.PorterDuff;
@@ -13,7 +11,7 @@ import android.widget.MultiAutoCompleteTextView;
 public class p extends MultiAutoCompleteTextView {
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    private static final int[] f1112d = {R.attr.popupBackground};
+    private static final int[] f1112d = {android.R.attr.popupBackground};
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
     private final e f1113b;

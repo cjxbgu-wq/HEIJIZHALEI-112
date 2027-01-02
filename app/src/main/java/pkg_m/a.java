@@ -1,4 +1,4 @@
-package m;
+package pkg_m;
 
 public final class a {
     public static final int A = 2131296292;

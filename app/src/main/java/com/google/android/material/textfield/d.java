@@ -1,6 +1,4 @@
 package com.google.android.material.textfield;
-
-import android.R;
 import android.animation.Animator;
 import android.animation.AnimatorListenerAdapter;
 import android.animation.ValueAnimator;
@@ -304,7 +302,7 @@ class d extends com.google.android.material.textfield.e {
         int boxBackgroundMode = this.f3302a.getBoxBackgroundMode();
         b1.g boxBackground = this.f3302a.getBoxBackground();
         int iC = s0.a.c(autoCompleteTextView, m0.b.f4939g);
-        int[][] iArr = {new int[]{R.attr.state_pressed}, new int[0]};
+        int[][] iArr = {new int[]{android.R.attr.state_pressed}, new int[0]};
         if (boxBackgroundMode == 2) {
             u(autoCompleteTextView, iC, iArr, boxBackground);
         } else if (boxBackgroundMode == 1) {
@@ -395,7 +393,7 @@ class d extends com.google.android.material.textfield.e {
         this.f3286k = gVarX;
         StateListDrawable stateListDrawable = new StateListDrawable();
         this.f3285j = stateListDrawable;
-        stateListDrawable.addState(new int[]{R.attr.state_above_anchor}, gVarX);
+        stateListDrawable.addState(new int[]{android.R.attr.state_above_anchor}, gVarX);
         this.f3285j.addState(new int[0], gVarX2);
         this.f3302a.setEndIconDrawable(pkg_c.a.b(this.f3303b, f3278o ? m0.e.f4984b : m0.e.f4985c));
         TextInputLayout textInputLayout = this.f3302a;

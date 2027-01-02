@@ -1,6 +1,4 @@
 package androidx.appcompat.widget;
-
-import android.R;
 import android.annotation.SuppressLint;
 import android.content.Context;
 import android.content.res.ColorStateList;
@@ -36,7 +34,7 @@ public class z extends TextView implements androidx.core.widget.b {
     }
 
     public z(Context context, AttributeSet attributeSet) {
-        this(context, attributeSet, R.attr.textViewStyle);
+        this(context, attributeSet, android.R.attr.textViewStyle);
     }
 
     public z(Context context, AttributeSet attributeSet, int i4) {

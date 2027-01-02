@@ -1,6 +1,4 @@
 package androidx.appcompat.widget;
-
-import android.R;
 import android.annotation.SuppressLint;
 import android.app.SearchManager;
 import android.app.SearchableInfo;
@@ -93,10 +91,10 @@ class q0 extends pkg_a0.c implements View.OnClickListener {
         public final ImageView f1155e;
 
         public a(View view) {
-            this.f1151a = (TextView) view.findViewById(R.id.text1);
-            this.f1152b = (TextView) view.findViewById(R.id.text2);
-            this.f1153c = (ImageView) view.findViewById(R.id.icon1);
-            this.f1154d = (ImageView) view.findViewById(R.id.icon2);
+            this.f1151a = (TextView) view.findViewById(android.R.id.text1);
+            this.f1152b = (TextView) view.findViewById(android.R.id.text2);
+            this.f1153c = (ImageView) view.findViewById(android.R.id.icon1);
+            this.f1154d = (ImageView) view.findViewById(android.R.id.icon2);
             this.f1155e = (ImageView) view.findViewById(pkg_a.f.f88q);
         }
     }

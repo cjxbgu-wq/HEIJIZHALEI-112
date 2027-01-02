@@ -1,6 +1,4 @@
 package androidx.fragment.app;
-
-import android.R;
 import android.animation.Animator;
 import android.animation.AnimatorInflater;
 import android.animation.AnimatorListenerAdapter;
@@ -358,7 +356,7 @@ final class j extends androidx.fragment.app.i implements LayoutInflater.Factory2
     static class C0011j {
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        public static final int[] f1550a = {R.attr.name, R.attr.id, R.attr.tag};
+        public static final int[] f1550a = {android.R.attr.name, android.R.attr.id, android.R.attr.tag};
     }
 
     interface k {

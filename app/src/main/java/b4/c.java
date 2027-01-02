@@ -201,7 +201,7 @@ public class c extends h0 {
     }
 
     /* JADX INFO: renamed from: b4.c$c, reason: collision with other inner class name */
-    public static final class C0020c implements e0 {
+    public final class C0020c implements e0 {
 
         /* JADX INFO: renamed from: c, reason: collision with root package name */
         final /* synthetic */ e0 f2317c;
@@ -315,7 +315,7 @@ public class c extends h0 {
         }
     }
 
-    public static final class d implements g0 {
+    public final class d implements g0 {
 
         /* JADX INFO: renamed from: c, reason: collision with root package name */
         final /* synthetic */ g0 f2319c;

@@ -1,6 +1,4 @@
 package androidx.appcompat.widget;
-
-import android.R;
 import android.content.Context;
 import android.graphics.drawable.Drawable;
 import android.text.TextUtils;
@@ -71,7 +69,7 @@ public class x0 implements d0 {
         final pkg_g.a f1235b;
 
         a() {
-            this.f1235b = new pkg_g.a(x0.this.f1218a.getContext(), 0, R.id.home, 0, 0, x0.this.f1226i);
+            this.f1235b = new pkg_g.a(x0.this.f1218a.getContext(), 0, android.R.id.home, 0, 0, x0.this.f1226i);
         }
 
         @Override // android.view.View.OnClickListener

@@ -1,6 +1,4 @@
 package androidx.appcompat.widget;
-
-import android.R;
 import android.graphics.Bitmap;
 import android.graphics.BitmapShader;
 import android.graphics.Shader;
@@ -18,7 +16,7 @@ import android.widget.ProgressBar;
 class r {
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private static final int[] f1156c = {R.attr.indeterminateDrawable, R.attr.progressDrawable};
+    private static final int[] f1156c = {android.R.attr.indeterminateDrawable, android.R.attr.progressDrawable};
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
     private final ProgressBar f1157a;

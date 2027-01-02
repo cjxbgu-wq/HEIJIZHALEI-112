@@ -53,7 +53,7 @@ public final class d implements f, e, Cloneable, ByteChannel {
         }
     }
 
-    public static final class b extends InputStream {
+    public final class b extends InputStream {
         b() {
         }
 

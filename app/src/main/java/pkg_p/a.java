@@ -169,13 +169,13 @@ public class a {
     }
 
     private static InterfaceC0065a e(XmlPullParser xmlPullParser, Resources resources) throws XmlPullParserException, IOException {
-        TypedArray typedArrayObtainAttributes = resources.obtainAttributes(Xml.asAttributeSet(xmlPullParser), m.b.f4909b);
-        String string = typedArrayObtainAttributes.getString(m.b.f4910c);
-        String string2 = typedArrayObtainAttributes.getString(m.b.f4914g);
-        String string3 = typedArrayObtainAttributes.getString(m.b.f4915h);
-        int resourceId = typedArrayObtainAttributes.getResourceId(m.b.f4911d, 0);
-        int integer = typedArrayObtainAttributes.getInteger(m.b.f4912e, 1);
-        int integer2 = typedArrayObtainAttributes.getInteger(m.b.f4913f, 500);
+        TypedArray typedArrayObtainAttributes = resources.obtainAttributes(Xml.asAttributeSet(xmlPullParser), pkg_m.b.f4909b);
+        String string = typedArrayObtainAttributes.getString(pkg_m.b.f4910c);
+        String string2 = typedArrayObtainAttributes.getString(pkg_m.b.f4914g);
+        String string3 = typedArrayObtainAttributes.getString(pkg_m.b.f4915h);
+        int resourceId = typedArrayObtainAttributes.getResourceId(pkg_m.b.f4911d, 0);
+        int integer = typedArrayObtainAttributes.getInteger(pkg_m.b.f4912e, 1);
+        int integer2 = typedArrayObtainAttributes.getInteger(pkg_m.b.f4913f, 500);
         typedArrayObtainAttributes.recycle();
         if (string != null && string2 != null && string3 != null) {
             while (xmlPullParser.next() != 3) {
@@ -200,30 +200,30 @@ public class a {
     }
 
     private static c f(XmlPullParser xmlPullParser, Resources resources) throws XmlPullParserException, IOException {
-        TypedArray typedArrayObtainAttributes = resources.obtainAttributes(Xml.asAttributeSet(xmlPullParser), m.b.f4916i);
-        int i4 = m.b.f4925r;
+        TypedArray typedArrayObtainAttributes = resources.obtainAttributes(Xml.asAttributeSet(xmlPullParser), pkg_m.b.f4916i);
+        int i4 = pkg_m.b.f4925r;
         if (!typedArrayObtainAttributes.hasValue(i4)) {
-            i4 = m.b.f4918k;
+            i4 = pkg_m.b.f4918k;
         }
         int i5 = typedArrayObtainAttributes.getInt(i4, 400);
-        int i6 = m.b.f4923p;
+        int i6 = pkg_m.b.f4923p;
         if (!typedArrayObtainAttributes.hasValue(i6)) {
-            i6 = m.b.f4919l;
+            i6 = pkg_m.b.f4919l;
         }
         boolean z4 = 1 == typedArrayObtainAttributes.getInt(i6, 0);
-        int i7 = m.b.f4926s;
+        int i7 = pkg_m.b.f4926s;
         if (!typedArrayObtainAttributes.hasValue(i7)) {
-            i7 = m.b.f4920m;
+            i7 = pkg_m.b.f4920m;
         }
-        int i8 = m.b.f4924q;
+        int i8 = pkg_m.b.f4924q;
         if (!typedArrayObtainAttributes.hasValue(i8)) {
-            i8 = m.b.f4921n;
+            i8 = pkg_m.b.f4921n;
         }
         String string = typedArrayObtainAttributes.getString(i8);
         int i9 = typedArrayObtainAttributes.getInt(i7, 0);
-        int i10 = m.b.f4922o;
+        int i10 = pkg_m.b.f4922o;
         if (!typedArrayObtainAttributes.hasValue(i10)) {
-            i10 = m.b.f4917j;
+            i10 = pkg_m.b.f4917j;
         }
         int resourceId = typedArrayObtainAttributes.getResourceId(i10, 0);
         String string2 = typedArrayObtainAttributes.getString(i10);

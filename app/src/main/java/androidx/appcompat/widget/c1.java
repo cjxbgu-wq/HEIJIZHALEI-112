@@ -47,13 +47,11 @@ public class c1 {
             }
             method.invoke(view, new Object[0]);
         } catch (IllegalAccessException e4) {
-            e = e4;
-            Log.d("ViewUtils", "Could not invoke makeOptionalFitsSystemWindows", e);
+            Log.d("ViewUtils", "Could not invoke makeOptionalFitsSystemWindows", e4);
         } catch (NoSuchMethodException unused) {
             Log.d("ViewUtils", "Could not find method makeOptionalFitsSystemWindows. Oh well...");
         } catch (InvocationTargetException e5) {
-            e = e5;
-            Log.d("ViewUtils", "Could not invoke makeOptionalFitsSystemWindows", e);
+            Log.d("ViewUtils", "Could not invoke makeOptionalFitsSystemWindows", e5);
         }
     }
 }

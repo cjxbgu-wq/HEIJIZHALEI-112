@@ -1,6 +1,4 @@
 package androidx.appcompat.widget;
-
-import android.R;
 import android.content.Context;
 import android.util.AttributeSet;
 import android.widget.LinearLayout;
@@ -8,7 +6,7 @@ import android.widget.LinearLayout;
 public class ActivityChooserView$InnerLayout extends LinearLayout {
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private static final int[] f800b = {R.attr.background};
+    private static final int[] f800b = {android.R.attr.background};
 
     public ActivityChooserView$InnerLayout(Context context, AttributeSet attributeSet) {
         super(context, attributeSet);

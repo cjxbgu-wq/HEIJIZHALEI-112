@@ -1,6 +1,4 @@
 package androidx.appcompat.view.menu;
-
-import android.R;
 import android.content.Context;
 import android.util.AttributeSet;
 import android.view.View;
@@ -11,7 +9,7 @@ import androidx.appcompat.widget.w0;
 public final class ExpandedMenuView extends ListView implements e.b, k, AdapterView.OnItemClickListener {
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    private static final int[] f556d = {R.attr.background, R.attr.divider};
+    private static final int[] f556d = {android.R.attr.background, android.R.attr.divider};
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
     private e f557b;
@@ -20,7 +18,7 @@ public final class ExpandedMenuView extends ListView implements e.b, k, AdapterV
     private int f558c;
 
     public ExpandedMenuView(Context context, AttributeSet attributeSet) {
-        this(context, attributeSet, R.attr.listViewStyle);
+        this(context, attributeSet, android.R.attr.listViewStyle);
     }
 
     public ExpandedMenuView(Context context, AttributeSet attributeSet, int i4) {

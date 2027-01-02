@@ -128,7 +128,7 @@ public final class d {
     }
 
     /* JADX INFO: renamed from: p3.d$d, reason: collision with other inner class name */
-    public static final class RunnableC0068d implements Runnable {
+    public final class RunnableC0068d implements Runnable {
         RunnableC0068d() {
         }
 

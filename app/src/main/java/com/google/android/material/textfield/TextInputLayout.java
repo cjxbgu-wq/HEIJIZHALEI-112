@@ -1,6 +1,4 @@
 package com.google.android.material.textfield;
-
-import android.R;
 import android.animation.TimeInterpolator;
 import android.animation.ValueAnimator;
 import android.content.Context;
@@ -505,13 +503,13 @@ public class TextInputLayout extends LinearLayout {
             this.M = defaultColor;
             if (colorStateListB.isStateful()) {
                 this.f3255y0 = colorStateListB.getColorForState(new int[]{-16842910}, -1);
-                this.f3257z0 = colorStateListB.getColorForState(new int[]{R.attr.state_focused, R.attr.state_enabled}, -1);
-                colorForState = colorStateListB.getColorForState(new int[]{R.attr.state_hovered, R.attr.state_enabled}, -1);
+                this.f3257z0 = colorStateListB.getColorForState(new int[]{android.R.attr.state_focused, android.R.attr.state_enabled}, -1);
+                colorForState = colorStateListB.getColorForState(new int[]{android.R.attr.state_hovered, android.R.attr.state_enabled}, -1);
             } else {
                 this.f3257z0 = this.f3253x0;
                 ColorStateList colorStateListA = pkg_c.a.a(context2, m0.c.f4960b);
                 this.f3255y0 = colorStateListA.getColorForState(new int[]{-16842910}, -1);
-                colorForState = colorStateListA.getColorForState(new int[]{R.attr.state_hovered}, -1);
+                colorForState = colorStateListA.getColorForState(new int[]{android.R.attr.state_hovered}, -1);
             }
             this.A0 = colorForState;
         } else {
@@ -1383,8 +1381,8 @@ public class TextInputLayout extends LinearLayout {
 
     private void v0(boolean z4, boolean z5) {
         int defaultColor = this.f3251w0.getDefaultColor();
-        int colorForState = this.f3251w0.getColorForState(new int[]{R.attr.state_hovered, R.attr.state_enabled}, defaultColor);
-        int colorForState2 = this.f3251w0.getColorForState(new int[]{R.attr.state_activated, R.attr.state_enabled}, defaultColor);
+        int colorForState = this.f3251w0.getColorForState(new int[]{android.R.attr.state_hovered, android.R.attr.state_enabled}, defaultColor);
+        int colorForState2 = this.f3251w0.getColorForState(new int[]{android.R.attr.state_activated, android.R.attr.state_enabled}, defaultColor);
         if (z4) {
             this.L = colorForState2;
         } else if (z5) {
@@ -1928,8 +1926,8 @@ public class TextInputLayout extends LinearLayout {
         } else {
             this.f3245t0 = colorStateList.getDefaultColor();
             this.B0 = colorStateList.getColorForState(new int[]{-16842910}, -1);
-            this.f3247u0 = colorStateList.getColorForState(new int[]{R.attr.state_hovered, R.attr.state_enabled}, -1);
-            defaultColor = colorStateList.getColorForState(new int[]{R.attr.state_focused, R.attr.state_enabled}, -1);
+            this.f3247u0 = colorStateList.getColorForState(new int[]{android.R.attr.state_hovered, android.R.attr.state_enabled}, -1);
+            defaultColor = colorStateList.getColorForState(new int[]{android.R.attr.state_focused, android.R.attr.state_enabled}, -1);
         }
         this.f3249v0 = defaultColor;
         y0();

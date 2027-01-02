@@ -1,6 +1,4 @@
 package com.google.android.material.internal;
-
-import android.R;
 import android.content.Context;
 import android.content.res.ColorStateList;
 import android.graphics.drawable.ColorDrawable;
@@ -19,7 +17,7 @@ import androidx.appcompat.widget.y0;
 import pkg_y.p;
 
 public class NavigationMenuItemView extends d implements androidx.appcompat.view.menu.k.a {
-    private static final int[] G = {R.attr.state_checked};
+    private static final int[] G = {android.R.attr.state_checked};
     private FrameLayout A;
     private androidx.appcompat.view.menu.g B;
     private ColorStateList C;

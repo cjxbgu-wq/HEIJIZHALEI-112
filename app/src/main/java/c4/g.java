@@ -49,7 +49,7 @@ public final class g extends j {
         }
     }
 
-    static final class b extends e3.g implements d3.a<List<? extends u2.g<? extends j, ? extends y>>> {
+    final class b extends e3.g implements d3.a<List<? extends u2.g<? extends j, ? extends y>>> {
         b() {
             super(0);
         }

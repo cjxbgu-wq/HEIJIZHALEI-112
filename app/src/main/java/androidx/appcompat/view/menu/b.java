@@ -1,6 +1,4 @@
 package androidx.appcompat.view.menu;
-
-import android.R;
 import android.content.Context;
 import android.content.res.Resources;
 import android.graphics.Rect;
@@ -387,7 +385,7 @@ final class b extends h implements View.OnKeyListener, PopupWindow.OnDismissList
         listViewK.setOnKeyListener(this);
         if (dVar == null && this.f608x && eVar.x() != null) {
             FrameLayout frameLayout = (FrameLayout) layoutInflaterFrom.inflate(pkg_a.g.f109l, (ViewGroup) listViewK, false);
-            TextView textView = (TextView) frameLayout.findViewById(R.id.title);
+            TextView textView = (TextView) frameLayout.findViewById(android.R.id.title);
             frameLayout.setEnabled(false);
             textView.setText(eVar.x());
             listViewK.addHeaderView(frameLayout, null, false);

@@ -1,7 +1,6 @@
 package androidx.appcompat.app;
 
 import pkg_a.j;
-import android.R;
 import android.app.Activity;
 import android.app.Dialog;
 import android.content.Context;
@@ -323,7 +322,7 @@ public class i extends androidx.appcompat.app.a implements ActionBarOverlayLayou
         if (z4) {
             return;
         }
-        this.f518i = decorView.findViewById(R.id.content);
+        this.f518i = decorView.findViewById(android.R.id.content);
     }
 
     public i(Dialog dialog) {
@@ -341,7 +340,7 @@ public class i extends androidx.appcompat.app.a implements ActionBarOverlayLayou
         }
         StringBuilder sb = new StringBuilder();
         sb.append("Can't make a decor toolbar out of ");
-        sb.append(view != 0 ? view.getClass().getSimpleName() : "null");
+        sb.append(view != null ? view.getClass().getSimpleName() : "null");
         throw new IllegalStateException(sb.toString());
     }
 

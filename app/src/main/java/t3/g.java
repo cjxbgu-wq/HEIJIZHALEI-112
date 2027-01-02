@@ -95,7 +95,7 @@ public final class g implements Closeable {
     /* JADX INFO: renamed from: z, reason: collision with root package name */
     private final Socket f6086z;
 
-    static final class a extends e3.g implements d3.a<Long> {
+    final class a extends e3.g implements d3.a<Long> {
 
         /* JADX INFO: renamed from: d, reason: collision with root package name */
         final /* synthetic */ long f6088d;
@@ -444,7 +444,7 @@ public final class g implements Closeable {
             }
         }
 
-        static final class d extends e3.g implements d3.a<u2.l> {
+        final class d extends e3.g implements d3.a<u2.l> {
 
             /* JADX INFO: renamed from: d, reason: collision with root package name */
             final /* synthetic */ boolean f6111d;
@@ -724,7 +724,6 @@ public final class g implements Closeable {
                         bVar = gVar;
                     }
                 } catch (Throwable th) {
-                    th = th;
                     this.f6102c.Z(bVar, bVar2, e4);
                     p.f(this.f6101b);
                     throw th;
@@ -732,18 +731,17 @@ public final class g implements Closeable {
             } catch (IOException e6) {
                 e4 = e6;
             } catch (Throwable th2) {
-                th = th2;
                 bVar = bVar2;
                 this.f6102c.Z(bVar, bVar2, e4);
                 p.f(this.f6101b);
-                throw th;
+                throw th2;
             }
             bVar2 = this.f6101b;
             p.f(bVar2);
         }
     }
 
-    static final class f extends e3.g implements d3.a<u2.l> {
+    final class f extends e3.g implements d3.a<u2.l> {
 
         /* JADX INFO: renamed from: d, reason: collision with root package name */
         final /* synthetic */ int f6114d;
@@ -794,7 +792,7 @@ public final class g implements Closeable {
     }
 
     /* JADX INFO: renamed from: t3.g$g, reason: collision with other inner class name */
-    static final class C0079g extends e3.g implements d3.a<u2.l> {
+    final class C0079g extends e3.g implements d3.a<u2.l> {
 
         /* JADX INFO: renamed from: d, reason: collision with root package name */
         final /* synthetic */ int f6119d;
@@ -839,7 +837,7 @@ public final class g implements Closeable {
         }
     }
 
-    static final class h extends e3.g implements d3.a<u2.l> {
+    final class h extends e3.g implements d3.a<u2.l> {
 
         /* JADX INFO: renamed from: d, reason: collision with root package name */
         final /* synthetic */ int f6123d;
@@ -876,7 +874,7 @@ public final class g implements Closeable {
         }
     }
 
-    static final class i extends e3.g implements d3.a<u2.l> {
+    final class i extends e3.g implements d3.a<u2.l> {
 
         /* JADX INFO: renamed from: d, reason: collision with root package name */
         final /* synthetic */ int f6126d;
@@ -908,7 +906,7 @@ public final class g implements Closeable {
         }
     }
 
-    static final class j extends e3.g implements d3.a<u2.l> {
+    final class j extends e3.g implements d3.a<u2.l> {
         j() {
             super(0);
         }
@@ -924,7 +922,7 @@ public final class g implements Closeable {
         }
     }
 
-    static final class k extends e3.g implements d3.a<u2.l> {
+    final class k extends e3.g implements d3.a<u2.l> {
 
         /* JADX INFO: renamed from: d, reason: collision with root package name */
         final /* synthetic */ int f6130d;
@@ -954,7 +952,7 @@ public final class g implements Closeable {
         }
     }
 
-    static final class l extends e3.g implements d3.a<u2.l> {
+    final class l extends e3.g implements d3.a<u2.l> {
 
         /* JADX INFO: renamed from: d, reason: collision with root package name */
         final /* synthetic */ int f6133d;

@@ -1,6 +1,4 @@
 package androidx.appcompat.widget;
-
-import android.R;
 import android.annotation.SuppressLint;
 import android.content.Context;
 import android.content.DialogInterface;
@@ -31,7 +29,7 @@ import android.widget.ThemedSpinnerAdapter;
 public class w extends Spinner {
 
     /* JADX INFO: renamed from: j, reason: collision with root package name */
-    private static final int[] f1189j = {R.attr.spinnerMode};
+    private static final int[] f1189j = {android.R.attr.spinnerMode};
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
     private final androidx.appcompat.widget.e f1190b;
@@ -620,8 +618,7 @@ public class w extends Spinner {
                                 i5 = typedArrayObtainStyledAttributes.getInt(0, 0);
                             }
                         } catch (Exception e4) {
-                            e = e4;
-                            Log.i("AppCompatSpinner", "Could not read android:spinnerMode", e);
+                            Log.i("AppCompatSpinner", "Could not read android:spinnerMode", e4);
                             if (typedArrayObtainStyledAttributes != null) {
                             }
                             if (i5 == 0) {
@@ -629,7 +626,7 @@ public class w extends Spinner {
                                 this.f1195g = cVar;
                                 cVar.l(w0VarU.o(pkg_a.j.D2));
                             } else if (i5 == 1) {
-                                e eVar = new e(this.f1191c, attributeSet, i4);
+                                e4 eVar = new e4(this.f1191c, attributeSet, i4);
                                 w0 w0VarU2 = w0.u(this.f1191c, attributeSet, pkg_a.j.A2, i4, 0);
                                 this.f1196h = w0VarU2.m(pkg_a.j.E2, -2);
                                 eVar.c(w0VarU2.g(pkg_a.j.C2));
@@ -640,7 +637,7 @@ public class w extends Spinner {
                             }
                             charSequenceArrQ = w0VarU.q(pkg_a.j.B2);
                             if (charSequenceArrQ != null) {
-                                ArrayAdapter arrayAdapter = new ArrayAdapter(context, R.layout.simple_spinner_item, charSequenceArrQ);
+                                ArrayAdapter arrayAdapter = new ArrayAdapter(context, android.R.layout.simple_spinner_item, charSequenceArrQ);
                                 arrayAdapter.setDropDownViewResource(pkg_a.g.f117t);
                                 setAdapter((SpinnerAdapter) arrayAdapter);
                             }
@@ -651,10 +648,9 @@ public class w extends Spinner {
                                 setAdapter(spinnerAdapter);
                                 this.f1193e = null;
                             }
-                            this.f1190b.e(attributeSet, i4);
+                            this.f1190b.e4(attributeSet, i4);
                         }
                     } catch (Throwable th) {
-                        th = th;
                         typedArray = typedArrayObtainStyledAttributes;
                         if (typedArray != null) {
                             typedArray.recycle();
@@ -662,14 +658,12 @@ public class w extends Spinner {
                         throw th;
                     }
                 } catch (Exception e5) {
-                    e = e5;
                     typedArrayObtainStyledAttributes = null;
                 } catch (Throwable th2) {
-                    th = th2;
                     if (typedArray != null) {
                         typedArray.recycle();
                     }
-                    throw th;
+                    throw th2;
                 }
                 typedArrayObtainStyledAttributes.recycle();
             }
@@ -689,7 +683,7 @@ public class w extends Spinner {
             }
             charSequenceArrQ = w0VarU.q(pkg_a.j.B2);
             if (charSequenceArrQ != null) {
-                ArrayAdapter arrayAdapter2 = new ArrayAdapter(context, R.layout.simple_spinner_item, charSequenceArrQ);
+                ArrayAdapter arrayAdapter2 = new ArrayAdapter(context, android.R.layout.simple_spinner_item, charSequenceArrQ);
                 arrayAdapter2.setDropDownViewResource(pkg_a.g.f117t);
                 setAdapter((SpinnerAdapter) arrayAdapter2);
             }
@@ -728,7 +722,7 @@ public class w extends Spinner {
         }
         charSequenceArrQ = w0VarU.q(pkg_a.j.B2);
         if (charSequenceArrQ != null) {
-            ArrayAdapter arrayAdapter3 = new ArrayAdapter(context, R.layout.simple_spinner_item, charSequenceArrQ);
+            ArrayAdapter arrayAdapter3 = new ArrayAdapter(context, android.R.layout.simple_spinner_item, charSequenceArrQ);
             arrayAdapter3.setDropDownViewResource(pkg_a.g.f117t);
             setAdapter((SpinnerAdapter) arrayAdapter3);
         }

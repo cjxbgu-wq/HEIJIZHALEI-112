@@ -1,6 +1,4 @@
 package com.google.android.material.floatingactionbutton;
-
-import android.R;
 import android.animation.Animator;
 import android.animation.AnimatorListenerAdapter;
 import android.animation.AnimatorSet;
@@ -27,11 +25,11 @@ import pkg_y.p;
 
 class a {
     static final TimeInterpolator E = n0.a.f5240c;
-    static final int[] F = {R.attr.state_pressed, R.attr.state_enabled};
-    static final int[] G = {R.attr.state_hovered, R.attr.state_focused, R.attr.state_enabled};
-    static final int[] H = {R.attr.state_focused, R.attr.state_enabled};
-    static final int[] I = {R.attr.state_hovered, R.attr.state_enabled};
-    static final int[] J = {R.attr.state_enabled};
+    static final int[] F = {android.R.attr.state_pressed, android.R.attr.state_enabled};
+    static final int[] G = {android.R.attr.state_hovered, android.R.attr.state_focused, android.R.attr.state_enabled};
+    static final int[] H = {android.R.attr.state_focused, android.R.attr.state_enabled};
+    static final int[] I = {android.R.attr.state_hovered, android.R.attr.state_enabled};
+    static final int[] J = {android.R.attr.state_enabled};
     static final int[] K = new int[0];
     private ViewTreeObserver.OnPreDrawListener D;
 

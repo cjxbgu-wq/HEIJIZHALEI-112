@@ -19,7 +19,7 @@ final class i implements h {
     /* JADX INFO: renamed from: d, reason: collision with root package name */
     private List<String> f4272d;
 
-    public static final class a extends v2.b<String> {
+    public final class a extends v2.b<String> {
         a() {
         }
 
@@ -72,9 +72,9 @@ final class i implements h {
         }
     }
 
-    public static final class b extends v2.a<f> implements g {
+    public final class b extends v2.a<f> implements g {
 
-        static final class a extends e3.g implements d3.b<Integer, f> {
+        final class a extends e3.g implements d3.b<Integer, f> {
             a() {
                 super(1);
             }

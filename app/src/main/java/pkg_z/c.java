@@ -1,6 +1,4 @@
 package pkg_z;
-
-import android.R;
 import android.graphics.Rect;
 import android.os.Build;
 import android.os.Bundle;
@@ -128,21 +126,21 @@ public class c {
 
         static {
             int i4 = Build.VERSION.SDK_INT;
-            A = new a(AccessibilityNodeInfo.AccessibilityAction.ACTION_SHOW_ON_SCREEN, R.id.accessibilityActionShowOnScreen, null, null, null);
-            B = new a(AccessibilityNodeInfo.AccessibilityAction.ACTION_SCROLL_TO_POSITION, R.id.accessibilityActionScrollToPosition, null, null, f.e.class);
-            C = new a(AccessibilityNodeInfo.AccessibilityAction.ACTION_SCROLL_UP, R.id.accessibilityActionScrollUp, null, null, null);
-            D = new a(AccessibilityNodeInfo.AccessibilityAction.ACTION_SCROLL_LEFT, R.id.accessibilityActionScrollLeft, null, null, null);
-            E = new a(AccessibilityNodeInfo.AccessibilityAction.ACTION_SCROLL_DOWN, R.id.accessibilityActionScrollDown, null, null, null);
-            F = new a(AccessibilityNodeInfo.AccessibilityAction.ACTION_SCROLL_RIGHT, R.id.accessibilityActionScrollRight, null, null, null);
-            G = new a(i4 >= 29 ? AccessibilityNodeInfo.AccessibilityAction.ACTION_PAGE_UP : null, R.id.accessibilityActionPageUp, null, null, null);
-            H = new a(i4 >= 29 ? AccessibilityNodeInfo.AccessibilityAction.ACTION_PAGE_DOWN : null, R.id.accessibilityActionPageDown, null, null, null);
-            I = new a(i4 >= 29 ? AccessibilityNodeInfo.AccessibilityAction.ACTION_PAGE_LEFT : null, R.id.accessibilityActionPageLeft, null, null, null);
-            J = new a(i4 >= 29 ? AccessibilityNodeInfo.AccessibilityAction.ACTION_PAGE_RIGHT : null, R.id.accessibilityActionPageRight, null, null, null);
-            K = new a(AccessibilityNodeInfo.AccessibilityAction.ACTION_CONTEXT_CLICK, R.id.accessibilityActionContextClick, null, null, null);
-            L = new a(AccessibilityNodeInfo.AccessibilityAction.ACTION_SET_PROGRESS, R.id.accessibilityActionSetProgress, null, null, f.C0098f.class);
-            M = new a(i4 >= 26 ? AccessibilityNodeInfo.AccessibilityAction.ACTION_MOVE_WINDOW : null, R.id.accessibilityActionMoveWindow, null, null, f.d.class);
-            N = new a(i4 >= 28 ? AccessibilityNodeInfo.AccessibilityAction.ACTION_SHOW_TOOLTIP : null, R.id.accessibilityActionShowTooltip, null, null, null);
-            O = new a(i4 >= 28 ? AccessibilityNodeInfo.AccessibilityAction.ACTION_HIDE_TOOLTIP : null, R.id.accessibilityActionHideTooltip, null, null, null);
+            A = new a(AccessibilityNodeInfo.AccessibilityAction.ACTION_SHOW_ON_SCREEN, android.R.id.accessibilityActionShowOnScreen, null, null, null);
+            B = new a(AccessibilityNodeInfo.AccessibilityAction.ACTION_SCROLL_TO_POSITION, android.R.id.accessibilityActionScrollToPosition, null, null, f.e.class);
+            C = new a(AccessibilityNodeInfo.AccessibilityAction.ACTION_SCROLL_UP, android.R.id.accessibilityActionScrollUp, null, null, null);
+            D = new a(AccessibilityNodeInfo.AccessibilityAction.ACTION_SCROLL_LEFT, android.R.id.accessibilityActionScrollLeft, null, null, null);
+            E = new a(AccessibilityNodeInfo.AccessibilityAction.ACTION_SCROLL_DOWN, android.R.id.accessibilityActionScrollDown, null, null, null);
+            F = new a(AccessibilityNodeInfo.AccessibilityAction.ACTION_SCROLL_RIGHT, android.R.id.accessibilityActionScrollRight, null, null, null);
+            G = new a(i4 >= 29 ? AccessibilityNodeInfo.AccessibilityAction.ACTION_PAGE_UP : null, android.R.id.accessibilityActionPageUp, null, null, null);
+            H = new a(i4 >= 29 ? AccessibilityNodeInfo.AccessibilityAction.ACTION_PAGE_DOWN : null, android.R.id.accessibilityActionPageDown, null, null, null);
+            I = new a(i4 >= 29 ? AccessibilityNodeInfo.AccessibilityAction.ACTION_PAGE_LEFT : null, android.R.id.accessibilityActionPageLeft, null, null, null);
+            J = new a(i4 >= 29 ? AccessibilityNodeInfo.AccessibilityAction.ACTION_PAGE_RIGHT : null, android.R.id.accessibilityActionPageRight, null, null, null);
+            K = new a(AccessibilityNodeInfo.AccessibilityAction.ACTION_CONTEXT_CLICK, android.R.id.accessibilityActionContextClick, null, null, null);
+            L = new a(AccessibilityNodeInfo.AccessibilityAction.ACTION_SET_PROGRESS, android.R.id.accessibilityActionSetProgress, null, null, f.C0098f.class);
+            M = new a(i4 >= 26 ? AccessibilityNodeInfo.AccessibilityAction.ACTION_MOVE_WINDOW : null, android.R.id.accessibilityActionMoveWindow, null, null, f.d.class);
+            N = new a(i4 >= 28 ? AccessibilityNodeInfo.AccessibilityAction.ACTION_SHOW_TOOLTIP : null, android.R.id.accessibilityActionShowTooltip, null, null, null);
+            O = new a(i4 >= 28 ? AccessibilityNodeInfo.AccessibilityAction.ACTION_HIDE_TOOLTIP : null, android.R.id.accessibilityActionHideTooltip, null, null, null);
         }
 
         public a(int i4, CharSequence charSequence) {
@@ -189,13 +187,11 @@ public class c {
                         aVarNewInstance.a(bundle);
                         aVar = aVarNewInstance;
                     } catch (Exception e4) {
-                        e = e4;
                         aVar = aVarNewInstance;
                         Class<? extends f.a> cls2 = this.f6640c;
-                        Log.e("A11yActionCompat", "Failed to execute command with argument class ViewCommandArgument: " + (cls2 == null ? "null" : cls2.getName()), e);
+                        Log.e4("A11yActionCompat", "Failed to execute command with argument class ViewCommandArgument: " + (cls2 == null ? "null" : cls2.getName()), e4);
                     }
                 } catch (Exception e5) {
-                    e = e5;
                 }
             }
             return this.f6641d.a(view, aVar);
@@ -363,39 +359,39 @@ public class c {
                 return "ACTION_COLLAPSE";
             case 2097152:
                 return "ACTION_SET_TEXT";
-            case R.id.accessibilityActionMoveWindow:
+            case android.R.id.accessibilityActionMoveWindow:
                 return "ACTION_MOVE_WINDOW";
             default:
                 switch (i4) {
-                    case R.id.accessibilityActionShowOnScreen:
+                    case android.R.id.accessibilityActionShowOnScreen:
                         return "ACTION_SHOW_ON_SCREEN";
-                    case R.id.accessibilityActionScrollToPosition:
+                    case android.R.id.accessibilityActionScrollToPosition:
                         return "ACTION_SCROLL_TO_POSITION";
-                    case R.id.accessibilityActionScrollUp:
+                    case android.R.id.accessibilityActionScrollUp:
                         return "ACTION_SCROLL_UP";
-                    case R.id.accessibilityActionScrollLeft:
+                    case android.R.id.accessibilityActionScrollLeft:
                         return "ACTION_SCROLL_LEFT";
-                    case R.id.accessibilityActionScrollDown:
+                    case android.R.id.accessibilityActionScrollDown:
                         return "ACTION_SCROLL_DOWN";
-                    case R.id.accessibilityActionScrollRight:
+                    case android.R.id.accessibilityActionScrollRight:
                         return "ACTION_SCROLL_RIGHT";
-                    case R.id.accessibilityActionContextClick:
+                    case android.R.id.accessibilityActionContextClick:
                         return "ACTION_CONTEXT_CLICK";
-                    case R.id.accessibilityActionSetProgress:
+                    case android.R.id.accessibilityActionSetProgress:
                         return "ACTION_SET_PROGRESS";
                     default:
                         switch (i4) {
-                            case R.id.accessibilityActionShowTooltip:
+                            case android.R.id.accessibilityActionShowTooltip:
                                 return "ACTION_SHOW_TOOLTIP";
-                            case R.id.accessibilityActionHideTooltip:
+                            case android.R.id.accessibilityActionHideTooltip:
                                 return "ACTION_HIDE_TOOLTIP";
-                            case R.id.accessibilityActionPageUp:
+                            case android.R.id.accessibilityActionPageUp:
                                 return "ACTION_PAGE_UP";
-                            case R.id.accessibilityActionPageDown:
+                            case android.R.id.accessibilityActionPageDown:
                                 return "ACTION_PAGE_DOWN";
-                            case R.id.accessibilityActionPageLeft:
+                            case android.R.id.accessibilityActionPageLeft:
                                 return "ACTION_PAGE_LEFT";
-                            case R.id.accessibilityActionPageRight:
+                            case android.R.id.accessibilityActionPageRight:
                                 return "ACTION_PAGE_RIGHT";
                             default:
                                 return "ACTION_UNKNOWN";
@@ -422,7 +418,7 @@ public class c {
             return sparseArrayU;
         }
         SparseArray<WeakReference<ClickableSpan>> sparseArray = new SparseArray<>();
-        view.setTag(m.a.I, sparseArray);
+        view.setTag(pkg_m.a.I, sparseArray);
         return sparseArray;
     }
 
@@ -431,7 +427,7 @@ public class c {
     }
 
     private SparseArray<WeakReference<ClickableSpan>> u(View view) {
-        return (SparseArray) view.getTag(m.a.I);
+        return (SparseArray) view.getTag(pkg_m.a.I);
     }
 
     private boolean x() {
@@ -572,7 +568,7 @@ public class c {
             if (clickableSpanArrP == null || clickableSpanArrP.length <= 0) {
                 return;
             }
-            r().putInt("androidx.view.accessibility.AccessibilityNodeInfoCompat.SPANS_ACTION_ID_KEY", m.a.f4882a);
+            r().putInt("androidx.view.accessibility.AccessibilityNodeInfoCompat.SPANS_ACTION_ID_KEY", pkg_m.a.f4882a);
             SparseArray<WeakReference<ClickableSpan>> sparseArrayS = s(view);
             for (int i4 = 0; i4 < clickableSpanArrP.length; i4++) {
                 int iY = y(clickableSpanArrP[i4], sparseArrayS);

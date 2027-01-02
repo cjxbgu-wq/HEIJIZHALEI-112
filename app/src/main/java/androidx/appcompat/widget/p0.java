@@ -1,6 +1,4 @@
 package androidx.appcompat.widget;
-
-import android.R;
 import android.content.Context;
 import android.content.res.Configuration;
 import android.graphics.drawable.Drawable;
@@ -135,7 +133,7 @@ public class p0 extends HorizontalScrollView implements AdapterView.OnItemSelect
         public d(Context context, androidx.appcompat.app.a.c cVar, boolean z4) {
             int i4 = pkg_a.a.f3d;
             super(context, null, i4);
-            int[] iArr = {R.attr.background};
+            int[] iArr = {android.R.attr.background};
             this.f1129b = iArr;
             this.f1130c = cVar;
             w0 w0VarU = w0.u(context, null, iArr, i4, 0);

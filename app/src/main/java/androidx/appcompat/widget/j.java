@@ -1,6 +1,4 @@
 package androidx.appcompat.widget;
-
-import android.R;
 import android.content.Context;
 import android.content.res.ColorStateList;
 import android.graphics.PorterDuff;
@@ -119,7 +117,7 @@ public final class j {
             boolean z4;
             PorterDuff.Mode mode = j.f1037b;
             boolean zF = f(this.f1040a, i4);
-            int i5 = R.attr.colorBackground;
+            int i5 = android.R.attr.colorBackground;
             if (zF) {
                 i5 = pkg_a.a.f22w;
             } else if (f(this.f1042c, i4)) {
@@ -127,7 +125,7 @@ public final class j {
             } else {
                 if (!f(this.f1043d, i4)) {
                     if (i4 == pkg_a.e.f66u) {
-                        i5 = R.attr.colorForeground;
+                        i5 = android.R.attr.colorForeground;
                         iRound = Math.round(40.8f);
                         z4 = true;
                     } else if (i4 != pkg_a.e.f57l) {
@@ -208,22 +206,22 @@ public final class j {
             int iB;
             if (i4 == pkg_a.e.C) {
                 LayerDrawable layerDrawable = (LayerDrawable) drawable;
-                Drawable drawableFindDrawableByLayerId2 = layerDrawable.findDrawableByLayerId(R.id.background);
+                Drawable drawableFindDrawableByLayerId2 = layerDrawable.findDrawableByLayerId(android.R.id.background);
                 int i5 = pkg_a.a.f22w;
                 l(drawableFindDrawableByLayerId2, r0.b(context, i5), j.f1037b);
-                l(layerDrawable.findDrawableByLayerId(R.id.secondaryProgress), r0.b(context, i5), j.f1037b);
-                drawableFindDrawableByLayerId = layerDrawable.findDrawableByLayerId(R.id.progress);
+                l(layerDrawable.findDrawableByLayerId(android.R.id.secondaryProgress), r0.b(context, i5), j.f1037b);
+                drawableFindDrawableByLayerId = layerDrawable.findDrawableByLayerId(android.R.id.progress);
                 iB = r0.b(context, pkg_a.a.f20u);
             } else {
                 if (i4 != pkg_a.e.f70y && i4 != pkg_a.e.f69x && i4 != pkg_a.e.f71z) {
                     return false;
                 }
                 LayerDrawable layerDrawable2 = (LayerDrawable) drawable;
-                l(layerDrawable2.findDrawableByLayerId(R.id.background), r0.a(context, pkg_a.a.f22w), j.f1037b);
-                Drawable drawableFindDrawableByLayerId3 = layerDrawable2.findDrawableByLayerId(R.id.secondaryProgress);
+                l(layerDrawable2.findDrawableByLayerId(android.R.id.background), r0.a(context, pkg_a.a.f22w), j.f1037b);
+                Drawable drawableFindDrawableByLayerId3 = layerDrawable2.findDrawableByLayerId(android.R.id.secondaryProgress);
                 int i6 = pkg_a.a.f20u;
                 l(drawableFindDrawableByLayerId3, r0.b(context, i6), j.f1037b);
-                drawableFindDrawableByLayerId = layerDrawable2.findDrawableByLayerId(R.id.progress);
+                drawableFindDrawableByLayerId = layerDrawable2.findDrawableByLayerId(android.R.id.progress);
                 iB = r0.b(context, i6);
             }
             l(drawableFindDrawableByLayerId, iB, j.f1037b);

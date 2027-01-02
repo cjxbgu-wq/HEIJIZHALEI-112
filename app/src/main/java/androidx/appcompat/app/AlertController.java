@@ -1,7 +1,6 @@
 package androidx.appcompat.app;
 
 import pkg_a.j;
-import android.R;
 import android.content.Context;
 import android.content.DialogInterface;
 import android.content.res.TypedArray;
@@ -326,7 +325,7 @@ class AlertController {
 
             @Override // android.widget.CursorAdapter
             public void bindView(View view, Context context, Cursor cursor) {
-                ((CheckedTextView) view.findViewById(R.id.text1)).setText(cursor.getString(this.f393b));
+                ((CheckedTextView) view.findViewById(android.R.id.text1)).setText(cursor.getString(this.f393b));
                 this.f395d.setItemChecked(cursor.getPosition(), cursor.getInt(this.f394c) == 1);
             }
 
@@ -397,15 +396,15 @@ class AlertController {
             AdapterView.OnItemSelectedListener onItemSelectedListener;
             RecycleListView recycleListView = (RecycleListView) this.f366b.inflate(alertController.L, (ViewGroup) null);
             if (this.G) {
-                dVar = this.K == null ? new a(this.f365a, alertController.M, R.id.text1, this.f386v, recycleListView) : new C0003b(this.f365a, this.K, false, recycleListView, alertController);
+                dVar = this.K == null ? new a(this.f365a, alertController.M, android.R.id.text1, this.f386v, recycleListView) : new C0003b(this.f365a, this.K, false, recycleListView, alertController);
             } else {
                 int i4 = this.H ? alertController.N : alertController.O;
                 if (this.K != null) {
-                    dVar = new SimpleCursorAdapter(this.f365a, i4, this.K, new String[]{this.L}, new int[]{R.id.text1});
+                    dVar = new SimpleCursorAdapter(this.f365a, i4, this.K, new String[]{this.L}, new int[]{android.R.id.text1});
                 } else {
                     dVar = this.f387w;
                     if (dVar == null) {
-                        dVar = new d(this.f365a, i4, R.id.text1, this.f386v);
+                        dVar = new d(this.f365a, i4, android.R.id.text1, this.f386v);
                     }
                 }
             }
@@ -623,7 +622,7 @@ class AlertController {
     private void u(ViewGroup viewGroup) {
         int i4;
         Button button;
-        Button button2 = (Button) viewGroup.findViewById(R.id.button1);
+        Button button2 = (Button) viewGroup.findViewById(android.R.id.button1);
         this.f350o = button2;
         button2.setOnClickListener(this.S);
         if (TextUtils.isEmpty(this.f351p) && this.f353r == null) {
@@ -640,7 +639,7 @@ class AlertController {
             this.f350o.setVisibility(0);
             i4 = 1;
         }
-        Button button3 = (Button) viewGroup.findViewById(R.id.button2);
+        Button button3 = (Button) viewGroup.findViewById(android.R.id.button2);
         this.f354s = button3;
         button3.setOnClickListener(this.S);
         if (TextUtils.isEmpty(this.f355t) && this.f357v == null) {
@@ -656,7 +655,7 @@ class AlertController {
             this.f354s.setVisibility(0);
             i4 |= 2;
         }
-        Button button4 = (Button) viewGroup.findViewById(R.id.button3);
+        Button button4 = (Button) viewGroup.findViewById(android.R.id.button3);
         this.f358w = button4;
         button4.setOnClickListener(this.S);
         if (TextUtils.isEmpty(this.f359x) && this.f361z == null) {
@@ -693,7 +692,7 @@ class AlertController {
         this.A = nestedScrollView;
         nestedScrollView.setFocusable(false);
         this.A.setNestedScrollingEnabled(false);
-        TextView textView = (TextView) viewGroup.findViewById(R.id.message);
+        TextView textView = (TextView) viewGroup.findViewById(android.R.id.message);
         this.F = textView;
         if (textView == null) {
             return;
@@ -744,7 +743,7 @@ class AlertController {
             this.f338c.findViewById(pkg_a.f.O).setVisibility(8);
             return;
         }
-        this.D = (ImageView) this.f338c.findViewById(R.id.icon);
+        this.D = (ImageView) this.f338c.findViewById(android.R.id.icon);
         if (!(!TextUtils.isEmpty(this.f340e)) || !this.P) {
             this.f338c.findViewById(pkg_a.f.O).setVisibility(8);
             this.D.setVisibility(8);

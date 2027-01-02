@@ -1,6 +1,4 @@
 package androidx.appcompat.view.menu;
-
-import android.R;
 import android.content.Context;
 import android.content.res.TypedArray;
 import android.graphics.Rect;
@@ -87,7 +85,7 @@ public class ListMenuItemView extends LinearLayout implements k.a, AbsListView.S
         this.f571n = w0VarU.a(pkg_a.j.Z1, false);
         this.f570m = context;
         this.f572o = w0VarU.g(pkg_a.j.f136a2);
-        TypedArray typedArrayObtainStyledAttributes = context.getTheme().obtainStyledAttributes(null, new int[]{R.attr.divider}, pkg_a.a.f25z, 0);
+        TypedArray typedArrayObtainStyledAttributes = context.getTheme().obtainStyledAttributes(null, new int[]{android.R.attr.divider}, pkg_a.a.f25z, 0);
         this.f573p = typedArrayObtainStyledAttributes.hasValue(0);
         w0VarU.v();
         typedArrayObtainStyledAttributes.recycle();

@@ -57,7 +57,7 @@ public final class j {
 
         private ColorStateList h(Context context, int i4) {
             int iB = r0.b(context, pkg_a.a.f21v);
-            return new ColorStateList(new int[][]{r0.f1160b, r0.f1163e, r0.f1161c, r0.f1167i}, new int[]{r0.a(context, pkg_a.a.f19t), q.a.b(iB, i4), q.a.b(iB, i4), i4});
+            return new ColorStateList(new int[][]{r0.f1160b, r0.f1163e, r0.f1161c, r0.f1167i}, new int[]{r0.a(context, pkg_a.a.f19t), pkg_q.a.b(iB, i4), pkg_q.a.b(iB, i4), i4});
         }
 
         private ColorStateList i(Context context) {

@@ -25,7 +25,7 @@ final class a extends n implements j.k {
     }
 
     @Override // androidx.fragment.app.j.k
-    public boolean a(ArrayList<a> arrayList, ArrayList<Boolean> arrayList2) {
+    public boolean a(ArrayList<androidx.fragment.app.a> arrayList, ArrayList<Boolean> arrayList2) {
         if (j.I) {
             Log.v("FragmentManager", "Run: " + this);
         }
@@ -411,7 +411,7 @@ final class a extends n implements j.k {
         return false;
     }
 
-    boolean r(ArrayList<a> arrayList, int i4, int i5) {
+    boolean r(ArrayList<androidx.fragment.app.a> arrayList, int i4, int i5) {
         if (i5 == i4) {
             return false;
         }
@@ -422,7 +422,7 @@ final class a extends n implements j.k {
             int i8 = fragment != null ? fragment.f1431x : 0;
             if (i8 != 0 && i8 != i6) {
                 for (int i9 = i4; i9 < i5; i9++) {
-                    a aVar = arrayList.get(i9);
+                    androidx.fragment.app.a aVar = arrayList.get(i9);
                     int size2 = aVar.f1584a.size();
                     for (int i10 = 0; i10 < size2; i10++) {
                         Fragment fragment2 = aVar.f1584a.get(i10).f1603b;

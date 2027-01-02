@@ -1494,15 +1494,15 @@ final class j extends androidx.fragment.app.i implements LayoutInflater.Factory2
                         if (I) {
                             Log.v("FragmentManager", "movefrom CREATED: " + fragment);
                         }
-                        Object[] objArr = fragment.f1420m && !fragment.P();
-                        if (objArr == true || this.G.l(fragment)) {
+                        boolean show = fragment.f1420m && !fragment.P();
+                        if (show || this.G.l(fragment)) {
                             androidx.fragment.app.h hVar = this.f1518r;
                             if (hVar instanceof androidx.lifecycle.s) {
                                 zIsChangingConfigurations = this.G.j();
                             } else if (hVar.i() instanceof Activity) {
                                 zIsChangingConfigurations = true ^ ((Activity) this.f1518r.i()).isChangingConfigurations();
                             }
-                            if (objArr != false || zIsChangingConfigurations) {
+                            if (show || zIsChangingConfigurations) {
                                 this.G.e(fragment);
                             }
                             fragment.H0();
@@ -1513,7 +1513,7 @@ final class j extends androidx.fragment.app.i implements LayoutInflater.Factory2
                         fragment.J0();
                         J(fragment, false);
                         if (!z4) {
-                            if (objArr == true || this.G.l(fragment)) {
+                            if (show || this.G.l(fragment)) {
                                 K0(fragment);
                             } else {
                                 fragment.f1427t = null;

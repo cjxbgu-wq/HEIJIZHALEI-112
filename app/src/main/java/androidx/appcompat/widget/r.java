@@ -36,8 +36,8 @@ class r {
 
     /* JADX WARN: Multi-variable type inference failed */
     private Drawable d(Drawable drawable, boolean z4) {
-        if (drawable instanceof r.b) {
-            r.b bVar = (r.b) drawable;
+        if (drawable instanceof pkg_r.b) {
+            pkg_r.b bVar = (pkg_r.b) drawable;
             Drawable drawableA = bVar.a();
             if (drawableA != null) {
                 bVar.b(d(drawableA, z4));

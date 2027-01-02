@@ -397,7 +397,7 @@ class d extends com.google.android.material.textfield.e {
         this.f3285j = stateListDrawable;
         stateListDrawable.addState(new int[]{R.attr.state_above_anchor}, gVarX);
         this.f3285j.addState(new int[0], gVarX2);
-        this.f3302a.setEndIconDrawable(c.a.b(this.f3303b, f3278o ? m0.e.f4984b : m0.e.f4985c));
+        this.f3302a.setEndIconDrawable(pkg_c.a.b(this.f3303b, f3278o ? m0.e.f4984b : m0.e.f4985c));
         TextInputLayout textInputLayout = this.f3302a;
         textInputLayout.setEndIconContentDescription(textInputLayout.getResources().getText(m0.i.f5028f));
         this.f3302a.setEndIconOnClickListener(new ViewOnClickListenerC0035d());

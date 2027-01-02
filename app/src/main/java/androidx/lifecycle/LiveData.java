@@ -72,7 +72,7 @@ public abstract class LiveData<T> {
                 obj = LiveData.this.f1684e;
                 LiveData.this.f1684e = LiveData.f1679j;
             }
-            LiveData.this.g(obj);
+            LiveData.this.g((T) obj);
         }
     }
 
@@ -126,7 +126,7 @@ public abstract class LiveData<T> {
     }
 
     private static void a(String str) {
-        if (h.a.d().b()) {
+        if (pkg_h.a.d().b()) {
             return;
         }
         throw new IllegalStateException("Cannot invoke " + str + " on a background thread");
@@ -144,7 +144,7 @@ public abstract class LiveData<T> {
                 return;
             }
             bVar.f1694c = i5;
-            bVar.f1692a.a((Object) this.f1683d);
+            bVar.f1692a.a((T) this.f1683d);
         }
     }
 

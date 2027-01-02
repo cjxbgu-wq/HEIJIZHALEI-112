@@ -63,7 +63,7 @@ public class SearchView extends i0 implements pkg_f.c {
     private View.OnClickListener P;
     private boolean Q;
     private boolean R;
-    a0.a S;
+    pkg_a0.a S;
     private boolean T;
     private CharSequence U;
     private boolean V;
@@ -341,7 +341,7 @@ public class SearchView extends i0 implements pkg_f.c {
 
         @Override // java.lang.Runnable
         public void run() {
-            a0.a aVar = SearchView.this.S;
+            pkg_a0.a aVar = SearchView.this.S;
             if (aVar instanceof q0) {
                 aVar.b(null);
             }
@@ -992,7 +992,7 @@ public class SearchView extends i0 implements pkg_f.c {
             }
         }
         this.f831q.setInputType(inputType);
-        a0.a aVar = this.S;
+        pkg_a0.a aVar = this.S;
         if (aVar != null) {
             aVar.b(null);
         }
@@ -1286,7 +1286,7 @@ public class SearchView extends i0 implements pkg_f.c {
         return this.G;
     }
 
-    public a0.a getSuggestionsAdapter() {
+    public pkg_a0.a getSuggestionsAdapter() {
         return this.S;
     }
 
@@ -1463,7 +1463,7 @@ public class SearchView extends i0 implements pkg_f.c {
 
     public void setQueryRefinementEnabled(boolean z4) {
         this.V = z4;
-        a0.a aVar = this.S;
+        pkg_a0.a aVar = this.S;
         if (aVar instanceof q0) {
             ((q0) aVar).x(z4 ? 2 : 1);
         }
@@ -1488,7 +1488,7 @@ public class SearchView extends i0 implements pkg_f.c {
         k0(L());
     }
 
-    public void setSuggestionsAdapter(a0.a aVar) {
+    public void setSuggestionsAdapter(pkg_a0.a aVar) {
         this.S = aVar;
         this.f831q.setAdapter(aVar);
     }

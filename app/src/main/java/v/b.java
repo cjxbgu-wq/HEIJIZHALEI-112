@@ -20,7 +20,7 @@ import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 import java.util.concurrent.Callable;
-import q.i;
+import pkg_q.i;
 import pkg_x.h;
 
 public class b {
@@ -303,7 +303,7 @@ public class b {
             if (eVarC.b() != 0) {
                 return new g(null, eVarC.b() == 1 ? -2 : -3);
             }
-            Typeface typefaceB = q.b.b(context, null, eVarC.a(), i4);
+            Typeface typefaceB = pkg_q.b.b(context, null, eVarC.a(), i4);
             return new g(typefaceB, typefaceB != null ? 0 : -3);
         } catch (PackageManager.NameNotFoundException unused) {
             return new g(null, -1);

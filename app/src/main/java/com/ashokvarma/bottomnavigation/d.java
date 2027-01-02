@@ -143,7 +143,7 @@ abstract class d extends FrameLayout {
                 int i5 = this.f2555g;
                 colorStateList = new ColorStateList(iArr2, new int[]{this.f2556h, i5, i5});
             }
-            r.a.j(drawable, colorStateList);
+            pkg_r.a.j(drawable, colorStateList);
             this.f2566r.setImageDrawable(this.f2559k);
         }
         if (this.f2550b) {
@@ -186,7 +186,7 @@ abstract class d extends FrameLayout {
     }
 
     public void h(Drawable drawable) {
-        this.f2559k = r.a.m(drawable);
+        this.f2559k = pkg_r.a.m(drawable);
     }
 
     public void i(int i4) {
@@ -195,7 +195,7 @@ abstract class d extends FrameLayout {
     }
 
     public void j(Drawable drawable) {
-        this.f2560l = r.a.m(drawable);
+        this.f2560l = pkg_r.a.m(drawable);
         this.f2561m = true;
     }
 

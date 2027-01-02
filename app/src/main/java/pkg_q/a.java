@@ -1,4 +1,4 @@
-package q;
+package pkg_q;
 
 import android.graphics.Color;
 

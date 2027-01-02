@@ -633,7 +633,7 @@ public class BottomAppBar extends Toolbar implements CoordinatorLayout.b {
     }
 
     public void setBackgroundTint(ColorStateList colorStateList) {
-        r.a.j(this.R, colorStateList);
+        pkg_r.a.j(this.R, colorStateList);
     }
 
     public void setCradleVerticalOffset(float f4) {

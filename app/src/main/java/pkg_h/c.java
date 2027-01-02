@@ -1,4 +1,4 @@
-package h;
+package pkg_h;
 
 public abstract class c {
     public abstract void a(Runnable runnable);

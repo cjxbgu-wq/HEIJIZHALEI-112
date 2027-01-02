@@ -54,7 +54,7 @@ public class c {
     int a(Context context) {
         int i4 = this.f2544h;
         if (i4 != 0) {
-            return o.a.b(context, i4);
+            return pkg_o.a.b(context, i4);
         }
         if (!TextUtils.isEmpty(this.f2545i)) {
             return Color.parseColor(this.f2545i);
@@ -72,13 +72,13 @@ public class c {
 
     Drawable c(Context context) {
         int i4 = this.f2537a;
-        return i4 != 0 ? o.a.c(context, i4) : this.f2538b;
+        return i4 != 0 ? pkg_o.a.c(context, i4) : this.f2538b;
     }
 
     int d(Context context) {
         int i4 = this.f2547k;
         if (i4 != 0) {
-            return o.a.b(context, i4);
+            return pkg_o.a.b(context, i4);
         }
         if (!TextUtils.isEmpty(this.f2548l)) {
             return Color.parseColor(this.f2548l);
@@ -92,7 +92,7 @@ public class c {
 
     Drawable e(Context context) {
         int i4 = this.f2539c;
-        return i4 != 0 ? o.a.c(context, i4) : this.f2540d;
+        return i4 != 0 ? pkg_o.a.c(context, i4) : this.f2540d;
     }
 
     String f(Context context) {

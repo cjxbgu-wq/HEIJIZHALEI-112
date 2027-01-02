@@ -1,4 +1,4 @@
-package o;
+package pkg_o;
 
 import android.content.Context;
 import android.os.Process;

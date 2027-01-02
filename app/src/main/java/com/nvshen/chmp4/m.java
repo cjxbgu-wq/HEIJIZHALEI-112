@@ -741,7 +741,7 @@ public class m extends Fragment {
     }
 
     public static boolean q1(Context context) {
-        if (o.a.a(context, "android.permission.CAMERA") == 0) {
+        if (pkg_o.a.a(context, "android.permission.CAMERA") == 0) {
             return true;
         }
         Log.d("checkCameraPermissions", "No Camera Permissions");

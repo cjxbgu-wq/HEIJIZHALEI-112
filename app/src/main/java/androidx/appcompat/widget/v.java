@@ -40,13 +40,13 @@ class v extends r {
         Drawable drawable = this.f1183e;
         if (drawable != null) {
             if (this.f1186h || this.f1187i) {
-                Drawable drawableM = r.a.m(drawable.mutate());
+                Drawable drawableM = pkg_r.a.m(drawable.mutate());
                 this.f1183e = drawableM;
                 if (this.f1186h) {
-                    r.a.j(drawableM, this.f1184f);
+                    pkg_r.a.j(drawableM, this.f1184f);
                 }
                 if (this.f1187i) {
-                    r.a.k(this.f1183e, this.f1185g);
+                    pkg_r.a.k(this.f1183e, this.f1185g);
                 }
                 if (this.f1183e.isStateful()) {
                     this.f1183e.setState(this.f1182d.getDrawableState());
@@ -121,7 +121,7 @@ class v extends r {
         this.f1183e = drawable;
         if (drawable != null) {
             drawable.setCallback(this.f1182d);
-            r.a.h(drawable, pkg_y.p.t(this.f1182d));
+            pkg_r.a.h(drawable, pkg_y.p.t(this.f1182d));
             if (drawable.isStateful()) {
                 drawable.setState(this.f1182d.getDrawableState());
             }

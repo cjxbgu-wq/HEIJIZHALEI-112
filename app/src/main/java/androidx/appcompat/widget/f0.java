@@ -209,7 +209,7 @@ class f0 extends ListView {
             float fExactCenterX = rect.exactCenterX();
             float fExactCenterY = rect.exactCenterY();
             selector.setVisible(getVisibility() == 0, false);
-            r.a.f(selector, fExactCenterX, fExactCenterY);
+            pkg_r.a.f(selector, fExactCenterX, fExactCenterY);
         }
     }
 
@@ -219,7 +219,7 @@ class f0 extends ListView {
         if (selector == null || i4 == -1) {
             return;
         }
-        r.a.f(selector, f4, f5);
+        pkg_r.a.f(selector, f4, f5);
     }
 
     private void i(View view, int i4, float f4, float f5) {

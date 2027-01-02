@@ -80,10 +80,10 @@ public class d extends FrameLayout {
         gradientDrawable.setCornerRadius(dimension);
         gradientDrawable.setColor(s0.a.g(this, m0.b.f4943k, m0.b.f4940h, getBackgroundOverlayColorAlpha()));
         if (this.f3194g == null) {
-            return r.a.m(gradientDrawable);
+            return pkg_r.a.m(gradientDrawable);
         }
-        Drawable drawableM = r.a.m(gradientDrawable);
-        r.a.j(drawableM, this.f3194g);
+        Drawable drawableM = pkg_r.a.m(gradientDrawable);
+        pkg_r.a.j(drawableM, this.f3194g);
         return drawableM;
     }
 
@@ -139,9 +139,9 @@ public class d extends FrameLayout {
     @Override // android.view.View
     public void setBackgroundDrawable(Drawable drawable) {
         if (drawable != null && this.f3194g != null) {
-            drawable = r.a.m(drawable.mutate());
-            r.a.j(drawable, this.f3194g);
-            r.a.k(drawable, this.f3195h);
+            drawable = pkg_r.a.m(drawable.mutate());
+            pkg_r.a.j(drawable, this.f3194g);
+            pkg_r.a.k(drawable, this.f3195h);
         }
         super.setBackgroundDrawable(drawable);
     }
@@ -150,9 +150,9 @@ public class d extends FrameLayout {
     public void setBackgroundTintList(ColorStateList colorStateList) {
         this.f3194g = colorStateList;
         if (getBackground() != null) {
-            Drawable drawableM = r.a.m(getBackground().mutate());
-            r.a.j(drawableM, colorStateList);
-            r.a.k(drawableM, this.f3195h);
+            Drawable drawableM = pkg_r.a.m(getBackground().mutate());
+            pkg_r.a.j(drawableM, colorStateList);
+            pkg_r.a.k(drawableM, this.f3195h);
             if (drawableM != getBackground()) {
                 super.setBackgroundDrawable(drawableM);
             }
@@ -163,8 +163,8 @@ public class d extends FrameLayout {
     public void setBackgroundTintMode(PorterDuff.Mode mode) {
         this.f3195h = mode;
         if (getBackground() != null) {
-            Drawable drawableM = r.a.m(getBackground().mutate());
-            r.a.k(drawableM, mode);
+            Drawable drawableM = pkg_r.a.m(getBackground().mutate());
+            pkg_r.a.k(drawableM, mode);
             if (drawableM != getBackground()) {
                 super.setBackgroundDrawable(drawableM);
             }

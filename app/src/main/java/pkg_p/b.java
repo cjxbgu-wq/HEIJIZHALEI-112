@@ -119,7 +119,7 @@ public final class b {
             }
             return null;
         }
-        Typeface typefaceF = q.b.f(resources, i4, i5);
+        Typeface typefaceF = pkg_q.b.f(resources, i4, i5);
         if (typefaceF != null) {
             if (aVar != null) {
                 aVar.b(typefaceF, handler);
@@ -128,7 +128,7 @@ public final class b {
         }
         try {
             if (!string.toLowerCase().endsWith(".xml")) {
-                Typeface typefaceD = q.b.d(context, resources, i4, string, i5);
+                Typeface typefaceD = pkg_q.b.d(context, resources, i4, string, i5);
                 if (aVar != null) {
                     if (typefaceD != null) {
                         aVar.b(typefaceD, handler);
@@ -140,7 +140,7 @@ public final class b {
             }
             pkg_p.a.InterfaceC0065a interfaceC0065aB = pkg_p.a.b(resources.getXml(i4), resources);
             if (interfaceC0065aB != null) {
-                return q.b.c(context, interfaceC0065aB, resources, i4, i5, aVar, handler, z4);
+                return pkg_q.b.c(context, interfaceC0065aB, resources, i4, i5, aVar, handler, z4);
             }
             Log.e("ResourcesCompat", "Failed to find font-family tag");
             if (aVar != null) {
@@ -148,23 +148,21 @@ public final class b {
             }
             return null;
         } catch (IOException e4) {
-            e = e4;
             sb = new StringBuilder();
             str = "Failed to read xml resource ";
             sb.append(str);
             sb.append(string);
-            Log.e("ResourcesCompat", sb.toString(), e);
+            Log.e("ResourcesCompat", sb.toString(), e4);
             if (aVar != null) {
                 aVar.a(-3, handler);
             }
             return null;
         } catch (XmlPullParserException e5) {
-            e = e5;
             sb = new StringBuilder();
             str = "Failed to parse xml resource ";
             sb.append(str);
             sb.append(string);
-            Log.e("ResourcesCompat", sb.toString(), e);
+            Log.e("ResourcesCompat", sb.toString(), e5);
             if (aVar != null) {
                 aVar.a(-3, handler);
             }

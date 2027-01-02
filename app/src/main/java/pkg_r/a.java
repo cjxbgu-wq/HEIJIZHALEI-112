@@ -1,4 +1,4 @@
-package r;
+package pkg_r;
 
 import android.content.res.ColorStateList;
 import android.graphics.PorterDuff;

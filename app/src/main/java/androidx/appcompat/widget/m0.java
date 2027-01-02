@@ -116,7 +116,7 @@ public final class m0 {
             return;
         }
         this.f1095f = true;
-        Drawable drawableI = i(context, e.a.f3589a);
+        Drawable drawableI = i(context, pkg_e.a.f3589a);
         if (drawableI == null || !p(drawableI)) {
             this.f1095f = false;
             throw new IllegalStateException("This app has been built with an incorrect configuration. Please configure your build for VectorDrawableCompat.");
@@ -278,13 +278,13 @@ public final class m0 {
         if (e0.a(drawable)) {
             drawable = drawable.mutate();
         }
-        Drawable drawableM = r.a.m(drawable);
-        r.a.j(drawableM, colorStateListL);
+        Drawable drawableM = pkg_r.a.m(drawable);
+        pkg_r.a.j(drawableM, colorStateListL);
         PorterDuff.Mode modeN = n(i4);
         if (modeN == null) {
             return drawableM;
         }
-        r.a.k(drawableM, modeN);
+        pkg_r.a.k(drawableM, modeN);
         return drawableM;
     }
 
@@ -313,7 +313,7 @@ public final class m0 {
             drawableQ = e(context, i4);
         }
         if (drawableQ == null) {
-            drawableQ = o.a.c(context, i4);
+            drawableQ = pkg_o.a.c(context, i4);
         }
         if (drawableQ != null) {
             drawableQ = u(context, i4, z4, drawableQ);

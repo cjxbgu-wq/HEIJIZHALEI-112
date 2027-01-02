@@ -45,7 +45,7 @@ public class g<K, V> {
     /* JADX WARN: Multi-variable type inference failed */
     public g(g<K, V> gVar) {
         this();
-        if (gVar != 0) {
+        if (gVar != null) {
             j(gVar);
         }
     }

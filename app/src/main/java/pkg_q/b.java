@@ -1,4 +1,4 @@
-package q;
+package pkg_q;
 
 import android.annotation.SuppressLint;
 import android.content.Context;

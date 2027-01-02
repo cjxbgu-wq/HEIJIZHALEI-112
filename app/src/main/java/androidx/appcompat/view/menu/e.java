@@ -155,7 +155,7 @@ public class e implements s.a {
                 this.f651n = charSequence;
             }
             if (i5 > 0) {
-                this.f652o = o.a.c(u(), i5);
+                this.f652o = pkg_o.a.c(u(), i5);
             } else if (drawable != null) {
                 this.f652o = drawable;
             }

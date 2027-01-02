@@ -94,7 +94,7 @@ public class a extends Drawable implements Drawable.Callback {
 
     @Override // android.graphics.drawable.Drawable
     public boolean isAutoMirrored() {
-        return r.a.c(this.f3574b);
+        return pkg_r.a.c(this.f3574b);
     }
 
     @Override // android.graphics.drawable.Drawable
@@ -104,7 +104,7 @@ public class a extends Drawable implements Drawable.Callback {
 
     @Override // android.graphics.drawable.Drawable
     public void jumpToCurrentState() {
-        r.a.d(this.f3574b);
+        pkg_r.a.d(this.f3574b);
     }
 
     @Override // android.graphics.drawable.Drawable
@@ -129,7 +129,7 @@ public class a extends Drawable implements Drawable.Callback {
 
     @Override // android.graphics.drawable.Drawable
     public void setAutoMirrored(boolean z4) {
-        r.a.e(this.f3574b, z4);
+        pkg_r.a.e(this.f3574b, z4);
     }
 
     @Override // android.graphics.drawable.Drawable
@@ -154,12 +154,12 @@ public class a extends Drawable implements Drawable.Callback {
 
     @Override // android.graphics.drawable.Drawable
     public void setHotspot(float f4, float f5) {
-        r.a.f(this.f3574b, f4, f5);
+        pkg_r.a.f(this.f3574b, f4, f5);
     }
 
     @Override // android.graphics.drawable.Drawable
     public void setHotspotBounds(int i4, int i5, int i6, int i7) {
-        r.a.g(this.f3574b, i4, i5, i6, i7);
+        pkg_r.a.g(this.f3574b, i4, i5, i6, i7);
     }
 
     @Override // android.graphics.drawable.Drawable
@@ -169,17 +169,17 @@ public class a extends Drawable implements Drawable.Callback {
 
     @Override // android.graphics.drawable.Drawable
     public void setTint(int i4) {
-        r.a.i(this.f3574b, i4);
+        pkg_r.a.i(this.f3574b, i4);
     }
 
     @Override // android.graphics.drawable.Drawable
     public void setTintList(ColorStateList colorStateList) {
-        r.a.j(this.f3574b, colorStateList);
+        pkg_r.a.j(this.f3574b, colorStateList);
     }
 
     @Override // android.graphics.drawable.Drawable
     public void setTintMode(PorterDuff.Mode mode) {
-        r.a.k(this.f3574b, mode);
+        pkg_r.a.k(this.f3574b, mode);
     }
 
     @Override // android.graphics.drawable.Drawable

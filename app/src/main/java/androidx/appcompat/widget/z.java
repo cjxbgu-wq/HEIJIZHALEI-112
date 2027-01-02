@@ -423,7 +423,7 @@ public class z extends TextView implements androidx.core.widget.b {
 
     @Override // android.widget.TextView
     public void setTypeface(Typeface typeface, int i4) {
-        Typeface typefaceA = (typeface == null || i4 <= 0) ? null : q.b.a(getContext(), typeface, i4);
+        Typeface typefaceA = (typeface == null || i4 <= 0) ? null : pkg_q.b.a(getContext(), typeface, i4);
         if (typefaceA != null) {
             typeface = typefaceA;
         }

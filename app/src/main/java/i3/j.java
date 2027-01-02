@@ -43,8 +43,8 @@ public final class j<T, R> implements c<R> {
     public j(c<? extends T> cVar, d3.b<? super T, ? extends R> bVar) {
         e3.f.e(cVar, "sequence");
         e3.f.e(bVar, "transformer");
-        this.f4149a = cVar;
-        this.f4150b = bVar;
+        this.f4149a = (c<T>) cVar;
+        this.f4150b = (d3.b<T, R>) bVar;
     }
 
     @Override // i3.c

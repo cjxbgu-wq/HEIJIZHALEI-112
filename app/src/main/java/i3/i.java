@@ -37,7 +37,7 @@ public class i extends h {
         e3.f.e(cVar, "<this>");
         if (i4 >= 0) {
             if (i4 == 0) {
-                return cVar;
+                return (c<T>) cVar;
             }
             return cVar instanceof b ? ((b) cVar).a(i4) : new i3.a(cVar, i4);
         }
@@ -53,7 +53,8 @@ public class i extends h {
         e3.f.e(charSequence4, "truncated");
         a5.append(charSequence2);
         int i5 = 0;
-        for (T t4 : cVar) {
+        for (Iterator<? extends T> it = cVar.iterator(); it.hasNext(); ) {
+            T t4 = it.next();
             i5++;
             if (i5 > 1) {
                 a5.append(charSequence);

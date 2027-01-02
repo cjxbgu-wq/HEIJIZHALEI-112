@@ -26,7 +26,7 @@ public class a {
     }
 
     private boolean e(int i4) {
-        return q.a.d(i4, 255) == this.f6213c;
+        return pkg_q.a.d(i4, 255) == this.f6213c;
     }
 
     public float a(float f4) {
@@ -39,7 +39,7 @@ public class a {
 
     public int b(int i4, float f4) {
         float fA = a(f4);
-        return q.a.d(s0.a.f(q.a.d(i4, 255), this.f6212b, fA), Color.alpha(i4));
+        return pkg_q.a.d(s0.a.f(pkg_q.a.d(i4, 255), this.f6212b, fA), Color.alpha(i4));
     }
 
     public int c(int i4, float f4) {

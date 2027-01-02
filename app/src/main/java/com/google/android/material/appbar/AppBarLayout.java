@@ -1388,7 +1388,7 @@ public class AppBarLayout extends LinearLayout implements CoordinatorLayout.b {
                 if (drawableMutate.isStateful()) {
                     this.f2681r.setState(getDrawableState());
                 }
-                r.a.h(this.f2681r, p.t(this));
+                pkg_r.a.h(this.f2681r, p.t(this));
                 this.f2681r.setVisible(getVisibility() == 0, false);
                 this.f2681r.setCallback(this);
             }
@@ -1402,7 +1402,7 @@ public class AppBarLayout extends LinearLayout implements CoordinatorLayout.b {
     }
 
     public void setStatusBarForegroundResource(int i4) {
-        setStatusBarForeground(c.a.b(getContext(), i4));
+        setStatusBarForeground(pkg_c.a.b(getContext(), i4));
     }
 
     @Deprecated

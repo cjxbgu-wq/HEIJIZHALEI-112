@@ -4,7 +4,7 @@ import android.app.Activity;
 import android.content.Intent;
 import android.os.Build;
 
-public class a extends o.a {
+public class a extends pkg_o.a {
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
     private static InterfaceC0060a f5215b;

@@ -28,7 +28,7 @@ public class g {
 
     public static Class<? extends Fragment> d(ClassLoader classLoader, String str) {
         try {
-            return c(classLoader, str);
+            return (Class<? extends Fragment>) c(classLoader, str);
         } catch (ClassCastException e4) {
             throw new Fragment.e("Unable to instantiate fragment " + str + ": make sure class is a valid subclass of Fragment", e4);
         } catch (ClassNotFoundException e5) {

@@ -35,7 +35,7 @@ class l extends androidx.lifecycle.p {
 
         @Override // androidx.lifecycle.q.a
         public <T extends androidx.lifecycle.p> T a(Class<T> cls) {
-            return new l(true);
+            return (T) new l(true);
         }
     }
 

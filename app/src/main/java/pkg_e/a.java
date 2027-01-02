@@ -1,4 +1,4 @@
-package e;
+package pkg_e;
 
 public final class a {
 

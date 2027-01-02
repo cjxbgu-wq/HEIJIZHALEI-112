@@ -61,7 +61,7 @@ class r0 {
 
     static int c(Context context, int i4, float f4) {
         int iB = b(context, i4);
-        return q.a.d(iB, Math.round(Color.alpha(iB) * f4));
+        return pkg_q.a.d(iB, Math.round(Color.alpha(iB) * f4));
     }
 
     public static ColorStateList d(Context context, int i4) {

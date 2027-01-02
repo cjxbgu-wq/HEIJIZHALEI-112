@@ -232,7 +232,7 @@ public class a extends pkg_j.a implements Checkable, n {
     }
 
     public void setCheckedIconResource(int i4) {
-        c.a.b(getContext(), i4);
+        pkg_c.a.b(getContext(), i4);
         throw null;
     }
 
@@ -286,7 +286,7 @@ public class a extends pkg_j.a implements Checkable, n {
     }
 
     public void setRippleColorResource(int i4) {
-        c.a.a(getContext(), i4);
+        pkg_c.a.a(getContext(), i4);
         throw null;
     }
 

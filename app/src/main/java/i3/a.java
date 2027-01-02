@@ -52,7 +52,7 @@ public final class a<T> implements c<T>, b<T> {
     /* JADX WARN: Multi-variable type inference failed */
     public a(c<? extends T> cVar, int i4) {
         e3.f.e(cVar, "sequence");
-        this.f4144a = cVar;
+        this.f4144a = (c<T>) cVar;
         this.f4145b = i4;
         if (i4 >= 0) {
             return;

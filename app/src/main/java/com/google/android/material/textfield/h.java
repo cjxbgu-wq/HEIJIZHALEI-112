@@ -103,7 +103,7 @@ class h extends e {
 
     @Override // com.google.android.material.textfield.e
     void a() {
-        this.f3302a.setEndIconDrawable(c.a.b(this.f3303b, m0.e.f4983a));
+        this.f3302a.setEndIconDrawable(pkg_c.a.b(this.f3303b, m0.e.f4983a));
         TextInputLayout textInputLayout = this.f3302a;
         textInputLayout.setEndIconContentDescription(textInputLayout.getResources().getText(i.f5034l));
         this.f3302a.setEndIconOnClickListener(new d());

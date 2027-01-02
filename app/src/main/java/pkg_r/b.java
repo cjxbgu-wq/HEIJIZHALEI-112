@@ -1,4 +1,4 @@
-package r;
+package pkg_r;
 
 import android.graphics.drawable.Drawable;
 

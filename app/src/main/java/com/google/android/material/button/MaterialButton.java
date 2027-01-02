@@ -128,12 +128,12 @@ public class MaterialButton extends f implements Checkable, n {
         Drawable drawable = this.f2837i;
         boolean z5 = false;
         if (drawable != null) {
-            Drawable drawableMutate = r.a.m(drawable).mutate();
+            Drawable drawableMutate = pkg_r.a.m(drawable).mutate();
             this.f2837i = drawableMutate;
-            r.a.j(drawableMutate, this.f2836h);
+            pkg_r.a.j(drawableMutate, this.f2836h);
             PorterDuff.Mode mode = this.f2835g;
             if (mode != null) {
-                r.a.k(this.f2837i, mode);
+                pkg_r.a.k(this.f2837i, mode);
             }
             int intrinsicWidth = this.f2838j;
             if (intrinsicWidth == 0) {
@@ -374,7 +374,7 @@ public class MaterialButton extends f implements Checkable, n {
 
     @Override // androidx.appcompat.widget.f, android.view.View
     public void setBackgroundResource(int i4) {
-        setBackgroundDrawable(i4 != 0 ? c.a.b(getContext(), i4) : null);
+        setBackgroundDrawable(i4 != 0 ? pkg_c.a.b(getContext(), i4) : null);
     }
 
     @Override // android.view.View
@@ -452,7 +452,7 @@ public class MaterialButton extends f implements Checkable, n {
     }
 
     public void setIconResource(int i4) {
-        setIcon(i4 != 0 ? c.a.b(getContext(), i4) : null);
+        setIcon(i4 != 0 ? pkg_c.a.b(getContext(), i4) : null);
     }
 
     public void setIconSize(int i4) {
@@ -480,7 +480,7 @@ public class MaterialButton extends f implements Checkable, n {
     }
 
     public void setIconTintResource(int i4) {
-        setIconTint(c.a.a(getContext(), i4));
+        setIconTint(pkg_c.a.a(getContext(), i4));
     }
 
     void setInternalBackground(Drawable drawable) {
@@ -508,7 +508,7 @@ public class MaterialButton extends f implements Checkable, n {
 
     public void setRippleColorResource(int i4) {
         if (c()) {
-            setRippleColor(c.a.a(getContext(), i4));
+            setRippleColor(pkg_c.a.a(getContext(), i4));
         }
     }
 
@@ -534,7 +534,7 @@ public class MaterialButton extends f implements Checkable, n {
 
     public void setStrokeColorResource(int i4) {
         if (c()) {
-            setStrokeColor(c.a.a(getContext(), i4));
+            setStrokeColor(pkg_c.a.a(getContext(), i4));
         }
     }
 

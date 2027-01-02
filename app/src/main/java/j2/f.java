@@ -14,16 +14,16 @@ final class f {
             a aVarJ = a0.j(context);
             if (aVarJ == null) {
                 dVar = null;
-                break;
-            }
-            dVar = null;
-            for (a.d dVar2 : aVarJ.f4194f) {
-                if (TextUtils.equals(dVar2.f4203b, "android.permission.BIND_NOTIFICATION_LISTENER_SERVICE")) {
-                    if (dVar != null) {
-                        dVar = null;
-                        break;
+            } else {
+                dVar = null;
+                for (a.d dVar2 : aVarJ.f4194f) {
+                    if (TextUtils.equals(dVar2.f4203b, "android.permission.BIND_NOTIFICATION_LISTENER_SERVICE")) {
+                        if (dVar != null) {
+                            dVar = null;
+                            break;
+                        }
+                        dVar = dVar2;
                     }
-                    dVar = dVar2;
                 }
             }
             if (dVar != null) {

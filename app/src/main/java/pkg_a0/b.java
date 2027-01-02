@@ -1,4 +1,4 @@
-package a0;
+package pkg_a0;
 
 import android.database.Cursor;
 import android.widget.Filter;

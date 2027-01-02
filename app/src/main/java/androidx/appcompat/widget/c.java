@@ -203,7 +203,7 @@ class c extends androidx.appcompat.view.menu.a implements pkg_y.b.a {
                 int iMax = Math.max(width, height) / 2;
                 int paddingLeft = (width + (getPaddingLeft() - getPaddingRight())) / 2;
                 int paddingTop = (height + (getPaddingTop() - getPaddingBottom())) / 2;
-                r.a.g(background, paddingLeft - iMax, paddingTop - iMax, paddingLeft + iMax, paddingTop + iMax);
+                pkg_r.a.g(background, paddingLeft - iMax, paddingTop - iMax, paddingLeft + iMax, paddingTop + iMax);
             }
             return frame;
         }

@@ -34,8 +34,8 @@ public class e0 {
     public static boolean a(Drawable drawable) {
         Drawable drawable2;
         if (!(drawable instanceof DrawableContainer)) {
-            if (drawable instanceof r.b) {
-                drawable2 = ((r.b) drawable).a();
+            if (drawable instanceof pkg_r.b) {
+                drawable2 = ((pkg_r.b) drawable).a();
             } else if (drawable instanceof pkg_d.a) {
                 drawable2 = ((pkg_d.a) drawable).a();
             } else {

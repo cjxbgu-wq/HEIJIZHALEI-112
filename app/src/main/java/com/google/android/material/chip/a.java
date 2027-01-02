@@ -254,14 +254,14 @@ public class a extends g implements Drawable.Callback, h.b {
             return;
         }
         drawable.setCallback(this);
-        r.a.h(drawable, r.a.b(this));
+        pkg_r.a.h(drawable, pkg_r.a.b(this));
         drawable.setLevel(getLevel());
         drawable.setVisible(isVisible(), false);
         if (drawable == this.N) {
             if (drawable.isStateful()) {
                 drawable.setState(R0());
             }
-            r.a.j(drawable, this.P);
+            pkg_r.a.j(drawable, this.P);
             return;
         }
         if (drawable.isStateful()) {
@@ -269,7 +269,7 @@ public class a extends g implements Drawable.Callback, h.b {
         }
         Drawable drawable2 = this.I;
         if (drawable == drawable2 && this.L) {
-            r.a.j(drawable2, this.J);
+            pkg_r.a.j(drawable2, this.J);
         }
     }
 
@@ -289,7 +289,7 @@ public class a extends g implements Drawable.Callback, h.b {
         rectF.setEmpty();
         if (E2() || D2()) {
             float f4 = this.X + this.Y;
-            if (r.a.b(this) == 0) {
+            if (pkg_r.a.b(this) == 0) {
                 float f5 = rect.left + f4;
                 rectF.left = f5;
                 rectF.right = f5 + this.K;
@@ -310,7 +310,7 @@ public class a extends g implements Drawable.Callback, h.b {
         rectF.set(rect);
         if (F2()) {
             float f4 = this.f2911e0 + this.f2910d0 + this.Q + this.f2909c0 + this.f2908b0;
-            if (r.a.b(this) == 0) {
+            if (pkg_r.a.b(this) == 0) {
                 rectF.right = rect.right - f4;
             } else {
                 rectF.left = rect.left + f4;
@@ -322,7 +322,7 @@ public class a extends g implements Drawable.Callback, h.b {
         rectF.setEmpty();
         if (F2()) {
             float f4 = this.f2911e0 + this.f2910d0;
-            if (r.a.b(this) == 0) {
+            if (pkg_r.a.b(this) == 0) {
                 float f5 = rect.right - f4;
                 rectF.right = f5;
                 rectF.left = f5 - this.Q;
@@ -347,7 +347,7 @@ public class a extends g implements Drawable.Callback, h.b {
         rectF.setEmpty();
         if (F2()) {
             float f4 = this.f2911e0 + this.f2910d0 + this.Q + this.f2909c0 + this.f2908b0;
-            if (r.a.b(this) == 0) {
+            if (pkg_r.a.b(this) == 0) {
                 float f5 = rect.right;
                 rectF.right = f5;
                 rectF.left = f5 - f4;
@@ -375,7 +375,7 @@ public class a extends g implements Drawable.Callback, h.b {
         if (this.G != null) {
             float fI0 = this.X + i0() + this.f2907a0;
             float fM0 = this.f2911e0 + m0() + this.f2908b0;
-            if (r.a.b(this) == 0) {
+            if (pkg_r.a.b(this) == 0) {
                 rectF.left = rect.left + fI0;
                 rectF.right = rect.right - fM0;
             } else {
@@ -691,7 +691,7 @@ public class a extends g implements Drawable.Callback, h.b {
     private void z0(Canvas canvas, Rect rect) {
         Paint paint = this.f2914h0;
         if (paint != null) {
-            paint.setColor(q.a.d(-16777216, 127));
+            paint.setColor(pkg_q.a.d(-16777216, 127));
             canvas.drawRect(rect, this.f2914h0);
             if (E2() || D2()) {
                 h0(rect, this.f2916j0);
@@ -704,10 +704,10 @@ public class a extends g implements Drawable.Callback, h.b {
                 k0(rect, this.f2916j0);
                 canvas.drawRect(this.f2916j0, this.f2914h0);
             }
-            this.f2914h0.setColor(q.a.d(-65536, 127));
+            this.f2914h0.setColor(pkg_q.a.d(-65536, 127));
             j0(rect, this.f2916j0);
             canvas.drawRect(this.f2916j0, this.f2914h0);
-            this.f2914h0.setColor(q.a.d(-16711936, 127));
+            this.f2914h0.setColor(pkg_q.a.d(-16711936, 127));
             l0(rect, this.f2916j0);
             canvas.drawRect(this.f2916j0, this.f2914h0);
         }
@@ -749,7 +749,7 @@ public class a extends g implements Drawable.Callback, h.b {
         Drawable drawableF0 = F0();
         if (drawableF0 != drawable) {
             float fI0 = i0();
-            this.I = drawable != null ? r.a.m(drawable).mutate() : null;
+            this.I = drawable != null ? pkg_r.a.m(drawable).mutate() : null;
             float fI1 = i0();
             G2(drawableF0);
             if (E2()) {
@@ -771,7 +771,7 @@ public class a extends g implements Drawable.Callback, h.b {
     }
 
     public void D1(int i4) {
-        C1(c.a.b(this.f2912f0, i4));
+        C1(pkg_c.a.b(this.f2912f0, i4));
     }
 
     public float E0() {
@@ -793,7 +793,7 @@ public class a extends g implements Drawable.Callback, h.b {
     public Drawable F0() {
         Drawable drawable = this.I;
         if (drawable != null) {
-            return r.a.l(drawable);
+            return pkg_r.a.l(drawable);
         }
         return null;
     }
@@ -811,7 +811,7 @@ public class a extends g implements Drawable.Callback, h.b {
         if (this.J != colorStateList) {
             this.J = colorStateList;
             if (E2()) {
-                r.a.j(this.I, colorStateList);
+                pkg_r.a.j(this.I, colorStateList);
             }
             onStateChange(getState());
         }
@@ -822,7 +822,7 @@ public class a extends g implements Drawable.Callback, h.b {
     }
 
     public void H1(int i4) {
-        G1(c.a.a(this.f2912f0, i4));
+        G1(pkg_c.a.a(this.f2912f0, i4));
     }
 
     public float I0() {
@@ -877,7 +877,7 @@ public class a extends g implements Drawable.Callback, h.b {
     public Drawable M0() {
         Drawable drawable = this.N;
         if (drawable != null) {
-            return r.a.l(drawable);
+            return pkg_r.a.l(drawable);
         }
         return null;
     }
@@ -917,7 +917,7 @@ public class a extends g implements Drawable.Callback, h.b {
     }
 
     public void P1(int i4) {
-        O1(c.a.a(this.f2912f0, i4));
+        O1(pkg_c.a.a(this.f2912f0, i4));
     }
 
     public float Q0() {
@@ -955,7 +955,7 @@ public class a extends g implements Drawable.Callback, h.b {
         Drawable drawableM0 = M0();
         if (drawableM0 != drawable) {
             float fM0 = m0();
-            this.N = drawable != null ? r.a.m(drawable).mutate() : null;
+            this.N = drawable != null ? pkg_r.a.m(drawable).mutate() : null;
             if (b.f6650a) {
                 I2();
             }
@@ -1009,7 +1009,7 @@ public class a extends g implements Drawable.Callback, h.b {
     }
 
     public void X1(int i4) {
-        T1(c.a.b(this.f2912f0, i4));
+        T1(pkg_c.a.b(this.f2912f0, i4));
     }
 
     public ColorStateList Y0() {
@@ -1085,7 +1085,7 @@ public class a extends g implements Drawable.Callback, h.b {
         if (this.P != colorStateList) {
             this.P = colorStateList;
             if (F2()) {
-                r.a.j(this.N, colorStateList);
+                pkg_r.a.j(this.N, colorStateList);
             }
             onStateChange(getState());
         }
@@ -1119,7 +1119,7 @@ public class a extends g implements Drawable.Callback, h.b {
     }
 
     public void e2(int i4) {
-        d2(c.a.a(this.f2912f0, i4));
+        d2(pkg_c.a.a(this.f2912f0, i4));
     }
 
     public boolean f1() {
@@ -1286,13 +1286,13 @@ public class a extends g implements Drawable.Callback, h.b {
     public boolean onLayoutDirectionChanged(int i4) {
         boolean zOnLayoutDirectionChanged = super.onLayoutDirectionChanged(i4);
         if (E2()) {
-            zOnLayoutDirectionChanged |= r.a.h(this.I, i4);
+            zOnLayoutDirectionChanged |= pkg_r.a.h(this.I, i4);
         }
         if (D2()) {
-            zOnLayoutDirectionChanged |= r.a.h(this.U, i4);
+            zOnLayoutDirectionChanged |= pkg_r.a.h(this.U, i4);
         }
         if (F2()) {
-            zOnLayoutDirectionChanged |= r.a.h(this.N, i4);
+            zOnLayoutDirectionChanged |= pkg_r.a.h(this.N, i4);
         }
         if (!zOnLayoutDirectionChanged) {
             return true;
@@ -1332,7 +1332,7 @@ public class a extends g implements Drawable.Callback, h.b {
         Paint.Align align = Paint.Align.LEFT;
         if (this.G != null) {
             float fI0 = this.X + i0() + this.f2907a0;
-            if (r.a.b(this) == 0) {
+            if (pkg_r.a.b(this) == 0) {
                 pointF.x = rect.left + fI0;
                 align = Paint.Align.LEFT;
             } else {
@@ -1368,7 +1368,7 @@ public class a extends g implements Drawable.Callback, h.b {
     }
 
     public void q2(int i4) {
-        p2(c.a.a(this.f2912f0, i4));
+        p2(pkg_c.a.a(this.f2912f0, i4));
     }
 
     public void r1(int i4) {
@@ -1457,7 +1457,7 @@ public class a extends g implements Drawable.Callback, h.b {
     }
 
     public void t1(int i4) {
-        s1(c.a.b(this.f2912f0, i4));
+        s1(pkg_c.a.b(this.f2912f0, i4));
     }
 
     public void t2(int i4) {
@@ -1522,7 +1522,7 @@ public class a extends g implements Drawable.Callback, h.b {
     }
 
     public void x1(int i4) {
-        w1(c.a.a(this.f2912f0, i4));
+        w1(pkg_c.a.a(this.f2912f0, i4));
     }
 
     public void x2(float f4) {

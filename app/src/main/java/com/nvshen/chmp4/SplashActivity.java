@@ -156,7 +156,7 @@ public class SplashActivity extends androidx.appcompat.app.c {
         Log.e("HOOK", "----------begin:" + getIntent().getFlags());
         super.onCreate(bundle);
         if (d.B().r() == null) {
-            if (o.a.a(this, "android.permission.READ_EXTERNAL_STORAGE") != 0) {
+            if (pkg_o.a.a(this, "android.permission.READ_EXTERNAL_STORAGE") != 0) {
                 L();
                 return;
             } else {

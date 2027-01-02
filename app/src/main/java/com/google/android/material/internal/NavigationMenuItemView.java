@@ -178,8 +178,8 @@ public class NavigationMenuItemView extends d implements androidx.appcompat.view
                 if (constantState != null) {
                     drawable = constantState.newDrawable();
                 }
-                drawable = r.a.m(drawable).mutate();
-                r.a.j(drawable, this.C);
+                drawable = pkg_r.a.m(drawable).mutate();
+                pkg_r.a.j(drawable, this.C);
             }
             int i4 = this.f3110w;
             drawable.setBounds(0, 0, i4, i4);

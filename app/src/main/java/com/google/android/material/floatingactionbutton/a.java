@@ -548,7 +548,7 @@ class a {
     void R(ColorStateList colorStateList) {
         Drawable drawable = this.f3060c;
         if (drawable != null) {
-            r.a.j(drawable, z0.b.a(colorStateList));
+            pkg_r.a.j(drawable, z0.b.a(colorStateList));
         }
     }
 

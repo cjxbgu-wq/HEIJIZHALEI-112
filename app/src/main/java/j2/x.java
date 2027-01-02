@@ -121,7 +121,7 @@ public final class x extends Fragment implements Runnable {
                 a0.u(new Runnable() { // from class: j2.y
                     @Override // java.lang.Runnable
                     public final void run() {
-                        this.f4243b.d(activity, arrayList, arrayList2, i4);
+                        b.this.d(activity, arrayList, arrayList2, i4);
                     }
                 }, j4);
             }

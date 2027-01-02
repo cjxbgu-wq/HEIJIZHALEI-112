@@ -228,7 +228,7 @@ public class e {
 
     @TargetApi(23)
     private void z() {
-        if (o.a.a(this.f3437a, "android.permission.CAMERA") == 0) {
+        if (pkg_o.a.a(this.f3437a, "android.permission.CAMERA") == 0) {
             this.f3438b.g();
         } else {
             if (this.f3450n) {

@@ -44,12 +44,12 @@ public final class b<E> implements Collection<E>, Set<E> {
 
         @Override // k.f
         protected void a() {
-            b.this.clear();
+            pkg_k.b.this.clear();
         }
 
         @Override // k.f
         protected Object b(int i4, int i5) {
-            return b.this.f4294c[i4];
+            return pkg_k.b.this.f4294c[i4];
         }
 
         @Override // k.f
@@ -59,27 +59,27 @@ public final class b<E> implements Collection<E>, Set<E> {
 
         @Override // k.f
         protected int d() {
-            return b.this.f4295d;
+            return pkg_k.b.this.f4295d;
         }
 
         @Override // k.f
         protected int e(Object obj) {
-            return b.this.indexOf(obj);
+            return pkg_k.b.this.indexOf(obj);
         }
 
         @Override // k.f
         protected int f(Object obj) {
-            return b.this.indexOf(obj);
+            return pkg_k.b.this.indexOf(obj);
         }
 
         @Override // k.f
         protected void g(E e4, E e5) {
-            b.this.add(e4);
+            pkg_k.b.this.add(e4);
         }
 
         @Override // k.f
         protected void h(int i4) {
-            b.this.g(i4);
+            pkg_k.b.this.g(i4);
         }
 
         @Override // k.f

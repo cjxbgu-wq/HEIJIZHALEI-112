@@ -25,11 +25,11 @@ public class a {
     }
 
     public static int e(int i4, int i5) {
-        return q.a.b(i5, i4);
+        return pkg_q.a.b(i5, i4);
     }
 
     public static int f(int i4, int i5, float f4) {
-        return e(i4, q.a.d(i5, Math.round(Color.alpha(i5) * f4)));
+        return e(i4, pkg_q.a.d(i5, Math.round(Color.alpha(i5) * f4)));
     }
 
     public static int g(View view, int i4, int i5, float f4) {

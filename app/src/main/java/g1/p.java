@@ -1,6 +1,6 @@
 package g1;
 
-public abstract class p extends Exception {
+public abstract class p extends RuntimeException {
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
     protected static final boolean f3959b;

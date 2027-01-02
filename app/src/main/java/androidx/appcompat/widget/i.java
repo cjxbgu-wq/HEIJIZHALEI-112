@@ -36,12 +36,12 @@ class i {
         Drawable drawableA = androidx.core.widget.c.a(this.f1014a);
         if (drawableA != null) {
             if (this.f1017d || this.f1018e) {
-                Drawable drawableMutate = r.a.m(drawableA).mutate();
+                Drawable drawableMutate = pkg_r.a.m(drawableA).mutate();
                 if (this.f1017d) {
-                    r.a.j(drawableMutate, this.f1015b);
+                    pkg_r.a.j(drawableMutate, this.f1015b);
                 }
                 if (this.f1018e) {
-                    r.a.k(drawableMutate, this.f1016c);
+                    pkg_r.a.k(drawableMutate, this.f1016c);
                 }
                 if (drawableMutate.isStateful()) {
                     drawableMutate.setState(this.f1014a.getDrawableState());

@@ -109,10 +109,10 @@ class a {
     private Drawable a() {
         g gVar = new g(this.f2846b);
         gVar.M(this.f2845a.getContext());
-        r.a.j(gVar, this.f2854j);
+        pkg_r.a.j(gVar, this.f2854j);
         PorterDuff.Mode mode = this.f2853i;
         if (mode != null) {
-            r.a.k(gVar, mode);
+            pkg_r.a.k(gVar, mode);
         }
         gVar.a0(this.f2852h, this.f2855k);
         g gVar2 = new g(this.f2846b);
@@ -121,14 +121,14 @@ class a {
         if (f2844s) {
             g gVar3 = new g(this.f2846b);
             this.f2857m = gVar3;
-            r.a.i(gVar3, -1);
+            pkg_r.a.i(gVar3, -1);
             RippleDrawable rippleDrawable = new RippleDrawable(z0.b.a(this.f2856l), C(new LayerDrawable(new Drawable[]{gVar2, gVar})), this.f2857m);
             this.f2862r = rippleDrawable;
             return rippleDrawable;
         }
         z0.a aVar = new z0.a(this.f2846b);
         this.f2857m = aVar;
-        r.a.j(aVar, z0.b.a(this.f2856l));
+        pkg_r.a.j(aVar, z0.b.a(this.f2856l));
         LayerDrawable layerDrawable = new LayerDrawable(new Drawable[]{gVar2, gVar, this.f2857m});
         this.f2862r = layerDrawable;
         return C(layerDrawable);
@@ -293,7 +293,7 @@ class a {
         if (this.f2854j != colorStateList) {
             this.f2854j = colorStateList;
             if (d() != null) {
-                r.a.j(d(), this.f2854j);
+                pkg_r.a.j(d(), this.f2854j);
             }
         }
     }
@@ -304,7 +304,7 @@ class a {
             if (d() == null || this.f2853i == null) {
                 return;
             }
-            r.a.k(d(), this.f2853i);
+            pkg_r.a.k(d(), this.f2853i);
         }
     }
 }

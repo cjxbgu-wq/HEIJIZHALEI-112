@@ -30,7 +30,7 @@ import java.util.List;
 import java.util.WeakHashMap;
 
 @SuppressLint({"RestrictedAPI"})
-class q0 extends a0.c implements View.OnClickListener {
+class q0 extends pkg_a0.c implements View.OnClickListener {
     private int A;
 
     /* JADX INFO: renamed from: m, reason: collision with root package name */
@@ -243,7 +243,7 @@ class q0 extends a0.c implements View.OnClickListener {
             if (drawableK != null) {
                 return drawableK;
             }
-            Drawable drawableC = o.a.c(this.f1140p, i4);
+            Drawable drawableC = pkg_o.a.c(this.f1140p, i4);
             A(str2, drawableC);
             return drawableC;
         } catch (Resources.NotFoundException unused) {

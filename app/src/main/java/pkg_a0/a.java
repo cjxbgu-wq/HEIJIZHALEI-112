@@ -1,4 +1,4 @@
-package a0;
+package pkg_a0;
 
 import android.content.Context;
 import android.database.ContentObserver;
@@ -11,7 +11,7 @@ import android.widget.BaseAdapter;
 import android.widget.Filter;
 import android.widget.Filterable;
 
-public abstract class a extends BaseAdapter implements Filterable, a0.b.a {
+public abstract class a extends BaseAdapter implements Filterable, pkg_a0.b.a {
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
     protected boolean f263b;
@@ -35,7 +35,7 @@ public abstract class a extends BaseAdapter implements Filterable, a0.b.a {
     protected DataSetObserver f269h;
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    protected a0.b f270i;
+    protected pkg_a0.b f270i;
 
     /* JADX INFO: renamed from: a0.a$a, reason: collision with other inner class name */
     private class C0000a extends ContentObserver {
@@ -155,7 +155,7 @@ public abstract class a extends BaseAdapter implements Filterable, a0.b.a {
     @Override // android.widget.Filterable
     public Filter getFilter() {
         if (this.f270i == null) {
-            this.f270i = new a0.b(this);
+            this.f270i = new pkg_a0.b(this);
         }
         return this.f270i;
     }

@@ -364,7 +364,7 @@ public class FloatingActionButton extends k implements v0.a, n, CoordinatorLayou
         }
         ColorStateList colorStateList = this.f3038e;
         if (colorStateList == null) {
-            r.a.a(drawable);
+            pkg_r.a.a(drawable);
             return;
         }
         int colorForState = colorStateList.getColorForState(getDrawableState(), 0);

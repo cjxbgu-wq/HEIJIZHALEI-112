@@ -705,7 +705,7 @@ public class a extends Fragment implements View.OnClickListener {
 
     /* JADX INFO: Access modifiers changed from: private */
     public void P1(int i4, int i5) {
-        if (o.a.a(i(), "android.permission.CAMERA") != 0) {
+        if (pkg_o.a.a(i(), "android.permission.CAMERA") != 0) {
             Q1();
             return;
         }

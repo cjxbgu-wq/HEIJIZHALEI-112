@@ -134,12 +134,12 @@ public final class g implements s.b {
 
     private Drawable e(Drawable drawable) {
         if (drawable != null && this.f691x && (this.f689v || this.f690w)) {
-            drawable = r.a.m(drawable).mutate();
+            drawable = pkg_r.a.m(drawable).mutate();
             if (this.f689v) {
-                r.a.j(drawable, this.f687t);
+                pkg_r.a.j(drawable, this.f687t);
             }
             if (this.f690w) {
-                r.a.k(drawable, this.f688u);
+                pkg_r.a.k(drawable, this.f688u);
             }
             this.f691x = false;
         }

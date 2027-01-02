@@ -2039,7 +2039,7 @@ public class CoordinatorLayout extends ViewGroup implements k, l {
                 if (drawableMutate.isStateful()) {
                     this.f1297r.setState(getDrawableState());
                 }
-                r.a.h(this.f1297r, p.t(this));
+                pkg_r.a.h(this.f1297r, p.t(this));
                 this.f1297r.setVisible(getVisibility() == 0, false);
                 this.f1297r.setCallback(this);
             }
@@ -2052,7 +2052,7 @@ public class CoordinatorLayout extends ViewGroup implements k, l {
     }
 
     public void setStatusBarBackgroundResource(int i4) {
-        setStatusBarBackground(i4 != 0 ? o.a.c(getContext(), i4) : null);
+        setStatusBarBackground(i4 != 0 ? pkg_o.a.c(getContext(), i4) : null);
     }
 
     @Override // android.view.View

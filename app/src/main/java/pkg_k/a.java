@@ -16,47 +16,47 @@ public class a<K, V> extends g<K, V> implements Map<K, V> {
 
         @Override // k.f
         protected void a() {
-            a.this.clear();
+            pkg_k.a.this.clear();
         }
 
         @Override // k.f
         protected Object b(int i4, int i5) {
-            return a.this.f4334c[(i4 << 1) + i5];
+            return pkg_k.a.this.f4334c[(i4 << 1) + i5];
         }
 
         @Override // k.f
         protected Map<K, V> c() {
-            return a.this;
+            return pkg_k.a.this;
         }
 
         @Override // k.f
         protected int d() {
-            return a.this.f4335d;
+            return pkg_k.a.this.f4335d;
         }
 
         @Override // k.f
         protected int e(Object obj) {
-            return a.this.f(obj);
+            return pkg_k.a.this.f(obj);
         }
 
         @Override // k.f
         protected int f(Object obj) {
-            return a.this.h(obj);
+            return pkg_k.a.this.h(obj);
         }
 
         @Override // k.f
         protected void g(K k4, V v4) {
-            a.this.put(k4, v4);
+            pkg_k.a.this.put(k4, v4);
         }
 
         @Override // k.f
         protected void h(int i4) {
-            a.this.k(i4);
+            pkg_k.a.this.k(i4);
         }
 
         @Override // k.f
         protected V i(int i4, V v4) {
-            return a.this.l(i4, v4);
+            return pkg_k.a.this.l(i4, v4);
         }
     }
 

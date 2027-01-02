@@ -560,7 +560,7 @@ abstract class f<K, V> {
             tArr = (T[]) ((Object[]) Array.newInstance(tArr.getClass().getComponentType(), iD));
         }
         for (int i5 = 0; i5 < iD; i5++) {
-            tArr[i5] = b(i5, i4);
+            tArr[i5] = (T) b(i5, i4);
         }
         if (tArr.length > iD) {
             tArr[iD] = null;

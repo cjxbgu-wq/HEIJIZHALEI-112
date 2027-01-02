@@ -15,7 +15,7 @@ import android.view.ViewGroup;
 import android.view.Window;
 import androidx.appcompat.widget.b1;
 
-public class c extends androidx.fragment.app.d implements b.a, pkg_n.g.a {
+public class c extends androidx.fragment.app.d implements pkg_b.a, pkg_n.g.a {
 
     /* JADX INFO: renamed from: s, reason: collision with root package name */
     private d f417s;

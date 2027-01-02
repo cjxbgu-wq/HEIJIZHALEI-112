@@ -122,9 +122,9 @@ public class a {
     }
 
     public void d(int i4) {
-        this.f284d = q.a.d(i4, 68);
-        this.f285e = q.a.d(i4, 20);
-        this.f286f = q.a.d(i4, 0);
+        this.f284d = pkg_q.a.d(i4, 68);
+        this.f285e = pkg_q.a.d(i4, 20);
+        this.f286f = pkg_q.a.d(i4, 0);
         this.f281a.setColor(this.f284d);
     }
 }

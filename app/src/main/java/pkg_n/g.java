@@ -82,7 +82,7 @@ public final class g implements Iterable<Intent> {
         ArrayList<Intent> arrayList = this.f5236b;
         Intent[] intentArr = (Intent[]) arrayList.toArray(new Intent[arrayList.size()]);
         intentArr[0] = new Intent(intentArr[0]).addFlags(268484608);
-        if (o.a.d(this.f5237c, intentArr, bundle)) {
+        if (pkg_o.a.d(this.f5237c, intentArr, bundle)) {
             return;
         }
         Intent intent = new Intent(intentArr[intentArr.length - 1]);

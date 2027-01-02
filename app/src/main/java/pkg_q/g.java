@@ -1,4 +1,4 @@
-package q;
+package pkg_q;
 
 import android.content.ContentResolver;
 import android.content.Context;

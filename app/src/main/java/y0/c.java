@@ -11,13 +11,13 @@ public class c {
     public static ColorStateList a(Context context, TypedArray typedArray, int i4) {
         int resourceId;
         ColorStateList colorStateListA;
-        return (!typedArray.hasValue(i4) || (resourceId = typedArray.getResourceId(i4, 0)) == 0 || (colorStateListA = c.a.a(context, resourceId)) == null) ? typedArray.getColorStateList(i4) : colorStateListA;
+        return (!typedArray.hasValue(i4) || (resourceId = typedArray.getResourceId(i4, 0)) == 0 || (colorStateListA = pkg_c.a.a(context, resourceId)) == null) ? typedArray.getColorStateList(i4) : colorStateListA;
     }
 
     public static ColorStateList b(Context context, w0 w0Var, int i4) {
         int iN;
         ColorStateList colorStateListA;
-        return (!w0Var.r(i4) || (iN = w0Var.n(i4, 0)) == 0 || (colorStateListA = c.a.a(context, iN)) == null) ? w0Var.c(i4) : colorStateListA;
+        return (!w0Var.r(i4) || (iN = w0Var.n(i4, 0)) == 0 || (colorStateListA = pkg_c.a.a(context, iN)) == null) ? w0Var.c(i4) : colorStateListA;
     }
 
     public static int c(Context context, TypedArray typedArray, int i4, int i5) {
@@ -34,7 +34,7 @@ public class c {
     public static Drawable d(Context context, TypedArray typedArray, int i4) {
         int resourceId;
         Drawable drawableB;
-        return (!typedArray.hasValue(i4) || (resourceId = typedArray.getResourceId(i4, 0)) == 0 || (drawableB = c.a.b(context, resourceId)) == null) ? typedArray.getDrawable(i4) : drawableB;
+        return (!typedArray.hasValue(i4) || (resourceId = typedArray.getResourceId(i4, 0)) == 0 || (drawableB = pkg_c.a.b(context, resourceId)) == null) ? typedArray.getDrawable(i4) : drawableB;
     }
 
     static int e(TypedArray typedArray, int i4, int i5) {

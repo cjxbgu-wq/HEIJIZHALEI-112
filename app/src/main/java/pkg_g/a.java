@@ -93,15 +93,15 @@ public class a implements s.b {
         Drawable drawable = this.f3735l;
         if (drawable != null) {
             if (this.f3743t || this.f3744u) {
-                Drawable drawableM = r.a.m(drawable);
+                Drawable drawableM = pkg_r.a.m(drawable);
                 this.f3735l = drawableM;
                 Drawable drawableMutate = drawableM.mutate();
                 this.f3735l = drawableMutate;
                 if (this.f3743t) {
-                    r.a.j(drawableMutate, this.f3741r);
+                    pkg_r.a.j(drawableMutate, this.f3741r);
                 }
                 if (this.f3744u) {
-                    r.a.k(this.f3735l, this.f3742s);
+                    pkg_r.a.k(this.f3735l, this.f3742s);
                 }
             }
         }
@@ -317,7 +317,7 @@ public class a implements s.b {
     @Override // android.view.MenuItem
     public MenuItem setIcon(int i4) {
         this.f3736m = i4;
-        this.f3735l = o.a.c(this.f3737n, i4);
+        this.f3735l = pkg_o.a.c(this.f3737n, i4);
         c();
         return this;
     }

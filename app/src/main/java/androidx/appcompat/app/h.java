@@ -60,8 +60,8 @@ class h {
 
     @SuppressLint({"MissingPermission"})
     private Location b() {
-        Location locationC = o.b.b(this.f501a, "android.permission.ACCESS_COARSE_LOCATION") == 0 ? c("network") : null;
-        Location locationC2 = o.b.b(this.f501a, "android.permission.ACCESS_FINE_LOCATION") == 0 ? c("gps") : null;
+        Location locationC = pkg_o.b.b(this.f501a, "android.permission.ACCESS_COARSE_LOCATION") == 0 ? c("network") : null;
+        Location locationC2 = pkg_o.b.b(this.f501a, "android.permission.ACCESS_FINE_LOCATION") == 0 ? c("gps") : null;
         if (locationC2 == null || locationC == null) {
             return locationC2 != null ? locationC2 : locationC;
         }

@@ -153,20 +153,20 @@ final class a0 {
                 }
                 return null;
             } catch (IOException e4) {
-                e = e4;
                 aVar = aVarB;
-                e.printStackTrace();
+                e4.printStackTrace();
                 return aVar;
             } catch (XmlPullParserException e5) {
-                e = e5;
                 aVar = aVarB;
-                e.printStackTrace();
+                e5.printStackTrace();
                 return aVar;
             }
         } catch (IOException e6) {
-            e = e6;
+            e6.printStackTrace();
+            return aVar;
         } catch (XmlPullParserException e7) {
-            e = e7;
+            e7.printStackTrace();
+            return aVar;
         }
     }
 

@@ -116,7 +116,7 @@ class e extends androidx.appcompat.app.d implements androidx.appcompat.view.menu
     private h f430h;
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    final b.a f431i;
+    final pkg_b.a f431i;
 
     /* JADX INFO: renamed from: j, reason: collision with root package name */
     androidx.appcompat.app.a f432j;
@@ -353,7 +353,7 @@ class e extends androidx.appcompat.app.d implements androidx.appcompat.view.menu
                 e.this.f442t.f(new a());
             }
             e eVar4 = e.this;
-            b.a aVar = eVar4.f431i;
+            pkg_b.a aVar = eVar4.f431i;
             if (aVar != null) {
                 aVar.e(eVar4.f438p);
             }
@@ -584,7 +584,7 @@ class e extends androidx.appcompat.app.d implements androidx.appcompat.view.menu
 
         @Override // android.view.View
         public void setBackgroundResource(int i4) {
-            setBackgroundDrawable(c.a.b(getContext(), i4));
+            setBackgroundDrawable(pkg_c.a.b(getContext(), i4));
         }
     }
 
@@ -757,15 +757,15 @@ class e extends androidx.appcompat.app.d implements androidx.appcompat.view.menu
         f425e0 = i4 <= 25;
     }
 
-    e(Activity activity, b.a aVar) {
+    e(Activity activity, pkg_b.a aVar) {
         this(activity, null, aVar, activity);
     }
 
-    e(Dialog dialog, b.a aVar) {
+    e(Dialog dialog, pkg_b.a aVar) {
         this(dialog.getContext(), dialog.getWindow(), aVar, dialog);
     }
 
-    private e(Context context, Window window, b.a aVar, Object obj) {
+    private e(Context context, Window window, pkg_b.a aVar, Object obj) {
         Map<Class<?>, Integer> map;
         Integer num;
         androidx.appcompat.app.c cVarF0;
@@ -1504,7 +1504,7 @@ class e extends androidx.appcompat.app.d implements androidx.appcompat.view.menu
     }
 
     public pkg_f.b C0(pkg_f.b.a aVar) {
-        b.a aVar2;
+        pkg_b.a aVar2;
         if (aVar == null) {
             throw new IllegalArgumentException("ActionMode callback can not be null.");
         }
@@ -1548,7 +1548,7 @@ class e extends androidx.appcompat.app.d implements androidx.appcompat.view.menu
     pkg_f.b D0(pkg_f.b.a aVar) {
         pkg_f.b bVarI;
         Context dVar;
-        b.a aVar2;
+        pkg_b.a aVar2;
         T();
         pkg_f.b bVar = this.f438p;
         if (bVar != null) {
@@ -1557,7 +1557,7 @@ class e extends androidx.appcompat.app.d implements androidx.appcompat.view.menu
         if (!(aVar instanceof g)) {
             aVar = new g(aVar);
         }
-        b.a aVar3 = this.f431i;
+        pkg_b.a aVar3 = this.f431i;
         if (aVar3 == null || this.N) {
             bVarI = null;
         } else {

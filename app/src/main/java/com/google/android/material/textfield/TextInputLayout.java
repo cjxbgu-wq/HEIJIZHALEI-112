@@ -509,7 +509,7 @@ public class TextInputLayout extends LinearLayout {
                 colorForState = colorStateListB.getColorForState(new int[]{R.attr.state_hovered, R.attr.state_enabled}, -1);
             } else {
                 this.f3257z0 = this.f3253x0;
-                ColorStateList colorStateListA = c.a.a(context2, m0.c.f4960b);
+                ColorStateList colorStateListA = pkg_c.a.a(context2, m0.c.f4960b);
                 this.f3255y0 = colorStateListA.getColorForState(new int[]{-16842910}, -1);
                 colorForState = colorStateListA.getColorForState(new int[]{R.attr.state_hovered}, -1);
             }
@@ -530,9 +530,9 @@ public class TextInputLayout extends LinearLayout {
         int i12 = m0.k.G3;
         ColorStateList colorStateListB2 = y0.c.b(context2, w0VarI, i12);
         this.f3249v0 = w0VarI.b(i12, 0);
-        this.f3245t0 = o.a.b(context2, m0.c.f4961c);
-        this.B0 = o.a.b(context2, m0.c.f4962d);
-        this.f3247u0 = o.a.b(context2, m0.c.f4963e);
+        this.f3245t0 = pkg_o.a.b(context2, m0.c.f4961c);
+        this.B0 = pkg_o.a.b(context2, m0.c.f4962d);
+        this.f3247u0 = pkg_o.a.b(context2, m0.c.f4963e);
         if (colorStateListB2 != null) {
             setBoxStrokeColorStateList(colorStateListB2);
         }
@@ -892,8 +892,8 @@ public class TextInputLayout extends LinearLayout {
             l();
             return;
         }
-        Drawable drawableMutate = r.a.m(getEndIconDrawable()).mutate();
-        r.a.i(drawableMutate, this.f3220h.o());
+        Drawable drawableMutate = pkg_r.a.m(getEndIconDrawable()).mutate();
+        pkg_r.a.i(drawableMutate, this.f3220h.o());
         this.f3217f0.setImageDrawable(drawableMutate);
     }
 
@@ -1084,12 +1084,12 @@ public class TextInputLayout extends LinearLayout {
     private void m(CheckableImageButton checkableImageButton, boolean z4, ColorStateList colorStateList, boolean z5, PorterDuff.Mode mode) {
         Drawable drawable = checkableImageButton.getDrawable();
         if (drawable != null && (z4 || z5)) {
-            drawable = r.a.m(drawable).mutate();
+            drawable = pkg_r.a.m(drawable).mutate();
             if (z4) {
-                r.a.j(drawable, colorStateList);
+                pkg_r.a.j(drawable, colorStateList);
             }
             if (z5) {
-                r.a.k(drawable, mode);
+                pkg_r.a.k(drawable, mode);
             }
         }
         if (checkableImageButton.getDrawable() != drawable) {
@@ -1103,8 +1103,8 @@ public class TextInputLayout extends LinearLayout {
             return;
         }
         int colorForState = colorStateList.getColorForState(getDrawableState(), colorStateList.getDefaultColor());
-        Drawable drawableMutate = r.a.m(drawable).mutate();
-        r.a.j(drawableMutate, ColorStateList.valueOf(colorForState));
+        Drawable drawableMutate = pkg_r.a.m(drawable).mutate();
+        pkg_r.a.j(drawableMutate, ColorStateList.valueOf(colorForState));
         checkableImageButton.setImageDrawable(drawableMutate);
     }
 
@@ -1476,7 +1476,7 @@ public class TextInputLayout extends LinearLayout {
         }
         if (z4) {
             androidx.core.widget.i.n(textView, j.f5035a);
-            textView.setTextColor(o.a.b(getContext(), m0.c.f4959a));
+            textView.setTextColor(pkg_o.a.b(getContext(), m0.c.f4959a));
         }
     }
 
@@ -1816,7 +1816,7 @@ public class TextInputLayout extends LinearLayout {
             currentTextColor = this.f3220h.o();
         } else {
             if (!this.f3226k || (textView = this.f3228l) == null) {
-                r.a.a(background);
+                pkg_r.a.a(background);
                 this.f3216f.refreshDrawableState();
                 return;
             }
@@ -1898,7 +1898,7 @@ public class TextInputLayout extends LinearLayout {
     }
 
     public void setBoxBackgroundColorResource(int i4) {
-        setBoxBackgroundColor(o.a.b(getContext(), i4));
+        setBoxBackgroundColor(pkg_o.a.b(getContext(), i4));
     }
 
     public void setBoxBackgroundMode(int i4) {
@@ -2038,7 +2038,7 @@ public class TextInputLayout extends LinearLayout {
     }
 
     public void setEndIconDrawable(int i4) {
-        setEndIconDrawable(i4 != 0 ? c.a.b(getContext(), i4) : null);
+        setEndIconDrawable(i4 != 0 ? pkg_c.a.b(getContext(), i4) : null);
     }
 
     public void setEndIconDrawable(Drawable drawable) {
@@ -2115,7 +2115,7 @@ public class TextInputLayout extends LinearLayout {
     }
 
     public void setErrorIconDrawable(int i4) {
-        setErrorIconDrawable(i4 != 0 ? c.a.b(getContext(), i4) : null);
+        setErrorIconDrawable(i4 != 0 ? pkg_c.a.b(getContext(), i4) : null);
     }
 
     public void setErrorIconDrawable(Drawable drawable) {
@@ -2127,8 +2127,8 @@ public class TextInputLayout extends LinearLayout {
         this.f3239q0 = colorStateList;
         Drawable drawable = this.f3237p0.getDrawable();
         if (drawable != null) {
-            drawable = r.a.m(drawable).mutate();
-            r.a.j(drawable, colorStateList);
+            drawable = pkg_r.a.m(drawable).mutate();
+            pkg_r.a.j(drawable, colorStateList);
         }
         if (this.f3237p0.getDrawable() != drawable) {
             this.f3237p0.setImageDrawable(drawable);
@@ -2138,8 +2138,8 @@ public class TextInputLayout extends LinearLayout {
     public void setErrorIconTintMode(PorterDuff.Mode mode) {
         Drawable drawable = this.f3237p0.getDrawable();
         if (drawable != null) {
-            drawable = r.a.m(drawable).mutate();
-            r.a.k(drawable, mode);
+            drawable = pkg_r.a.m(drawable).mutate();
+            pkg_r.a.k(drawable, mode);
         }
         if (this.f3237p0.getDrawable() != drawable) {
             this.f3237p0.setImageDrawable(drawable);
@@ -2248,7 +2248,7 @@ public class TextInputLayout extends LinearLayout {
 
     @Deprecated
     public void setPasswordVisibilityToggleDrawable(int i4) {
-        setPasswordVisibilityToggleDrawable(i4 != 0 ? c.a.b(getContext(), i4) : null);
+        setPasswordVisibilityToggleDrawable(i4 != 0 ? pkg_c.a.b(getContext(), i4) : null);
     }
 
     @Deprecated
@@ -2342,7 +2342,7 @@ public class TextInputLayout extends LinearLayout {
     }
 
     public void setStartIconDrawable(int i4) {
-        setStartIconDrawable(i4 != 0 ? c.a.b(getContext(), i4) : null);
+        setStartIconDrawable(i4 != 0 ? pkg_c.a.b(getContext(), i4) : null);
     }
 
     public void setStartIconDrawable(Drawable drawable) {

@@ -24,6 +24,7 @@ import androidx.fragment.app.Fragment;
 import com.nmmedit.protect.NativeUtil;
 import j2.e0;
 import java.text.SimpleDateFormat;
+import java.util.ArrayList;
 import java.util.Date;
 import java.util.HashMap;
 import java.util.List;
@@ -882,28 +883,27 @@ public class m extends Fragment {
         s2.b bVarJ = s2.b.J();
         ((TextView) view.findViewById(2131296369)).setText(String.format(I(2131755055), t1(contextP)));
         Spinner spinner = (Spinner) view.findViewById(2131296562);
-        ArrayAdapter arrayAdapter = new ArrayAdapter(p(), android.R.layout.select_dialog_singlechoice);
-        spinner.setAdapter((SpinnerAdapter) arrayAdapter);
         boolean zM = bVarJ.M();
-        if (zM) {
-            arrayAdapter.addAll(com.nvshen.chmp4.d.B().m());
-        } else {
-            arrayAdapter.add(I(2131755171));
-        }
+        ArrayAdapter<String> arrayAdapter = createSafeAdapter(
+                zM ? com.nvshen.chmp4.d.B().m() : null,
+                zM ? noLocalVideoText() : I(2131755171));
+        spinner.setAdapter((SpinnerAdapter) arrayAdapter);
         Spinner spinner2 = (Spinner) view.findViewById(2131296442);
         Spinner spinner3 = (Spinner) view.findViewById(2131296521);
         Spinner spinner4 = (Spinner) view.findViewById(2131296406);
-        spinner2.setSelection(com.nvshen.chmp4.d.B().z());
-        spinner3.setSelection(com.nvshen.chmp4.d.B().D());
-        spinner4.setSelection(com.nvshen.chmp4.d.B().y());
+        spinner2.setAdapter((SpinnerAdapter) createResourceAdapter(2130903041, "0"));
+        spinner3.setAdapter((SpinnerAdapter) createResourceAdapter(2130903045, "default"));
+        spinner4.setAdapter((SpinnerAdapter) createResourceAdapter(2130903040, "default"));
+        selectSpinnerSafely(spinner2, com.nvshen.chmp4.d.B().z());
+        selectSpinnerSafely(spinner3, com.nvshen.chmp4.d.B().D());
+        selectSpinnerSafely(spinner4, com.nvshen.chmp4.d.B().y());
         Spinner spinner5 = (Spinner) view.findViewById(2131296620);
-        ArrayAdapter arrayAdapter2 = new ArrayAdapter(p(), android.R.layout.select_dialog_singlechoice);
-        spinner5.setAdapter((SpinnerAdapter) arrayAdapter2);
         String strG = com.nvshen.chmp4.d.B().G();
-        List<String> listB = r2.d.b(p());
-        arrayAdapter2.addAll(listB);
+        List<String> listB = cleanSpinnerItems(r2.d.b(p()));
+        ArrayAdapter<String> arrayAdapter2 = createSafeAdapter(listB, "default");
+        spinner5.setAdapter((SpinnerAdapter) arrayAdapter2);
         if (strG != null && (iIndexOf = listB.indexOf(strG)) > 0) {
-            spinner5.setSelection(iIndexOf);
+            selectSpinnerSafely(spinner5, iIndexOf);
         }
         Button button = (Button) view.findViewById(2131296338);
         button.setEnabled(zM);
@@ -962,6 +962,64 @@ public class m extends Fragment {
         this.Z.removeCallbacks(this.f3536a0);
         A1();
         com.nvshen.chmp4.d.B().P(f3534b0);
+    }
+
+    private static List<String> cleanSpinnerItems(List<String> list) {
+        ArrayList<String> arrayList = new ArrayList<>();
+        if (list != null) {
+            for (String str : list) {
+                if (str != null && !str.trim().isEmpty()) {
+                    arrayList.add(str);
+                }
+            }
+        }
+        return arrayList;
+    }
+
+    private ArrayAdapter<String> createSafeAdapter(List<String> list, String str) {
+        List<String> listCleanSpinnerItems = cleanSpinnerItems(list);
+        if (listCleanSpinnerItems.isEmpty()) {
+            listCleanSpinnerItems.add(str == null ? "" : str);
+        }
+        ArrayAdapter<String> arrayAdapter = new ArrayAdapter<>(p(), android.R.layout.select_dialog_singlechoice, listCleanSpinnerItems);
+        arrayAdapter.setDropDownViewResource(android.R.layout.simple_spinner_dropdown_item);
+        return arrayAdapter;
+    }
+
+    private ArrayAdapter<String> createResourceAdapter(int i4, String str) {
+        ArrayList<String> arrayList = new ArrayList<>();
+        try {
+            String[] stringArray = p().getResources().getStringArray(i4);
+            if (stringArray != null) {
+                for (String str2 : stringArray) {
+                    if (str2 != null && !str2.trim().isEmpty()) {
+                        arrayList.add(str2);
+                    }
+                }
+            }
+        } catch (Exception e4) {
+            Log.e(f3534b0, "read spinner array " + i4 + " failed", e4);
+        }
+        if (arrayList.isEmpty()) {
+            arrayList.add(str == null ? "" : str);
+        }
+        ArrayAdapter<String> arrayAdapter = new ArrayAdapter<>(p(), android.R.layout.simple_spinner_item, arrayList);
+        arrayAdapter.setDropDownViewResource(android.R.layout.simple_spinner_dropdown_item);
+        return arrayAdapter;
+    }
+
+    private static void selectSpinnerSafely(Spinner spinner, int i4) {
+        if (spinner == null || spinner.getAdapter() == null || spinner.getAdapter().getCount() == 0) {
+            return;
+        }
+        spinner.setSelection(Math.max(0, Math.min(i4, spinner.getAdapter().getCount() - 1)));
+    }
+
+    private String noLocalVideoText() {
+        if ("zh".equals(java.util.Locale.getDefault().getLanguage())) {
+            return "未在 DCIM/Movies 中找到 MP4 视频";
+        }
+        return "No MP4 videos found in DCIM/Movies";
     }
 
     public Bitmap x1(String str) {

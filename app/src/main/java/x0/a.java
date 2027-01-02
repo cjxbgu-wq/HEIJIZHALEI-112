@@ -30,8 +30,8 @@ public class a extends s {
 
     /* JADX WARN: Illegal instructions before constructor call */
     public a(Context context, AttributeSet attributeSet, int i4) {
+        super(e1.a.c(context, attributeSet, i4, f6466g), attributeSet, i4);
         int i5 = f6466g;
-        super(e1.a.c(context, attributeSet, i4, i5), attributeSet, i4);
         TypedArray typedArrayH = i.h(getContext(), attributeSet, k.f5071d2, i4, i5, new int[0]);
         this.f6469f = typedArrayH.getBoolean(k.f5077e2, false);
         typedArrayH.recycle();

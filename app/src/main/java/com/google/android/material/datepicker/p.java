@@ -9,7 +9,7 @@ import java.util.Calendar;
 import java.util.Iterator;
 import java.util.Locale;
 
-class p extends RecyclerView.g<b> {
+class p extends RecyclerView.g<p.b> {
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
     private final g<?> f3017c;

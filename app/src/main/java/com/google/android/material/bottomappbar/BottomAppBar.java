@@ -29,6 +29,19 @@ import pkg_y.p;
 
 public class BottomAppBar extends Toolbar implements CoordinatorLayout.b {
 
+    public BottomAppBar(android.content.Context context) {
+        this(context, null);
+    }
+
+    public BottomAppBar(android.content.Context context, android.util.AttributeSet attributeSet) {
+        this(context, attributeSet, 0);
+    }
+
+    public BottomAppBar(android.content.Context context, android.util.AttributeSet attributeSet, int i4) {
+        super(context, attributeSet, i4);
+    }
+
+
     /* JADX INFO: renamed from: j0, reason: collision with root package name */
     private static final int f2754j0 = j.f5041g;
     private final int Q;

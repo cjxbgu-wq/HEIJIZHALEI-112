@@ -134,8 +134,8 @@ public class ChipGroup extends com.google.android.material.internal.c {
 
     /* JADX WARN: Illegal instructions before constructor call */
     public ChipGroup(Context context, AttributeSet attributeSet, int i4) {
+        super(e1.a.c(context, attributeSet, i4, f2894o), attributeSet, i4);
         int i5 = f2894o;
-        super(e1.a.c(context, attributeSet, i4, i5), attributeSet, i4);
         this.f2900k = new b();
         this.f2901l = new e();
         this.f2902m = -1;

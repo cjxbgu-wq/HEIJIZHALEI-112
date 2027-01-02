@@ -125,8 +125,8 @@ public final class c {
                 if (i12 > 32) {
                     throw new IllegalArgumentException("Data too large for an Aztec code");
                 }
-                boolean z6 = i12 <= 3 ? i10 : i9;
-                int i14 = z6 != 0 ? i12 + 1 : i12;
+                boolean z6 = (i12 <= 3 ? i10 : i9) != 0;
+                int i14 = z6 ? i12 + 1 : i12;
                 int i15 = i(i14, z6);
                 if (iL2 <= i15) {
                     if (aVarH2 == null || i13 != f4378a[i14]) {
@@ -135,7 +135,7 @@ public final class c {
                         aVarH2 = h(aVarA, i16);
                     }
                     int i17 = i15 - (i15 % i13);
-                    if ((z6 == 0 || aVarH2.l() <= (i13 << 6)) && aVarH2.l() + iL <= i17) {
+                    if ((!z6 || aVarH2.l() <= (i13 << 6)) && aVarH2.l() + iL <= i17) {
                         aVarH = aVarH2;
                         i6 = i13;
                         z4 = z6;

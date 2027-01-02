@@ -75,7 +75,7 @@ final class k {
                 k.f4415h.postDelayed(new Runnable() { // from class: k2.j
                     @Override // java.lang.Runnable
                     public final void run() {
-                        this.f4414b.b();
+                        a.this.b();
                     }
                 }, k.this.f4416a.c() == 1 ? k.this.f4416a.f() : k.this.f4416a.g());
                 k.this.f4417b.b(k.this);

@@ -6,6 +6,19 @@ import android.widget.ImageButton;
 @SuppressLint({"AppCompatCustomView"})
 public class k extends ImageButton {
 
+    public k(android.content.Context context) {
+        this(context, null);
+    }
+
+    public k(android.content.Context context, android.util.AttributeSet attributeSet) {
+        this(context, attributeSet, 0);
+    }
+
+    public k(android.content.Context context, android.util.AttributeSet attributeSet, int i4) {
+        super(context, attributeSet, i4);
+    }
+
+
     /* JADX INFO: renamed from: b, reason: collision with root package name */
     private int f3181b;
 

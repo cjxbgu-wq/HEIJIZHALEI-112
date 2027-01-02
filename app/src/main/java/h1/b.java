@@ -14,9 +14,10 @@ import java.util.Map;
 public final class b implements o {
     @Override // g1.o
     public q a(g1.c cVar, Map<e, ?> map) throws m, h {
-        s[] sVarArrB;
-        s[] sVarArrB2;
-        h hVar;
+        s[] sVarArrB = null;
+        s[] sVarArrB2 = null;
+        h hVar = null;
+        m mVar = null;
         t tVar;
         j1.a aVar = new j1.a(cVar.a());
         n1.e eVarC = null;
@@ -27,19 +28,22 @@ public final class b implements o {
                 sVarArrB2 = sVarArrB;
                 hVar = null;
                 eVarC = new i1.a().c(aVarA);
-                e = null;
+                mVar = null;
             } catch (h e4) {
                 sVarArrB2 = sVarArrB;
                 hVar = e4;
-                e4 = null;
+                mVar = null;
             } catch (m e5) {
                 sVarArrB2 = sVarArrB;
                 hVar = null;
+                mVar = e5;
             }
         } catch (h e6) {
             sVarArrB = null;
+            hVar = e6;
         } catch (m e7) {
             sVarArrB = null;
+            mVar = e7;
         }
         if (eVarC == null) {
             try {
@@ -47,8 +51,8 @@ public final class b implements o {
                 sVarArrB2 = aVarA2.b();
                 eVarC = new i1.a().c(aVarA2);
             } catch (h | m e8) {
-                if (e != null) {
-                    throw e;
+                if (mVar != null) {
+                    throw mVar;
                 }
                 if (hVar != null) {
                     throw hVar;

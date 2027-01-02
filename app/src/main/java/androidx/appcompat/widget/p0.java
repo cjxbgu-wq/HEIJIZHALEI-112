@@ -22,6 +22,19 @@ import android.widget.TextView;
 
 public class p0 extends HorizontalScrollView implements AdapterView.OnItemSelectedListener {
 
+    public p0(android.content.Context context) {
+        this(context, null);
+    }
+
+    public p0(android.content.Context context, android.util.AttributeSet attributeSet) {
+        this(context, attributeSet, 0);
+    }
+
+    public p0(android.content.Context context, android.util.AttributeSet attributeSet, int i4) {
+        super(context, attributeSet, i4);
+    }
+
+
     /* JADX INFO: renamed from: k, reason: collision with root package name */
     private static final Interpolator f1115k = new DecelerateInterpolator();
 
@@ -131,8 +144,8 @@ public class p0 extends HorizontalScrollView implements AdapterView.OnItemSelect
 
         /* JADX WARN: Illegal instructions before constructor call */
         public d(Context context, androidx.appcompat.app.a.c cVar, boolean z4) {
+            super(context, null, pkg_a.a.f3d);
             int i4 = pkg_a.a.f3d;
-            super(context, null, i4);
             int[] iArr = {android.R.attr.background};
             this.f1129b = iArr;
             this.f1130c = cVar;

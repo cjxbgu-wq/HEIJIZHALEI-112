@@ -243,7 +243,7 @@ public final class c {
             }
         }
         size = arrayList.size();
-        while (i5 < size) {
+        for (int i5 = 0; i5 < size; i5++) {
             if (i5 > 0) {
                 dVar2.A(gVarR);
             }

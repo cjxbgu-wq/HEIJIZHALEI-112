@@ -725,7 +725,7 @@ public final class g implements Closeable {
                         t3.b bVar4 = t3.b.PROTOCOL_ERROR;
                         g gVar = this.f6102c;
                         gVar.Z(bVar4, bVar4, e4);
-                        bVar = gVar;
+                        bVar = bVar4;
                     }
                 } catch (Throwable th) {
                     this.f6102c.Z(bVar, bVar2, e4);
@@ -740,8 +740,7 @@ public final class g implements Closeable {
                 p.f(this.f6101b);
                 throw th2;
             }
-            bVar2 = this.f6101b;
-            p.f(bVar2);
+            p.f(this.f6101b);
         }
     }
 

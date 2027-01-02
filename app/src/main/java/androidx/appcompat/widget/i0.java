@@ -1077,9 +1077,6 @@ public class i0 extends ViewGroup {
                         iArr2[i310] = Math.max(iArr2[i310], baseline);
                         iArr[i310] = Math.max(iArr[i310], measuredHeight2 - baseline);
                     }
-                    z12 = z16;
-                    i34 = iMax10;
-                    f4 = f4;
                 }
                 i35++;
                 i33 = i7;

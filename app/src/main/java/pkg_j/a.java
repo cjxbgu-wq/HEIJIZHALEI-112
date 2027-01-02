@@ -6,6 +6,19 @@ import android.widget.FrameLayout;
 
 public class a extends FrameLayout {
 
+    public a(android.content.Context context) {
+        this(context, null);
+    }
+
+    public a(android.content.Context context, android.util.AttributeSet attributeSet) {
+        this(context, attributeSet, 0);
+    }
+
+    public a(android.content.Context context, android.util.AttributeSet attributeSet, int i4) {
+        super(context, attributeSet, i4);
+    }
+
+
     /* JADX INFO: renamed from: h, reason: collision with root package name */
     private static final int[] f4153h = {android.R.attr.colorBackground};
 

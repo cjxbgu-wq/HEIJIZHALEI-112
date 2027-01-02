@@ -476,22 +476,19 @@ public final class h implements l3.e, Cloneable {
             w(null);
             return c0VarA;
         } catch (IOException e4) {
+            IOException iOExceptionW;
             try {
-                IOException iOExceptionW = w(e4);
-                e3.f.c(iOExceptionW, "null cannot be cast to non-null type kotlin.Throwable");
-                throw iOExceptionW;
-            } catch (Throwable e4) {
-                z4 = true;
+                iOExceptionW = w(e4);
+            } catch (Throwable th) {
                 if (!z4) {
                     w(null);
                 }
-                throw e4;
+                throw e3.Throwables.sneaky(th);
             }
-        
             if (!z4) {
                 w(null);
             }
-            throw th2;
+            throw e3.Throwables.sneaky(iOExceptionW);
         }
     }
 

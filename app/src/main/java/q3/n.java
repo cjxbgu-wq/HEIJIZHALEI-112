@@ -79,7 +79,7 @@ public interface n {
     public interface b {
         b a();
 
-        boolean b() throws IOException;
+        boolean b();
 
         void cancel();
 
@@ -102,7 +102,7 @@ public interface n {
 
     v2.e<b> a();
 
-    b b();
+    b b() throws IOException;
 
     boolean c(v vVar);
 

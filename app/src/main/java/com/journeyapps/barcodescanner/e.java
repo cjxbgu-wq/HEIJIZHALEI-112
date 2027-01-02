@@ -90,7 +90,7 @@ public class e {
             e.this.f3446j.post(new Runnable() { // from class: com.journeyapps.barcodescanner.d
                 @Override // java.lang.Runnable
                 public final void run() {
-                    this.f3433b.d(cVar);
+                    a.this.d(cVar);
                 }
             });
         }
@@ -138,7 +138,7 @@ public class e {
         this.f3444h = new h(activity, new Runnable() { // from class: p2.f
             @Override // java.lang.Runnable
             public final void run() {
-                this.f5437b.s();
+                e.this.s();
             }
         });
         this.f3445i = new l1.e(activity);
@@ -286,13 +286,13 @@ public class e {
         builder.setPositiveButton(n.f4536b, new DialogInterface.OnClickListener() { // from class: p2.e
             @Override // android.content.DialogInterface.OnClickListener
             public final void onClick(DialogInterface dialogInterface, int i4) {
-                this.f5436b.q(dialogInterface, i4);
+                e.this.q(dialogInterface, i4);
             }
         });
         builder.setOnCancelListener(new DialogInterface.OnCancelListener() { // from class: p2.d
             @Override // android.content.DialogInterface.OnCancelListener
             public final void onCancel(DialogInterface dialogInterface) {
-                this.f5435b.r(dialogInterface);
+                e.this.r(dialogInterface);
             }
         });
         builder.show();
@@ -320,7 +320,7 @@ public class e {
                 this.f3446j.postDelayed(new Runnable() { // from class: com.journeyapps.barcodescanner.c
                     @Override // java.lang.Runnable
                     public final void run() {
-                        this.f3432b.C();
+                        e.this.C();
                     }
                 }, intent.getLongExtra("TIMEOUT", 0L));
             }

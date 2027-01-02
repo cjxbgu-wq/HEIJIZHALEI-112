@@ -492,31 +492,16 @@ public class a extends Fragment implements View.OnClickListener {
                             fileOutputStream3 = fileOutputStream4;
                             absolutePath = file.getAbsolutePath();
                         } catch (IOException e8) {
+                            e8.printStackTrace();
                             fileOutputStream = fileOutputStream4;
                             try {
-                                e8.printStackTrace();
-                                if (fileOutputStream == null) {
-                                    return null;
+                                if (fileOutputStream != null) {
+                                    fileOutputStream.close();
                                 }
-                                fileOutputStream.close();
-                                return null;
-                            } catch (Throwable th3) {
-                                th = th3;
-                                fileOutputStream2 = fileOutputStream;
-                                if (fileOutputStream2 != null) {
-                                    try {
-                                        fileOutputStream2.close();
-                                    } catch (IOException e9) {
-                                        e9.printStackTrace();
-                                    }
-                                }
-                                throw th;
+                            } catch (IOException e9) {
+                                e9.printStackTrace();
                             }
-                                     fileOutputStream2 = fileOutputStream4;
-                            if (fileOutputStream2 != null) {
-                                fileOutputStream2.close();
-                            }
-                            throw th4;
+                            return null;
                         }
                     } else {
                         absolutePath = null;

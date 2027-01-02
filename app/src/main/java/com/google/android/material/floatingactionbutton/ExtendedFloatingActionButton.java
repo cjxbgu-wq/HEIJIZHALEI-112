@@ -24,6 +24,19 @@ import pkg_y.p;
 
 public class ExtendedFloatingActionButton extends MaterialButton implements CoordinatorLayout.b {
 
+    public ExtendedFloatingActionButton(android.content.Context context) {
+        this(context, null);
+    }
+
+    public ExtendedFloatingActionButton(android.content.Context context, android.util.AttributeSet attributeSet) {
+        this(context, attributeSet, 0);
+    }
+
+    public ExtendedFloatingActionButton(android.content.Context context, android.util.AttributeSet attributeSet, int i4) {
+        super(context, attributeSet, i4);
+    }
+
+
     /* JADX INFO: renamed from: s, reason: collision with root package name */
     private final com.google.android.material.floatingactionbutton.c f3023s;
 
@@ -121,7 +134,7 @@ public class ExtendedFloatingActionButton extends MaterialButton implements Coor
         @Override // androidx.coordinatorlayout.widget.CoordinatorLayout.c
         /* JADX INFO: renamed from: F, reason: merged with bridge method [inline-methods] */
         public boolean b(CoordinatorLayout coordinatorLayout, ExtendedFloatingActionButton extendedFloatingActionButton, Rect rect) {
-            return super.b(coordinatorLayout, extendedFloatingActionButton, rect);
+            return super.b(coordinatorLayout, (T) extendedFloatingActionButton, rect);
         }
 
         @Override // androidx.coordinatorlayout.widget.CoordinatorLayout.c

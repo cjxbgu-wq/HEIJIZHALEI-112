@@ -14,7 +14,7 @@ public class g implements TypeEvaluator<Matrix> {
     /* JADX INFO: renamed from: c, reason: collision with root package name */
     private final Matrix f5250c = new Matrix();
 
-    public Matrix a(float f4, Matrix matrix, Matrix matrix2) {
+    public Matrix evaluate(float f4, Matrix matrix, Matrix matrix2) {
         matrix.getValues(this.f5248a);
         matrix2.getValues(this.f5249b);
         for (int i4 = 0; i4 < 9; i4++) {

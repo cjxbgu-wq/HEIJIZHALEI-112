@@ -151,7 +151,7 @@ public class g {
             this.f5556a.c(new Runnable() { // from class: q2.d
                 @Override // java.lang.Runnable
                 public final void run() {
-                    this.f5549b.q(pVar);
+                    g.this.q(pVar);
                 }
             });
         } else {
@@ -178,7 +178,7 @@ public class g {
             this.f5556a.c(new Runnable() { // from class: q2.f
                 @Override // java.lang.Runnable
                 public final void run() {
-                    this.f5553b.s(z4);
+                    g.this.s(z4);
                 }
             });
         }
@@ -225,7 +225,7 @@ public class g {
         this.f5563h.post(new Runnable() { // from class: q2.e
             @Override // java.lang.Runnable
             public final void run() {
-                this.f5551b.r(pVar);
+                g.this.r(pVar);
             }
         });
     }

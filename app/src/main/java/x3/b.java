@@ -56,7 +56,7 @@ public final class b extends a4.c {
         try {
             List<X509Certificate> listCheckServerTrusted = this.f6497c.checkServerTrusted((X509Certificate[]) list.toArray(new X509Certificate[0]), "RSA", str);
             e3.f.d(listCheckServerTrusted, "checkServerTrusted(...)");
-            return listCheckServerTrusted;
+            return (List<Certificate>) (List<?>) listCheckServerTrusted;
         } catch (CertificateException e4) {
             SSLPeerUnverifiedException sSLPeerUnverifiedException = new SSLPeerUnverifiedException(e4.getMessage());
             sSLPeerUnverifiedException.initCause(e4);

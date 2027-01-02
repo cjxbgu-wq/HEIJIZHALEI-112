@@ -375,14 +375,14 @@ class a {
 
     private AnimatorSet h(n0.h hVar, float f4, float f5, float f6) {
         ArrayList arrayList = new ArrayList();
-        ObjectAnimator objectAnimatorOfFloat = ObjectAnimator.ofFloat(this.f3081x, (Property<FloatingActionButton, Float>) View.ALPHA, f4);
+        ObjectAnimator objectAnimatorOfFloat = ObjectAnimator.ofFloat(this.f3081x, View.ALPHA, f4);
         hVar.e("opacity").a(objectAnimatorOfFloat);
         arrayList.add(objectAnimatorOfFloat);
-        ObjectAnimator objectAnimatorOfFloat2 = ObjectAnimator.ofFloat(this.f3081x, (Property<FloatingActionButton, Float>) View.SCALE_X, f5);
+        ObjectAnimator objectAnimatorOfFloat2 = ObjectAnimator.ofFloat(this.f3081x, View.SCALE_X, f5);
         hVar.e("scale").a(objectAnimatorOfFloat2);
         d0(objectAnimatorOfFloat2);
         arrayList.add(objectAnimatorOfFloat2);
-        ObjectAnimator objectAnimatorOfFloat3 = ObjectAnimator.ofFloat(this.f3081x, (Property<FloatingActionButton, Float>) View.SCALE_Y, f5);
+        ObjectAnimator objectAnimatorOfFloat3 = ObjectAnimator.ofFloat(this.f3081x, View.SCALE_Y, f5);
         hVar.e("scale").a(objectAnimatorOfFloat3);
         d0(objectAnimatorOfFloat3);
         arrayList.add(objectAnimatorOfFloat3);

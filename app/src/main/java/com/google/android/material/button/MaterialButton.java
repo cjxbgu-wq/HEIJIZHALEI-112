@@ -84,8 +84,8 @@ public class MaterialButton extends f implements Checkable, n {
 
     /* JADX WARN: Illegal instructions before constructor call */
     public MaterialButton(Context context, AttributeSet attributeSet, int i4) {
+        super(e1.a.c(context, attributeSet, i4, f2831r), attributeSet, i4);
         int i5 = f2831r;
-        super(e1.a.c(context, attributeSet, i4, i5), attributeSet, i4);
         this.f2833e = new LinkedHashSet<>();
         this.f2841m = false;
         this.f2842n = false;

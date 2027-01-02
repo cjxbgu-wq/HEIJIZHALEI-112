@@ -218,8 +218,8 @@ public class Chip extends g implements com.google.android.material.chip.a.Interf
 
     /* JADX WARN: Illegal instructions before constructor call */
     public Chip(Context context, AttributeSet attributeSet, int i4) {
+        super(e1.a.c(context, attributeSet, i4, f2871u), attributeSet, i4);
         int i5 = f2871u;
-        super(e1.a.c(context, attributeSet, i4, i5), attributeSet, i4);
         this.f2888r = new Rect();
         this.f2889s = new RectF();
         this.f2890t = new a();

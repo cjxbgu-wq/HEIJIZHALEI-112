@@ -28,7 +28,7 @@ public final class g {
 
         /* JADX WARN: Multi-variable type inference failed */
         public final g a() {
-            return new g(v2.w.Q(this.f4657a), null, 2, 0 == true ? 1 : 0);
+            return new g(v2.w.Q(this.f4657a), null, 2, null);
         }
     }
 

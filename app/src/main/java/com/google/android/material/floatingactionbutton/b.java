@@ -19,7 +19,7 @@ class b extends a {
 
     private Animator e0(float f4, float f5) {
         AnimatorSet animatorSet = new AnimatorSet();
-        animatorSet.play(ObjectAnimator.ofFloat(this.f3081x, "elevation", f4).setDuration(0L)).with(ObjectAnimator.ofFloat(this.f3081x, (Property<FloatingActionButton, Float>) View.TRANSLATION_Z, f5).setDuration(100L));
+        animatorSet.play(ObjectAnimator.ofFloat(this.f3081x, "elevation", f4).setDuration(0L)).with(ObjectAnimator.ofFloat(this.f3081x, View.TRANSLATION_Z, f5).setDuration(100L));
         animatorSet.setInterpolator(a.E);
         return animatorSet;
     }
@@ -43,7 +43,7 @@ class b extends a {
         AnimatorSet animatorSet = new AnimatorSet();
         ArrayList arrayList = new ArrayList();
         arrayList.add(ObjectAnimator.ofFloat(this.f3081x, "elevation", f4).setDuration(0L));
-        arrayList.add(ObjectAnimator.ofFloat(this.f3081x, (Property<FloatingActionButton, Float>) View.TRANSLATION_Z, 0.0f).setDuration(100L));
+        arrayList.add(ObjectAnimator.ofFloat(this.f3081x, View.TRANSLATION_Z, 0.0f).setDuration(100L));
         animatorSet.playSequentially((Animator[]) arrayList.toArray(new Animator[0]));
         animatorSet.setInterpolator(a.E);
         stateListAnimator.addState(a.J, animatorSet);

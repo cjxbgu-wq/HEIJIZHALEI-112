@@ -1664,7 +1664,7 @@ class e extends androidx.appcompat.app.d implements androidx.appcompat.view.menu
                     if (view == null) {
                         View view2 = new View(this.f428f);
                         this.f447y = view2;
-                        view2.setBackgroundColor(this.f428f.getResources().getColor(a.c.f27a));
+                        view2.setBackgroundColor(this.f428f.getResources().getColor(pkg_a.c.f27a));
                         this.f445w.addView(this.f447y, -1, new ViewGroup.LayoutParams(-1, i4));
                     } else {
                         ViewGroup.LayoutParams layoutParams = view.getLayoutParams();

@@ -9,7 +9,7 @@ public interface b {
     public static final b f4579b = new a.C0055a();
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public static final b f4580c = new n3.a(null, 1, 0 == true ? 1 : 0);
+    public static final b f4580c = new n3.a(null, 1, null);
 
     public static final class a {
 

@@ -226,8 +226,6 @@ class q0 extends pkg_a0.c implements View.OnClickListener {
             Log.w("SuggestionsAdapter", "Icon not found: " + uri + ", " + e6.getMessage());
             return null;
         }
-        Log.w("SuggestionsAdapter", "Icon not found: " + uri + ", " + e6.getMessage());
-        return null;
     }
 
     private Drawable s(String str) {

@@ -23,10 +23,8 @@ public final class j implements Serializable {
 
     /* JADX WARN: Illegal instructions before constructor call */
     public j(String str) {
+        this(Pattern.compile(str));
         e3.f.e(str, "pattern");
-        Pattern patternCompile = Pattern.compile(str);
-        e3.f.d(patternCompile, "compile(...)");
-        this(patternCompile);
     }
 
     public j(Pattern pattern) {

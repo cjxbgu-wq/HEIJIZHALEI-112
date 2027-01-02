@@ -404,7 +404,7 @@ class AlertController {
                 } else {
                     dVar = this.f387w;
                     if (dVar == null) {
-                        dVar = new d(this.f365a, i4, android.R.id.text1, this.f386v);
+                        dVar = new AlertController.d(this.f365a, i4, android.R.id.text1, this.f386v);
                     }
                 }
             }
@@ -791,12 +791,12 @@ class AlertController {
         u(viewGroupI3);
         x(viewGroupI);
         boolean z4 = viewGroup.getVisibility() != 8;
-        boolean z5 = (viewGroupI == null || viewGroupI.getVisibility() == 8) ? 0 : 1;
+        boolean z5 = viewGroupI != null && viewGroupI.getVisibility() != 8;
         boolean z6 = (viewGroupI3 == null || viewGroupI3.getVisibility() == 8) ? false : true;
         if (!z6 && viewGroupI2 != null && (viewFindViewById2 = viewGroupI2.findViewById(pkg_a.f.K)) != null) {
             viewFindViewById2.setVisibility(0);
         }
-        if (z5 != 0) {
+        if (z5) {
             NestedScrollView nestedScrollView = this.A;
             if (nestedScrollView != null) {
                 nestedScrollView.setClipToPadding(true);
@@ -818,7 +818,7 @@ class AlertController {
                 view = this.A;
             }
             if (view != null) {
-                p(viewGroupI2, view, z5 | (z6 ? 2 : 0), 3);
+                p(viewGroupI2, view, (z5 ? 1 : 0) | (z6 ? 2 : 0), 3);
             }
         }
         ListView listView2 = this.f342g;

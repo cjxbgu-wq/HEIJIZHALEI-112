@@ -39,7 +39,7 @@ public final class b implements SensorEventListener {
         this.f4489e.post(new Runnable() { // from class: l1.a
             @Override // java.lang.Runnable
             public final void run() {
-                this.f4483b.b(z4);
+                b.this.b(z4);
             }
         });
     }

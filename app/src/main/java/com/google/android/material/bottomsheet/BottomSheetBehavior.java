@@ -417,8 +417,8 @@ public class BottomSheetBehavior<V extends View> extends CoordinatorLayout.c<V> 
     }
 
     public BottomSheetBehavior(Context context, AttributeSet attributeSet) {
-        int i4;
         super(context, attributeSet);
+        int i4;
         this.f2787a = 0;
         this.f2788b = true;
         this.f2789c = false;

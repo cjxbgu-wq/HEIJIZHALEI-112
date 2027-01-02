@@ -197,14 +197,14 @@ final class f {
     }
 
     private ObjectAnimator i(TextView textView, boolean z4) {
-        ObjectAnimator objectAnimatorOfFloat = ObjectAnimator.ofFloat(textView, (Property<TextView, Float>) View.ALPHA, z4 ? 1.0f : 0.0f);
+        ObjectAnimator objectAnimatorOfFloat = ObjectAnimator.ofFloat(textView, View.ALPHA, z4 ? 1.0f : 0.0f);
         objectAnimatorOfFloat.setDuration(167L);
         objectAnimatorOfFloat.setInterpolator(n0.a.f5238a);
         return objectAnimatorOfFloat;
     }
 
     private ObjectAnimator j(TextView textView) {
-        ObjectAnimator objectAnimatorOfFloat = ObjectAnimator.ofFloat(textView, (Property<TextView, Float>) View.TRANSLATION_Y, -this.f3312h, 0.0f);
+        ObjectAnimator objectAnimatorOfFloat = ObjectAnimator.ofFloat(textView, View.TRANSLATION_Y, -this.f3312h, 0.0f);
         objectAnimatorOfFloat.setDuration(217L);
         objectAnimatorOfFloat.setInterpolator(n0.a.f5241d);
         return objectAnimatorOfFloat;

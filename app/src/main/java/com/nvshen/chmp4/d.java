@@ -576,7 +576,7 @@ public class d {
             s2.b.I(String.format("%s%s/sh %s/chmp4.sh initchmp4 %d %d %s %s %s", strX, absolutePath, absolutePath, Integer.valueOf(this.f3490d), Integer.valueOf(this.f3492f), str, str2, strW)).J(new s2.b.f() { // from class: r2.f
                 @Override // s2.b.f
                 public final void a(s2.b.e eVar) {
-                    this.f5841a.K(eVar);
+                    d.this.K(eVar);
                 }
             });
         } catch (Exception e4) {

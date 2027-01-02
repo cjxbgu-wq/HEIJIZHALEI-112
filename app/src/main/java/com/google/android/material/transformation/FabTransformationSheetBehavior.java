@@ -62,7 +62,7 @@ public class FabTransformationSheetBehavior extends FabTransformationBehavior {
 
     @Override // com.google.android.material.transformation.FabTransformationBehavior
     protected FabTransformationBehavior.e e0(Context context, boolean z4) {
-        int i4 = z4 ? a.f4932d : a.f4931c;
+        int i4 = z4 ? m0.a.f4932d : m0.a.f4931c;
         FabTransformationBehavior.e eVar = new FabTransformationBehavior.e();
         eVar.f3364a = h.c(context, i4);
         eVar.f3365b = new j(17, 0.0f, 0.0f);

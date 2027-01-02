@@ -191,7 +191,7 @@ public final class d {
         Logger logger = Logger.getLogger(d.class.getName());
         f.d(logger, "getLogger(...)");
         f5489l = logger;
-        f5490m = new d(new c(s.n(s.f5214f + " TaskRunner", true)), 0 == true ? 1 : 0, 2, 0 == true ? 1 : 0);
+        f5490m = new d(new c(s.n(s.f5214f + " TaskRunner", true)), null, 2, null);
     }
 
     public d(a aVar, Logger logger) {

@@ -39,7 +39,7 @@ class k extends d {
             super.I(executor, new s2.b.f() { // from class: t2.j
                 @Override // s2.b.f
                 public final void a(s2.b.e eVar) {
-                    this.f5971a.R(executor, fVar, eVar);
+                    k.this.R(executor, fVar, eVar);
                 }
             });
         }
@@ -50,7 +50,7 @@ class k extends d {
         g.d(null, new s2.b.InterfaceC0076b() { // from class: t2.i
             @Override // s2.b.InterfaceC0076b
             public final void a(s2.b bVar) {
-                this.f5968a.S(executor, fVar, bVar);
+                k.this.S(executor, fVar, bVar);
             }
         });
     }

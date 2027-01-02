@@ -107,7 +107,7 @@ class b extends androidx.loader.app.a {
         private static final q.a f1739e = new a();
 
         /* JADX INFO: renamed from: c, reason: collision with root package name */
-        private h<a> f1740c = new h<>();
+        private h<b.a> f1740c = new h<>();
 
         /* JADX INFO: renamed from: d, reason: collision with root package name */
         private boolean f1741d = false;
@@ -119,7 +119,7 @@ class b extends androidx.loader.app.a {
 
             @Override // androidx.lifecycle.q.a
             public <T extends p> T a(Class<T> cls) {
-                return new C0013b();
+                return (T) new C0013b();
             }
         }
 
@@ -146,7 +146,7 @@ class b extends androidx.loader.app.a {
                 printWriter.println("Loaders:");
                 String str2 = str + "    ";
                 for (int i4 = 0; i4 < this.f1740c.m(); i4++) {
-                    a aVarN = this.f1740c.n(i4);
+                    b.a aVarN = this.f1740c.n(i4);
                     printWriter.print(str);
                     printWriter.print("  #");
                     printWriter.print(this.f1740c.j(i4));

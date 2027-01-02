@@ -97,7 +97,7 @@ public class SplashActivity extends androidx.appcompat.app.c {
         s2.b.K(new s2.b.InterfaceC0076b() { // from class: r2.m
             @Override // s2.b.InterfaceC0076b
             public final void a(s2.b bVar) {
-                this.f5856a.J(bVar);
+                SplashActivity.this.J(bVar);
             }
         });
     }

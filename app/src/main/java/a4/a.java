@@ -94,7 +94,7 @@ public final class a extends c {
         if (obj == this) {
             return true;
         }
-        return (obj instanceof a) && f.a(((a) obj).f307b, this.f307b);
+        return (obj instanceof a4.a) && f.a(((a4.a) obj).f307b, this.f307b);
     }
 
     public int hashCode() {

@@ -308,12 +308,12 @@ public class FloatingActionButton extends k implements v0.a, n, CoordinatorLayou
 
         @Override // com.google.android.material.floatingactionbutton.a.i
         public void a() {
-            this.f3056a.a(FloatingActionButton.this);
+            this.f3056a.a((T) FloatingActionButton.this);
         }
 
         @Override // com.google.android.material.floatingactionbutton.a.i
         public void b() {
-            this.f3056a.b(FloatingActionButton.this);
+            this.f3056a.b((T) FloatingActionButton.this);
         }
 
         public boolean equals(Object obj) {

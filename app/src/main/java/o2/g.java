@@ -125,7 +125,7 @@ public class g extends d {
         valueAnimatorOfFloat.addUpdateListener(new ValueAnimator.AnimatorUpdateListener() { // from class: o2.e
             @Override // android.animation.ValueAnimator.AnimatorUpdateListener
             public final void onAnimationUpdate(ValueAnimator valueAnimator) {
-                this.f5370a.u(f6, valueAnimator);
+                g.this.u(f6, valueAnimator);
             }
         });
         valueAnimatorOfFloat.start();
@@ -141,7 +141,7 @@ public class g extends d {
         valueAnimatorOfFloat.addUpdateListener(new ValueAnimator.AnimatorUpdateListener() { // from class: o2.f
             @Override // android.animation.ValueAnimator.AnimatorUpdateListener
             public final void onAnimationUpdate(ValueAnimator valueAnimator) {
-                this.f5372a.v(f4, valueAnimator);
+                g.this.v(f4, valueAnimator);
             }
         });
         valueAnimatorOfFloat.start();

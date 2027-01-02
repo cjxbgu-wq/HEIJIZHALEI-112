@@ -10,7 +10,7 @@ import android.widget.ListAdapter;
 import android.widget.TextView;
 import androidx.recyclerview.widget.RecyclerView;
 
-class k extends RecyclerView.g<b> {
+class k extends RecyclerView.g<k.b> {
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
     private final com.google.android.material.datepicker.a f3008c;

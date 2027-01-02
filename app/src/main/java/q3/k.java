@@ -224,7 +224,7 @@ public final class k implements n {
         return this.f5728c.u();
     }
 
-    public final b j(e0 e0Var, List<e0> list) throws UnknownServiceException {
+    public final q3.b j(e0 e0Var, List<e0> list) throws UnknownServiceException {
         e3.f.e(e0Var, "route");
         if (e0Var.a().k() == null) {
             if (!e0Var.a().b().contains(l3.m.f4746k)) {

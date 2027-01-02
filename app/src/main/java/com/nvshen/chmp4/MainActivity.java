@@ -229,7 +229,7 @@ public class MainActivity extends androidx.appcompat.app.c {
 
             @Override // com.nvshen.chmp4.d.e
             public final void a(int i5, String str) {
-                this.f3514a.V(dVarB, i4, i5, str);
+                MainActivity.this.V(dVarB, i4, i5, str);
             }
         });
     }
@@ -342,7 +342,7 @@ public class MainActivity extends androidx.appcompat.app.c {
 
             @Override // com.nvshen.chmp4.d.e
             public final void a(int i4, String str) {
-                this.f3517a.U(strT, i4, str);
+                MainActivity.this.U(strT, i4, str);
             }
         });
     }
@@ -394,7 +394,7 @@ public class MainActivity extends androidx.appcompat.app.c {
 
             @Override // com.nvshen.chmp4.d.h
             public final void a(int i4, int i5, String str3) {
-                this.f3519a.W(progressDialog, dVarB, i4, i5, str3);
+                MainActivity.this.W(progressDialog, dVarB, i4, i5, str3);
             }
         });
     }

@@ -205,7 +205,7 @@ public class a extends ViewGroup {
             a.this.f3403d.postDelayed(new Runnable() { // from class: com.journeyapps.barcodescanner.b
                 @Override // java.lang.Runnable
                 public final void run() {
-                    this.f3431b.c();
+                    d.this.c();
                 }
             }, 250L);
         }

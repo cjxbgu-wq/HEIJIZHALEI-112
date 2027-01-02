@@ -20,7 +20,7 @@ public class a extends pkg_b0.a {
         @Override // android.os.Parcelable.Creator
         /* JADX INFO: renamed from: a, reason: merged with bridge method [inline-methods] */
         public a createFromParcel(Parcel parcel) {
-            return new a(parcel, null, 0 == true ? 1 : 0);
+            return new a(parcel, null, null);
         }
 
         @Override // android.os.Parcelable.ClassLoaderCreator

@@ -421,10 +421,10 @@ public class TextInputLayout extends LinearLayout {
     /* JADX WARN: Type inference failed for: r2v40, types: [boolean, int] */
     /* JADX WARN: Type inference failed for: r2v74 */
     public TextInputLayout(Context context, AttributeSet attributeSet, int i4) {
+        super(e1.a.c(context, attributeSet, i4, I0), attributeSet, i4);
         int r4 = 0;
         int colorForState;
         int i5 = I0;
-        super(e1.a.c(context, attributeSet, i4, i5), attributeSet, i4);
         this.f3220h = new com.google.android.material.textfield.f(this);
         this.N = new Rect();
         this.O = new Rect();

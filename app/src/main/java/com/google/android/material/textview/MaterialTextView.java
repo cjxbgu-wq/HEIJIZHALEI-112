@@ -19,8 +19,8 @@ public class MaterialTextView extends z {
     }
 
     public MaterialTextView(Context context, AttributeSet attributeSet, int i4, int i5) {
-        int iH;
         super(a.c(context, attributeSet, i4, i5), attributeSet, i4);
+        int iH;
         Context context2 = getContext();
         if (g(context2)) {
             Resources.Theme theme = context2.getTheme();

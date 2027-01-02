@@ -68,10 +68,9 @@ public final class d {
 
     /* JADX WARN: Illegal instructions before constructor call */
     public d(String str, String str2) {
+        this(b4.g.f2337e.c(str), b4.g.f2337e.c(str2));
         e3.f.e(str, "name");
         e3.f.e(str2, "value");
-        b4.g.a aVar = b4.g.f2337e;
-        this(aVar.c(str), aVar.c(str2));
     }
 
     public final b4.g a() {

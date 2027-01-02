@@ -146,7 +146,7 @@ class b {
         t5 = null;
         iA = interfaceC0022b.a(l4);
         rect2 = new Rect();
-        while (i5 < iA) {
+        for (int i5 = 0; i5 < iA; i5++) {
             tB = interfaceC0022b.b(l4, i5);
             if (tB == t4) {
                 aVar.a(tB, rect2);

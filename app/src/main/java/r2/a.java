@@ -847,6 +847,17 @@ public class a extends Fragment implements View.OnClickListener {
     @Override // androidx.fragment.app.Fragment
     public void u0() {
         super.u0();
+        View viewK = K();
+        if (viewK != null) {
+            if (this.f5789b0 == null) {
+                this.f5789b0 = (AutoFitTextureView) viewK.findViewById(2131296601);
+            }
+            viewK.findViewById(2131296512).setOnClickListener(this);
+            viewK.findViewById(2131296450).setOnClickListener(this);
+        }
+        if (this.f5789b0 == null) {
+            return;
+        }
         V1();
         if (this.f5789b0.isAvailable()) {
             P1(this.f5789b0.getWidth(), this.f5789b0.getHeight());

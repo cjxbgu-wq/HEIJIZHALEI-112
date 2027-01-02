@@ -1,5 +1,7 @@
 # 阶段一构建与验证报告
 
+> **历史文档**：本报告记录的是 `dist/stage1/` 的旧 Smali 最小补丁重打包结果，不是当前 `app/` 源码工程通过 CI 构建的 APK。当前构建、状态与三阶段计划见仓库根目录 [README.md](../README.md) 与 [ROADMAP.md](ROADMAP.md)。
+
 ## 1. 环境
 
 | 项目 | 值 |

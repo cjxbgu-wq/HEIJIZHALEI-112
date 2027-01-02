@@ -1,5 +1,7 @@
 # 构建、签名与复核
 
+> **历史文档**：以下步骤针对 `dist/stage1/` 的旧 Smali 重打包脚本。当前源码工程使用 Gradle 与 GitHub Actions 构建，步骤见仓库根目录 [README.md](../README.md)。
+
 ## 1. 依赖
 
 - Python 3.10+（本机验证用 Python 3.13）

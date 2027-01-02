@@ -1,0 +1,3 @@
+# OnePlus PKR110 / Android 16 / API 36. Target com.telegram.a1064, installed 2.0.40.
+# Excerpt from adb logcat -d -v time; full text retained in local _work_target/device.
+

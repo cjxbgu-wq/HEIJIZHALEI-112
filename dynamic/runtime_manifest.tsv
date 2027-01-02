@@ -1,0 +1,7 @@
+runtime_name	size	sha256	matched_apk_asset	byte_identical
+sh	75420	8c2cd5ee5323c8ef26ac1f4a91b9ee930a09c98bfacef829e6afe2615e2cfd6b	assets/sh	true
+chmp4.sh	13376	fb7646c5cf75492d761e8d14f0aa68b8c53418e4ce4f17d540fa65e3c742ceef	assets/chmp4.sh	true
+CHMP4	18243184	fa378837282b8b5f8436e5e977cc2bf443c7c4953b5fae4b5b48eaf3d7e3dd37	assets/bin64/CHMP4-1364	true
+libCHMP4.so	567104	810f7f82b0033bc4c91f5f8afa534e75df60626dfabbd69a0a2630ddc23bb629	assets/bin64/libCHMP4-1364.so	true
+libhookProxy.so	10760	3c50b98f22cd0a0cf8d2e18e3a16d20ef8ebfcd176828f89a3953d4e4fee60f3	assets/bin64/libhookProxy-1364.so	true
+libshadowhook.so	92992	4dbdc52caaba7f7cca7ff15a34c5871df68b13bff0942a9d1f6a7abd5fb6cda0	assets/bin64/libshadowhook-1364.so	true

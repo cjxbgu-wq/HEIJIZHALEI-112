@@ -1,0 +1,22 @@
+{
+  "12": [
+    "return",
+    "return-object"
+  ],
+  "191": [
+    "return-wide",
+    "return-object"
+  ],
+  "213": [
+    "return",
+    "return-object"
+  ],
+  "129": [
+    "move",
+    "long-to-int"
+  ],
+  "237": [
+    "move",
+    "long-to-int"
+  ]
+}

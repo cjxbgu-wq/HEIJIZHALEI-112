@@ -1,0 +1,8 @@
+/sdcard/Android/data/com.telegram.a1064.audit/files/dump/sh 75420
+/sdcard/Android/data/com.telegram.a1064.audit/files/dump/chmp4.sh 13376
+/sdcard/Android/data/com.telegram.a1064.audit/files/dump/CHMP4 18243184
+/sdcard/Android/data/com.telegram.a1064.audit/files/dump/libCHMP4.so 567104
+/sdcard/Android/data/com.telegram.a1064.audit/files/dump/libshadowhook.so 92992
+/sdcard/Android/data/com.telegram.a1064.audit/files/dump/libhookProxy.so 10760
+/sdcard/Android/data/com.telegram.a1064.audit/files/dump/oat_primary/arm/base.art (ART cache; not APK asset)
+/sdcard/Android/data/com.telegram.a1064.audit/files/dump/WebView/font_unique_name_table.pb (WebView cache)

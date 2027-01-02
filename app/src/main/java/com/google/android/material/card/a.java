@@ -13,6 +13,19 @@ import m0.j;
 
 public class a extends pkg_j.a implements Checkable, n {
 
+    public a(android.content.Context context) {
+        this(context, null);
+    }
+
+    public a(android.content.Context context, android.util.AttributeSet attributeSet) {
+        this(context, attributeSet, 0);
+    }
+
+    public a(android.content.Context context, android.util.AttributeSet attributeSet, int i4) {
+        super(context, attributeSet, i4);
+    }
+
+
     /* JADX INFO: renamed from: n, reason: collision with root package name */
     private static final int[] f2863n = {android.R.attr.state_checkable};
 

@@ -245,7 +245,7 @@ public final class c {
         this.f5650d.cancel();
     }
 
-    public final e0 c(a0 a0Var, boolean z4) {
+    public final e0 c(a0 a0Var, boolean z4) throws IOException {
         e3.f.e(a0Var, "request");
         this.f5651e = z4;
         b0 b0VarA = a0Var.a();

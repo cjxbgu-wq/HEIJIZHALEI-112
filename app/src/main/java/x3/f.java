@@ -53,7 +53,7 @@ public class f implements j {
             @Override // x3.i.a
             public j b(SSLSocket sSLSocket) {
                 e3.f.e(sSLSocket, "sslSocket");
-                return f.f6502f.b(sSLSocket.getClass());
+                return f.f6502f.b((Class<? super SSLSocket>) (Class<?>) sSLSocket.getClass());
             }
         }
 
@@ -74,7 +74,11 @@ public class f implements j {
                 }
             }
             e3.f.b(superclass);
-            return new f(superclass);
+            try {
+                return new f(superclass);
+            } catch (NoSuchMethodException e) {
+                throw e3.Throwables.sneaky(e);
+            }
         }
 
         public final i.a c(String str) {

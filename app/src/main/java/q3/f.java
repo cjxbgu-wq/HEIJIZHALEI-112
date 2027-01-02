@@ -43,7 +43,7 @@ public final class f implements d {
         }
 
         @Override // p3.a
-        public long f() throws InterruptedException {
+        public long f() {
             n.a aVar;
             try {
                 aVar = this.f5672e.d();
@@ -53,7 +53,12 @@ public final class f implements d {
             if (!this.f5673f.f5670e.contains(this.f5672e)) {
                 return -1L;
             }
-            this.f5673f.f5671f.put(aVar);
+            try {
+                this.f5673f.f5671f.put(aVar);
+            } catch (InterruptedException e) {
+                Thread.currentThread().interrupt();
+                return -1L;
+            }
             return -1L;
         }
     }
@@ -71,7 +76,12 @@ public final class f implements d {
 
     private final n.a e(long j4, TimeUnit timeUnit) {
         n.a aVarPoll;
-        if (this.f5670e.isEmpty() || (aVarPoll = this.f5671f.poll(j4, timeUnit)) == null) {
+        try {
+            if (this.f5670e.isEmpty() || (aVarPoll = this.f5671f.poll(j4, timeUnit)) == null) {
+                return null;
+            }
+        } catch (InterruptedException e) {
+            Thread.currentThread().interrupt();
             return null;
         }
         this.f5670e.remove(aVarPoll.d());

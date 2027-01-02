@@ -271,7 +271,7 @@ class a0 {
                 if (this.f928i.getMeasuredHeight() <= 0 || this.f928i.getMeasuredWidth() <= 0) {
                     return;
                 }
-                int measuredWidth = Build.VERSION.SDK_INT >= 29 ? this.f928i.isHorizontallyScrollable() : ((Boolean) n(this.f928i, "getHorizontallyScrolling", Boolean.FALSE)).booleanValue() ? 1048576 : (this.f928i.getMeasuredWidth() - this.f928i.getTotalPaddingLeft()) - this.f928i.getTotalPaddingRight();
+                int measuredWidth = (Build.VERSION.SDK_INT >= 29 ? this.f928i.isHorizontallyScrollable() : ((Boolean) n(this.f928i, "getHorizontallyScrolling", Boolean.FALSE)).booleanValue()) ? 1048576 : (this.f928i.getMeasuredWidth() - this.f928i.getTotalPaddingLeft()) - this.f928i.getTotalPaddingRight();
                 int height = (this.f928i.getHeight() - this.f928i.getCompoundPaddingBottom()) - this.f928i.getCompoundPaddingTop();
                 if (measuredWidth <= 0 || height <= 0) {
                     return;

@@ -39,7 +39,7 @@ public class n extends AbstractExecutorService implements Callable<Void> {
     }
 
     @Override // java.util.concurrent.ExecutorService
-    public synchronized boolean awaitTermination(long j4, TimeUnit timeUnit) {
+    public synchronized boolean awaitTermination(long j4, TimeUnit timeUnit) throws InterruptedException {
         FutureTask<Void> futureTask = this.f5985c;
         if (futureTask == null) {
             return true;

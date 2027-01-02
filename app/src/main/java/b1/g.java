@@ -388,22 +388,24 @@ public class g extends Drawable implements n {
     }
 
     private boolean d0(int[] iArr) {
-        boolean z4;
-        int color;
-        int colorForState;
-        int color2;
-        int colorForState2;
-        if (this.f2135b.f2163d == null || color2 == (colorForState2 = this.f2135b.f2163d.getColorForState(iArr, (color2 = this.f2148o.getColor())))) {
-            z4 = false;
-        } else {
-            this.f2148o.setColor(colorForState2);
-            z4 = true;
+        boolean z4 = false;
+        if (this.f2135b.f2163d != null) {
+            int color2 = this.f2148o.getColor();
+            int colorForState2 = this.f2135b.f2163d.getColorForState(iArr, color2);
+            if (color2 != colorForState2) {
+                this.f2148o.setColor(colorForState2);
+                z4 = true;
+            }
         }
-        if (this.f2135b.f2164e == null || color == (colorForState = this.f2135b.f2164e.getColorForState(iArr, (color = this.f2149p.getColor())))) {
-            return z4;
+        if (this.f2135b.f2164e != null) {
+            int color = this.f2149p.getColor();
+            int colorForState = this.f2135b.f2164e.getColorForState(iArr, color);
+            if (color != colorForState) {
+                this.f2149p.setColor(colorForState);
+                return true;
+            }
         }
-        this.f2149p.setColor(colorForState);
-        return true;
+        return z4;
     }
 
     private boolean e0() {

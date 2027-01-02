@@ -44,8 +44,8 @@ public class BottomAppBar extends Toolbar implements CoordinatorLayout.b {
 
     /* JADX INFO: renamed from: j0, reason: collision with root package name */
     private static final int f2754j0 = j.f5041g;
-    private final int Q;
-    private final b1.g R;
+    private final int Q = 0;
+    private final b1.g R = new b1.g();
     private Animator S;
     private Animator T;
     private int U;

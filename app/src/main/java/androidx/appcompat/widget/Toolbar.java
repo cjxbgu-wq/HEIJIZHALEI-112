@@ -162,6 +162,10 @@ public class Toolbar extends ViewGroup {
         }
 
         @Override // androidx.appcompat.view.menu.j
+        public void g(androidx.appcompat.view.menu.j.a aVar) {
+        }
+
+        @Override // androidx.appcompat.view.menu.j
         public void a(androidx.appcompat.view.menu.e eVar, boolean z4) {
         }
 
@@ -1092,7 +1096,7 @@ public class Toolbar extends ViewGroup {
     @Override // android.view.ViewGroup, android.view.View
     protected void onLayout(boolean z4, int i4, int i5, int i6, int i7) {
         int iB;
-        int iC;
+        int iC = 0;
         int iMax;
         int iMin;
         boolean zM;
@@ -1102,11 +1106,11 @@ public class Toolbar extends ViewGroup {
         TextView textView2;
         e eVar;
         e eVar2;
-        boolean z5;
+        boolean z5 = false;
         int i8;
         int i9;
         int paddingTop;
-        int i10;
+        int i10 = 0;
         int i11;
         int i12;
         int i13;
@@ -1120,10 +1124,10 @@ public class Toolbar extends ViewGroup {
         int i20;
         int i21;
         int size;
-        int i22;
+        int i22 = 0;
         int i23;
         int size2;
-        int i24;
+        int i24 = 0;
         int i25;
         int i26;
         int size3;

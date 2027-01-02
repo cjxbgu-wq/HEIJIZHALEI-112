@@ -166,7 +166,6 @@ final class b {
     }
 
     public String toString() {
-        char c5;
         if (g()) {
             return "0";
         }
@@ -184,14 +183,13 @@ final class b {
                 if (iF == 0 || iD != 1) {
                     int i4 = this.f5427a.i(iD);
                     if (i4 == 0) {
-                        c5 = '1';
+                        sb.append('1');
                     } else if (i4 == 1) {
-                        c5 = 'a';
+                        sb.append('a');
                     } else {
                         sb.append("a^");
                         sb.append(i4);
                     }
-                    sb.append(c5);
                 }
                 if (iF != 0) {
                     if (iF == 1) {

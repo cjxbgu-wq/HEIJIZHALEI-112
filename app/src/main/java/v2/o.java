@@ -74,7 +74,7 @@ public class o extends n {
         e3.f.e(list, "<this>");
         int size = list.size();
         if (size != 0) {
-            return size != 1 ? list : n.d(list.get(0));
+            return size != 1 ? (List<T>) (List<?>) list : n.d(list.get(0));
         }
         return i();
     }

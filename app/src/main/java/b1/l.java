@@ -152,8 +152,10 @@ public class l {
                 f5 = rectF.top;
             } else {
                 f4 = rectF.left;
+                f5 = rectF.bottom;
             }
             pointF.set(f4, f5);
+            return;
         }
         f4 = rectF.right;
         f5 = rectF.bottom;

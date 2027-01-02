@@ -1,6 +1,7 @@
 package r3;
 
 import java.io.EOFException;
+import java.io.IOException;
 import java.util.ArrayList;
 import java.util.Collections;
 import java.util.LinkedHashMap;
@@ -38,7 +39,7 @@ public final class e {
             if (j3.u.l(str, uVar.c(i4), true)) {
                 try {
                     c(new b4.d().x(uVar.e(i4)), arrayList);
-                } catch (EOFException e4) {
+                } catch (IOException e4) {
                     w3.h.f6456a.g().j("Unable to parse challenge", 5, e4);
                 }
             }
@@ -59,7 +60,7 @@ public final class e {
     /* JADX WARN: Code duplicated, block: B:35:0x009a  */
     /* JADX WARN: Code duplicated, block: B:36:0x00a1  */
     /* JADX WARN: Code duplicated, block: B:59:0x00c2 A[EDGE_INSN: B:59:0x00c2->B:48:0x00c2 BREAK  A[LOOP:2: B:22:0x0075->B:47:0x00be], SYNTHETIC] */
-    private static final void c(b4.d dVar, List<l3.h> list) {
+    private static final void c(b4.d dVar, List<l3.h> list) throws IOException {
         String strE;
         while (true) {
             String strE2 = null;
@@ -88,7 +89,6 @@ public final class e {
                     while (true) {
                         if (strE3 != null) {
                             if (iC2 != 0) {
-                                break;
                                 break;
                             }
                             if (iC2 <= 1) {
@@ -144,7 +144,7 @@ public final class e {
         }
     }
 
-    private static final String d(b4.d dVar) {
+    private static final String d(b4.d dVar) throws IOException {
         if (!(dVar.H() == 34)) {
             throw new IllegalArgumentException("Failed requirement.".toString());
         }
@@ -168,7 +168,7 @@ public final class e {
         }
     }
 
-    private static final String e(b4.d dVar) {
+    private static final String e(b4.d dVar) throws IOException {
         long jP = dVar.P(f5863b);
         if (jP == -1) {
             jP = dVar.c0();
@@ -193,7 +193,7 @@ public final class e {
         oVar.b(vVar, listE);
     }
 
-    private static final boolean g(b4.d dVar) {
+    private static final boolean g(b4.d dVar) throws IOException {
         boolean z4 = false;
         while (!dVar.z()) {
             byte bN = dVar.N(0L);

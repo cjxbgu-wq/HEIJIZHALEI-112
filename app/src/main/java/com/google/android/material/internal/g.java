@@ -52,7 +52,7 @@ final class g {
         return new g(charSequence, textPaint, i4);
     }
 
-    public StaticLayout a() {
+    public StaticLayout a() throws a {
         if (this.f3162a == null) {
             this.f3162a = "";
         }

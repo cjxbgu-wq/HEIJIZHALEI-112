@@ -132,8 +132,8 @@ public class GridLayoutManager extends LinearLayoutManager {
         }
 
         public int d(int i4, int i5) {
-            int i6;
-            int i7;
+            int i6 = 0;
+            int i7 = 0;
             int iC;
             int iA;
             if (!this.f1747d || (iA = a(this.f1745b, i4)) == -1) {
@@ -202,7 +202,7 @@ public class GridLayoutManager extends LinearLayoutManager {
 
     private void N2(RecyclerView.v vVar, RecyclerView.a0 a0Var, int i4, boolean z4) {
         int i5;
-        int i6;
+        int i6 = 0;
         int i7 = 0;
         int i8 = -1;
         if (z4) {
@@ -239,7 +239,7 @@ public class GridLayoutManager extends LinearLayoutManager {
     }
 
     static int[] Q2(int[] iArr, int i4, int i5) {
-        int i6;
+        int i6 = 0;
         if (iArr == null || iArr.length != i4 + 1 || iArr[iArr.length - 1] != i5) {
             iArr = new int[i4 + 1];
         }
@@ -486,11 +486,11 @@ public class GridLayoutManager extends LinearLayoutManager {
         int iJ2;
         View view2;
         View view3;
-        int i6;
-        int i7;
+        int i6 = 0;
+        int i7 = 0;
         boolean z4;
-        int i8;
-        int i9;
+        int i8 = 0;
+        int i9 = 0;
         RecyclerView.v vVar2 = vVar;
         RecyclerView.a0 a0Var2 = a0Var;
         View viewB = B(view);
@@ -906,11 +906,11 @@ public class GridLayoutManager extends LinearLayoutManager {
         int i4;
         int iF;
         int i5;
-        int i6;
-        int i7;
+        int i6 = 0;
+        int i7 = 0;
         int iF2;
         int iF3;
-        int i8;
+        int i8 = 0;
         int iK;
         int iK2;
         View viewD;
@@ -962,7 +962,7 @@ public class GridLayoutManager extends LinearLayoutManager {
                 c(view, r5);
             }
             j(view, this.P);
-            c3(view, iL, r5);
+            c3(view, iL, r5 != 0);
             int iE = this.f1750u.e(view);
             if (iE > i13) {
                 i13 = iE;

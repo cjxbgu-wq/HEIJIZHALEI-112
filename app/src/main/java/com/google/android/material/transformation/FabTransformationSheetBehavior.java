@@ -25,7 +25,6 @@ public class FabTransformationSheetBehavior extends FabTransformationBehavior {
     }
 
     private void g0(View view, boolean z4) {
-        int iIntValue;
         ViewParent parent = view.getParent();
         if (parent instanceof CoordinatorLayout) {
             CoordinatorLayout coordinatorLayout = (CoordinatorLayout) parent;
@@ -40,11 +39,10 @@ public class FabTransformationSheetBehavior extends FabTransformationBehavior {
                     Map<View, Integer> map = this.f3371i;
                     if (z4) {
                         map.put(childAt, Integer.valueOf(childAt.getImportantForAccessibility()));
-                        iIntValue = 4;
+                        p.j0(childAt, 4);
                     } else if (map != null && map.containsKey(childAt)) {
-                        iIntValue = this.f3371i.get(childAt).intValue();
+                        p.j0(childAt, this.f3371i.get(childAt).intValue());
                     }
-                    p.j0(childAt, iIntValue);
                 }
             }
             if (z4) {

@@ -33,7 +33,7 @@ public final class o implements g0 {
         e3.f.e(inflater, "inflater");
     }
 
-    private final void J() {
+    private final void J() throws IOException {
         int i4 = this.f2382d;
         if (i4 == 0) {
             return;
@@ -43,7 +43,7 @@ public final class o implements g0 {
         this.f2380b.o(remaining);
     }
 
-    public final boolean I() {
+    public final boolean I() throws IOException {
         if (!this.f2381c.needsInput()) {
             return false;
         }
@@ -66,7 +66,7 @@ public final class o implements g0 {
     }
 
     @Override // b4.g0, java.io.Closeable, java.lang.AutoCloseable, java.nio.channels.Channel
-    public void close() {
+    public void close() throws IOException {
         if (this.f2383e) {
             return;
         }

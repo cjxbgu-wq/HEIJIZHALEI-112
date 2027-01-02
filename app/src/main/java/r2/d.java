@@ -59,7 +59,7 @@ public class d extends SurfaceView implements SurfaceHolder.Callback, Camera.Pre
     /* JADX INFO: renamed from: m, reason: collision with root package name */
     long f5835m;
 
-    class a implements Comparator<String> {
+    static class a implements Comparator<String> {
         a() {
         }
 

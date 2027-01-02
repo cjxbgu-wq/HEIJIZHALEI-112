@@ -99,7 +99,7 @@ public class c {
         int i20 = i9;
         int i21 = 0;
         while (i19 != i18) {
-            if ((i21 == i13 ? i13 : 0) == this.f4087a.e(z4 ? i20 : i19, z4 ? i19 : i20)) {
+            if (this.f4087a.e(z4 ? i20 : i19, z4 ? i19 : i20) == (i21 == i13)) {
                 if (i21 == 2) {
                     return o1.a.b(i19, i20, i8, i9);
                 }

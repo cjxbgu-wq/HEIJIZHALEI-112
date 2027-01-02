@@ -134,7 +134,7 @@ public class SwipeDismissBehavior<V extends View> extends CoordinatorLayout.c<V>
 
         @Override // c0.c.AbstractC0023c
         public void j(int i4) {
-            c cVar = SwipeDismissBehavior.this.f2738b;
+            SwipeDismissBehavior.c cVar = SwipeDismissBehavior.this.f2738b;
             if (cVar != null) {
                 cVar.b(i4);
             }
@@ -208,7 +208,7 @@ public class SwipeDismissBehavior<V extends View> extends CoordinatorLayout.c<V>
             }
             p.M(view, width);
             view.setAlpha(0.0f);
-            c cVar = SwipeDismissBehavior.this.f2738b;
+            SwipeDismissBehavior.c cVar = SwipeDismissBehavior.this.f2738b;
             if (cVar != null) {
                 cVar.a(view);
             }

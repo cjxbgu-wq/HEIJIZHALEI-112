@@ -1,5 +1,7 @@
 package s2;
 
+import java.io.IOException;
+
 import java.io.Closeable;
 import java.io.InputStream;
 import java.io.OutputStream;
@@ -61,7 +63,7 @@ public abstract class b implements Closeable {
     }
 
     public interface g {
-        void a(OutputStream outputStream, InputStream inputStream, InputStream inputStream2);
+        void a(OutputStream outputStream, InputStream inputStream, InputStream inputStream2) throws IOException;
     }
 
     public static d I(String... strArr) {

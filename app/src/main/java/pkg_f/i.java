@@ -30,6 +30,16 @@ public class i implements Window.Callback {
     }
 
     @Override // android.view.Window.Callback
+    public void onContentChanged() {
+        this.f3699b.onContentChanged();
+    }
+
+    @Override // android.view.Window.Callback
+    public ActionMode onWindowStartingActionMode(ActionMode.Callback callback) {
+        return this.f3699b.onWindowStartingActionMode(callback);
+    }
+
+    @Override // android.view.Window.Callback
     public boolean dispatchGenericMotionEvent(MotionEvent motionEvent) {
         return this.f3699b.dispatchGenericMotionEvent(motionEvent);
     }

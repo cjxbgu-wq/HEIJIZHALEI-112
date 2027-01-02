@@ -250,7 +250,7 @@ public final class j {
             return this.f6180f;
         }
 
-        public final void M(b4.f fVar, long j4) throws EOFException {
+        public final void M(b4.f fVar, long j4) throws IOException {
             boolean z4;
             boolean z5;
             boolean z6;
@@ -315,7 +315,7 @@ public final class j {
         }
 
         @Override // b4.g0, java.io.Closeable, java.lang.AutoCloseable, java.nio.channels.Channel
-        public void close() {
+        public void close() throws IOException {
             long jC0;
             j jVar = j.this;
             synchronized (jVar) {
@@ -492,7 +492,7 @@ public final class j {
         this.f6161d = j4;
     }
 
-    public final synchronized u B(boolean z4) {
+    public final synchronized u B(boolean z4) throws IOException {
         u uVarRemoveFirst;
         while (true) {
             boolean z5 = true;
@@ -514,7 +514,7 @@ public final class j {
                 if (z5) {
                     this.f6167j.C();
                 }
-                throw th;
+                throw e3.Throwables.sneaky(th);
             }
         }
         if (!(!this.f6163f.isEmpty())) {
@@ -574,7 +574,7 @@ public final class j {
         }
     }
 
-    public final void c() {
+    public final void c() throws IOException {
         boolean z4;
         boolean zV;
         if (s.f5213e && Thread.holdsLock(this)) {
@@ -613,7 +613,7 @@ public final class j {
         }
     }
 
-    public final void e(t3.b bVar, IOException iOException) {
+    public final void e(t3.b bVar, IOException iOException) throws IOException {
         e3.f.e(bVar, "rstStatusCode");
         if (f(bVar, iOException)) {
             this.f6159b.G0(this.f6158a, bVar);
@@ -696,7 +696,7 @@ public final class j {
         return this.f6167j;
     }
 
-    public final void x(b4.f fVar, int i4) {
+    public final void x(b4.f fVar, int i4) throws IOException {
         e3.f.e(fVar, "source");
         if (!s.f5213e || !Thread.holdsLock(this)) {
             this.f6165h.M(fVar, i4);

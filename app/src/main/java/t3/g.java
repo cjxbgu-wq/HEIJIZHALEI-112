@@ -323,7 +323,7 @@ public final class g implements Closeable {
             }
 
             @Override // t3.g.d
-            public void b(t3.j jVar) {
+            public void b(t3.j jVar) throws IOException {
                 e3.f.e(jVar, "stream");
                 jVar.e(t3.b.REFUSED_STREAM, null);
             }
@@ -343,7 +343,7 @@ public final class g implements Closeable {
             e3.f.e(nVar, "settings");
         }
 
-        public abstract void b(t3.j jVar);
+        public abstract void b(t3.j jVar) throws IOException;
     }
 
     public final class e implements t3.i.c, d3.a<u2.l> {
@@ -477,7 +477,7 @@ public final class g implements Closeable {
         }
 
         @Override // t3.i.c
-        public void a(int i4, t3.b bVar, b4.g gVar) {
+        public void a(int i4, t3.b bVar, b4.g gVar) throws IOException {
             int i5;
             Object[] array;
             e3.f.e(bVar, "errorCode");
@@ -498,7 +498,7 @@ public final class g implements Closeable {
         }
 
         @Override // t3.i.c
-        public void b(boolean z4, int i4, int i5, List<t3.d> list) {
+        public void b(boolean z4, int i4, int i5, List<t3.d> list) throws IOException {
             e3.f.e(list, "headerBlock");
             if (this.f6102c.u0(i4)) {
                 this.f6102c.r0(i4, list, z4);
@@ -529,7 +529,7 @@ public final class g implements Closeable {
         }
 
         @Override // t3.i.c
-        public void c(boolean z4, int i4, b4.f fVar, int i5) {
+        public void c(boolean z4, int i4, b4.f fVar, int i5) throws IOException {
             e3.f.e(fVar, "source");
             if (this.f6102c.u0(i4)) {
                 this.f6102c.q0(i4, fVar, i5, z4);
@@ -560,7 +560,7 @@ public final class g implements Closeable {
         }
 
         @Override // t3.i.c
-        public void e(int i4, t3.b bVar) {
+        public void e(int i4, t3.b bVar) throws IOException {
             e3.f.e(bVar, "errorCode");
             if (this.f6102c.u0(i4)) {
                 this.f6102c.t0(i4, bVar);
@@ -573,11 +573,11 @@ public final class g implements Closeable {
         }
 
         @Override // t3.i.c
-        public void f() {
+        public void f() throws IOException {
         }
 
         @Override // t3.i.c
-        public void g(int i4, long j4) {
+        public void g(int i4, long j4) throws IOException {
             Object obj;
             if (i4 == 0) {
                 g gVar = this.f6102c;
@@ -602,13 +602,13 @@ public final class g implements Closeable {
         }
 
         @Override // t3.i.c
-        public void h(int i4, int i5, List<t3.d> list) {
+        public void h(int i4, int i5, List<t3.d> list) throws IOException {
             e3.f.e(list, "requestHeaders");
             this.f6102c.s0(i5, list);
         }
 
         @Override // t3.i.c
-        public void i(boolean z4, int i4, int i5) {
+        public void i(boolean z4, int i4, int i5) throws IOException {
             if (!z4) {
                 p3.c.d(this.f6102c.f6070j, this.f6102c.c0() + " ping", 0L, false, new c(this.f6102c, i4, i5), 6, null);
                 return;
@@ -635,11 +635,11 @@ public final class g implements Closeable {
         }
 
         @Override // t3.i.c
-        public void j(int i4, int i5, int i6, boolean z4) {
+        public void j(int i4, int i5, int i6, boolean z4) throws IOException {
         }
 
         @Override // t3.i.c
-        public void k(boolean z4, n nVar) {
+        public void k(boolean z4, n nVar) throws IOException {
             e3.f.e(nVar, "settings");
             p3.c.d(this.f6102c.f6070j, this.f6102c.c0() + " applyAndAckSettings", 0L, false, new d(z4, nVar), 6, null);
         }
@@ -708,37 +708,20 @@ public final class g implements Closeable {
         	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.visit(FixTypesVisitor.java:94)
          */
         public void m() throws Throwable {
-            t3.b bVar;
-            t3.b bVar2 = t3.b.INTERNAL_ERROR;
+            t3.b bVar = t3.b.INTERNAL_ERROR;
             IOException e4 = null;
             try {
-                try {
-                    this.f6101b.J(this);
-                    while (this.f6101b.I(false, this)) {
-                    }
-                    t3.b bVar3 = t3.b.NO_ERROR;
-                    try {
-                        this.f6102c.Z(bVar3, t3.b.CANCEL, null);
-                        bVar = bVar3;
-                    } catch (IOException e5) {
-                        e4 = e5;
-                        t3.b bVar4 = t3.b.PROTOCOL_ERROR;
-                        g gVar = this.f6102c;
-                        gVar.Z(bVar4, bVar4, e4);
-                        bVar = bVar4;
-                    }
-                } catch (Throwable th) {
-                    this.f6102c.Z(bVar, bVar2, e4);
-                    p.f(this.f6101b);
-                    throw th;
+                this.f6101b.J(this);
+                while (this.f6101b.I(false, this)) {
                 }
-            } catch (IOException e6) {
-                e4 = e6;
-            } catch (Throwable th2) {
-                bVar = bVar2;
-                this.f6102c.Z(bVar, bVar2, e4);
+                bVar = t3.b.NO_ERROR;
+                this.f6102c.Z(bVar, t3.b.CANCEL, null);
+            } catch (IOException e5) {
+                e4 = e5;
+            } catch (Throwable th) {
+                this.f6102c.Z(bVar, t3.b.INTERNAL_ERROR, e4);
                 p.f(this.f6101b);
-                throw th2;
+                throw th;
             }
             p.f(this.f6101b);
         }
@@ -1027,7 +1010,7 @@ public final class g implements Closeable {
         }
     }
 
-    public static /* synthetic */ void B0(g gVar, boolean z4, int i4, Object obj) {
+    public static /* synthetic */ void B0(g gVar, boolean z4, int i4, Object obj) throws IOException {
         if ((i4 & 1) != 0) {
             z4 = true;
         }
@@ -1040,7 +1023,7 @@ public final class g implements Closeable {
         Z(bVar, bVar, iOException);
     }
 
-    private final t3.j o0(int i4, List<t3.d> list, boolean z4) {
+    private final t3.j o0(int i4, List<t3.d> list, boolean z4) throws IOException {
         int i5;
         t3.j jVar;
         boolean z5;
@@ -1077,7 +1060,7 @@ public final class g implements Closeable {
         return jVar;
     }
 
-    public final void A0(boolean z4) {
+    public final void A0(boolean z4) throws IOException {
         if (z4) {
             this.A.I();
             this.A.S(this.f6081u);
@@ -1099,7 +1082,7 @@ public final class g implements Closeable {
         this.f6080t.b(this.f6083w);
     }
 
-    public final void D0(int i4, boolean z4, b4.d dVar, long j4) {
+    public final void D0(int i4, boolean z4, b4.d dVar, long j4) throws IOException {
         long j5;
         long j6;
         int iMin;
@@ -1114,13 +1097,14 @@ public final class g implements Closeable {
                     try {
                         j5 = this.f6084x;
                         j6 = this.f6085y;
-                        if (j5 >= j6) {
-                            if (!this.f6064d.containsKey(Integer.valueOf(i4))) {
-                                throw new IOException("stream closed");
-                            }
-                            e3.f.c(this, "null cannot be cast to non-null type java.lang.Object");
-                            wait();
+                        if (j5 < j6) {
+                            break;
                         }
+                        if (!this.f6064d.containsKey(Integer.valueOf(i4))) {
+                            throw new IOException("stream closed");
+                        }
+                        e3.f.c(this, "null cannot be cast to non-null type java.lang.Object");
+                        wait();
                     } catch (InterruptedException unused) {
                         Thread.currentThread().interrupt();
                         throw new InterruptedIOException();
@@ -1136,7 +1120,7 @@ public final class g implements Closeable {
         }
     }
 
-    public final void E0(int i4, boolean z4, List<t3.d> list) {
+    public final void E0(int i4, boolean z4, List<t3.d> list) throws IOException {
         e3.f.e(list, "alternating");
         this.A.N(z4, i4, list);
     }
@@ -1149,7 +1133,7 @@ public final class g implements Closeable {
         }
     }
 
-    public final void G0(int i4, t3.b bVar) {
+    public final void G0(int i4, t3.b bVar) throws IOException {
         e3.f.e(bVar, "statusCode");
         this.A.R(i4, bVar);
     }
@@ -1229,7 +1213,7 @@ public final class g implements Closeable {
         return this.f6063c;
     }
 
-    public final void flush() {
+    public final void flush() throws IOException {
         this.A.flush();
     }
 
@@ -1268,12 +1252,12 @@ public final class g implements Closeable {
         return this.f6077q >= this.f6076p || j4 < this.f6079s;
     }
 
-    public final t3.j p0(List<t3.d> list, boolean z4) {
+    public final t3.j p0(List<t3.d> list, boolean z4) throws IOException {
         e3.f.e(list, "requestHeaders");
         return o0(0, list, z4);
     }
 
-    public final void q0(int i4, b4.f fVar, int i5, boolean z4) {
+    public final void q0(int i4, b4.f fVar, int i5, boolean z4) throws IOException {
         e3.f.e(fVar, "source");
         b4.d dVar = new b4.d();
         long j4 = i5;
@@ -1339,7 +1323,7 @@ public final class g implements Closeable {
         this.f6082v = nVar;
     }
 
-    public final void z0(t3.b bVar) {
+    public final void z0(t3.b bVar) throws IOException {
         e3.f.e(bVar, "statusCode");
         synchronized (this.A) {
             e3.i iVar = new e3.i();

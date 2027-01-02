@@ -1,5 +1,6 @@
 package b4;
 
+import java.io.IOException;
 import java.nio.ByteBuffer;
 
 public final class z implements e {
@@ -113,12 +114,16 @@ public final class z implements e {
         if (!(!this.f2398d)) {
             throw new IllegalStateException("closed".toString());
         }
-        if (this.f2397c.c0() > 0) {
-            e0 e0Var = this.f2396b;
-            d dVar = this.f2397c;
-            e0Var.F(dVar, dVar.c0());
+        try {
+            if (this.f2397c.c0() > 0) {
+                e0 e0Var = this.f2396b;
+                d dVar = this.f2397c;
+                e0Var.F(dVar, dVar.c0());
+            }
+            this.f2396b.flush();
+        } catch (IOException e) {
+            throw e3.Throwables.sneaky(e);
         }
-        this.f2396b.flush();
     }
 
     @Override // b4.e
@@ -135,9 +140,13 @@ public final class z implements e {
         if (!(!this.f2398d)) {
             throw new IllegalStateException("closed".toString());
         }
-        long jK = this.f2397c.K();
-        if (jK > 0) {
-            this.f2396b.F(this.f2397c, jK);
+        try {
+            long jK = this.f2397c.K();
+            if (jK > 0) {
+                this.f2396b.F(this.f2397c, jK);
+            }
+        } catch (IOException e) {
+            throw e3.Throwables.sneaky(e);
         }
         return this;
     }

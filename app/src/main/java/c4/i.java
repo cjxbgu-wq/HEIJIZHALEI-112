@@ -424,6 +424,10 @@ public final class i {
 
     public static final void j(b4.f fVar) {
         e3.f.e(fVar, "<this>");
-        h(fVar, null);
+        try {
+            h(fVar, null);
+        } catch (IOException e) {
+            throw e3.Throwables.sneaky(e);
+        }
     }
 }

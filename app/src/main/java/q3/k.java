@@ -92,7 +92,7 @@ public final class k implements n {
     }
 
     /* JADX WARN: Multi-variable type inference failed */
-    public static /* synthetic */ q3.b k(k kVar, e0 e0Var, List list, int i4, Object obj) {
+    public static /* synthetic */ q3.b k(k kVar, e0 e0Var, List list, int i4, Object obj) throws java.net.UnknownServiceException {
         if ((i4 & 2) != 0) {
             list = null;
         }

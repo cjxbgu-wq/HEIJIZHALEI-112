@@ -40,7 +40,7 @@ public class e extends c {
     /* JADX INFO: renamed from: m, reason: collision with root package name */
     protected final Method f5521m;
 
-    public e() throws NoSuchMethodException {
+    public e() {
         Method methodT;
         Constructor<?> constructorV;
         Method methodR;
@@ -233,16 +233,16 @@ public class e extends c {
         }
     }
 
-    protected Method q(Class<?> cls) {
+    protected Method q(Class<?> cls) throws NoSuchMethodException {
         return cls.getMethod("abortCreation", new Class[0]);
     }
 
-    protected Method r(Class<?> cls) {
+    protected Method r(Class<?> cls) throws NoSuchMethodException {
         Class<?> cls2 = Integer.TYPE;
         return cls.getMethod("addFontFromAssetManager", AssetManager.class, String.class, cls2, Boolean.TYPE, cls2, cls2, cls2, FontVariationAxis[].class);
     }
 
-    protected Method s(Class<?> cls) {
+    protected Method s(Class<?> cls) throws NoSuchMethodException {
         Class<?> cls2 = Integer.TYPE;
         return cls.getMethod("addFontFromBuffer", ByteBuffer.class, cls2, FontVariationAxis[].class, cls2, cls2);
     }
@@ -254,15 +254,15 @@ public class e extends c {
         return declaredMethod;
     }
 
-    protected Class<?> u() {
+    protected Class<?> u() throws ClassNotFoundException {
         return Class.forName("android.graphics.FontFamily");
     }
 
-    protected Constructor<?> v(Class<?> cls) {
+    protected Constructor<?> v(Class<?> cls) throws NoSuchMethodException {
         return cls.getConstructor(new Class[0]);
     }
 
-    protected Method w(Class<?> cls) {
+    protected Method w(Class<?> cls) throws NoSuchMethodException {
         return cls.getMethod("freeze", new Class[0]);
     }
 }

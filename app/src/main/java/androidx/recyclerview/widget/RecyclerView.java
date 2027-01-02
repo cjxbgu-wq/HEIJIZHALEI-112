@@ -2962,12 +2962,12 @@ public class RecyclerView extends ViewGroup implements pkg_y.i {
         /* JADX WARN: Code duplicated, block: B:95:0x01e6  */
         d0 I(int i4, boolean z4, long j4) {
             d0 d0VarL;
-            boolean z5;
+            boolean z5 = false;
             d0 d0Var;
-            boolean z6;
-            boolean zH;
+            boolean z6 = false;
+            boolean zH = false;
             ViewGroup.LayoutParams layoutParams;
-            p pVar;
+            p pVar = null;
             ViewGroup.LayoutParams layoutParamsGenerateLayoutParams;
             int iM;
             RecyclerView recyclerViewFindNestedRecyclerView;
@@ -4452,7 +4452,7 @@ public class RecyclerView extends ViewGroup implements pkg_y.i {
     /* JADX WARN: Code duplicated, block: B:15:0x005d  */
     /* JADX WARN: Code duplicated, block: B:16:0x0076  */
     private void pullGlows(float f4, float f5, float f6, float f7) {
-        boolean z4;
+        boolean z4 = false;
         EdgeEffect edgeEffect;
         float width;
         float height;
@@ -5926,7 +5926,7 @@ public class RecyclerView extends ViewGroup implements pkg_y.i {
     @Override // android.view.View
     public boolean onGenericMotionEvent(MotionEvent motionEvent) {
         float f4;
-        float axisValue;
+        float axisValue = 0.0f;
         if (this.mLayout != null && !this.mLayoutSuppressed && motionEvent.getAction() == 8) {
             if ((motionEvent.getSource() & 2) != 0) {
                 f4 = this.mLayout.l() ? -motionEvent.getAxisValue(9) : 0.0f;

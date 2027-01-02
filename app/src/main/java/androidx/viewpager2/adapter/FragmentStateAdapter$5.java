@@ -13,6 +13,11 @@ class FragmentStateAdapter$5 implements e {
     /* JADX INFO: renamed from: b, reason: collision with root package name */
     final /* synthetic */ Runnable f2123b;
 
+    FragmentStateAdapter$5(Handler handler, Runnable runnable) {
+        this.f2122a = handler;
+        this.f2123b = runnable;
+    }
+
     @Override // androidx.lifecycle.e
     public void d(g gVar, d.a aVar) {
         if (aVar == d.a.ON_DESTROY) {

@@ -333,11 +333,7 @@ public class b {
         }
         a aVar3 = new a(context, aVar, i5, str);
         if (z4) {
-            try {
-                return ((g) f6234b.e(aVar3, i4)).f6252a;
-            } catch (InterruptedException unused) {
-                return null;
-            }
+            return ((g) f6234b.e(aVar3, i4)).f6252a;
         }
         C0082b c0082b = aVar2 == null ? null : new C0082b(aVar2, handler);
         synchronized (f6235c) {

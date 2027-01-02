@@ -69,7 +69,12 @@ public class w extends v {
         e3.f.e(charSequence2, "prefix");
         e3.f.e(charSequence3, "postfix");
         e3.f.e(charSequence4, "truncated");
-        String string = ((StringBuilder) B(iterable, new StringBuilder(), charSequence, charSequence2, charSequence3, i4, charSequence4, bVar)).toString();
+        String string;
+        try {
+            string = ((StringBuilder) B(iterable, new StringBuilder(), charSequence, charSequence2, charSequence3, i4, charSequence4, bVar)).toString();
+        } catch (IOException e) {
+            throw e3.Throwables.sneaky(e);
+        }
         e3.f.d(string, "toString(...)");
         return string;
     }
@@ -162,11 +167,11 @@ public class w extends v {
             s.t(listO, comparator);
             return listO;
         }
-        Collection collection = (Collection) iterable;
+        Collection<? extends T> collection = (Collection<? extends T>) iterable;
         if (collection.size() <= 1) {
             return N(iterable);
         }
-        Object[] array = collection.toArray(new Object[0]);
+        T[] array = (T[]) collection.toArray(new Object[0]);
         i.m(array, comparator);
         return i.c(array);
     }
@@ -223,7 +228,7 @@ public class w extends v {
         if (size != 1) {
             return P(collection);
         }
-        return n.d(iterable instanceof List ? ((List) iterable).get(0) : iterable.iterator().next());
+        return n.d((T) (iterable instanceof List ? ((List) iterable).get(0) : iterable.iterator().next()));
     }
 
     public static final <T> List<T> O(Iterable<? extends T> iterable) {
@@ -249,7 +254,7 @@ public class w extends v {
         if (size != 1) {
             return (Set) M(iterable, new LinkedHashSet(f0.a(collection.size())));
         }
-        return j0.a(iterable instanceof List ? ((List) iterable).get(0) : iterable.iterator().next());
+        return j0.a((T) (iterable instanceof List ? ((List) iterable).get(0) : iterable.iterator().next()));
     }
 
     public static <T> i3.c<T> x(Iterable<? extends T> iterable) {

@@ -102,7 +102,7 @@ public final class d implements HostnameVerifier {
         if ((listC instanceof Collection) && listC.isEmpty()) {
             return false;
         }
-        Iterator<T> it = listC.iterator();
+        Iterator<?> it = listC.iterator();
         while (it.hasNext()) {
             if (f310a.f(strB, (String) it.next())) {
                 return true;
@@ -117,7 +117,7 @@ public final class d implements HostnameVerifier {
         if ((listC instanceof Collection) && listC.isEmpty()) {
             return false;
         }
-        Iterator<T> it = listC.iterator();
+        Iterator<?> it = listC.iterator();
         while (it.hasNext()) {
             if (f.a(strK, i.k((String) it.next()))) {
                 return true;
@@ -134,7 +134,11 @@ public final class d implements HostnameVerifier {
     public final boolean e(String str, X509Certificate x509Certificate) {
         f.e(str, "host");
         f.e(x509Certificate, "certificate");
-        return i.a(str) ? h(str, x509Certificate) : g(str, x509Certificate);
+        try {
+            return i.a(str) ? h(str, x509Certificate) : g(str, x509Certificate);
+        } catch (EOFException unused) {
+            return false;
+        }
     }
 
     @Override // javax.net.ssl.HostnameVerifier

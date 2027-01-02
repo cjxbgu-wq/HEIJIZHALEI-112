@@ -215,7 +215,7 @@ public final class o {
         return b() || (this.f5751i.isEmpty() ^ true);
     }
 
-    public final b c() {
+    public final b c() throws java.io.IOException {
         if (!a()) {
             throw new NoSuchElementException();
         }

@@ -34,7 +34,7 @@ public final class a {
 
     /* JADX WARN: Multi-variable type inference failed */
     public static Animator a(d dVar, float f4, float f5, float f6) {
-        ObjectAnimator objectAnimatorOfObject = ObjectAnimator.ofObject(dVar, (Property<d, V>) d.c.f5528a, (TypeEvaluator) d.b.f5526b, (Object[]) new d.e[]{new d.e(f4, f5, f6)});
+        ObjectAnimator objectAnimatorOfObject = ObjectAnimator.ofObject(dVar, d.c.f5528a, d.b.f5526b, new d.e[]{new d.e(f4, f5, f6)});
         d.e revealInfo = dVar.getRevealInfo();
         if (revealInfo == null) {
             throw new IllegalStateException("Caller must set a non-null RevealInfo before calling this.");

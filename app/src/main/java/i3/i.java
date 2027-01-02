@@ -77,7 +77,12 @@ public class i extends h {
         e3.f.e(charSequence2, "prefix");
         e3.f.e(charSequence3, "postfix");
         e3.f.e(charSequence4, "truncated");
-        String string = ((StringBuilder) c(cVar, new StringBuilder(), charSequence, charSequence2, charSequence3, i4, charSequence4, bVar)).toString();
+        String string;
+        try {
+            string = ((StringBuilder) c(cVar, new StringBuilder(), charSequence, charSequence2, charSequence3, i4, charSequence4, bVar)).toString();
+        } catch (IOException e4) {
+            throw e3.Throwables.sneaky(e4);
+        }
         e3.f.d(string, "toString(...)");
         return string;
     }

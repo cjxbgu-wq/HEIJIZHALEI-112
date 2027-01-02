@@ -27,7 +27,7 @@ public class z extends TextView implements androidx.core.widget.b {
     private final x f1261d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    private Future<w.b> f1262e;
+    private Future<pkg_w.b> f1262e;
 
     public z(Context context) {
         this(context, null);
@@ -50,7 +50,7 @@ public class z extends TextView implements androidx.core.widget.b {
     }
 
     private void c() {
-        Future<w.b> future = this.f1262e;
+        Future<pkg_w.b> future = this.f1262e;
         if (future != null) {
             try {
                 this.f1262e = null;
@@ -349,7 +349,7 @@ public class z extends TextView implements androidx.core.widget.b {
         androidx.core.widget.i.l(this, i4);
     }
 
-    public void setPrecomputedText(w.b bVar) {
+    public void setPrecomputedText(pkg_w.b bVar) {
         androidx.core.widget.i.m(this, bVar);
     }
 
@@ -396,7 +396,7 @@ public class z extends TextView implements androidx.core.widget.b {
         }
     }
 
-    public void setTextFuture(Future<w.b> future) {
+    public void setTextFuture(Future<pkg_w.b> future) {
         this.f1262e = future;
         if (future != null) {
             requestLayout();

@@ -44,45 +44,37 @@ final class e implements i3.c<g3.f> {
         /* JADX WARN: Code duplicated, block: B:19:0x0099  */
         /* JADX WARN: Code duplicated, block: B:9:0x0024  */
         private final void a() {
-            u2.g gVar;
-            g3.f fVar;
             if (this.f4263d < 0) {
                 this.f4261b = 0;
                 this.f4264e = null;
                 return;
             }
-            int i4 = -1;
             if (e.this.f4259c > 0) {
-                int i5 = this.f4265f + 1;
-                this.f4265f = i5;
-                if (i5 >= e.this.f4259c) {
-                    fVar = new g3.f(this.f4262c, v.H(e.this.f4257a));
-                    this.f4264e = fVar;
-                } else if (this.f4263d > e.this.f4257a.length() && (gVar = (u2.g) e.this.f4260d.a(e.this.f4257a, Integer.valueOf(this.f4263d))) != null) {
+                this.f4265f++;
+                if (this.f4265f >= e.this.f4259c) {
+                    this.f4264e = new g3.f(this.f4262c, v.H(e.this.f4257a));
+                    this.f4263d = -1;
+                    this.f4261b = 1;
+                    return;
+                }
+            }
+            if (this.f4263d > e.this.f4257a.length()) {
+                this.f4264e = new g3.f(this.f4262c, v.H(e.this.f4257a));
+                this.f4263d = -1;
+            } else {
+                u2.g gVar = (u2.g) e.this.f4260d.a(e.this.f4257a, Integer.valueOf(this.f4263d));
+                if (gVar == null) {
+                    this.f4264e = new g3.f(this.f4262c, v.H(e.this.f4257a));
+                    this.f4263d = -1;
+                } else {
                     int iIntValue = ((Number) gVar.a()).intValue();
                     int iIntValue2 = ((Number) gVar.b()).intValue();
                     this.f4264e = g3.l.h(this.f4262c, iIntValue);
                     int i6 = iIntValue + iIntValue2;
                     this.f4262c = i6;
-                    i4 = i6 + (iIntValue2 == 0 ? 1 : 0);
-                } else {
-                    fVar = new g3.f(this.f4262c, v.H(e.this.f4257a));
-                    this.f4264e = fVar;
+                    this.f4263d = i6 + (iIntValue2 == 0 ? 1 : 0);
                 }
-            } else {
-                if (this.f4263d > e.this.f4257a.length()) {
-                    fVar = new g3.f(this.f4262c, v.H(e.this.f4257a));
-                } else {
-                    int iIntValue3 = ((Number) gVar.a()).intValue();
-                    int iIntValue4 = ((Number) gVar.b()).intValue();
-                    this.f4264e = g3.l.h(this.f4262c, iIntValue3);
-                    int i7 = iIntValue3 + iIntValue4;
-                    this.f4262c = i7;
-                    i4 = i7 + (iIntValue4 == 0 ? 1 : 0);
-                }
-                this.f4264e = fVar;
             }
-            this.f4263d = i4;
             this.f4261b = 1;
         }
 
@@ -123,7 +115,7 @@ final class e implements i3.c<g3.f> {
         this.f4257a = charSequence;
         this.f4258b = i4;
         this.f4259c = i5;
-        this.f4260d = cVar;
+        this.f4260d = (d3.c<CharSequence, Integer, u2.g<Integer, Integer>>) (d3.c) cVar;
     }
 
     @Override // i3.c

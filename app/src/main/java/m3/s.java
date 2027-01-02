@@ -125,7 +125,7 @@ public final class s {
     public static final <T> List<T> j(T... tArr) {
         e3.f.e(tArr, "elements");
         Object[] objArr = (Object[]) tArr.clone();
-        List<T> listUnmodifiableList = Collections.unmodifiableList(v2.o.l(Arrays.copyOf(objArr, objArr.length)));
+        List<T> listUnmodifiableList = (List<T>) (List<?>) Collections.unmodifiableList(v2.o.l(Arrays.copyOf(objArr, objArr.length)));
         e3.f.d(listUnmodifiableList, "unmodifiableList(...)");
         return listUnmodifiableList;
     }
@@ -151,7 +151,12 @@ public final class s {
     public static final Charset l(b4.f fVar, Charset charset) {
         e3.f.e(fVar, "<this>");
         e3.f.e(charset, "default");
-        int iK = fVar.k(p.n());
+        int iK;
+        try {
+            iK = fVar.k(p.n());
+        } catch (java.io.IOException e4) {
+            throw e3.Throwables.sneaky(e4);
+        }
         if (iK == -1) {
             return charset;
         }
@@ -192,7 +197,7 @@ public final class s {
     	at jadx.core.dex.visitors.finaly.MarkFinallyVisitor.processTryBlock(MarkFinallyVisitor.java:202)
     	at jadx.core.dex.visitors.finaly.MarkFinallyVisitor.visit(MarkFinallyVisitor.java:135)
      */
-    public static final boolean m(g0 g0Var, int i4, TimeUnit timeUnit) {
+    public static final boolean m(g0 g0Var, int i4, TimeUnit timeUnit) throws java.io.IOException {
         boolean z4;
         e3.f.e(g0Var, "<this>");
         e3.f.e(timeUnit, "timeUnit");
@@ -222,7 +227,7 @@ public final class s {
             } else {
                 h0VarB.d(jNanoTime + jC);
             }
-            throw th;
+            throw e3.Throwables.sneaky(th);
         }
         return z4;
     }

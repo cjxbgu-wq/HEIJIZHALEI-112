@@ -38,9 +38,7 @@ final class b {
             sb.append((char) 29);
             sb2.insert(i6, sb.toString());
         } else {
-            if (i4 != 4) {
-                i5 = i4 == 5 ? 77 : 93;
-            }
+            i5 = i4 == 5 ? 77 : 93;
             sb2.append(e(bArr, 1, i5));
         }
         return new e(bArr, sb2.toString(), null, String.valueOf(i4));

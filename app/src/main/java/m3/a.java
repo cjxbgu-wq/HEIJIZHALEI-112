@@ -87,7 +87,11 @@ public final class a {
                 b4.d dVar = new b4.d();
                 dVar.h(str, i4, i6);
                 b.f5187a.c(dVar, str, i6, i5, z4);
-                return dVar.Z();
+                try {
+                    return dVar.Z();
+                } catch (java.io.IOException e4) {
+                    throw e3.Throwables.sneaky(e4);
+                }
             }
         }
         String strSubstring = str.substring(i4, i5);
@@ -291,7 +295,7 @@ public final class a {
         int iS = s(aVar);
         List<String> listE = aVar.e();
         ArrayList arrayList2 = new ArrayList(v2.p.r(listE, 10));
-        Iterator<T> it = listE.iterator();
+        Iterator<?> it = listE.iterator();
         while (it.hasNext()) {
             arrayList2.add(G(f5185a, (String) it.next(), 0, 0, false, 7, null));
         }
@@ -326,7 +330,7 @@ public final class a {
         return vVar.i().hashCode();
     }
 
-    public final v.a f(v.a aVar, String str) throws EOFException {
+    public final v.a f(v.a aVar, String str) {
         e3.f.e(aVar, "<this>");
         e3.f.e(str, "host");
         String strK = i.k(G(f5185a, str, 0, 0, false, 7, null));
@@ -416,7 +420,7 @@ public final class a {
             boolean z9 = false;
             while (true) {
                 i4 = p.i(str, "@/\\?#", i6, iU);
-                byte bCharAt = i4 != iU ? str.charAt(i4) : b5;
+                byte bCharAt = (byte) (i4 != iU ? str.charAt(i4) : b5);
                 if (bCharAt == b5 || bCharAt == b7 || bCharAt == 47 || bCharAt == 92 || bCharAt == b6) {
                     break;
                 }

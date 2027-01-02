@@ -278,16 +278,16 @@ final class c {
                                 c6 = (char) (c5 + 128);
                                 sb.append(c6);
                                 z4 = false;
+                            } else {
+                                sb.append(c5);
                             }
                         } else if (i7 == 27) {
-                            c5 = 29;
-                        } else {
-                            if (i7 != 30) {
-                                throw h.a();
-                            }
+                            sb.append((char) 29);
+                        } else if (i7 == 30) {
                             z4 = true;
+                        } else {
+                            throw h.a();
                         }
-                        sb.append(c5);
                     } else {
                         if (i5 != 3) {
                             throw h.a();
@@ -372,16 +372,16 @@ final class c {
                                     c6 = (char) (c5 + 128);
                                     sb.append(c6);
                                     z4 = false;
+                                } else {
+                                    sb.append(c5);
                                 }
                             } else if (i6 == 27) {
-                                c5 = 29;
-                            } else {
-                                if (i6 != 30) {
-                                    throw h.a();
-                                }
+                                sb.append((char) 29);
+                            } else if (i6 == 30) {
                                 z4 = true;
+                            } else {
+                                throw h.a();
                             }
-                            sb.append(c5);
                         } else {
                             if (i4 != 3) {
                                 throw h.a();

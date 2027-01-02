@@ -159,11 +159,15 @@ public final class h implements r3.d {
     public u b() {
         j jVar = this.f6141d;
         e3.f.b(jVar);
-        return jVar.C();
+        try {
+            return jVar.C();
+        } catch (IOException e) {
+            throw e3.Throwables.sneaky(e);
+        }
     }
 
     @Override // r3.d
-    public void c() {
+    public void c() throws IOException {
         j jVar = this.f6141d;
         e3.f.b(jVar);
         jVar.o().close();
@@ -187,7 +191,7 @@ public final class h implements r3.d {
     }
 
     @Override // r3.d
-    public void e() {
+    public void e() throws IOException {
         this.f6140c.flush();
     }
 

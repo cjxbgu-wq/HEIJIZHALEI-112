@@ -13,7 +13,7 @@ public class t extends s {
         boolean z4;
         int i5;
         e3.f.e(str, "<this>");
-        b.a(i4);
+        j3.b.a(i4);
         int length = str.length();
         if (length == 0) {
             return null;
@@ -41,7 +41,7 @@ public class t extends s {
         }
         int i9 = -59652323;
         while (i8 < length) {
-            int iB = b.b(str.charAt(i8), i4);
+            int iB = j3.b.b(str.charAt(i8), i4);
             if (iB < 0) {
                 return null;
             }

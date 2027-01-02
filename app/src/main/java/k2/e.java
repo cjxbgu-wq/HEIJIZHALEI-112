@@ -13,7 +13,7 @@ final class e implements InvocationHandler {
     }
 
     @Override // java.lang.reflect.InvocationHandler
-    public Object invoke(Object obj, Method method, Object[] objArr) {
+    public Object invoke(Object obj, Method method, Object[] objArr) throws Throwable {
         String name = method.getName();
         name.hashCode();
         switch (name) {

@@ -325,32 +325,28 @@ public final class e<E> extends c<E> {
 
     @Override // java.util.AbstractList, java.util.List
     public int indexOf(Object obj) {
-        int iK = k(this.f6292b + size());
-        int length = this.f6292b;
-        if (length < iK) {
-            while (length < iK) {
-                if (!e3.f.a(obj, this.f6293c[length])) {
-                    length++;
+        int end = k(this.f6292b + size());
+        int head = this.f6292b;
+        int length = this.f6293c.length;
+        if (head < end) {
+            for (int i4 = head; i4 < end; i4++) {
+                if (e3.f.a(obj, this.f6293c[i4])) {
+                    return i4 - head;
                 }
             }
             return -1;
         }
-        if (length < iK) {
-            return -1;
-        }
-        int length2 = this.f6293c.length;
-        while (length < length2) {
-            if (!e3.f.a(obj, this.f6293c[length])) {
-                length++;
+        for (int i5 = head; i5 < length; i5++) {
+            if (e3.f.a(obj, this.f6293c[i5])) {
+                return i5 - head;
             }
         }
-        for (int i4 = 0; i4 < iK; i4++) {
-            if (e3.f.a(obj, this.f6293c[i4])) {
-                length = i4 + this.f6293c.length;
+        for (int i6 = 0; i6 < end; i6++) {
+            if (e3.f.a(obj, this.f6293c[i6])) {
+                return i6 + length - head;
             }
         }
         return -1;
-        return length - this.f6292b;
     }
 
     @Override // java.util.AbstractCollection, java.util.Collection, java.util.List

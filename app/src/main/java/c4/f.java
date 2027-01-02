@@ -24,7 +24,7 @@ public final class f extends l {
         this.f2465d = z4;
     }
 
-    private final void I(b4.d dVar, long j4) throws EOFException {
+    private final void I(b4.d dVar, long j4) throws IOException {
         b4.d dVar2 = new b4.d();
         dVar2.j0(dVar);
         dVar.F(dVar2, j4);

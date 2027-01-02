@@ -41,7 +41,7 @@ public final class b implements u {
     }
 
     @Override // g1.u
-    public n1.b a(String str, g1.a aVar, int i4, int i5, Map<g, ?> map) {
+    public n1.b a(String str, g1.a aVar, int i4, int i5, Map<g, ?> map) throws g1.v {
         if (str.isEmpty()) {
             throw new IllegalArgumentException("Found empty contents");
         }

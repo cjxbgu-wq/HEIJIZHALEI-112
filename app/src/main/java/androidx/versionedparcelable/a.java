@@ -40,7 +40,7 @@ public abstract class a {
         return cls3;
     }
 
-    private Method d(String str) throws NoSuchMethodException {
+    private Method d(String str) throws NoSuchMethodException, ClassNotFoundException {
         Method method = this.f2111a.get(str);
         if (method != null) {
             return method;

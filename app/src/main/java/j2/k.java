@@ -97,10 +97,6 @@ final class k {
     }
 
     static void f(Context context, List<String> list, a aVar) {
-        int i4;
-        String str;
-        int i5;
-        String str2;
         if (aVar == null) {
             return;
         }
@@ -108,6 +104,7 @@ final class k {
         if (list2.isEmpty()) {
             throw new IllegalStateException("No permissions are registered in the AndroidManifest.xml file");
         }
+        int i4;
         if (c.m()) {
             i4 = context.getApplicationInfo().minSdkVersion;
         } else {
@@ -115,46 +112,43 @@ final class k {
             i4 = eVar != null ? eVar.f4204a : 23;
         }
         for (String str3 : list) {
-            if (!a0.g(str3, "android.permission.NOTIFICATION_SERVICE") && !a0.g(str3, "android.permission.BIND_NOTIFICATION_LISTENER_SERVICE") && !a0.g(str3, "android.permission.BIND_VPN_SERVICE") && !a0.g(str3, "android.permission.PICTURE_IN_PICTURE")) {
-                d(list2, str3);
-                if (a0.g(str3, "android.permission.BODY_SENSORS_BACKGROUND")) {
-                    str = "android.permission.BODY_SENSORS";
-                } else if (!a0.g(str3, "android.permission.ACCESS_BACKGROUND_LOCATION")) {
-                    if (i4 < 33) {
-                        if (a0.g(str3, "android.permission.READ_MEDIA_IMAGES") || a0.g(str3, "android.permission.READ_MEDIA_VIDEO") || a0.g(str3, "android.permission.READ_MEDIA_AUDIO")) {
-                            e(list2, "android.permission.READ_EXTERNAL_STORAGE", 32);
-                        } else if (a0.g(str3, "android.permission.NEARBY_WIFI_DEVICES")) {
-                            e(list2, "android.permission.ACCESS_FINE_LOCATION", 32);
-                        }
+            if (a0.g(str3, "android.permission.NOTIFICATION_SERVICE") || a0.g(str3, "android.permission.BIND_NOTIFICATION_LISTENER_SERVICE") || a0.g(str3, "android.permission.BIND_VPN_SERVICE") || a0.g(str3, "android.permission.PICTURE_IN_PICTURE")) {
+                continue;
+            }
+            d(list2, str3);
+            if (a0.g(str3, "android.permission.BODY_SENSORS_BACKGROUND")) {
+                d(list2, "android.permission.BODY_SENSORS");
+            } else if (!a0.g(str3, "android.permission.ACCESS_BACKGROUND_LOCATION")) {
+                if (i4 < 33) {
+                    if (a0.g(str3, "android.permission.READ_MEDIA_IMAGES") || a0.g(str3, "android.permission.READ_MEDIA_VIDEO") || a0.g(str3, "android.permission.READ_MEDIA_AUDIO")) {
+                        e(list2, "android.permission.READ_EXTERNAL_STORAGE", 32);
+                    } else if (a0.g(str3, "android.permission.NEARBY_WIFI_DEVICES")) {
+                        e(list2, "android.permission.ACCESS_FINE_LOCATION", 32);
                     }
-                    if (i4 < 31) {
-                        if (a0.g(str3, "android.permission.BLUETOOTH_SCAN")) {
-                            e(list2, "android.permission.BLUETOOTH_ADMIN", 30);
-                            e(list2, "android.permission.ACCESS_FINE_LOCATION", 30);
-                        } else if (a0.g(str3, "android.permission.BLUETOOTH_CONNECT")) {
-                            e(list2, "android.permission.BLUETOOTH", 30);
-                        } else if (a0.g(str3, "android.permission.BLUETOOTH_ADVERTISE")) {
-                            e(list2, "android.permission.BLUETOOTH_ADMIN", 30);
-                        }
-                    }
-                    if (i4 < 30 && a0.g(str3, "android.permission.MANAGE_EXTERNAL_STORAGE")) {
-                        i5 = 29;
-                        e(list2, "android.permission.READ_EXTERNAL_STORAGE", 29);
-                        str2 = "android.permission.WRITE_EXTERNAL_STORAGE";
-                    } else if (i4 < 26 && a0.g(str3, "android.permission.READ_PHONE_NUMBERS")) {
-                        i5 = 25;
-                        str2 = "android.permission.READ_PHONE_STATE";
-                    } else if (a0.g(str3, "com.android.permission.GET_INSTALLED_APPS")) {
-                        str = "android.permission.QUERY_ALL_PACKAGES";
-                    }
-                    e(list2, str2, i5);
-                } else if (c.b(context) >= 31) {
-                    e(list2, "android.permission.ACCESS_FINE_LOCATION", 30);
-                    str = "android.permission.ACCESS_COARSE_LOCATION";
-                } else {
-                    d(list2, "android.permission.ACCESS_FINE_LOCATION");
                 }
-                d(list2, str);
+                if (i4 < 31) {
+                    if (a0.g(str3, "android.permission.BLUETOOTH_SCAN")) {
+                        e(list2, "android.permission.BLUETOOTH_ADMIN", 30);
+                        e(list2, "android.permission.ACCESS_FINE_LOCATION", 30);
+                    } else if (a0.g(str3, "android.permission.BLUETOOTH_CONNECT")) {
+                        e(list2, "android.permission.BLUETOOTH", 30);
+                    } else if (a0.g(str3, "android.permission.BLUETOOTH_ADVERTISE")) {
+                        e(list2, "android.permission.BLUETOOTH_ADMIN", 30);
+                    }
+                }
+                if (i4 < 30 && a0.g(str3, "android.permission.MANAGE_EXTERNAL_STORAGE")) {
+                    e(list2, "android.permission.READ_EXTERNAL_STORAGE", 29);
+                    d(list2, "android.permission.WRITE_EXTERNAL_STORAGE");
+                } else if (i4 < 26 && a0.g(str3, "android.permission.READ_PHONE_NUMBERS")) {
+                    e(list2, "android.permission.READ_PHONE_STATE", 25);
+                } else if (a0.g(str3, "com.android.permission.GET_INSTALLED_APPS")) {
+                    d(list2, "android.permission.QUERY_ALL_PACKAGES");
+                }
+            } else if (c.b(context) >= 31) {
+                e(list2, "android.permission.ACCESS_FINE_LOCATION", 30);
+                d(list2, "android.permission.ACCESS_COARSE_LOCATION");
+            } else {
+                d(list2, "android.permission.ACCESS_FINE_LOCATION");
             }
         }
     }

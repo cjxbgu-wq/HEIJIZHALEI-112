@@ -14,6 +14,13 @@ public final class d {
     /* JADX INFO: renamed from: d, reason: collision with root package name */
     private final int f3606d;
 
+    public d(int i4, int i5, int i6, int i7) {
+        this.f3603a = i4;
+        this.f3604b = i5;
+        this.f3605c = i6;
+        this.f3606d = i7;
+    }
+
     public int a() {
         return this.f3604b;
     }

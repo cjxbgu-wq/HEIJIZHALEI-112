@@ -46,6 +46,13 @@ class e extends Drawable {
     /* JADX INFO: renamed from: k, reason: collision with root package name */
     private PorterDuff.Mode f4171k;
 
+    e(ColorStateList colorStateList) {
+        this.f4162b = new Paint(5);
+        this.f4163c = new RectF();
+        this.f4164d = new Rect();
+        e(colorStateList);
+    }
+
     private PorterDuffColorFilter a(ColorStateList colorStateList, PorterDuff.Mode mode) {
         if (colorStateList == null || mode == null) {
             return null;

@@ -1,6 +1,7 @@
 package b4;
 
 import java.io.Closeable;
+import java.io.IOException;
 import java.util.concurrent.locks.ReentrantLock;
 
 public abstract class h implements Closeable {
@@ -40,7 +41,7 @@ public abstract class h implements Closeable {
         }
 
         @Override // b4.g0, java.io.Closeable, java.lang.AutoCloseable, java.nio.channels.Channel
-        public void close() {
+        public void close() throws IOException {
             if (this.f2348d) {
                 return;
             }
@@ -63,7 +64,7 @@ public abstract class h implements Closeable {
         }
 
         @Override // b4.g0
-        public long u(d dVar, long j4) {
+        public long u(d dVar, long j4) throws IOException {
             e3.f.e(dVar, "sink");
             if (!(!this.f2348d)) {
                 throw new IllegalStateException("closed".toString());
@@ -81,7 +82,7 @@ public abstract class h implements Closeable {
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public final long P(long j4, d dVar, long j5) {
+    public final long P(long j4, d dVar, long j5) throws IOException {
         if (!(j5 >= 0)) {
             throw new IllegalArgumentException(("byteCount < 0: " + j5).toString());
         }
@@ -114,13 +115,13 @@ public abstract class h implements Closeable {
         return this.f2345e;
     }
 
-    protected abstract void M();
+    protected abstract void M() throws IOException;
 
-    protected abstract int N(long j4, byte[] bArr, int i4, int i5);
+    protected abstract int N(long j4, byte[] bArr, int i4, int i5) throws IOException;
 
-    protected abstract long O();
+    protected abstract long O() throws IOException;
 
-    public final long Q() {
+    public final long Q() throws IOException {
         ReentrantLock reentrantLock = this.f2345e;
         reentrantLock.lock();
         try {
@@ -153,7 +154,7 @@ public abstract class h implements Closeable {
     }
 
     @Override // java.io.Closeable, java.lang.AutoCloseable
-    public final void close() {
+    public final void close() throws IOException {
         ReentrantLock reentrantLock = this.f2345e;
         reentrantLock.lock();
         try {

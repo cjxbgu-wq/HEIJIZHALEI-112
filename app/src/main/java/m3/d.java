@@ -21,7 +21,11 @@ public final class d {
                 b4.d dVar = new b4.d();
                 dVar.h(str, i4, iCharCount);
                 c(dVar, str, iCharCount, i5, str2, z4, z5, z6, z7, charset);
-                return dVar.Z();
+                try {
+                    return dVar.Z();
+                } catch (java.io.IOException e4) {
+                    throw e3.Throwables.sneaky(e4);
+                }
             }
             iCharCount += Character.charCount(iCodePointAt);
         }
@@ -57,7 +61,12 @@ public final class d {
                         dVar2.p0(str, iCharCount, Character.charCount(iCodePointAt) + iCharCount, charset);
                     }
                     while (!dVar2.z()) {
-                        int iH = dVar2.H() & 255;
+                        int iH;
+                        try {
+                            iH = dVar2.H() & 255;
+                        } catch (java.io.IOException e5) {
+                            throw e3.Throwables.sneaky(e5);
+                        }
                         dVar.B(37);
                         a aVar = a.f5185a;
                         dVar.B(aVar.A()[(iH >> 4) & 15]);

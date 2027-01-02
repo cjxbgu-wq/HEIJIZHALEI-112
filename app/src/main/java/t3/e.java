@@ -167,7 +167,7 @@ public final class e {
             return i4 >= 0 && i4 <= e.f6036a.c().length - 1;
         }
 
-        private final int i() {
+        private final int i() throws IOException {
             return p.b(this.f6042d.H(), 255);
         }
 
@@ -190,11 +190,11 @@ public final class e {
             throw new IOException("Header index too large " + (i4 + 1));
         }
 
-        private final void n(int i4) {
+        private final void n(int i4) throws IOException {
             g(-1, new d(f(i4), j()));
         }
 
-        private final void o() {
+        private final void o() throws IOException {
             g(-1, new d(e.f6036a.a(j()), j()));
         }
 
@@ -212,7 +212,7 @@ public final class e {
             return listN;
         }
 
-        public final b4.g j() {
+        public final b4.g j() throws IOException {
             int i4 = i();
             boolean z4 = (i4 & 128) == 128;
             long jM = m(i4, 127);
@@ -251,7 +251,7 @@ public final class e {
             }
         }
 
-        public final int m(int i4, int i5) {
+        public final int m(int i4, int i5) throws IOException {
             int i6 = i4 & i5;
             if (i6 < i5) {
                 return i6;
@@ -405,7 +405,7 @@ public final class e {
         }
 
         /* JADX WARN: Code duplicated, block: B:7:0x002d  */
-        public final void f(b4.g gVar) {
+        public final void f(b4.g gVar) throws IOException {
             int iY;
             int i4;
             e3.f.e(gVar, "data");
@@ -430,7 +430,7 @@ public final class e {
         }
 
         /* JADX WARN: Code duplicated, block: B:25:0x0086  */
-        public final void g(List<d> list) {
+        public final void g(List<d> list) throws IOException {
             int length;
             int length2;
             e3.f.e(list, "headerBlock");

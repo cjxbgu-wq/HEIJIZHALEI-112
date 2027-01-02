@@ -24,31 +24,21 @@ final class n extends c {
 
     @Override // t1.c
     int c(char c5, StringBuilder sb) {
-        char c6;
-        int i4;
         if (c5 == '\r') {
-            c6 = 0;
+            sb.append((char) 0);
+        } else if (c5 == ' ') {
+            sb.append((char) 3);
+        } else if (c5 == '*') {
+            sb.append((char) 1);
+        } else if (c5 == '>') {
+            sb.append((char) 2);
+        } else if (c5 >= '0' && c5 <= '9') {
+            sb.append((char) ((c5 - '0') + 4));
+        } else if (c5 >= 'A' && c5 <= 'Z') {
+            sb.append((char) ((c5 - 'A') + 14));
         } else {
-            if (c5 != ' ') {
-                if (c5 == '*') {
-                    sb.append((char) 1);
-                } else if (c5 != '>') {
-                    if (c5 >= '0' && c5 <= '9') {
-                        i4 = (c5 - '0') + 4;
-                    } else if (c5 < 'A' || c5 > 'Z') {
-                        j.e(c5);
-                    } else {
-                        i4 = (c5 - 'A') + 14;
-                    }
-                    c6 = (char) i4;
-                } else {
-                    c6 = 2;
-                }
-                return 1;
-            }
-            c6 = 3;
+            j.e(c5);
         }
-        sb.append(c6);
         return 1;
     }
 

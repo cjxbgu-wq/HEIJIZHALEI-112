@@ -38,19 +38,19 @@ public class ExtendedFloatingActionButton extends MaterialButton implements Coor
 
 
     /* JADX INFO: renamed from: s, reason: collision with root package name */
-    private final com.google.android.material.floatingactionbutton.c f3023s;
+    private final com.google.android.material.floatingactionbutton.c f3023s = null;
 
     /* JADX INFO: renamed from: t, reason: collision with root package name */
-    private final com.google.android.material.floatingactionbutton.c f3024t;
+    private final com.google.android.material.floatingactionbutton.c f3024t = null;
 
     /* JADX INFO: renamed from: u, reason: collision with root package name */
-    private final com.google.android.material.floatingactionbutton.c f3025u;
+    private final com.google.android.material.floatingactionbutton.c f3025u = null;
 
     /* JADX INFO: renamed from: v, reason: collision with root package name */
-    private final com.google.android.material.floatingactionbutton.c f3026v;
+    private final com.google.android.material.floatingactionbutton.c f3026v = null;
 
     /* JADX INFO: renamed from: w, reason: collision with root package name */
-    private final CoordinatorLayout.c<ExtendedFloatingActionButton> f3027w;
+    private final CoordinatorLayout.c<ExtendedFloatingActionButton> f3027w = new ExtendedFloatingActionButtonBehavior<>();
 
     /* JADX INFO: renamed from: x, reason: collision with root package name */
     private boolean f3028x;

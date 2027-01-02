@@ -1,6 +1,8 @@
 package b4;
 
 import java.io.File;
+import java.io.FileNotFoundException;
+import java.io.IOException;
 import java.io.InputStream;
 import java.net.Socket;
 
@@ -17,11 +19,11 @@ public final class t {
         return u.b(assertionError);
     }
 
-    public static final e0 d(Socket socket) {
+    public static final e0 d(Socket socket) throws IOException {
         return u.c(socket);
     }
 
-    public static final g0 e(File file) {
+    public static final g0 e(File file) throws FileNotFoundException {
         return u.d(file);
     }
 
@@ -29,7 +31,7 @@ public final class t {
         return u.e(inputStream);
     }
 
-    public static final g0 g(Socket socket) {
+    public static final g0 g(Socket socket) throws IOException {
         return u.f(socket);
     }
 }

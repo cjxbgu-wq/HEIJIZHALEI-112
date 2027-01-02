@@ -47,7 +47,7 @@ final class d<T> implements Collection<T>, f3.a {
         if (collection.isEmpty()) {
             return true;
         }
-        Iterator<T> it = collection.iterator();
+        Iterator<?> it = collection.iterator();
         while (it.hasNext()) {
             if (!contains(it.next())) {
                 return false;

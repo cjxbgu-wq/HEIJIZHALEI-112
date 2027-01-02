@@ -29,7 +29,7 @@ public class e {
         }
     }
 
-    private static InvocationHandler b() {
+    private static InvocationHandler b() throws ClassNotFoundException, NoSuchMethodException, IllegalAccessException, InvocationTargetException {
         return (InvocationHandler) Class.forName("org.chromium.support_lib_glue.SupportLibReflectionUtil", false, d()).getDeclaredMethod("createWebViewProviderFactory", new Class[0]).invoke(null, new Object[0]);
     }
 

@@ -15,61 +15,46 @@ public final class f extends s {
     }
 
     private static String i(String str) {
-        String str2;
-        int i4;
-        int i5;
         int length = str.length();
         StringBuilder sb = new StringBuilder();
         for (int i6 = 0; i6 < length; i6++) {
             char cCharAt = str.charAt(i6);
-            if (cCharAt != 0) {
-                if (cCharAt != ' ') {
-                    if (cCharAt == '@') {
-                        str2 = "%V";
-                    } else if (cCharAt == '`') {
-                        str2 = "%W";
-                    } else if (cCharAt != '-' && cCharAt != '.') {
-                        if (cCharAt <= 26) {
-                            sb.append('$');
-                            i4 = cCharAt - 1;
-                        } else if (cCharAt < ' ') {
-                            sb.append('%');
-                            i4 = cCharAt - 27;
-                        } else if (cCharAt <= ',' || cCharAt == '/' || cCharAt == ':') {
-                            sb.append('/');
-                            i4 = cCharAt - '!';
-                        } else {
-                            if (cCharAt <= '9') {
-                                i5 = (cCharAt - '0') + 48;
-                            } else if (cCharAt <= '?') {
-                                sb.append('%');
-                                i5 = (cCharAt - ';') + 70;
-                            } else if (cCharAt <= 'Z') {
-                                i4 = cCharAt - 'A';
-                            } else if (cCharAt <= '_') {
-                                sb.append('%');
-                                i5 = (cCharAt - '[') + 75;
-                            } else if (cCharAt <= 'z') {
-                                sb.append('+');
-                                i4 = cCharAt - 'a';
-                            } else {
-                                if (cCharAt > 127) {
-                                    throw new IllegalArgumentException("Requested content contains a non-encodable character: '" + str.charAt(i6) + "'");
-                                }
-                                sb.append('%');
-                                i5 = (cCharAt - '{') + 80;
-                            }
-                            cCharAt = (char) i5;
-                        }
-                        i5 = i4 + 65;
-                        cCharAt = (char) i5;
-                    }
-                }
+            if (cCharAt == 0) {
+                sb.append("%U");
+            } else if (cCharAt == ' ' || cCharAt == '-' || cCharAt == '.') {
                 sb.append(cCharAt);
+            } else if (cCharAt == '@') {
+                sb.append("%V");
+            } else if (cCharAt == '`') {
+                sb.append("%W");
+            } else if (cCharAt <= 26) {
+                sb.append('$');
+                sb.append((char) ('A' + (cCharAt - 1)));
+            } else if (cCharAt < ' ') {
+                sb.append('%');
+                sb.append((char) ('A' + (cCharAt - 27)));
+            } else if (cCharAt <= ',' || cCharAt == '/' || cCharAt == ':') {
+                sb.append('/');
+                sb.append((char) ('A' + (cCharAt - '!')));
+            } else if (cCharAt <= '9') {
+                sb.append(cCharAt);
+            } else if (cCharAt <= '?') {
+                sb.append('%');
+                sb.append((char) ('F' + (cCharAt - ';')));
+            } else if (cCharAt <= 'Z') {
+                sb.append(cCharAt);
+            } else if (cCharAt <= '_') {
+                sb.append('%');
+                sb.append((char) ('K' + (cCharAt - '[')));
+            } else if (cCharAt <= 'z') {
+                sb.append('+');
+                sb.append((char) ('A' + (cCharAt - 'a')));
+            } else if (cCharAt <= 127) {
+                sb.append('%');
+                sb.append((char) ('P' + (cCharAt - '{')));
             } else {
-                str2 = "%U";
+                throw new IllegalArgumentException("Requested content contains a non-encodable character: '" + str.charAt(i6) + "'");
             }
-            sb.append(str2);
         }
         return sb.toString();
     }

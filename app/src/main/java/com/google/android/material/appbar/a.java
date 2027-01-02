@@ -87,34 +87,24 @@ abstract class a<V extends View> extends c<V> {
     /* JADX WARN: Code duplicated, block: B:37:? A[ADDED_TO_REGION, RETURN, SYNTHETIC] */
     @Override // androidx.coordinatorlayout.widget.CoordinatorLayout.c
     public boolean D(CoordinatorLayout coordinatorLayout, V v4, MotionEvent motionEvent) {
-        boolean z4;
-        VelocityTracker velocityTracker;
-        VelocityTracker velocityTracker2;
+        boolean z4 = false;
         int actionMasked = motionEvent.getActionMasked();
         if (actionMasked == 1) {
-            VelocityTracker velocityTracker3 = this.f2713j;
-            if (velocityTracker3 != null) {
-                velocityTracker3.addMovement(motionEvent);
+            VelocityTracker velocityTracker = this.f2713j;
+            if (velocityTracker != null) {
+                velocityTracker.addMovement(motionEvent);
                 this.f2713j.computeCurrentVelocity(1000);
                 J(coordinatorLayout, v4, -L(v4), 0, this.f2713j.getYVelocity(this.f2710g));
                 z4 = true;
             }
             this.f2709f = false;
             this.f2710g = -1;
-            velocityTracker = this.f2713j;
-            if (velocityTracker != null) {
-                velocityTracker.recycle();
+            VelocityTracker velocityTracker2 = this.f2713j;
+            if (velocityTracker2 != null) {
+                velocityTracker2.recycle();
                 this.f2713j = null;
             }
-            velocityTracker2 = this.f2713j;
-            if (velocityTracker2 != null) {
-                velocityTracker2.addMovement(motionEvent);
-            }
-            if (this.f2709f) {
-                return true;
-            }
-        }
-        if (actionMasked == 2) {
+        } else if (actionMasked == 2) {
             int iFindPointerIndex = motionEvent.findPointerIndex(this.f2710g);
             if (iFindPointerIndex == -1) {
                 return false;
@@ -123,34 +113,24 @@ abstract class a<V extends View> extends c<V> {
             int i4 = this.f2711h - y4;
             this.f2711h = y4;
             O(coordinatorLayout, v4, i4, K(v4), 0);
-        } else if (actionMasked != 3) {
-            if (actionMasked == 6) {
-                int i5 = motionEvent.getActionIndex() == 0 ? 1 : 0;
-                this.f2710g = motionEvent.getPointerId(i5);
-                this.f2711h = (int) (motionEvent.getY(i5) + 0.5f);
+        } else if (actionMasked == 3) {
+            this.f2709f = false;
+            this.f2710g = -1;
+            VelocityTracker velocityTracker3 = this.f2713j;
+            if (velocityTracker3 != null) {
+                velocityTracker3.recycle();
+                this.f2713j = null;
             }
+        } else if (actionMasked == 6) {
+            int i5 = motionEvent.getActionIndex() == 0 ? 1 : 0;
+            this.f2710g = motionEvent.getPointerId(i5);
+            this.f2711h = (int) (motionEvent.getY(i5) + 0.5f);
         }
-        z4 = false;
-        velocityTracker2 = this.f2713j;
-        if (velocityTracker2 != null) {
-            velocityTracker2.addMovement(motionEvent);
+        VelocityTracker velocityTracker4 = this.f2713j;
+        if (velocityTracker4 != null) {
+            velocityTracker4.addMovement(motionEvent);
         }
-        return !this.f2709f || z4;
-        z4 = false;
-        this.f2709f = false;
-        this.f2710g = -1;
-        velocityTracker = this.f2713j;
-        if (velocityTracker != null) {
-            velocityTracker.recycle();
-            this.f2713j = null;
-        }
-        velocityTracker2 = this.f2713j;
-        if (velocityTracker2 != null) {
-            velocityTracker2.addMovement(motionEvent);
-        }
-        if (this.f2709f) {
-            return true;
-        }
+        return this.f2709f || z4;
     }
 
     boolean H(V v4) {

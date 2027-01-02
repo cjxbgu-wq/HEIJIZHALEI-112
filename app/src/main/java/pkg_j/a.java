@@ -38,10 +38,10 @@ public class a extends FrameLayout {
     int f4158e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    final Rect f4159f;
+    final Rect f4159f = new Rect();
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    private final c f4160g;
+    private final c f4160g = null;
 
     static {
         b bVar = new b();

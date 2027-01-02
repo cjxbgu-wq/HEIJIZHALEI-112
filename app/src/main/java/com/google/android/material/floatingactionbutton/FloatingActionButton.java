@@ -27,6 +27,22 @@ import pkg_y.p;
 
 public class FloatingActionButton extends k implements v0.a, n, CoordinatorLayout.b {
 
+    public FloatingActionButton(android.content.Context context) {
+        this(context, null);
+    }
+
+    public FloatingActionButton(android.content.Context context, android.util.AttributeSet attributeSet) {
+        this(context, attributeSet, 0);
+    }
+
+    public FloatingActionButton(android.content.Context context, android.util.AttributeSet attributeSet, int i4) {
+        super(context, attributeSet, i4);
+        this.f3046m = new Rect();
+        this.f3047n = new Rect();
+        this.f3048o = new androidx.appcompat.widget.n(this);
+    }
+
+
     /* JADX INFO: renamed from: q, reason: collision with root package name */
     private static final int f3035q = j.f5038d;
 

@@ -54,7 +54,7 @@ public final class e extends h {
         }
 
         @Override // java.lang.reflect.InvocationHandler
-        public Object invoke(Object obj, Method method, Object[] objArr) {
+        public Object invoke(Object obj, Method method, Object[] objArr) throws Throwable {
             e3.f.e(obj, "proxy");
             e3.f.e(method, "method");
             if (objArr == null) {
@@ -87,19 +87,13 @@ public final class e extends h {
             e3.f.c(obj3, "null cannot be cast to non-null type kotlin.collections.List<*>");
             List list = (List) obj3;
             int size = list.size();
-            if (size >= 0) {
-                int i4 = 0;
-                while (true) {
-                    Object obj4 = list.get(i4);
-                    e3.f.c(obj4, "null cannot be cast to non-null type kotlin.String");
-                    String str = (String) obj4;
-                    if (this.f6447a.contains(str)) {
-                        this.f6449c = str;
-                        return str;
-                    }
-                    if (i4 != size) {
-                        i4++;
-                    }
+            for (int i4 = 0; i4 <= size; i4++) {
+                Object obj4 = list.get(i4);
+                e3.f.c(obj4, "null cannot be cast to non-null type kotlin.String");
+                String str = (String) obj4;
+                if (this.f6447a.contains(str)) {
+                    this.f6449c = str;
+                    return str;
                 }
             }
             String str2 = this.f6447a.get(0);

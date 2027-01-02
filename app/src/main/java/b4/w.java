@@ -1,5 +1,6 @@
 package b4;
 
+import java.io.IOException;
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.List;
@@ -24,7 +25,7 @@ public final class w extends v2.b<g> implements RandomAccess {
             this();
         }
 
-        private final void a(long j4, d dVar, int i4, List<? extends g> list, int i5, int i6, List<Integer> list2) {
+        private final void a(long j4, d dVar, int i4, List<? extends g> list, int i5, int i6, List<Integer> list2) throws IOException {
             int i7;
             int i8;
             int i9;
@@ -124,7 +125,7 @@ public final class w extends v2.b<g> implements RandomAccess {
             dVar.j0(dVar3);
         }
 
-        static /* synthetic */ void b(a aVar, long j4, d dVar, int i4, List list, int i5, int i6, List list2, int i7, Object obj) {
+        static /* synthetic */ void b(a aVar, long j4, d dVar, int i4, List list, int i5, int i6, List list2, int i7, Object obj) throws IOException {
             aVar.a((i7 & 1) != 0 ? 0L : j4, dVar, (i7 & 4) != 0 ? 0 : i4, list, (i7 & 16) != 0 ? 0 : i5, (i7 & 32) != 0 ? list.size() : i6, list2);
         }
 
@@ -132,7 +133,7 @@ public final class w extends v2.b<g> implements RandomAccess {
             return dVar.c0() / ((long) 4);
         }
 
-        public final w d(g... gVarArr) {
+        public final w d(g... gVarArr) throws IOException {
             e3.f.e(gVarArr, "byteStrings");
             int i4 = 0;
             e3.d dVar = null;

@@ -29,7 +29,7 @@ public abstract class d implements l2.a {
     private float f4405h;
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    private int f4406i = android.R.style.Animation.Toast;
+    private int f4406i = android.R.style.Animation_Toast;
 
     /* JADX INFO: renamed from: j, reason: collision with root package name */
     private int f4407j = 2000;

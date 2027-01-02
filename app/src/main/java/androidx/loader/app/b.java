@@ -34,6 +34,11 @@ class b extends androidx.loader.app.a {
         /* JADX INFO: renamed from: m, reason: collision with root package name */
         private g f1738m;
 
+        a(int i4, Bundle bundle) {
+            this.f1736k = i4;
+            this.f1737l = bundle;
+        }
+
         @Override // androidx.lifecycle.LiveData
         protected void d() {
             if (b.f1733c) {

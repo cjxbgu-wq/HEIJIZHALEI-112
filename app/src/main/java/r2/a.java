@@ -413,115 +413,63 @@ public class a extends Fragment implements View.OnClickListener {
         /* JADX WARN: Code duplicated, block: B:79:0x00e2 A[EXC_TOP_SPLITTER, SYNTHETIC] */
         /* JADX WARN: Code duplicated, block: B:85:0x0079 A[EXC_TOP_SPLITTER, SYNTHETIC] */
         public static String a(Context context, String str, ByteBuffer byteBuffer) throws Throwable {
-            FileOutputStream fileOutputStream;
-            String absolutePath;
-            OutputStream outputStreamOpenOutputStream;
-            String string;
-            FileOutputStream fileOutputStream2 = null;
-            OutputStream outputStream = null;
-            OutputStream outputStream2 = null;
-            FileOutputStream fileOutputStream3 = null;
-            try {
-                if (Build.VERSION.SDK_INT >= 29) {
-                    String str2 = Environment.DIRECTORY_PICTURES;
+            if (Build.VERSION.SDK_INT >= 29) {
+                OutputStream outputStream = null;
+                try {
                     ContentValues contentValues = new ContentValues();
                     contentValues.put("_display_name", str);
                     contentValues.put("mime_type", "image/png");
-                    contentValues.put("relative_path", str2);
+                    contentValues.put("relative_path", Environment.DIRECTORY_PICTURES);
                     Uri uriInsert = context.getContentResolver().insert(MediaStore.Images.Media.EXTERNAL_CONTENT_URI, contentValues);
-                    if (uriInsert != null) {
-                        try {
-                            outputStreamOpenOutputStream = context.getContentResolver().openOutputStream(uriInsert);
-                            try {
-                                try {
-                                    byte[] bArr = new byte[byteBuffer.remaining()];
-                                    byteBuffer.get(bArr);
-                                    outputStreamOpenOutputStream.write(bArr);
-                                    outputStreamOpenOutputStream.flush();
-                                    string = uriInsert.toString();
-                                    outputStream = outputStreamOpenOutputStream;
-                                } catch (IOException e4) {
-                                    e4.printStackTrace();
-                                    if (outputStreamOpenOutputStream == null) {
-                                        return null;
-                                    }
-                                    outputStreamOpenOutputStream.close();
-                                    return null;
-                                }
-                            } catch (Throwable th) {
-                                outputStream2 = outputStreamOpenOutputStream;
-                                if (outputStream2 != null) {
-                                    try {
-                                        outputStream2.close();
-                                    } catch (IOException e5) {
-                                        e5.printStackTrace();
-                                    }
-                                }
-                                throw th;
-                            }
-                        } catch (IOException e6) {
-                            outputStreamOpenOutputStream = null;
-                        } catch (Throwable th2) {
-                            if (outputStream2 != null) {
-                                outputStream2.close();
-                            }
-                            throw th2;
-                        }
-                    } else {
-                        string = null;
+                    if (uriInsert == null) {
+                        return null;
                     }
+                    outputStream = context.getContentResolver().openOutputStream(uriInsert);
+                    if (outputStream == null) {
+                        return null;
+                    }
+                    byte[] bArr = new byte[byteBuffer.remaining()];
+                    byteBuffer.get(bArr);
+                    outputStream.write(bArr);
+                    outputStream.flush();
+                    return uriInsert.toString();
+                } catch (IOException e4) {
+                    e4.printStackTrace();
+                    return null;
+                } finally {
                     if (outputStream != null) {
                         try {
                             outputStream.close();
-                        } catch (IOException e7) {
-                            e7.printStackTrace();
+                        } catch (IOException e5) {
+                            e5.printStackTrace();
                         }
                     }
-                    return string;
                 }
-                try {
-                    File externalStoragePublicDirectory = Environment.getExternalStoragePublicDirectory(Environment.DIRECTORY_PICTURES);
-                    if (externalStoragePublicDirectory.exists() || externalStoragePublicDirectory.mkdir()) {
-                        File file = new File(externalStoragePublicDirectory, str);
-                        FileOutputStream fileOutputStream4 = new FileOutputStream(file);
-                        try {
-                            byte[] bArr2 = new byte[byteBuffer.remaining()];
-                            byteBuffer.get(bArr2);
-                            fileOutputStream4.write(bArr2);
-                            fileOutputStream4.flush();
-                            fileOutputStream3 = fileOutputStream4;
-                            absolutePath = file.getAbsolutePath();
-                        } catch (IOException e8) {
-                            e8.printStackTrace();
-                            fileOutputStream = fileOutputStream4;
-                            try {
-                                if (fileOutputStream != null) {
-                                    fileOutputStream.close();
-                                }
-                            } catch (IOException e9) {
-                                e9.printStackTrace();
-                            }
-                            return null;
-                        }
-                    } else {
-                        absolutePath = null;
-                    }
-                    if (fileOutputStream3 != null) {
-                        try {
-                            fileOutputStream3.close();
-                        } catch (IOException e10) {
-                            e10.printStackTrace();
-                        }
-                    }
-                    return absolutePath;
-                } catch (IOException e11) {
-                    fileOutputStream = null;
-                } catch (Throwable th5) {
+            }
+            FileOutputStream fileOutputStream = null;
+            try {
+                File externalStoragePublicDirectory = Environment.getExternalStoragePublicDirectory(Environment.DIRECTORY_PICTURES);
+                if (!externalStoragePublicDirectory.exists() && !externalStoragePublicDirectory.mkdir()) {
+                    return null;
                 }
+                File file = new File(externalStoragePublicDirectory, str);
+                fileOutputStream = new FileOutputStream(file);
+                byte[] bArr2 = new byte[byteBuffer.remaining()];
+                byteBuffer.get(bArr2);
+                fileOutputStream.write(bArr2);
+                fileOutputStream.flush();
+                return file.getAbsolutePath();
+            } catch (IOException e8) {
+                e8.printStackTrace();
                 return null;
-            } catch (IOException e12) {
-                e12.printStackTrace();
-                return null;
+            } finally {
+                if (fileOutputStream != null) {
+                    try {
+                        fileOutputStream.close();
+                    } catch (IOException e9) {
+                        e9.printStackTrace();
+                    }
+                }
             }
         }
 
@@ -623,7 +571,7 @@ public class a extends Fragment implements View.OnClickListener {
 
     /* JADX INFO: Access modifiers changed from: private */
     public void L1(int i4, int i5) {
-        float f4;
+        float f4 = 0.0f;
         androidx.fragment.app.d dVarI = i();
         if (this.f5789b0 == null || this.f5792e0 == null || dVarI == null) {
             return;
@@ -636,17 +584,14 @@ public class a extends Fragment implements View.OnClickListener {
         RectF rectF2 = new RectF(0.0f, 0.0f, this.f5792e0.getHeight(), this.f5792e0.getWidth());
         float fCenterX = rectF.centerX();
         float fCenterY = rectF.centerY();
-        if (1 != rotation && 3 != rotation) {
-            if (2 == rotation) {
-                f4 = 180.0f;
-            }
-            this.f5789b0.setTransform(matrix);
-        } else {
+        if (rotation == 1 || rotation == 3) {
             rectF2.offset(fCenterX - rectF2.centerX(), fCenterY - rectF2.centerY());
             matrix.setRectToRect(rectF, rectF2, Matrix.ScaleToFit.FILL);
             float fMax = Math.max(f6 / this.f5792e0.getHeight(), f5 / this.f5792e0.getWidth());
             matrix.postScale(fMax, fMax, fCenterX, fCenterY);
             f4 = (rotation - 2) * 90;
+        } else if (rotation == 2) {
+            f4 = 180.0f;
         }
         matrix.postRotate(f4, fCenterX, fCenterY);
         this.f5789b0.setTransform(matrix);

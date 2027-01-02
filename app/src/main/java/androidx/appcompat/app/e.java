@@ -1277,7 +1277,7 @@ class e extends androidx.appcompat.app.d implements androidx.appcompat.view.menu
     }
 
     private void u0(m mVar, KeyEvent keyEvent) {
-        int i4;
+        int i4 = -2;
         ViewGroup.LayoutParams layoutParams;
         if (mVar.f482o || this.N) {
             return;
@@ -1770,11 +1770,10 @@ class e extends androidx.appcompat.app.d implements androidx.appcompat.view.menu
                 appCompatViewInflater = new AppCompatViewInflater();
             } else {
                 try {
-                    this.f426a0 = (AppCompatViewInflater) Class.forName(string).getDeclaredConstructor(new Class[0]).newInstance(new Object[0]);
+                    appCompatViewInflater = (AppCompatViewInflater) Class.forName(string).getDeclaredConstructor(new Class[0]).newInstance(new Object[0]);
                 } catch (Throwable th) {
                     Log.i("AppCompatDelegate", "Failed to instantiate custom view inflater " + string + ". Falling back to default.", th);
                     appCompatViewInflater = new AppCompatViewInflater();
-                    this.f426a0 = appCompatViewInflater;
                 }
             }
             this.f426a0 = appCompatViewInflater;
@@ -1968,25 +1967,25 @@ class e extends androidx.appcompat.app.d implements androidx.appcompat.view.menu
     }
 
     int k0(int i4) {
-        j jVarZ;
         if (i4 == -100) {
             return -1;
         }
         if (i4 != -1) {
             if (i4 != 0) {
-                if (i4 != 1 && i4 != 2) {
-                    if (i4 != 3) {
-                        throw new IllegalStateException("Unknown value set for night mode. Please use one of the MODE_NIGHT values from AppCompatDelegate.");
-                    }
-                    jVarZ = Y();
+                if (i4 == 1 || i4 == 2) {
+                    return i4;
                 }
-            } else {
-                if (((UiModeManager) this.f428f.getSystemService(UiModeManager.class)).getNightMode() == 0) {
-                    return -1;
+                if (i4 != 3) {
+                    throw new IllegalStateException("Unknown value set for night mode. Please use one of the MODE_NIGHT values from AppCompatDelegate.");
                 }
-                jVarZ = Z();
+                j jVarZ = Y();
+                return jVarZ.c();
             }
-            return jVarZ.c();
+            if (((UiModeManager) this.f428f.getSystemService(UiModeManager.class)).getNightMode() == 0) {
+                return -1;
+            }
+            j jVarZ2 = Z();
+            return jVarZ2.c();
         }
         return i4;
     }

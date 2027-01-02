@@ -43,55 +43,35 @@ public class i {
         }
     }
 
-    public static boolean c(File file, Resources resources, int i4) throws Throwable {
-        InputStream inputStreamOpenRawResource;
+    public static boolean c(File file, Resources resources, int i4) {
+        InputStream inputStream = null;
         try {
-            inputStreamOpenRawResource = resources.openRawResource(i4);
-            try {
-                boolean zD = d(file, inputStreamOpenRawResource);
-                a(inputStreamOpenRawResource);
-                return zD;
-            } catch (Throwable th) {
-                a(inputStreamOpenRawResource);
-                throw th;
-            }
-        } catch (Throwable th2) {
-            inputStreamOpenRawResource = null;
+            inputStream = resources.openRawResource(i4);
+            return d(file, inputStream);
+        } finally {
+            a(inputStream);
         }
     }
 
-    public static boolean d(File file, InputStream inputStream) throws Throwable {
-        StrictMode.ThreadPolicy threadPolicyAllowThreadDiskWrites = StrictMode.allowThreadDiskWrites();
+    public static boolean d(File file, InputStream inputStream) {
+        StrictMode.ThreadPolicy threadPolicy = StrictMode.allowThreadDiskWrites();
         FileOutputStream fileOutputStream = null;
         try {
-            try {
-                FileOutputStream fileOutputStream2 = new FileOutputStream(file, false);
-                try {
-                    byte[] bArr = new byte[1024];
-                    while (true) {
-                        int i4 = inputStream.read(bArr);
-                        if (i4 == -1) {
-                            a(fileOutputStream2);
-                            StrictMode.setThreadPolicy(threadPolicyAllowThreadDiskWrites);
-                            return true;
-                        }
-                        fileOutputStream2.write(bArr, 0, i4);
-                    }
-                } catch (IOException e4) {
-                    fileOutputStream = fileOutputStream2;
-                    Log.e("TypefaceCompatUtil", "Error copying resource contents to temp file: " + e4.getMessage());
-                    a(fileOutputStream);
-                    StrictMode.setThreadPolicy(threadPolicyAllowThreadDiskWrites);
-                    return false;
-                } catch (Throwable th) {
-                    fileOutputStream = fileOutputStream2;
-                    a(fileOutputStream);
-                    StrictMode.setThreadPolicy(threadPolicyAllowThreadDiskWrites);
-                    throw th;
+            fileOutputStream = new FileOutputStream(file, false);
+            byte[] bArr = new byte[1024];
+            while (true) {
+                int i4 = inputStream.read(bArr);
+                if (i4 == -1) {
+                    return true;
                 }
-            } catch (IOException e5) {
+                fileOutputStream.write(bArr, 0, i4);
             }
-        } catch (Throwable th2) {
+        } catch (IOException e4) {
+            Log.e("TypefaceCompatUtil", "Error copying resource contents to temp file: " + e4.getMessage());
+            return false;
+        } finally {
+            a(fileOutputStream);
+            StrictMode.setThreadPolicy(threadPolicy);
         }
     }
 

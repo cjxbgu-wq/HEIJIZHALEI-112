@@ -21,6 +21,10 @@ public enum z {
     /* JADX INFO: renamed from: c, reason: collision with root package name */
     public static final a f4871c = new a(null);
 
+    private static z[] a() {
+        return values();
+    }
+
     public static final class a {
         private a() {
         }

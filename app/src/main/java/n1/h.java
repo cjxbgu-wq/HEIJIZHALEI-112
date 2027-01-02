@@ -76,6 +76,11 @@ public class h extends g1.b {
     }
 
     @Override // g1.b
+    public g1.b a(g1.j jVar) {
+        return new h(jVar);
+    }
+
+    @Override // g1.b
     public b b() throws m {
         g1.j jVarE = e();
         int iD = jVarE.d();

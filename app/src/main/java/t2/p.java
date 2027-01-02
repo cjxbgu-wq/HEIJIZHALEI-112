@@ -70,7 +70,7 @@ public class p extends s2.b {
 
         @Override // java.io.FilterOutputStream, java.io.OutputStream
         public void write(byte[] bArr, int i4, int i5) throws IOException {
-            ((FilterOutputStream) this).out.write(bArr, i4, i5);
+            this.out.write(bArr, i4, i5);
         }
     }
 
@@ -88,7 +88,7 @@ public class p extends s2.b {
                 try {
                     this.f5987d = ((Integer) nVar.submit(new Callable() { // from class: t2.o
                         @Override // java.util.concurrent.Callable
-                        public final Object call() {
+                        public final Object call() throws Exception {
                             return p.this.R();
                         }
                     }).get(aVar.f5948a, TimeUnit.SECONDS)).intValue();
@@ -184,7 +184,7 @@ public class p extends s2.b {
         return this.f5987d;
     }
 
-    public synchronized void P(s2.b.g gVar) {
+    public synchronized void P(s2.b.g gVar) throws IOException {
         if (this.f5987d < 0) {
             throw new r();
         }

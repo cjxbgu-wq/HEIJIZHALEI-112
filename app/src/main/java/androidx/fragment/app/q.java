@@ -148,27 +148,18 @@ public abstract class q {
     public abstract boolean e(Object obj);
 
     void f(ArrayList<View> arrayList, View view) {
-        View view2;
-        ViewGroup viewGroup;
         if (view.getVisibility() == 0) {
             if (view instanceof ViewGroup) {
-                viewGroup = (ViewGroup) view;
+                ViewGroup viewGroup = (ViewGroup) view;
                 if (!pkg_y.r.a(viewGroup)) {
                     int childCount = viewGroup.getChildCount();
                     for (int i4 = 0; i4 < childCount; i4++) {
-                        view2 = view;
-                        view2 = viewGroup;
                         f(arrayList, viewGroup.getChildAt(i4));
                     }
-                    view2 = view;
-                    view2 = viewGroup;
                     return;
                 }
             }
-            view2 = view;
-            view2 = viewGroup;
-            view2 = view;
-            arrayList.add(view2);
+            arrayList.add(view);
         }
     }
 

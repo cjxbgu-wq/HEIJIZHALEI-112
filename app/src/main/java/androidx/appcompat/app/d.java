@@ -25,11 +25,11 @@ public abstract class d {
     d() {
     }
 
-    public static d e(Activity activity, b.a aVar) {
+    public static d e(Activity activity, pkg_b.a aVar) {
         return new e(activity, aVar);
     }
 
-    public static d f(Dialog dialog, b.a aVar) {
+    public static d f(Dialog dialog, pkg_b.a aVar) {
         return new e(dialog, aVar);
     }
 

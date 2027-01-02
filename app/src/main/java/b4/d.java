@@ -2,6 +2,7 @@ package b4;
 
 import java.io.Closeable;
 import java.io.EOFException;
+import java.io.IOException;
 import java.io.InputStream;
 import java.nio.ByteBuffer;
 import java.nio.channels.ByteChannel;
@@ -67,7 +68,7 @@ public final class d implements f, e, Cloneable, ByteChannel {
         }
 
         @Override // java.io.InputStream
-        public int read() {
+        public int read() throws IOException {
             if (d.this.c0() > 0) {
                 return d.this.H() & 255;
             }
@@ -75,7 +76,7 @@ public final class d implements f, e, Cloneable, ByteChannel {
         }
 
         @Override // java.io.InputStream
-        public int read(byte[] bArr, int i4, int i5) {
+        public int read(byte[] bArr, int i4, int i5) throws IOException {
             e3.f.e(bArr, "sink");
             return d.this.T(bArr, i4, i5);
         }
@@ -99,7 +100,7 @@ public final class d implements f, e, Cloneable, ByteChannel {
     }
 
     @Override // b4.f
-    public long D() throws EOFException {
+    public long D() throws IOException {
         int i4;
         int i5;
         if (c0() == 0) {
@@ -155,7 +156,7 @@ public final class d implements f, e, Cloneable, ByteChannel {
     }
 
     @Override // b4.f
-    public String E(Charset charset) {
+    public String E(Charset charset) throws IOException {
         e3.f.e(charset, "charset");
         return Y(this.f2326c, charset);
     }
@@ -223,7 +224,7 @@ public final class d implements f, e, Cloneable, ByteChannel {
     }
 
     @Override // b4.f
-    public byte H() {
+    public byte H() throws IOException {
         if (c0() == 0) {
             throw new EOFException();
         }
@@ -423,7 +424,6 @@ public final class d implements f, e, Cloneable, ByteChannel {
             j4 = jC0;
         }
         return -1L;
-        return ((long) (i4 - b0Var.f2301b)) + jC0;
     }
 
     public long P(g gVar) {
@@ -537,7 +537,6 @@ public final class d implements f, e, Cloneable, ByteChannel {
             j4 = jC0;
         }
         return -1L;
-        return ((long) (i4 - b0Var.f2301b)) + jC0;
     }
 
     public boolean R(long j4, g gVar) {
@@ -578,11 +577,11 @@ public final class d implements f, e, Cloneable, ByteChannel {
         return iMin;
     }
 
-    public byte[] U() {
+    public byte[] U() throws IOException {
         return C(c0());
     }
 
-    public g V() {
+    public g V() throws IOException {
         return l(c0());
     }
 
@@ -598,7 +597,7 @@ public final class d implements f, e, Cloneable, ByteChannel {
         }
     }
 
-    public long X() throws EOFException {
+    public long X() throws IOException {
         if (c0() < 8) {
             throw new EOFException();
         }
@@ -663,7 +662,7 @@ public final class d implements f, e, Cloneable, ByteChannel {
         return str;
     }
 
-    public String Z() {
+    public String Z() throws IOException {
         return Y(this.f2326c, j3.d.f4249b);
     }
 
@@ -842,7 +841,7 @@ public final class d implements f, e, Cloneable, ByteChannel {
     }
 
     @Override // b4.f
-    public short f() {
+    public short f() throws IOException {
         return b4.b.h(p());
     }
 
@@ -924,7 +923,7 @@ public final class d implements f, e, Cloneable, ByteChannel {
         return true;
     }
 
-    public long j0(g0 g0Var) {
+    public long j0(g0 g0Var) throws IOException {
         e3.f.e(g0Var, "source");
         long j4 = 0;
         while (true) {
@@ -960,7 +959,7 @@ public final class d implements f, e, Cloneable, ByteChannel {
     }
 
     @Override // b4.f
-    public g l(long j4) {
+    public g l(long j4) throws IOException {
         if (!(j4 >= 0 && j4 <= 2147483647L)) {
             throw new IllegalArgumentException(("byteCount: " + j4).toString());
         }
@@ -1038,7 +1037,7 @@ public final class d implements f, e, Cloneable, ByteChannel {
     }
 
     @Override // b4.f
-    public long m() {
+    public long m() throws IOException {
         return b4.b.g(X());
     }
 
@@ -1073,7 +1072,7 @@ public final class d implements f, e, Cloneable, ByteChannel {
     }
 
     @Override // b4.f
-    public String n(long j4) throws EOFException {
+    public String n(long j4) throws IOException {
         if (!(j4 >= 0)) {
             throw new IllegalArgumentException(("limit < 0: " + j4).toString());
         }
@@ -1143,7 +1142,7 @@ public final class d implements f, e, Cloneable, ByteChannel {
     }
 
     @Override // b4.f
-    public short p() throws EOFException {
+    public short p() throws IOException {
         if (c0() < 2) {
             throw new EOFException();
         }
@@ -1201,8 +1200,8 @@ public final class d implements f, e, Cloneable, ByteChannel {
     /* JADX INFO: renamed from: r0, reason: merged with bridge method [inline-methods] */
     public d h(String str, int i4, int i5) {
         char cCharAt;
-        long jC0;
-        long j4;
+        long jC0 = 0;
+        long j4 = 0;
         e3.f.e(str, "string");
         if (!(i4 >= 0)) {
             throw new IllegalArgumentException(("beginIndex < 0: " + i4).toString());
@@ -1302,7 +1301,7 @@ public final class d implements f, e, Cloneable, ByteChannel {
     }
 
     @Override // b4.f
-    public int s() throws EOFException {
+    public int s() throws IOException {
         if (c0() < 4) {
             throw new EOFException();
         }
@@ -1334,8 +1333,8 @@ public final class d implements f, e, Cloneable, ByteChannel {
     @Override // b4.e
     /* JADX INFO: renamed from: s0, reason: merged with bridge method [inline-methods] */
     public d r(int i4) {
-        long jC0;
-        long j4;
+        long jC0 = 0;
+        long j4 = 0;
         if (i4 < 128) {
             B(i4);
         } else {
@@ -1407,7 +1406,7 @@ public final class d implements f, e, Cloneable, ByteChannel {
     }
 
     @Override // b4.f
-    public String v() {
+    public String v() throws IOException {
         return n(Long.MAX_VALUE);
     }
 
@@ -1435,7 +1434,7 @@ public final class d implements f, e, Cloneable, ByteChannel {
     }
 
     @Override // b4.f
-    public int y() {
+    public int y() throws IOException {
         return b4.b.f(s());
     }
 

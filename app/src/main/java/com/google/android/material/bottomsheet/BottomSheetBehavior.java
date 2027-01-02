@@ -201,64 +201,76 @@ public class BottomSheetBehavior<V extends View> extends CoordinatorLayout.c<V> 
             if (r8 < java.lang.Math.abs(r8 - r9.f2804r)) goto L28;
          */
         @Override // c0.c.AbstractC0023c
-        /*
-            Code decompiled incorrectly, please refer to instructions dump.
-        */
         public void l(View view, float f4, float f5) {
             int i4;
             int i5 = 4;
             if (f5 < 0.0f) {
                 if (BottomSheetBehavior.this.f2788b) {
                     i4 = BottomSheetBehavior.this.f2801o;
+                    i5 = 3;
                 } else {
                     int top = view.getTop();
-                    BottomSheetBehavior bottomSheetBehavior = BottomSheetBehavior.this;
-                    int i6 = bottomSheetBehavior.f2802p;
-                    if (top > i6) {
-                        i4 = i6;
-                        i5 = 6;
-                    } else {
-                        i4 = bottomSheetBehavior.f2800n;
-                    }
-                }
-                i5 = 3;
-            } else {
-                BottomSheetBehavior bottomSheetBehavior2 = BottomSheetBehavior.this;
-                if (bottomSheetBehavior2.f2806t && bottomSheetBehavior2.j0(view, f5)) {
-                    if ((Math.abs(f4) >= Math.abs(f5) || f5 <= 500.0f) && !n(view)) {
-                        if (BottomSheetBehavior.this.f2788b) {
-                            i4 = BottomSheetBehavior.this.f2801o;
-                        }
-                        i5 = 3;
-                    } else {
-                        i4 = BottomSheetBehavior.this.C;
-                        i5 = 5;
-                    }
-                } else if (f5 == 0.0f || Math.abs(f4) > Math.abs(f5)) {
-                    int top2 = view.getTop();
-                    if (!BottomSheetBehavior.this.f2788b) {
-                        BottomSheetBehavior bottomSheetBehavior3 = BottomSheetBehavior.this;
-                        int i7 = bottomSheetBehavior3.f2802p;
-                        if (top2 >= i7) {
-                            if (Math.abs(top2 - i7) < Math.abs(top2 - BottomSheetBehavior.this.f2804r)) {
-                            }
-                        }
+                    if (top > BottomSheetBehavior.this.f2802p) {
                         i4 = BottomSheetBehavior.this.f2802p;
                         i5 = 6;
-                    } else if (Math.abs(top2 - BottomSheetBehavior.this.f2801o) < Math.abs(top2 - BottomSheetBehavior.this.f2804r)) {
-                        i4 = BottomSheetBehavior.this.f2801o;
+                    } else {
+                        i4 = BottomSheetBehavior.this.f2800n;
                         i5 = 3;
                     }
-                    i4 = BottomSheetBehavior.this.f2804r;
+                }
+            } else if (BottomSheetBehavior.this.f2806t && BottomSheetBehavior.this.j0(view, f5)) {
+                if ((Math.abs(f4) < Math.abs(f5) && f5 > 500.0f) || n(view)) {
+                    i4 = BottomSheetBehavior.this.C;
+                    i5 = 5;
+                } else if (BottomSheetBehavior.this.f2788b) {
+                    i4 = BottomSheetBehavior.this.f2801o;
+                    i5 = 3;
                 } else {
-                    if (!BottomSheetBehavior.this.f2788b) {
-                        int top3 = view.getTop();
-                        if (Math.abs(top3 - BottomSheetBehavior.this.f2802p) < Math.abs(top3 - BottomSheetBehavior.this.f2804r)) {
-                            i4 = BottomSheetBehavior.this.f2802p;
-                            i5 = 6;
-                        }
+                    int top = view.getTop();
+                    if (Math.abs(top - BottomSheetBehavior.this.f2800n) < Math.abs(top - BottomSheetBehavior.this.f2802p)) {
+                        i4 = BottomSheetBehavior.this.f2800n;
+                        i5 = 3;
+                    } else {
+                        i4 = BottomSheetBehavior.this.f2802p;
+                        i5 = 6;
                     }
+                }
+            } else if (f5 == 0.0f || Math.abs(f4) > Math.abs(f5)) {
+                int top = view.getTop();
+                if (BottomSheetBehavior.this.f2788b) {
+                    if (Math.abs(top - BottomSheetBehavior.this.f2801o) < Math.abs(top - BottomSheetBehavior.this.f2804r)) {
+                        i4 = BottomSheetBehavior.this.f2801o;
+                        i5 = 3;
+                    } else {
+                        i4 = BottomSheetBehavior.this.f2804r;
+                        i5 = 4;
+                    }
+                } else if (top < BottomSheetBehavior.this.f2802p) {
+                    if (top < Math.abs(top - BottomSheetBehavior.this.f2804r)) {
+                        i4 = BottomSheetBehavior.this.f2800n;
+                        i5 = 3;
+                    } else {
+                        i4 = BottomSheetBehavior.this.f2802p;
+                        i5 = 6;
+                    }
+                } else if (Math.abs(top - BottomSheetBehavior.this.f2802p) < Math.abs(top - BottomSheetBehavior.this.f2804r)) {
+                    i4 = BottomSheetBehavior.this.f2802p;
+                    i5 = 6;
+                } else {
                     i4 = BottomSheetBehavior.this.f2804r;
+                    i5 = 4;
+                }
+            } else if (BottomSheetBehavior.this.f2788b) {
+                i4 = BottomSheetBehavior.this.f2804r;
+                i5 = 4;
+            } else {
+                int top = view.getTop();
+                if (Math.abs(top - BottomSheetBehavior.this.f2802p) < Math.abs(top - BottomSheetBehavior.this.f2804r)) {
+                    i4 = BottomSheetBehavior.this.f2802p;
+                    i5 = 6;
+                } else {
+                    i4 = BottomSheetBehavior.this.f2804r;
+                    i5 = 4;
                 }
             }
             BottomSheetBehavior.this.k0(view, i5, i4, true);

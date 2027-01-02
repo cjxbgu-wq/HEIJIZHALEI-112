@@ -320,12 +320,12 @@ class a implements i.a {
 
     /* JADX WARN: Code duplicated, block: B:54:0x00bd  */
     private int v(int i4, int i5) {
-        int i6;
-        int i7;
-        int i8;
-        int i9;
-        int i10;
-        int i11;
+        int i6 = 0;
+        int i7 = 0;
+        int i8 = 0;
+        int i9 = 0;
+        int i10 = 0;
+        int i11 = 0;
         for (int size = this.f1943c.size() - 1; size >= 0; size--) {
             b bVar = this.f1943c.get(size);
             int i12 = bVar.f1949a;

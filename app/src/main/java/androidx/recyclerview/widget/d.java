@@ -492,7 +492,7 @@ class d extends RecyclerView.n implements RecyclerView.s {
     }
 
     void y(int i4) {
-        int i5;
+        int i5 = 0;
         if (i4 == 2 && this.f2030v != 2) {
             this.f2011c.setState(D);
             k();

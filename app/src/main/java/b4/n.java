@@ -123,7 +123,7 @@ public final class n implements g0 {
     }
 
     @Override // b4.g0, java.io.Closeable, java.lang.AutoCloseable, java.nio.channels.Channel
-    public void close() {
+    public void close() throws IOException {
         this.f2378e.close();
     }
 

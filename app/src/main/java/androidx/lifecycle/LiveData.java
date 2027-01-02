@@ -40,6 +40,12 @@ public abstract class LiveData<T> {
         /* JADX INFO: renamed from: f, reason: collision with root package name */
         final /* synthetic */ LiveData f1690f;
 
+        LifecycleBoundObserver(g gVar, m<? super T> mVar) {
+            super(mVar);
+            this.f1690f = LiveData.this;
+            this.f1689e = gVar;
+        }
+
         @Override // androidx.lifecycle.e
         public void d(g gVar, d.a aVar) {
             if (this.f1689e.a().b() == d.b.DESTROYED) {
@@ -89,6 +95,11 @@ public abstract class LiveData<T> {
 
         /* JADX INFO: renamed from: d, reason: collision with root package name */
         final /* synthetic */ LiveData f1695d;
+
+        b(m<? super T> mVar) {
+            this.f1695d = LiveData.this;
+            this.f1692a = mVar;
+        }
 
         void h(boolean z4) {
             if (z4 == this.f1693b) {

@@ -70,7 +70,10 @@ public class a {
         f.e(th2, "exception");
         Method method = C0100a.f6690b;
         if (method != null) {
-            method.invoke(th, th2);
+            try {
+                method.invoke(th, th2);
+            } catch (Throwable unused) {
+            }
         }
     }
 }

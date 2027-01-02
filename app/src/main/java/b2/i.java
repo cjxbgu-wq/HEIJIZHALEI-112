@@ -13,7 +13,7 @@ final class i {
         while (true) {
             int[] iArr = a2.a.f290b;
             if (i5 >= iArr.length) {
-                return;
+                break;
             }
             int i6 = iArr[i5];
             int i7 = i6 & 1;
@@ -22,10 +22,11 @@ final class i {
                 float f4 = 0.0f;
                 while (true) {
                     i4 = i6 & 1;
-                    if (i4 == i7) {
-                        f4 += 1.0f;
-                        i6 >>= 1;
+                    if (i4 != i7) {
+                        break;
                     }
+                    f4 += 1.0f;
+                    i6 >>= 1;
                 }
                 f2289a[i5][(8 - i8) - 1] = f4 / 17.0f;
                 i8++;

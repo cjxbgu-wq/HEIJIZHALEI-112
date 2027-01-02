@@ -170,7 +170,7 @@ public final class j implements w {
     }
 
     @Override // l3.w
-    public c0 a(w.a aVar) {
+    public c0 a(w.a aVar) throws java.io.IOException {
         e3.f.e(aVar, "chain");
         g gVar = (g) aVar;
         a0 a0VarJ = gVar.j();
@@ -219,7 +219,7 @@ public final class j implements w {
                 }
             } catch (Throwable th) {
                 hVarG.k(true);
-                throw th;
+                throw e3.Throwables.sneaky(th);
             }
         }
     }

@@ -4,7 +4,7 @@ import java.util.Comparator;
 
 /* JADX INFO: Access modifiers changed from: package-private */
 public class b {
-    public static <T extends Comparable<?>> int a(T t4, T t5) {
+    public static <T extends Comparable<? super T>> int a(T t4, T t5) {
         if (t4 == t5) {
             return 0;
         }
@@ -20,6 +20,6 @@ public class b {
     public static <T extends Comparable<? super T>> Comparator<T> b() {
         e eVar = e.f6492b;
         e3.f.c(eVar, "null cannot be cast to non-null type java.util.Comparator<T of kotlin.comparisons.ComparisonsKt__ComparisonsKt.naturalOrder>{ kotlin.TypeAliasesKt.Comparator<T of kotlin.comparisons.ComparisonsKt__ComparisonsKt.naturalOrder> }");
-        return eVar;
+        return (Comparator<T>) (Comparator) eVar;
     }
 }

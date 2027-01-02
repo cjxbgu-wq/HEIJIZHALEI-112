@@ -29,7 +29,15 @@ public final class b implements w {
     }
 
     @Override // l3.w
-    public c0 a(w.a aVar) throws IOException {
+    public c0 a(w.a aVar) throws java.io.IOException {
+        try {
+            return a0(aVar);
+        } catch (IOException e) {
+            throw e3.Throwables.sneaky(e);
+        }
+    }
+
+    public c0 a0(w.a aVar) throws IOException {
         boolean hasRequestBody;
         boolean z4 = true;
         c0.a responseBuilder = null;
@@ -51,8 +59,8 @@ public final class b implements w {
                 } else {
                     if (u.l("100-continue", a0VarJ.d("Expect"), true)) {
                         cVarH.f();
-                        responseBuilder = cVarH.q(true);
                         try {
+                            responseBuilder = cVarH.q(true);
                             cVarH.s();
                             z4 = false;
                         } catch (IOException e4) {

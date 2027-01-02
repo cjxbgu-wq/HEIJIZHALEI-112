@@ -105,8 +105,11 @@ public final class t {
         public final List<Certificate> d() {
             try {
                 return this.f4792c.d();
-            } catch (SSLPeerUnverifiedException unused) {
-                return v2.o.i();
+            } catch (Exception e) {
+                if (e instanceof SSLPeerUnverifiedException) {
+                    return v2.o.i();
+                }
+                throw e3.Throwables.sneaky(e);
             }
         }
     }

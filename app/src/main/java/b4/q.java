@@ -1,5 +1,6 @@
 package b4;
 
+import java.io.IOException;
 import java.io.RandomAccessFile;
 
 public final class q extends h {
@@ -15,12 +16,12 @@ public final class q extends h {
     }
 
     @Override // b4.h
-    protected synchronized void M() {
+    protected synchronized void M() throws IOException {
         this.f2386f.close();
     }
 
     @Override // b4.h
-    protected synchronized int N(long j4, byte[] bArr, int i4, int i5) {
+    protected synchronized int N(long j4, byte[] bArr, int i4, int i5) throws IOException {
         e3.f.e(bArr, "array");
         this.f2386f.seek(j4);
         int i6 = 0;
@@ -38,7 +39,7 @@ public final class q extends h {
     }
 
     @Override // b4.h
-    protected synchronized long O() {
+    protected synchronized long O() throws IOException {
         return this.f2386f.length();
     }
 }

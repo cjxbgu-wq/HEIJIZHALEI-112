@@ -36,8 +36,9 @@ public final class j {
         h hVar = new h(str);
         hVar.n(lVar);
         hVar.l(fVar, fVar2);
-        if (!str.startsWith("[)>\u001e05\u001d") || !str.endsWith("\u001e\u0004")) {
-            c5 = (str.startsWith("[)>\u001e06\u001d") && str.endsWith("\u001e\u0004")) ? (char) 237 : (char) 236;
+        boolean z4 = str.startsWith("[)>\u001e05\u001d") && str.endsWith("\u001e\u0004");
+        boolean z5 = str.startsWith("[)>\u001e06\u001d") && str.endsWith("\u001e\u0004");
+        if (!z4 && !z5) {
             while (hVar.i()) {
                 gVarArr[iE].a(hVar);
                 if (hVar.e() >= 0) {
@@ -60,6 +61,7 @@ public final class j {
             }
             return hVar.b().toString();
         }
+        c5 = z5 ? (char) 237 : (char) 236;
         hVar.r(c5);
         hVar.m(2);
         hVar.f5926f += 7;

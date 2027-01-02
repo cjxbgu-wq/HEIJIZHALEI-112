@@ -8,6 +8,11 @@ public class d<F, S> {
     /* JADX INFO: renamed from: b, reason: collision with root package name */
     public final S f6462b;
 
+    public d(F f4, S s4) {
+        this.f6461a = f4;
+        this.f6462b = s4;
+    }
+
     public boolean equals(Object obj) {
         if (!(obj instanceof d)) {
             return false;

@@ -30,7 +30,7 @@ public class b {
         }
     }
 
-    public Bitmap c(String str, g1.a aVar, int i4, int i5, Map<g1.g, ?> map) {
+    public Bitmap c(String str, g1.a aVar, int i4, int i5, Map<g1.g, ?> map) throws v {
         return a(b(str, aVar, i4, i5, map));
     }
 }

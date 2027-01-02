@@ -172,9 +172,9 @@ public final class y implements List, Serializable, RandomAccess, f3.a {
     }
 
     @Override // java.util.List, java.util.Collection
-    public <T> T[] toArray(T[] tArr) {
-        e3.f.e(tArr, "array");
-        return (T[]) e3.c.b(this, tArr);
+    public Object[] toArray(Object[] objArr) {
+        e3.f.e(objArr, "array");
+        return (Object[]) e3.c.b(this, objArr);
     }
 
     public String toString() {

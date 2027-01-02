@@ -6,7 +6,7 @@ public final class e implements n.b {
     private final n.a f5664a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private final boolean f5665b;
+    private final boolean f5665b = false;
 
     public e(Throwable th) {
         e3.f.e(th, "e");

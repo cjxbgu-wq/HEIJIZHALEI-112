@@ -1,5 +1,7 @@
 package t2;
 
+import java.io.IOException;
+
 import java.io.Closeable;
 import java.io.OutputStream;
 
@@ -8,5 +10,5 @@ interface q extends Closeable {
     default void close() {
     }
 
-    void g(OutputStream outputStream);
+    void g(OutputStream outputStream) throws IOException;
 }

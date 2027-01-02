@@ -8,6 +8,11 @@ public final class f {
     /* JADX INFO: renamed from: b, reason: collision with root package name */
     private final int f3930b;
 
+    public f(int i4, int i5) {
+        this.f3929a = i4;
+        this.f3930b = i5;
+    }
+
     public int a() {
         return this.f3930b;
     }

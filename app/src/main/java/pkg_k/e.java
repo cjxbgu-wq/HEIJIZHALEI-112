@@ -116,21 +116,20 @@ public class e<K, V> {
         while (true) {
             synchronized (this) {
                 if (this.f4307b < 0 || (this.f4306a.isEmpty() && this.f4307b != 0)) {
-                    break;
+                    throw new IllegalStateException(getClass().getName() + ".sizeOf() is reporting inconsistent results!");
                 }
-                if (this.f4307b > i4 && !this.f4306a.isEmpty()) {
-                    Map.Entry<K, V> next = this.f4306a.entrySet().iterator().next();
-                    key = next.getKey();
-                    value = next.getValue();
-                    this.f4306a.remove(key);
-                    this.f4307b -= e(key, value);
-                    this.f4311f++;
+                if (this.f4307b <= i4 || this.f4306a.isEmpty()) {
+                    return;
                 }
-                return;
+                Map.Entry<K, V> next = this.f4306a.entrySet().iterator().next();
+                key = next.getKey();
+                value = next.getValue();
+                this.f4306a.remove(key);
+                this.f4307b -= e(key, value);
+                this.f4311f++;
             }
             b(true, key, value, null);
         }
-        throw new IllegalStateException(getClass().getName() + ".sizeOf() is reporting inconsistent results!");
     }
 
     public final synchronized String toString() {

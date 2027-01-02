@@ -438,7 +438,7 @@ public class CoordinatorLayout extends ViewGroup implements k, l {
                     for (ViewParent parent = viewFindViewById.getParent(); parent != coordinatorLayout && parent != null; parent = parent.getParent()) {
                         if (parent != view) {
                             if (parent instanceof View) {
-                                viewFindViewById = parent;
+                                viewFindViewById = (View) parent;
                             }
                         } else if (!coordinatorLayout.isInEditMode()) {
                             throw new IllegalStateException("Anchor must not be a descendant of the anchored view");
@@ -474,7 +474,7 @@ public class CoordinatorLayout extends ViewGroup implements k, l {
                     return false;
                 }
                 if (parent instanceof View) {
-                    view2 = parent;
+                    view2 = (View) parent;
                 }
             }
             this.f1314l = view2;
@@ -892,7 +892,7 @@ public class CoordinatorLayout extends ViewGroup implements k, l {
             }
             Constructor<c> constructor = map.get(str);
             if (constructor == null) {
-                constructor = Class.forName(str, false, context.getClassLoader()).getConstructor(f1277w);
+                constructor = (Constructor<c>) Class.forName(str, false, context.getClassLoader()).getConstructor(f1277w);
                 constructor.setAccessible(true);
                 map.put(str, constructor);
             }
@@ -1249,8 +1249,8 @@ public class CoordinatorLayout extends ViewGroup implements k, l {
                         }
                     }
                 } else {
-                    while (i5 < size) {
-                        View view3 = this.f1281b.get(i5);
+                    for (int i51 = 0; i51 < size; i51++) {
+                        View view3 = this.f1281b.get(i51);
                         f fVar3 = (f) view3.getLayoutParams();
                         cVarF = fVar3.f();
                         if (cVarF == null) {
@@ -1655,7 +1655,7 @@ public class CoordinatorLayout extends ViewGroup implements k, l {
     @Override // android.view.View
     protected void onMeasure(int i4, int i5) {
         int i6;
-        int iMax;
+        int iMax = 0;
         int iMakeMeasureSpec;
         int iMakeMeasureSpec2;
         c cVarF;
@@ -1912,7 +1912,7 @@ public class CoordinatorLayout extends ViewGroup implements k, l {
     @Override // android.view.View
     public boolean onTouchEvent(MotionEvent motionEvent) {
         boolean zM;
-        boolean zD;
+        boolean zD = false;
         MotionEvent motionEventObtain;
         int actionMasked = motionEvent.getActionMasked();
         if (this.f1291l == null) {

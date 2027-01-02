@@ -7,52 +7,20 @@ import java.util.logging.Logger;
 
 public final class b {
     public static final String b(long j4) {
-        StringBuilder sb;
-        long j5;
-        long j6;
-        long j7;
-        if (j4 > -999500000) {
-            if (j4 > -999500) {
-                if (j4 <= 0) {
-                    sb = new StringBuilder();
-                    j7 = j4 - ((long) 500);
-                } else if (j4 < 999500) {
-                    sb = new StringBuilder();
-                    j7 = j4 + ((long) 500);
-                } else if (j4 < 999500000) {
-                    sb = new StringBuilder();
-                    j6 = j4 + ((long) 500000);
-                } else {
-                    sb = new StringBuilder();
-                    j5 = j4 + ((long) 500000000);
-                }
-                sb.append(j7 / ((long) 1000));
-                sb.append(" µs");
-                String string = sb.toString();
-                n nVar = n.f3633a;
-                String str = String.format("%6s", Arrays.copyOf(new Object[]{string}, 1));
-                f.d(str, "format(...)");
-                return str;
-            }
-            sb = new StringBuilder();
-            j6 = j4 - ((long) 500000);
-            sb.append(j6 / ((long) 1000000));
-            sb.append(" ms");
-            String string2 = sb.toString();
-            n nVar2 = n.f3633a;
-            String str2 = String.format("%6s", Arrays.copyOf(new Object[]{string2}, 1));
-            f.d(str2, "format(...)");
-            return str2;
+        String str;
+        if (j4 > -999500 && j4 < 999500) {
+            long j5 = j4 <= 0 ? j4 - 500 : j4 + 500;
+            str = (j5 / 1000) + " µs";
+        } else if (j4 > -999500000 && j4 < 999500000) {
+            long j5 = j4 <= 0 ? j4 - 500000 : j4 + 500000;
+            str = (j5 / 1000000) + " ms";
+        } else {
+            long j5 = j4 <= 0 ? j4 - 500000000 : j4 + 500000000;
+            str = (j5 / 1000000000) + " s ";
         }
-        sb = new StringBuilder();
-        j5 = j4 - ((long) 500000000);
-        sb.append(j5 / ((long) 1000000000));
-        sb.append(" s ");
-        String string3 = sb.toString();
-        n nVar3 = n.f3633a;
-        String str3 = String.format("%6s", Arrays.copyOf(new Object[]{string3}, 1));
-        f.d(str3, "format(...)");
-        return str3;
+        String str2 = String.format("%6s", Arrays.copyOf(new Object[]{str}, 1));
+        f.d(str2, "format(...)");
+        return str2;
     }
 
     /* JADX INFO: Access modifiers changed from: private */

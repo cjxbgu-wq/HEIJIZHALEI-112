@@ -1541,6 +1541,7 @@ public class StaggeredGridLayoutManager extends RecyclerView.o implements Recycl
         if (i6 == 8) {
             if (i4 < i5) {
                 i7 = i5 + 1;
+                i8 = i4;
             } else {
                 i7 = i4 + 1;
                 i8 = i5;
@@ -1610,6 +1611,7 @@ public class StaggeredGridLayoutManager extends RecyclerView.o implements Recycl
         if (!cVar.f1918f) {
             if (this.f1905w == 1) {
                 iK = RecyclerView.o.K(this.f1906x, p0(), 0, ((ViewGroup.MarginLayoutParams) cVar).width, false);
+                iK2 = RecyclerView.o.K(this.f1906x, X(), 0, ((ViewGroup.MarginLayoutParams) cVar).height, false);
             } else {
                 iK = RecyclerView.o.K(o0(), p0(), e0() + f0(), ((ViewGroup.MarginLayoutParams) cVar).width, true);
                 iK2 = RecyclerView.o.K(this.f1906x, X(), 0, ((ViewGroup.MarginLayoutParams) cVar).height, false);
@@ -1627,7 +1629,7 @@ public class StaggeredGridLayoutManager extends RecyclerView.o implements Recycl
 
     /* JADX WARN: Code duplicated, block: B:89:0x0164  */
     private void w2(RecyclerView.v vVar, RecyclerView.a0 a0Var, boolean z4) {
-        boolean z5;
+        boolean z5 = false;
         e eVar;
         b bVar = this.L;
         if (!(this.I == null && this.C == -1) && a0Var.b() == 0) {

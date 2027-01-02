@@ -97,7 +97,6 @@ public final class d extends s {
                         throw new IllegalArgumentException("Bad character in input: ".concat(String.valueOf(cCharAt)));
                     }
                     break;
-                    break;
             }
         }
         ArrayList<int[]> arrayList = new ArrayList();

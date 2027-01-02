@@ -31,7 +31,7 @@ public final class a0 implements f {
         }
 
         @Override // java.io.InputStream, java.io.Closeable, java.lang.AutoCloseable
-        public void close() throws EOFException {
+        public void close() throws IOException {
             a0.this.close();
         }
 
@@ -78,13 +78,13 @@ public final class a0 implements f {
     }
 
     @Override // b4.f
-    public byte[] C(long j4) throws EOFException {
+    public byte[] C(long j4) throws IOException {
         w(j4);
         return this.f2294c.C(j4);
     }
 
     @Override // b4.f
-    public long D() throws EOFException {
+    public long D() throws IOException {
         w(1L);
         int i4 = 0;
         while (true) {
@@ -110,24 +110,24 @@ public final class a0 implements f {
     }
 
     @Override // b4.f
-    public String E(Charset charset) {
+    public String E(Charset charset) throws IOException {
         e3.f.e(charset, "charset");
         this.f2294c.j0(this.f2293b);
         return this.f2294c.E(charset);
     }
 
     @Override // b4.f
-    public InputStream G() {
+    public InputStream G() throws IOException {
         return new a();
     }
 
     @Override // b4.f
-    public byte H() throws EOFException {
+    public byte H() throws IOException {
         w(1L);
         return this.f2294c.H();
     }
 
-    public long I(byte b5, long j4, long j5) {
+    public long I(byte b5, long j4, long j5) throws IOException {
         if (!(!this.f2295d)) {
             throw new IllegalStateException("closed".toString());
         }
@@ -148,7 +148,7 @@ public final class a0 implements f {
         return -1L;
     }
 
-    public boolean J(long j4) {
+    public boolean J(long j4) throws IOException {
         if (!(j4 >= 0)) {
             throw new IllegalArgumentException(("byteCount < 0: " + j4).toString());
         }
@@ -174,7 +174,7 @@ public final class a0 implements f {
     }
 
     @Override // b4.g0, java.io.Closeable, java.lang.AutoCloseable, java.nio.channels.Channel
-    public void close() throws EOFException {
+    public void close() throws IOException {
         if (this.f2295d) {
             return;
         }
@@ -184,18 +184,18 @@ public final class a0 implements f {
     }
 
     @Override // b4.f
-    public String e(long j4) throws EOFException {
+    public String e(long j4) throws IOException {
         w(j4);
         return this.f2294c.e(j4);
     }
 
     @Override // b4.f
-    public short f() throws EOFException {
+    public short f() throws IOException {
         w(2L);
         return this.f2294c.f();
     }
 
-    public long i(byte b5) {
+    public long i(byte b5) throws IOException {
         return I(b5, 0L, Long.MAX_VALUE);
     }
 
@@ -205,7 +205,7 @@ public final class a0 implements f {
     }
 
     @Override // b4.f
-    public int k(w wVar) throws EOFException {
+    public int k(w wVar) throws IOException {
         e3.f.e(wVar, "options");
         if (!(!this.f2295d)) {
             throw new IllegalStateException("closed".toString());
@@ -224,19 +224,19 @@ public final class a0 implements f {
     }
 
     @Override // b4.f
-    public g l(long j4) throws EOFException {
+    public g l(long j4) throws IOException {
         w(j4);
         return this.f2294c.l(j4);
     }
 
     @Override // b4.f
-    public long m() throws EOFException {
+    public long m() throws IOException {
         w(8L);
         return this.f2294c.m();
     }
 
     @Override // b4.f
-    public String n(long j4) throws EOFException {
+    public String n(long j4) throws IOException {
         if (!(j4 >= 0)) {
             throw new IllegalArgumentException(("limit < 0: " + j4).toString());
         }
@@ -255,7 +255,7 @@ public final class a0 implements f {
     }
 
     @Override // b4.f
-    public void o(long j4) throws EOFException {
+    public void o(long j4) throws IOException {
         if (!(!this.f2295d)) {
             throw new IllegalStateException("closed".toString());
         }
@@ -270,13 +270,13 @@ public final class a0 implements f {
     }
 
     @Override // b4.f
-    public short p() throws EOFException {
+    public short p() throws IOException {
         w(2L);
         return this.f2294c.p();
     }
 
     @Override // java.nio.channels.ReadableByteChannel
-    public int read(ByteBuffer byteBuffer) {
+    public int read(ByteBuffer byteBuffer) throws IOException {
         e3.f.e(byteBuffer, "sink");
         if (this.f2294c.c0() == 0 && this.f2293b.u(this.f2294c, 8192L) == -1) {
             return -1;
@@ -285,7 +285,7 @@ public final class a0 implements f {
     }
 
     @Override // b4.f
-    public int s() throws EOFException {
+    public int s() throws IOException {
         w(4L);
         return this.f2294c.s();
     }
@@ -295,7 +295,7 @@ public final class a0 implements f {
     }
 
     @Override // b4.g0
-    public long u(d dVar, long j4) {
+    public long u(d dVar, long j4) throws IOException {
         e3.f.e(dVar, "sink");
         if (!(j4 >= 0)) {
             throw new IllegalArgumentException(("byteCount < 0: " + j4).toString());
@@ -310,25 +310,25 @@ public final class a0 implements f {
     }
 
     @Override // b4.f
-    public String v() {
+    public String v() throws IOException {
         return n(Long.MAX_VALUE);
     }
 
     @Override // b4.f
-    public void w(long j4) throws EOFException {
+    public void w(long j4) throws IOException {
         if (!J(j4)) {
             throw new EOFException();
         }
     }
 
     @Override // b4.f
-    public int y() throws EOFException {
+    public int y() throws IOException {
         w(4L);
         return this.f2294c.y();
     }
 
     @Override // b4.f
-    public boolean z() {
+    public boolean z() throws IOException {
         if (!this.f2295d) {
             return this.f2294c.z() && this.f2293b.u(this.f2294c, 8192L) == -1;
         }

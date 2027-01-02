@@ -149,57 +149,34 @@ public final class h implements l3.e, Cloneable {
 
         @Override // java.lang.Runnable
         public void run() {
-            boolean z4;
-            Throwable th;
-            IOException e4;
-            l3.q qVarK;
-            String str = "OkHttp " + this.f5694d.x();
+            boolean z4 = false;
+            String oldName = Thread.currentThread().getName();
             h hVar = this.f5694d;
-            Thread threadCurrentThread = Thread.currentThread();
-            String name = threadCurrentThread.getName();
-            threadCurrentThread.setName(str);
+            Thread.currentThread().setName("OkHttp " + hVar.x());
             try {
-                try {
-                    hVar.f5679g.v();
-                    try {
-                        z4 = true;
-                        try {
-                            this.f5692b.a(hVar, hVar.s());
-                            qVarK = hVar.l().k();
-                        } catch (IOException e5) {
-                            e4 = e5;
-                            if (z4) {
-                                w3.h.f6456a.g().j("Callback failure for " + hVar.C(), 4, e4);
-                            } else {
-                                this.f5692b.b(hVar, e4);
-                            }
-                            qVarK = hVar.l().k();
-                        } catch (Throwable th2) {
-                            hVar.f();
-                            if (!z4) {
-                                IOException iOException = new IOException("canceled due to " + th2);
-                                u2.b.a(iOException, th2);
-                                this.f5692b.b(hVar, iOException);
-                            }
-                            throw th2;
-                        }
-                    } catch (IOException e6) {
-                        z4 = false;
-                        e4 = e6;
-                    } catch (Throwable th3) {
-                        z4 = false;
-                    }
-                    qVarK.e(this);
-                    threadCurrentThread.setName(name);
-                } catch (Throwable th4) {
-                    hVar.l().k().e(this);
-                    throw th4;
+                hVar.f5679g.v();
+                z4 = true;
+                this.f5692b.a(hVar, hVar.s());
+            } catch (IOException e4) {
+                if (z4) {
+                    w3.h.f6456a.g().j("Callback failure for " + hVar.C(), 4, e4);
+                } else {
+                    this.f5692b.b(hVar, e4);
                 }
-            } catch (Throwable th5) {
-                threadCurrentThread.setName(name);
-                throw th5;
+            } catch (Throwable th) {
+                hVar.f();
+                if (!z4) {
+                    IOException iOException = new IOException("canceled due to " + th);
+                    u2.b.a(iOException, th);
+                    this.f5692b.b(hVar, iOException);
+                }
+                throw e3.Throwables.sneaky(th);
+            } finally {
+                hVar.l().k().e(this);
+                Thread.currentThread().setName(oldName);
             }
         }
+
     }
 
     public static final class b extends WeakReference<h> {
@@ -253,7 +230,7 @@ public final class h implements l3.e, Cloneable {
         if (e4 != null) {
             interruptedIOException.initCause(e4);
         }
-        return interruptedIOException;
+        return (E) interruptedIOException;
     }
 
     /* JADX INFO: Access modifiers changed from: private */

@@ -164,17 +164,12 @@ public class AlertDialogLayout extends i0 {
                         i9 = ((ViewGroup.MarginLayoutParams) aVar).leftMargin + paddingLeft;
                     } else {
                         i8 = paddingRight - measuredWidth;
+                        i9 = i8 - ((ViewGroup.MarginLayoutParams) aVar).rightMargin;
                     }
-                    if (t(i13)) {
-                        paddingTop += intrinsicHeight;
-                    }
-                    int i15 = paddingTop + ((ViewGroup.MarginLayoutParams) aVar).topMargin;
-                    A(childAt, i9, i15, measuredWidth, measuredHeight2);
-                    paddingTop = i15 + measuredHeight2 + ((ViewGroup.MarginLayoutParams) aVar).bottomMargin;
                 } else {
                     i8 = ((paddingRight2 - measuredWidth) / 2) + paddingLeft + ((ViewGroup.MarginLayoutParams) aVar).leftMargin;
+                    i9 = i8 - ((ViewGroup.MarginLayoutParams) aVar).rightMargin;
                 }
-                i9 = i8 - ((ViewGroup.MarginLayoutParams) aVar).rightMargin;
                 if (t(i13)) {
                     paddingTop += intrinsicHeight;
                 }

@@ -70,7 +70,7 @@ final class e {
         while (true) {
             BigInteger[] bigIntegerArr2 = f2273c;
             if (i4 >= bigIntegerArr2.length) {
-                return;
+                break;
             }
             bigIntegerArr2[i4] = bigIntegerArr2[i4 - 1].multiply(bigIntegerValueOf);
             i4++;

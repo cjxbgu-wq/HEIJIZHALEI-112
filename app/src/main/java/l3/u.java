@@ -124,7 +124,7 @@ public final class u implements Iterable<u2.g<? extends String, ? extends String
 
     @Override // java.lang.Iterable
     public Iterator<u2.g<? extends String, ? extends String>> iterator() {
-        return m3.h.i(this);
+        return (Iterator) m3.h.i(this);
     }
 
     public final int size() {

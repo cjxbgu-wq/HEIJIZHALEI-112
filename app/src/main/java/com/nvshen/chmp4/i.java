@@ -2,6 +2,7 @@ package com.nvshen.chmp4;
 
 import android.os.Binder;
 import android.os.Parcel;
+import android.os.RemoteException;
 import android.util.Log;
 import com.nmmedit.protect.NativeUtil;
 import java.util.Locale;
@@ -16,7 +17,7 @@ class i extends Binder {
     }
 
     @Override // android.os.Binder
-    protected boolean onTransact(int i4, Parcel parcel, Parcel parcel2, int i5) {
+    protected boolean onTransact(int i4, Parcel parcel, Parcel parcel2, int i5) throws RemoteException {
         Log.e("CHMP4PlayerService", "MyCbBinder11 onTransact " + i4);
         if (i4 != 0) {
             if (i4 != 1) {

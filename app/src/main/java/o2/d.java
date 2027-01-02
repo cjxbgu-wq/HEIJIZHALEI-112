@@ -107,10 +107,12 @@ public abstract class d implements View.OnTouchListener {
         } else if (Math.abs(this.f5365f - (i5 + height)) >= 1.0f) {
             f6 = (f7 + (height / 2.0f)) / this.f5365f;
         }
+        final float f8 = f4;
+        final float f9 = f6;
         e().o(new Runnable() { // from class: o2.c
             @Override // java.lang.Runnable
             public final void run() {
-                o2.d.this.k(f4, width, f6);
+                o2.d.this.k(f8, width, f9);
             }
         }, 100L);
     }

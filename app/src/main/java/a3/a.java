@@ -14,7 +14,7 @@ public class a extends z2.a {
         public static final Integer f305b;
 
         static {
-            Integer num;
+            Integer num = null;
             Integer num2 = null;
             try {
                 Object obj = Class.forName("android.os.Build$VERSION").getField("SDK_INT").get(null);

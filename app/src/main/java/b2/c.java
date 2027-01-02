@@ -83,10 +83,10 @@ final class c {
     /* JADX WARN: Code duplicated, block: B:26:0x0062  */
     /* JADX WARN: Code duplicated, block: B:27:0x0067  */
     c a(int i4, int i5, boolean z4) {
-        s sVar;
-        s sVar2;
-        s sVar3;
-        s sVar4;
+        s sVar = this.f2258b;
+        s sVar2 = this.f2260d;
+        s sVar3 = this.f2259c;
+        s sVar4 = this.f2261e;
         s sVar5;
         int iD;
         s sVar6;

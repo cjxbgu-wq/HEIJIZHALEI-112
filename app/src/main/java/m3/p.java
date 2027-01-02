@@ -3,6 +3,7 @@ package m3;
 import b4.w;
 import j3.v;
 import java.io.Closeable;
+import java.io.IOException;
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.Comparator;
@@ -34,7 +35,11 @@ public final class p {
         f5201a = bArr;
         w.a aVar = w.f2388e;
         b4.g.a aVar2 = b4.g.f2337e;
-        f5202b = aVar.d(aVar2.a("efbbbf"), aVar2.a("feff"), aVar2.a("fffe"), aVar2.a("0000ffff"), aVar2.a("ffff0000"));
+        try {
+            f5202b = aVar.d(aVar2.a("efbbbf"), aVar2.a("feff"), aVar2.a("fffe"), aVar2.a("0000ffff"), aVar2.a("ffff0000"));
+        } catch (IOException e) {
+            throw e3.Throwables.sneaky(e);
+        }
         f5203c = u.f4793c.a(new String[0]);
         f5204d = b0.a.d(b0.f4582a, bArr, null, 0, 0, 7, null);
         f5205e = d0.a.c(d0.f4640b, bArr, null, 1, null);
@@ -56,15 +61,23 @@ public final class p {
 
     public static final int B(b4.f fVar) {
         e3.f.e(fVar, "<this>");
-        return b(fVar.H(), 255) | (b(fVar.H(), 255) << 16) | (b(fVar.H(), 255) << 8);
+        try {
+            return b(fVar.H(), 255) | (b(fVar.H(), 255) << 16) | (b(fVar.H(), 255) << 8);
+        } catch (IOException e) {
+            throw e3.Throwables.sneaky(e);
+        }
     }
 
     public static final int C(b4.d dVar, byte b5) {
         e3.f.e(dVar, "<this>");
         int i4 = 0;
-        while (!dVar.z() && dVar.N(0L) == b5) {
-            i4++;
-            dVar.H();
+        try {
+            while (!dVar.z() && dVar.N(0L) == b5) {
+                i4++;
+                dVar.H();
+            }
+        } catch (IOException e) {
+            throw e3.Throwables.sneaky(e);
         }
         return i4;
     }

@@ -16,7 +16,6 @@ final class b extends g {
 
     @Override // k1.g
     public void c(n1.a aVar, byte[] bArr) {
-        int i4;
         int i5 = 0;
         while (true) {
             short s4 = this.f4377d;
@@ -28,14 +27,12 @@ final class b extends g {
                 aVar.c(31, 5);
                 short s5 = this.f4377d;
                 if (s5 > 62) {
-                    i4 = s5 - 31;
-                    i6 = 16;
+                    aVar.c(s5 - 31, 16);
                 } else if (i5 == 0) {
                     aVar.c(Math.min((int) s5, 31), 5);
                 } else {
-                    i4 = s5 - 31;
+                    aVar.c(s5 - 31, 5);
                 }
-                aVar.c(i4, i6);
             }
             aVar.c(bArr[this.f4376c + i5], 8);
             i5++;

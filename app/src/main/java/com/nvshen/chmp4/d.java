@@ -131,7 +131,11 @@ public class d {
             } else {
                 eVar2 = this.f3506a;
             }
-            eVar2.a(i4, c0Var.I().M());
+            try {
+                eVar2.a(i4, c0Var.I().M());
+            } catch (IOException e) {
+                throw e3.Throwables.sneaky(e);
+            }
         }
 
         @Override // l3.f
@@ -156,7 +160,11 @@ public class d {
 
         @Override // l3.f
         public void a(l3.e eVar, c0 c0Var) {
-            this.f3508a.a(200, c0Var.I().M());
+            try {
+                this.f3508a.a(200, c0Var.I().M());
+            } catch (IOException e) {
+                throw e3.Throwables.sneaky(e);
+            }
         }
 
         @Override // l3.f
@@ -188,84 +196,55 @@ public class d {
         }
 
         @Override // l3.f
-        public void a(l3.e eVar, c0 c0Var) throws Throwable {
-            FileOutputStream fileOutputStream;
+        public void a(l3.e eVar, c0 c0Var) {
+            try {
+                a0(eVar, c0Var);
+            } catch (Throwable th) {
+                throw e3.Throwables.sneaky(th);
+            }
+        }
+
+        private void a0(l3.e eVar, c0 c0Var) throws Throwable {
             byte[] bArr = new byte[4096];
             File file = new File(this.f3512c);
             if (!file.exists()) {
                 file.delete();
             }
             InputStream inputStream = null;
+            FileOutputStream fileOutputStream = null;
             try {
-                try {
-                    InputStream inputStreamI = c0Var.I().i();
-                    try {
-                        fileOutputStream = new FileOutputStream(file);
-                        try {
-                            long J = c0Var.I().J();
-                            int i4 = 0;
-                            while (true) {
-                                int i5 = inputStreamI.read(bArr);
-                                if (i5 == -1) {
-                                    break;
-                                }
-                                i4 += i5;
-                                fileOutputStream.write(bArr, 0, i5);
-                                this.f3510a.a(201, (int) Math.floor((((double) i4) / J) * 100.0d), this.f3512c);
-                            }
-                            fileOutputStream.flush();
-                            this.f3510a.a(200, 100, this.f3512c);
-                            try {
-                                inputStreamI.close();
-                            } catch (IOException e4) {
-                                e4.printStackTrace();
-                            }
-                            fileOutputStream.close();
-                        } catch (Exception unused) {
-                            inputStream = inputStreamI;
-                            if (inputStream != null) {
-                                try {
-                                    inputStream.close();
-                                } catch (IOException e5) {
-                                    e5.printStackTrace();
-                                }
-                            }
-                            if (fileOutputStream == null) {
-                            } else {
-                                fileOutputStream.close();
-                            }
-                        } catch (Throwable th) {
-                            inputStream = inputStreamI;
-                            if (inputStream != null) {
-                                try {
-                                    inputStream.close();
-                                } catch (IOException e6) {
-                                    e6.printStackTrace();
-                                }
-                            }
-                            if (fileOutputStream == null) {
-                                throw th;
-                            }
-                            try {
-                                fileOutputStream.close();
-                                throw th;
-                            } catch (IOException e7) {
-                                e7.printStackTrace();
-                                throw th;
-                            }
-                        }
-                    } catch (Exception unused2) {
-                        fileOutputStream = null;
-                    } catch (Throwable th2) {
-                        fileOutputStream = null;
+                inputStream = c0Var.I().i();
+                fileOutputStream = new FileOutputStream(file);
+                long J = c0Var.I().J();
+                int i4 = 0;
+                while (true) {
+                    int i5 = inputStream.read(bArr);
+                    if (i5 == -1) {
+                        break;
                     }
-                } catch (IOException e8) {
-                    e8.printStackTrace();
+                    i4 += i5;
+                    fileOutputStream.write(bArr, 0, i5);
+                    this.f3510a.a(201, (int) Math.floor((((double) i4) / J) * 100.0d), this.f3512c);
                 }
-            } catch (Exception unused3) {
-                fileOutputStream = null;
-            } catch (Throwable th3) {
-                fileOutputStream = null;
+                fileOutputStream.flush();
+                this.f3510a.a(200, 100, this.f3512c);
+            } catch (Exception e8) {
+                e8.printStackTrace();
+            } finally {
+                if (inputStream != null) {
+                    try {
+                        inputStream.close();
+                    } catch (IOException e4) {
+                        e4.printStackTrace();
+                    }
+                }
+                if (fileOutputStream != null) {
+                    try {
+                        fileOutputStream.close();
+                    } catch (IOException e5) {
+                        e5.printStackTrace();
+                    }
+                }
             }
         }
 
@@ -383,7 +362,9 @@ public class d {
     }
 
     private void N() {
-        this.f3502p.forEach(com.nvshen.chmp4.c.f3485a);
+        for (g gVar : this.f3502p.values()) {
+            gVar.a();
+        }
     }
 
     /**
@@ -407,7 +388,6 @@ public class d {
         String str4;
         String str5;
         String str6;
-        Proxy proxy;
         y.a aVar = new y.a();
         String strC = C();
         if (strC.length() > 4) {
@@ -451,16 +431,13 @@ public class d {
                 if (i4 == 0) {
                     i4 = 8080;
                 }
-                proxy = new Proxy(Proxy.Type.HTTP, new InetSocketAddress(str7, i4));
+                aVar.H(new Proxy(Proxy.Type.HTTP, new InetSocketAddress(str7, i4)));
             } else if (str2.toLowerCase().indexOf("sock") == 0) {
                 if (i4 == 0) {
                     i4 = 1080;
                 }
-                proxy = new Proxy(Proxy.Type.SOCKS, new InetSocketAddress(str7, i4));
-            } else if (!str6.isEmpty()) {
-                aVar.I(new a(str6, str5));
+                aVar.H(new Proxy(Proxy.Type.SOCKS, new InetSocketAddress(str7, i4)));
             }
-            aVar.H(proxy);
             if (!str6.isEmpty()) {
                 aVar.I(new a(str6, str5));
             }

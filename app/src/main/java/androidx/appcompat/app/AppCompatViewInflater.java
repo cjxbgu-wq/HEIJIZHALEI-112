@@ -109,7 +109,7 @@ public class AppCompatViewInflater {
         }
     }
 
-    private View r(Context context, String str, String str2) {
+    private View r(Context context, String str, String str2) throws Exception {
         String str3;
         Map<String, Constructor<? extends View>> map = f407e;
         Constructor<? extends View> constructor = map.get(str);

@@ -59,7 +59,8 @@ public class c extends m {
 
         @Override // java.lang.Runnable
         public void run() {
-            for (j jVar : this.f1970b) {
+            for (Object obj : this.f1970b) {
+                j jVar = (j) obj;
                 androidx.recyclerview.widget.c.this.S(jVar.f2004a, jVar.f2005b, jVar.f2006c, jVar.f2007d, jVar.f2008e);
             }
             this.f1970b.clear();

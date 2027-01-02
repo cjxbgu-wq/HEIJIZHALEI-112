@@ -102,7 +102,7 @@ final class b0 {
         return "";
     }
 
-    private static String e(String str) throws Throwable {
+    private static String e(String str) {
         String strG = g(str);
         if (!TextUtils.isEmpty(strG)) {
             return strG;
@@ -131,49 +131,23 @@ final class b0 {
         }
     }
 
-    private static String g(String str) throws Throwable {
+    private static String g(String str) {
         BufferedReader bufferedReader = null;
         try {
-            try {
-                try {
-                    BufferedReader bufferedReader2 = new BufferedReader(new InputStreamReader(Runtime.getRuntime().exec("getprop " + str).getInputStream()), 1024);
-                    try {
-                        String line = bufferedReader2.readLine();
-                        if (line == null) {
-                            bufferedReader2.close();
-                            return "";
-                        }
-                        try {
-                            bufferedReader2.close();
-                        } catch (IOException e4) {
-                            e4.printStackTrace();
-                        }
-                        return line;
-                    } catch (IOException e5) {
-                        bufferedReader = bufferedReader2;
-                        e5.printStackTrace();
-                        if (bufferedReader == null) {
-                            return "";
-                        }
-                        bufferedReader.close();
-                    } catch (Throwable th) {
-                        bufferedReader = bufferedReader2;
-                        if (bufferedReader != null) {
-                            try {
-                                bufferedReader.close();
-                            } catch (IOException e6) {
-                                e6.printStackTrace();
-                            }
-                        }
-                        throw th;
-                    }
-                } catch (IOException e7) {
-                }
-            } catch (Throwable th2) {
-            }
-        } catch (IOException e8) {
-            e8.printStackTrace();
+            bufferedReader = new BufferedReader(new InputStreamReader(Runtime.getRuntime().exec("getprop " + str).getInputStream()), 1024);
+            String line = bufferedReader.readLine();
+            return line == null ? "" : line;
+        } catch (IOException e4) {
+            e4.printStackTrace();
             return "";
+        } finally {
+            if (bufferedReader != null) {
+                try {
+                    bufferedReader.close();
+                } catch (IOException e5) {
+                    e5.printStackTrace();
+                }
+            }
         }
     }
 

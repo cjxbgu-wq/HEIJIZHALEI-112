@@ -28,7 +28,7 @@ public final class a extends s2.b.a {
 
     /* JADX WARN: Code duplicated, block: B:9:0x0027  */
     public p d() {
-        p pVarF;
+        p pVarF = null;
         String strF = w.f();
         if (g(1) || !g(2)) {
             pVarF = null;

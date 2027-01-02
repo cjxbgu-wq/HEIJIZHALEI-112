@@ -355,7 +355,7 @@ public class e implements pkg_s.a {
 
     public void Q(Bundle bundle) {
         int size = size();
-        SparseArray<? extends Parcelable> sparseArray = null;
+        SparseArray<Parcelable> sparseArray = null;
         for (int i4 = 0; i4 < size; i4++) {
             MenuItem item = getItem(i4);
             View actionView = item.getActionView();

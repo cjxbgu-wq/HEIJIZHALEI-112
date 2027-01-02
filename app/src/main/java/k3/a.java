@@ -21,6 +21,10 @@ public final class a implements Comparable<a> {
     /* JADX INFO: renamed from: b, reason: collision with root package name */
     private final long f4452b;
 
+    private a(long j4) {
+        this.f4452b = j4;
+    }
+
     /* JADX INFO: renamed from: k3.a$a, reason: collision with other inner class name */
     public static final class C0054a {
         private C0054a() {
@@ -182,11 +186,6 @@ public final class a implements Comparable<a> {
     }
 
     public static String w(long j4) {
-        int i4;
-        int i5;
-        int i6;
-        String str;
-        boolean z4;
         if (j4 == 0) {
             return "0s";
         }
@@ -241,31 +240,15 @@ public final class a implements Comparable<a> {
                 sb.append(' ');
             }
             if (iN != 0 || z5 || z6 || z7) {
-                i4 = 9;
-                i5 = iN;
-                i6 = iM;
-                str = "s";
-                z4 = false;
+                a(j4, sb, iN, iM, 9, "s", false);
             } else if (iM >= 1000000) {
-                i5 = iM / 1000000;
-                i6 = iM % 1000000;
-                i4 = 6;
-                z4 = false;
-                str = "ms";
+                a(j4, sb, iM / 1000000, iM % 1000000, 6, "ms", false);
+            } else if (iM >= 1000) {
+                a(j4, sb, iM / 1000, iM % 1000, 3, "us", false);
             } else {
-                if (iM >= 1000) {
-                    i5 = iM / 1000;
-                    i6 = iM % 1000;
-                    i4 = 3;
-                    z4 = false;
-                    str = "us";
-                } else {
-                    sb.append(iM);
-                    sb.append("ns");
-                }
-                i7 = i10;
+                sb.append(iM);
+                sb.append("ns");
             }
-            a(j4, sb, i5, i6, i4, str, z4);
             i7 = i10;
         }
         if (zU && i7 > 1) {

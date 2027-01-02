@@ -448,16 +448,17 @@ public abstract class l implements Cloneable {
             Iterator<String> it = rVar.f3880a.keySet().iterator();
             while (it.hasNext()) {
                 if (I(rVar, rVar2, it.next())) {
+                    return true;
                 }
             }
             return false;
         }
         for (String str : strArrE) {
-            if (!I(rVar, rVar2, str)) {
+            if (I(rVar, rVar2, str)) {
+                return true;
             }
         }
         return false;
-        return true;
     }
 
     boolean H(View view) {

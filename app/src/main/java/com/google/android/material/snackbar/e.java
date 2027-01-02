@@ -51,6 +51,10 @@ class e {
         /* JADX INFO: renamed from: c, reason: collision with root package name */
         boolean f3204c;
 
+        c(b bVar) {
+            this.f3202a = new WeakReference<>(bVar);
+        }
+
         boolean a(b bVar) {
             return bVar != null && this.f3202a.get() == bVar;
         }

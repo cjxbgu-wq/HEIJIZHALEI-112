@@ -1106,19 +1106,13 @@ public class AppBarLayout extends LinearLayout implements CoordinatorLayout.b {
                 int i7 = ((LinearLayout.LayoutParams) cVar).topMargin + ((LinearLayout.LayoutParams) cVar).bottomMargin;
                 if ((i6 & 8) != 0) {
                     iU = p.u(childAt);
+                } else if ((i6 & 2) != 0) {
+                    iU = measuredHeight - p.u(childAt);
                 } else {
-                    if ((i6 & 2) != 0) {
-                        iU = measuredHeight - p.u(childAt);
-                    } else {
-                        iMin = i7 + measuredHeight;
-                    }
-                    if (childCount == 0 && p.q(childAt)) {
-                        iMin = Math.min(iMin, measuredHeight - getTopInset());
-                    }
-                    i5 += iMin;
+                    iU = measuredHeight;
                 }
                 iMin = i7 + iU;
-                if (childCount == 0) {
+                if (childCount == 0 && p.q(childAt)) {
                     iMin = Math.min(iMin, measuredHeight - getTopInset());
                 }
                 i5 += iMin;

@@ -51,7 +51,7 @@ public class c extends h0 {
         /* JADX WARN: Code duplicated, block: B:28:0x006a A[EDGE_INSN: B:28:0x006a->B:21:0x006a BREAK  A[LOOP:0: B:15:0x0048->B:20:0x0063], SYNTHETIC] */
         /* JADX WARN: Code duplicated, block: B:29:? A[RETURN, SYNTHETIC] */
         public final void f(c cVar, long j4, boolean z4) {
-            long jC;
+            long jC = 0;
             long jY;
             c cVar2;
             c cVar3;
@@ -98,12 +98,10 @@ public class c extends h0 {
                 e3.f.b(cVar2);
                 if (cVar2.f2314g != null) {
                     break;
-                    break;
                 }
                 cVar3 = cVar2.f2314g;
                 e3.f.b(cVar3);
                 if (jY < cVar3.y(jNanoTime)) {
-                    break;
                     break;
                 }
                 cVar2 = cVar2.f2314g;

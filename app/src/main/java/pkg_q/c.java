@@ -37,7 +37,7 @@ class c extends h {
     c() {
     }
 
-    private static boolean g(Object obj, String str, int i4, boolean z4) throws NoSuchMethodException {
+    private static boolean g(Object obj, String str, int i4, boolean z4) {
         j();
         try {
             return ((Boolean) f5508d.invoke(obj, str, Integer.valueOf(i4), Boolean.valueOf(z4))).booleanValue();
@@ -46,7 +46,7 @@ class c extends h {
         }
     }
 
-    private static Typeface h(Object obj) throws NoSuchMethodException {
+    private static Typeface h(Object obj) {
         j();
         try {
             Object objNewInstance = Array.newInstance(f5506b, 1);
@@ -68,7 +68,7 @@ class c extends h {
         return null;
     }
 
-    private static void j() throws NoSuchMethodException {
+    private static void j() {
         Method method;
         Class<?> cls;
         Method method2;
@@ -95,7 +95,7 @@ class c extends h {
         f5509e = method;
     }
 
-    private static Object k() throws NoSuchMethodException {
+    private static Object k() {
         j();
         try {
             return f5507c.newInstance(new Object[0]);
@@ -105,7 +105,7 @@ class c extends h {
     }
 
     @Override // q.h
-    public Typeface a(Context context, pkg_p.a.b bVar, Resources resources, int i4) throws NoSuchMethodException {
+    public Typeface a(Context context, pkg_p.a.b bVar, Resources resources, int i4) {
         Object objK = k();
         for (pkg_p.a.c cVar : bVar.a()) {
             File fileE = i.e(context);
@@ -127,7 +127,7 @@ class c extends h {
                 return null;
             } catch (Throwable th) {
                 fileE.delete();
-                throw th;
+                throw e3.Throwables.sneaky(th);
             }
         }
         return h(objK);

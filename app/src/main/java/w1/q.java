@@ -12,26 +12,15 @@ public final class q extends r {
     /* JADX INFO: renamed from: a, reason: collision with root package name */
     private final y[] f6394a;
 
-    /* JADX WARN: Code duplicated, block: B:17:0x0043  */
-    /* JADX WARN: Code duplicated, block: B:20:0x0053  */
     public q(Map<g1.e, ?> map) {
-        y tVar;
         Collection collection = map == null ? null : (Collection) map.get(g1.e.POSSIBLE_FORMATS);
         ArrayList arrayList = new ArrayList();
         if (collection != null) {
             if (collection.contains(g1.a.EAN_13)) {
-                tVar = new i();
+                arrayList.add(new i());
             } else if (collection.contains(g1.a.UPC_A)) {
-                tVar = new t();
-            } else {
-                if (collection.contains(g1.a.EAN_8)) {
-                    arrayList.add(new k());
-                }
-                if (collection.contains(g1.a.UPC_E)) {
-                    arrayList.add(new a0());
-                }
+                arrayList.add(new t());
             }
-            arrayList.add(tVar);
             if (collection.contains(g1.a.EAN_8)) {
                 arrayList.add(new k());
             }

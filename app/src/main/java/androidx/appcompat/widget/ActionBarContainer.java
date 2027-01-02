@@ -160,25 +160,12 @@ public class ActionBarContainer extends FrameLayout {
         } else {
             if (this.f736f != null) {
                 if (this.f734d.getVisibility() == 0) {
-                    drawable2 = this.f736f;
-                    left = this.f734d.getLeft();
-                    top = this.f734d.getTop();
-                    right = this.f734d.getRight();
-                    view = this.f734d;
+                    this.f736f.setBounds(this.f734d.getLeft(), this.f734d.getTop(), this.f734d.getRight(), this.f734d.getBottom());
+                } else if (this.f735e != null && this.f735e.getVisibility() == 0) {
+                    this.f736f.setBounds(this.f735e.getLeft(), this.f735e.getTop(), this.f735e.getRight(), this.f735e.getBottom());
                 } else {
-                    View view3 = this.f735e;
-                    if (view3 == null || view3.getVisibility() != 0) {
-                        this.f736f.setBounds(0, 0, 0, 0);
-                    } else {
-                        drawable2 = this.f736f;
-                        left = this.f735e.getLeft();
-                        top = this.f735e.getTop();
-                        right = this.f735e.getRight();
-                        view = this.f735e;
-                    }
-                    z6 = true;
+                    this.f736f.setBounds(0, 0, 0, 0);
                 }
-                drawable2.setBounds(left, top, right, view.getBottom());
                 z6 = true;
             }
             this.f740j = z7;
@@ -218,6 +205,7 @@ public class ActionBarContainer extends FrameLayout {
                 iA = 0;
             } else {
                 view = this.f735e;
+                iA = a(view);
             }
             if (mode == Integer.MIN_VALUE) {
                 size = View.MeasureSpec.getSize(i5);
@@ -225,15 +213,16 @@ public class ActionBarContainer extends FrameLayout {
                 size = Integer.MAX_VALUE;
             }
             setMeasuredDimension(getMeasuredWidth(), Math.min(iA + a(this.f733c), size));
-        }
-        view = this.f734d;
-        iA = a(view);
-        if (mode == Integer.MIN_VALUE) {
-            size = View.MeasureSpec.getSize(i5);
         } else {
-            size = Integer.MAX_VALUE;
+            view = this.f734d;
+            iA = a(view);
+            if (mode == Integer.MIN_VALUE) {
+                size = View.MeasureSpec.getSize(i5);
+            } else {
+                size = Integer.MAX_VALUE;
+            }
+            setMeasuredDimension(getMeasuredWidth(), Math.min(iA + a(this.f733c), size));
         }
-        setMeasuredDimension(getMeasuredWidth(), Math.min(iA + a(this.f733c), size));
     }
 
     @Override // android.view.View

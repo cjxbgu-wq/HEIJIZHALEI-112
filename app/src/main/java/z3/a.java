@@ -264,32 +264,18 @@ public final class a {
         return listI.size() > listI2.size() ? listI : listI2;
     }
 
-    private final void d() {
-        try {
-            b4.f fVarB = t.b(new b4.n(this.f6699b.b(this.f6698a)));
-            try {
-                byte[] bArrC = fVarB.C(fVarB.s());
-                byte[] bArrC2 = fVarB.C(fVarB.s());
-                l lVar = l.f6223a;
-                c3.a.a(fVarB, null);
-                synchronized (this) {
-                    f.b(bArrC);
-                    this.f6702e = bArrC;
-                    f.b(bArrC2);
-                    this.f6703f = bArrC2;
-                }
-                this.f6701d.countDown();
-            } catch (Throwable th) {
-                try {
-                    throw th;
-                } catch (Throwable th2) {
-                    c3.a.a(fVarB, th);
-                    throw th2;
-                }
+    private final void d() throws IOException {
+        try (b4.f fVarB = t.b(new b4.n(this.f6699b.b(this.f6698a)))) {
+            byte[] bArrC = fVarB.C(fVarB.s());
+            byte[] bArrC2 = fVarB.C(fVarB.s());
+            synchronized (this) {
+                f.b(bArrC);
+                this.f6702e = bArrC;
+                f.b(bArrC2);
+                this.f6703f = bArrC2;
             }
-        } catch (Throwable th3) {
+        } finally {
             this.f6701d.countDown();
-            throw th3;
         }
     }
 

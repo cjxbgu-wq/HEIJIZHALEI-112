@@ -284,7 +284,7 @@ public class g extends MenuInflater {
             this.f3679p = c(w0VarT.o(j.J1));
             this.f3680q = w0VarT.k(j.T1, 4096);
             int i4 = j.K1;
-            this.f3681r = w0VarT.r(i4) ? w0VarT.a(i4, false) : this.f3668e;
+            this.f3681r = w0VarT.r(i4) ? (w0VarT.a(i4, false) ? 1 : 0) : this.f3668e;
             this.f3682s = w0VarT.a(j.C1, false);
             this.f3683t = w0VarT.a(j.D1, this.f3669f);
             this.f3684u = w0VarT.a(j.A1, this.f3670g);

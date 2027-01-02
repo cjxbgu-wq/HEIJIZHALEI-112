@@ -10,7 +10,7 @@ public final class g {
     public static final List<InetAddress> a(List<? extends InetAddress> list) {
         e3.f.e(list, "addresses");
         if (list.size() < 2) {
-            return list;
+            return (List<InetAddress>) (List<?>) list;
         }
         ArrayList arrayList = new ArrayList();
         ArrayList arrayList2 = new ArrayList();
@@ -24,6 +24,6 @@ public final class g {
         u2.g gVar = new u2.g(arrayList, arrayList2);
         List list2 = (List) gVar.a();
         List list3 = (List) gVar.b();
-        return (list2.isEmpty() || list3.isEmpty()) ? list : m3.p.w(list2, list3);
+        return (list2.isEmpty() || list3.isEmpty()) ? (List<InetAddress>) (List<?>) list : m3.p.w(list2, list3);
     }
 }

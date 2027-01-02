@@ -25,4 +25,8 @@ public enum d {
     public final TimeUnit b() {
         return this.f4464b;
     }
+
+    private static d[] a() {
+        return values();
+    }
 }

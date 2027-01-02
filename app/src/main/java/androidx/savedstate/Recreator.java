@@ -21,7 +21,7 @@ final class Recreator implements e {
 
     private void h(String str) {
         try {
-            Class<? extends U> clsAsSubclass = Class.forName(str, false, Recreator.class.getClassLoader()).asSubclass(SavedStateRegistry.a.class);
+            Class<? extends SavedStateRegistry.a> clsAsSubclass = Class.forName(str, false, Recreator.class.getClassLoader()).asSubclass(SavedStateRegistry.a.class);
             try {
                 Constructor declaredConstructor = clsAsSubclass.getDeclaredConstructor(new Class[0]);
                 declaredConstructor.setAccessible(true);

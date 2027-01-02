@@ -50,6 +50,6 @@ public final class g<A, B> implements Serializable {
     }
 
     public String toString() {
-        return '(' + this.f6217b + ", " + this.f6218c + ')';
+        return "(" + this.f6217b + ", " + this.f6218c + ')';
     }
 }

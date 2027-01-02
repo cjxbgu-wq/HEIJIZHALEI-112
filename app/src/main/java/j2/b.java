@@ -4,6 +4,7 @@ import android.content.Context;
 import android.content.res.XmlResourceParser;
 import android.text.TextUtils;
 import java.io.IOException;
+import org.xmlpull.v1.XmlPullParserException;
 
 final class b {
     private static a.C0051a a(XmlResourceParser xmlResourceParser) {
@@ -13,7 +14,7 @@ final class b {
         return c0051a;
     }
 
-    static a b(Context context, int i4) throws IOException {
+    static a b(Context context, int i4) throws IOException, XmlPullParserException {
         a aVar = new a();
         XmlResourceParser xmlResourceParserOpenXmlResourceParser = context.getAssets().openXmlResourceParser(i4, "AndroidManifest.xml");
         do {

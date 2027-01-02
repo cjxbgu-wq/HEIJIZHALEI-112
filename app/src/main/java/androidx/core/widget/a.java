@@ -388,6 +388,7 @@ public abstract class a implements View.OnTouchListener {
         if (this.f1388r) {
             return false;
         }
+        return true;
     }
 
     public a p(float f4, float f5) {

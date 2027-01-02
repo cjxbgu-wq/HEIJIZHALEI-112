@@ -264,15 +264,14 @@ public final class i {
     }
 
     public static void m(TextView textView, pkg_w.b bVar) {
-        pkg_w.b bVarB;
         if (Build.VERSION.SDK_INT >= 29) {
-            bVarB = bVar.b();
-        } else if (!f(textView).a(bVar.a())) {
-            bVarB = bVar;
-            throw new IllegalArgumentException("Given text can not be applied to TextView.");
+            textView.setText(bVar.b());
+        } else {
+            if (!f(textView).a(bVar.a())) {
+                throw new IllegalArgumentException("Given text can not be applied to TextView.");
+            }
+            textView.setText(bVar);
         }
-        bVarB = bVar;
-        textView.setText(bVarB);
     }
 
     public static void n(TextView textView, int i4) {

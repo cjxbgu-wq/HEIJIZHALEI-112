@@ -6,12 +6,11 @@ import java.io.InputStream;
 
 public final class c {
     public static void a(InputStream inputStream) {
-        while (inputStream.available() != 0) {
-            try {
+        try {
+            while (inputStream.available() != 0) {
                 inputStream.skip(inputStream.available());
-            } catch (IOException unused) {
-                return;
             }
+        } catch (IOException unused) {
         }
     }
 

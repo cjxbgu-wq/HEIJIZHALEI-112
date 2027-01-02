@@ -167,6 +167,8 @@ class q0 extends pkg_a0.c implements View.OnClickListener {
             return null;
         } catch (PackageManager.NameNotFoundException e4) {
             string = e4.toString();
+            Log.w("SuggestionsAdapter", string);
+            return null;
         }
     }
 

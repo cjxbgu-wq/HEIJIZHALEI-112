@@ -99,6 +99,7 @@ public final class c {
         int i10 = 1;
         if (i5 != 0) {
             boolean z5 = i5 < 0;
+            z4 = z5;
             iAbs = Math.abs(i5);
             if (iAbs > (z5 ? 4 : 32)) {
                 throw new IllegalArgumentException(String.format("Illegal value %s for layers", Integer.valueOf(i5)));

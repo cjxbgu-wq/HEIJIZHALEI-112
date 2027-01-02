@@ -5,6 +5,19 @@ import android.graphics.drawable.Drawable;
 import q0.d;
 
 public class a extends com.google.android.material.card.a implements d {
+
+    public a(android.content.Context context) {
+        this(context, null);
+    }
+
+    public a(android.content.Context context, android.util.AttributeSet attributeSet) {
+        this(context, attributeSet, 0);
+    }
+
+    public a(android.content.Context context, android.util.AttributeSet attributeSet, int i4) {
+        super(context, attributeSet, i4);
+    }
+
     @Override // q0.d
     public void a() {
         throw null;

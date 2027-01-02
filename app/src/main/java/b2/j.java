@@ -73,7 +73,6 @@ public final class j {
                     }
                     if (z4 == bVar.e(i9, i7)) {
                         break;
-                        break;
                     }
                     if (Math.abs(i6 - i9) > 2) {
                         return i6;
@@ -197,9 +196,9 @@ public final class j {
     }
 
     public static n1.e i(n1.b bVar, s sVar, s sVar2, s sVar3, s sVar4, int i4, int i5) {
-        int i6;
-        int i7;
-        int i8;
+        int i6 = 0;
+        int i7 = 0;
+        int i8 = 0;
         c cVar = new c(bVar, sVar, sVar2, sVar3, sVar4);
         h hVarS = null;
         h hVarS2 = null;
@@ -376,7 +375,6 @@ public final class j {
                     break;
                 }
                 if (i9 < 8) {
-                    break;
                     break;
                 }
                 if (bVar.e(i6, i7) == z5) {

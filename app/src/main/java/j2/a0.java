@@ -141,32 +141,21 @@ final class a0 {
 
     static a j(Context context) {
         int i4 = i(context, context.getApplicationInfo().sourceDir);
-        a aVar = null;
         if (i4 == 0) {
             return null;
         }
         try {
             a aVarB = b.b(context, i4);
-            try {
-                if (TextUtils.equals(context.getPackageName(), aVarB.f4189a)) {
-                    return aVarB;
-                }
-                return null;
-            } catch (IOException e4) {
-                aVar = aVarB;
-                e4.printStackTrace();
-                return aVar;
-            } catch (XmlPullParserException e5) {
-                aVar = aVarB;
-                e5.printStackTrace();
-                return aVar;
+            if (TextUtils.equals(context.getPackageName(), aVarB.f4189a)) {
+                return aVarB;
             }
-        } catch (IOException e6) {
-            e6.printStackTrace();
-            return aVar;
-        } catch (XmlPullParserException e7) {
-            e7.printStackTrace();
-            return aVar;
+            return null;
+        } catch (IOException e4) {
+            e4.printStackTrace();
+            return null;
+        } catch (XmlPullParserException e5) {
+            e5.printStackTrace();
+            return null;
         }
     }
 

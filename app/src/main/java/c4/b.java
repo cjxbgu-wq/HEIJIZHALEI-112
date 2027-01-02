@@ -34,319 +34,72 @@ public final class b {
     /* JADX WARN: Code duplicated, block: B:97:0x00f9  */
     /* JADX WARN: Code duplicated, block: B:99:0x00fd A[DONT_INVERT] */
     public static final int c(byte[] bArr, int i4) {
-        int i5;
-        boolean z4;
-        boolean z5;
-        int i6;
-        int i7;
-        boolean z6;
-        int i8;
-        boolean z7;
-        int i9;
-        boolean z8;
         int length = bArr.length;
-        int i10 = 0;
-        int i11 = 0;
-        int i12 = 0;
-        while (i10 < length) {
-            byte b5 = bArr[i10];
-            if (b5 >= 0) {
-                int i13 = i12 + 1;
-                if (i12 == i4) {
-                    return i11;
-                }
-                if (b5 != 10 && b5 != 13) {
-                    if (b5 >= 0 && b5 < 32) {
-                        z5 = true;
-                    } else {
-                        if (127 <= b5 && b5 < 160) {
-                            z5 = true;
-                        } else {
-                            z5 = false;
-                        }
-                    }
-                    if (!z5) {
-                    }
-                    return -1;
-                }
-                if (b5 == 65533) {
-                    return -1;
-                }
-                i11 += b5 < 65536 ? 1 : 2;
-                i10++;
-                while (true) {
-                    i12 = i13;
-                    if (i10 >= length || bArr[i10] < 0) {
-                        break;
-                    }
-                    int i14 = i10 + 1;
-                    byte b6 = bArr[i10];
-                    i13 = i12 + 1;
-                    if (i12 == i4) {
-                        return i11;
-                    }
-                    if (b6 != 10 && b6 != 13) {
-                        if (b6 >= 0 && b6 < 32) {
-                            z4 = true;
-                        } else {
-                            if (127 <= b6 && b6 < 160) {
-                                z4 = true;
-                            } else {
-                                z4 = false;
-                            }
-                        }
-                        if (!z4) {
-                            if (b6 == 65533) {
-                                if (b6 < 65536) {
-                                    i5 = 1;
-                                } else {
-                                    i5 = 2;
-                                }
-                                i11 += i5;
-                                i10 = i14;
-                            }
-                        }
-                    } else if (b6 == 65533) {
-                        if (b6 < 65536) {
-                            i5 = 1;
-                        } else {
-                            i5 = 2;
-                        }
-                        i11 += i5;
-                        i10 = i14;
-                    }
-                    return -1;
-                }
-            }
-            if ((b5 >> 5) == -2) {
-                int i15 = i10 + 1;
-                if (length <= i15) {
-                    if (i12 == i4) {
-                        return i11;
-                    }
-                    return -1;
-                }
-                byte b7 = bArr[i10];
-                byte b8 = bArr[i15];
-                if (!((b8 & 192) == 128)) {
-                    if (i12 == i4) {
-                        return i11;
-                    }
-                    return -1;
-                }
-                int i16 = (b8 ^ 3968) ^ (b7 << 6);
-                if (i16 < 128) {
-                    if (i12 == i4) {
-                        return i11;
-                    }
-                    return -1;
-                }
-                i6 = i12 + 1;
-                if (i12 == i4) {
-                    return i11;
-                }
-                if (i16 != 10 && i16 != 13) {
-                    if (i16 >= 0 && i16 < 32) {
-                        z8 = true;
-                    } else {
-                        if (127 <= i16 && i16 < 160) {
-                            z8 = true;
-                        } else {
-                            z8 = false;
-                        }
-                    }
-                    if (!z8) {
-                        if (i16 == 65533) {
-                            if (i16 < 65536) {
-                                i9 = 1;
-                            } else {
-                                i9 = 2;
-                            }
-                            i11 += i9;
-                            l lVar = l.f6223a;
-                            i10 += 2;
-                        }
-                    }
-                } else if (i16 == 65533) {
-                    if (i16 < 65536) {
-                        i9 = 1;
-                    } else {
-                        i9 = 2;
-                    }
-                    i11 += i9;
-                    l lVar2 = l.f6223a;
-                    i10 += 2;
-                }
-                return -1;
-            }
-            if ((b5 >> 4) == -2) {
-                int i17 = i10 + 2;
-                if (length <= i17) {
-                    if (i12 == i4) {
-                        return i11;
-                    }
-                    return -1;
-                }
-                byte b9 = bArr[i10];
-                byte b10 = bArr[i10 + 1];
-                if (!((b10 & 192) == 128)) {
-                    if (i12 == i4) {
-                        return i11;
-                    }
-                    return -1;
-                }
-                byte b11 = bArr[i17];
-                if (!((b11 & 192) == 128)) {
-                    if (i12 == i4) {
-                        return i11;
-                    }
-                    return -1;
-                }
-                int i18 = ((b11 ^ (-123008)) ^ (b10 << 6)) ^ (b9 << 12);
-                if (i18 < 2048) {
-                    if (i12 == i4) {
-                        return i11;
-                    }
-                    return -1;
-                }
-                if (55296 <= i18 && i18 < 57344) {
-                    if (i12 == i4) {
-                        return i11;
-                    }
-                    return -1;
-                }
-                i6 = i12 + 1;
-                if (i12 == i4) {
-                    return i11;
-                }
-                if (i18 != 10 && i18 != 13) {
-                    if (i18 >= 0 && i18 < 32) {
-                        z7 = true;
-                    } else {
-                        if (127 <= i18 && i18 < 160) {
-                            z7 = true;
-                        } else {
-                            z7 = false;
-                        }
-                    }
-                    if (!z7) {
-                        if (i18 == 65533) {
-                            if (i18 < 65536) {
-                                i8 = 1;
-                            } else {
-                                i8 = 2;
-                            }
-                            i11 += i8;
-                            l lVar3 = l.f6223a;
-                            i10 += 3;
-                        }
-                    }
-                } else if (i18 == 65533) {
-                    if (i18 < 65536) {
-                        i8 = 1;
-                    } else {
-                        i8 = 2;
-                    }
-                    i11 += i8;
-                    l lVar4 = l.f6223a;
-                    i10 += 3;
-                }
-                return -1;
-            }
-            if ((b5 >> 3) != -2) {
-                if (i12 == i4) {
-                    return i11;
-                }
-                return -1;
-            }
-            int i19 = i10 + 3;
-            if (length <= i19) {
-                if (i12 == i4) {
-                    return i11;
-                }
-                return -1;
-            }
-            byte b12 = bArr[i10];
-            byte b13 = bArr[i10 + 1];
-            if (!((b13 & 192) == 128)) {
-                if (i12 == i4) {
-                    return i11;
-                }
-                return -1;
-            }
-            byte b14 = bArr[i10 + 2];
-            if (!((b14 & 192) == 128)) {
-                if (i12 == i4) {
-                    return i11;
-                }
-                return -1;
-            }
-            byte b15 = bArr[i19];
-            if (!((b15 & 192) == 128)) {
-                if (i12 == i4) {
-                    return i11;
-                }
-                return -1;
-            }
-            int i20 = (((b15 ^ 3678080) ^ (b14 << 6)) ^ (b13 << 12)) ^ (b12 << 18);
-            if (i20 > 1114111) {
-                if (i12 == i4) {
-                    return i11;
-                }
-                return -1;
-            }
-            if (55296 <= i20 && i20 < 57344) {
-                if (i12 == i4) {
-                    return i11;
-                }
-                return -1;
-            }
-            if (i20 < 65536) {
-                if (i12 == i4) {
-                    return i11;
-                }
-                return -1;
-            }
-            i6 = i12 + 1;
-            if (i12 == i4) {
-                return i11;
-            }
-            if (i20 != 10 && i20 != 13) {
-                if (i20 >= 0 && i20 < 32) {
-                    z6 = true;
+        int i = 0;
+        int j = 0;
+        int charCount = 0;
+        while (i < length) {
+            int b0 = bArr[i];
+            int codePoint;
+            if (b0 >= 0) {
+                codePoint = b0;
+                i += 1;
+            } else if ((b0 >> 5) == -2 && i + 1 < length) {
+                int b1 = bArr[i + 1];
+                if ((b1 & 192) != 128) {
+                    codePoint = 65533;
+                    i += 1;
                 } else {
-                    if (127 <= i20 && i20 < 160) {
-                        z6 = true;
-                    } else {
-                        z6 = false;
+                    codePoint = ((b0 & 31) << 6) | (b1 & 63);
+                    if (codePoint < 128) {
+                        codePoint = 65533;
                     }
+                    i += 2;
                 }
-                if (!z6) {
-                    if (i20 == 65533) {
-                        if (i20 < 65536) {
-                            i7 = 1;
-                        } else {
-                            i7 = 2;
-                        }
-                        i11 += i7;
-                        l lVar5 = l.f6223a;
-                        i10 += 4;
-                    }
-                }
-            } else if (i20 == 65533) {
-                if (i20 < 65536) {
-                    i7 = 1;
+            } else if ((b0 >> 4) == -2 && i + 2 < length) {
+                int b1 = bArr[i + 1];
+                int b2 = bArr[i + 2];
+                if ((b1 & 192) != 128 || (b2 & 192) != 128) {
+                    codePoint = 65533;
+                    i += 1;
                 } else {
-                    i7 = 2;
+                    codePoint = ((b0 & 15) << 12) | ((b1 & 63) << 6) | (b2 & 63);
+                    if (codePoint < 2048 || (codePoint >= 55296 && codePoint <= 57343)) {
+                        codePoint = 65533;
+                    }
+                    i += 3;
                 }
-                i11 += i7;
-                l lVar6 = l.f6223a;
-                i10 += 4;
+            } else if ((b0 >> 3) == -2 && i + 3 < length) {
+                int b1 = bArr[i + 1];
+                int b2 = bArr[i + 2];
+                int b3 = bArr[i + 3];
+                if ((b1 & 192) != 128 || (b2 & 192) != 128 || (b3 & 192) != 128) {
+                    codePoint = 65533;
+                    i += 1;
+                } else {
+                    codePoint = ((b0 & 7) << 18) | ((b1 & 63) << 12) | ((b2 & 63) << 6) | (b3 & 63);
+                    if (codePoint < 65536 || codePoint > 1114111) {
+                        codePoint = 65533;
+                    }
+                    i += 4;
+                }
+            } else {
+                codePoint = 65533;
+                i += 1;
             }
-            return -1;
-            i12 = i6;
+            if (j == i4) {
+                return charCount;
+            }
+            if (codePoint == 65533) {
+                return -1;
+            }
+            if (codePoint != 10 && codePoint != 13 && ((codePoint >= 0 && codePoint < 32) || (codePoint >= 127 && codePoint < 160))) {
+                return -1;
+            }
+            charCount += codePoint < 65536 ? 1 : 2;
+            j++;
         }
-        return i11;
+        return j == i4 ? charCount : -1;
     }
 
     public static final void d(b4.g gVar, b4.d dVar, int i4, int i5) {

@@ -19,7 +19,7 @@ public class DialogTitle extends z {
         }
         setSingleLine(false);
         setMaxLines(2);
-        TypedArray typedArrayObtainStyledAttributes = getContext().obtainStyledAttributes(null, pkg_a.j.J2, android.R.attr.textAppearanceMedium, android.R.style.TextAppearance.Medium);
+        TypedArray typedArrayObtainStyledAttributes = getContext().obtainStyledAttributes(null, pkg_a.j.J2, android.R.attr.textAppearanceMedium, android.R.style.TextAppearance_Medium);
         int dimensionPixelSize = typedArrayObtainStyledAttributes.getDimensionPixelSize(pkg_a.j.K2, 0);
         if (dimensionPixelSize != 0) {
             setTextSize(0, dimensionPixelSize);

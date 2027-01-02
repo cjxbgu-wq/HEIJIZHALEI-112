@@ -23,7 +23,7 @@ final class a {
     }
 
     private int a(int i4, int i5, int i6) {
-        return this.f3985d ? this.f3982a.e(i5, i4) : this.f3982a.e(i4, i5) ? (i6 << 1) | 1 : i6 << 1;
+        return this.f3982a.e(this.f3985d ? i5 : i4, this.f3985d ? i4 : i5) ? (i6 << 1) | 1 : i6 << 1;
     }
 
     void b() {

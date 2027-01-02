@@ -15,7 +15,7 @@ public abstract class a<E> implements Collection<E>, f3.a {
         /* JADX WARN: Multi-variable type inference failed */
         C0084a(a<? extends E> aVar) {
             super(1);
-            this.f6279c = aVar;
+            this.f6279c = (a<E>) aVar;
         }
 
         @Override // d3.b

@@ -58,7 +58,7 @@ public final class e0 {
         return ((((527 + this.f4641a.hashCode()) * 31) + this.f4642b.hashCode()) * 31) + this.f4643c.hashCode();
     }
 
-    public String toString() throws EOFException {
+    public String toString() {
         String strK;
         String hostAddress;
         StringBuilder sb = new StringBuilder();

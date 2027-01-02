@@ -621,7 +621,7 @@ class AlertController {
 
     private void u(ViewGroup viewGroup) {
         int i4;
-        Button button;
+        Button button = null;
         Button button2 = (Button) viewGroup.findViewById(android.R.id.button1);
         this.f350o = button2;
         button2.setOnClickListener(this.S);

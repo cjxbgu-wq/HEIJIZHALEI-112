@@ -338,7 +338,7 @@ public class y {
         }
 
         public final List<z> v() {
-            return this.f4864t;
+            return (List<z>) (List<?>) this.f4864t;
         }
 
         public final Proxy w() {
@@ -380,7 +380,7 @@ public class y {
     }
 
     /* JADX WARN: Code duplicated, block: B:4:0x0068  */
-    public y(a aVar) throws NoSuchAlgorithmException, KeyStoreException {
+    public y(a aVar) {
         ProxySelector proxySelectorY;
         a4.c cVarA;
         g gVarE;
@@ -403,6 +403,8 @@ public class y {
             proxySelectorY = aVar.y();
             proxySelectorY = proxySelectorY == null ? ProxySelector.getDefault() : proxySelectorY;
             proxySelectorY = proxySelectorY == null ? y3.a.f6608a : proxySelectorY;
+        } else {
+            proxySelectorY = y3.a.f6608a;
         }
         this.f4832n = proxySelectorY;
         this.f4833o = aVar.x();
@@ -423,7 +425,7 @@ public class y {
         this.E = dVarE == null ? p3.d.f5490m : dVarE;
         boolean z4 = true;
         if (!(listI instanceof Collection) || !listI.isEmpty()) {
-            Iterator<T> it = listI.iterator();
+            Iterator<?> it = listI.iterator();
             while (it.hasNext()) {
                 if (((m) it.next()).f()) {
                     z4 = false;
@@ -447,9 +449,14 @@ public class y {
                 this.f4836r = x509TrustManagerG;
             } else {
                 w3.h.a aVar2 = w3.h.f6456a;
-                X509TrustManager x509TrustManagerO = aVar2.g().o();
-                this.f4836r = x509TrustManagerO;
                 w3.h hVarG = aVar2.g();
+                X509TrustManager x509TrustManagerO;
+                try {
+                    x509TrustManagerO = hVarG.o();
+                } catch (NoSuchAlgorithmException | KeyStoreException e) {
+                    throw e3.Throwables.sneaky(e);
+                }
+                this.f4836r = x509TrustManagerO;
                 e3.f.b(x509TrustManagerO);
                 this.f4835q = hVarG.n(x509TrustManagerO);
                 a4.c.a aVar3 = a4.c.f309a;
@@ -479,7 +486,7 @@ public class y {
         }
         List<m> list3 = this.f4837s;
         if (!(list3 instanceof Collection) || !list3.isEmpty()) {
-            Iterator<T> it = list3.iterator();
+            Iterator<?> it = list3.iterator();
             while (true) {
                 if (!it.hasNext()) {
                     z4 = true;
@@ -491,7 +498,6 @@ public class y {
             }
         } else {
             z4 = true;
-            break;
         }
         if (!z4) {
             if (this.f4835q == null) {

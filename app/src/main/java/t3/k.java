@@ -53,7 +53,7 @@ public final class k implements Closeable {
         this.f6191g = new e.b(0, false, dVar, 3, null);
     }
 
-    private final void U(int i4, long j4) {
+    private final void U(int i4, long j4) throws IOException {
         while (j4 > 0) {
             long jMin = Math.min(this.f6189e, j4);
             j4 -= jMin;
@@ -62,7 +62,7 @@ public final class k implements Closeable {
         }
     }
 
-    public final synchronized void I() {
+    public final synchronized void I() throws IOException {
         if (this.f6190f) {
             throw new IOException("closed");
         }
@@ -76,14 +76,14 @@ public final class k implements Closeable {
         }
     }
 
-    public final synchronized void J(boolean z4, int i4, b4.d dVar, int i5) {
+    public final synchronized void J(boolean z4, int i4, b4.d dVar, int i5) throws IOException {
         if (this.f6190f) {
             throw new IOException("closed");
         }
         K(i4, z4 ? 1 : 0, dVar, i5);
     }
 
-    public final void K(int i4, int i5, b4.d dVar, int i6) {
+    public final void K(int i4, int i5, b4.d dVar, int i6) throws IOException {
         L(i4, i6, 0, i5);
         if (i6 > 0) {
             b4.e eVar = this.f6186b;
@@ -92,7 +92,7 @@ public final class k implements Closeable {
         }
     }
 
-    public final void L(int i4, int i5, int i6, int i7) {
+    public final void L(int i4, int i5, int i6, int i7) throws IOException {
         if (i6 != 8) {
             Logger logger = f6185i;
             if (logger.isLoggable(Level.FINE)) {
@@ -111,7 +111,7 @@ public final class k implements Closeable {
         this.f6186b.t(i4 & Integer.MAX_VALUE);
     }
 
-    public final synchronized void M(int i4, b bVar, byte[] bArr) {
+    public final synchronized void M(int i4, b bVar, byte[] bArr) throws IOException {
         e3.f.e(bVar, "errorCode");
         e3.f.e(bArr, "debugData");
         if (this.f6190f) {
@@ -129,7 +129,7 @@ public final class k implements Closeable {
         this.f6186b.flush();
     }
 
-    public final synchronized void N(boolean z4, int i4, List<d> list) {
+    public final synchronized void N(boolean z4, int i4, List<d> list) throws IOException {
         e3.f.e(list, "headerBlock");
         if (this.f6190f) {
             throw new IOException("closed");
@@ -152,7 +152,7 @@ public final class k implements Closeable {
         return this.f6189e;
     }
 
-    public final synchronized void P(boolean z4, int i4, int i5) {
+    public final synchronized void P(boolean z4, int i4, int i5) throws IOException {
         if (this.f6190f) {
             throw new IOException("closed");
         }
@@ -162,7 +162,7 @@ public final class k implements Closeable {
         this.f6186b.flush();
     }
 
-    public final synchronized void Q(int i4, int i5, List<d> list) {
+    public final synchronized void Q(int i4, int i5, List<d> list) throws IOException {
         e3.f.e(list, "requestHeaders");
         if (this.f6190f) {
             throw new IOException("closed");
@@ -179,7 +179,7 @@ public final class k implements Closeable {
         }
     }
 
-    public final synchronized void R(int i4, b bVar) {
+    public final synchronized void R(int i4, b bVar) throws IOException {
         e3.f.e(bVar, "errorCode");
         if (this.f6190f) {
             throw new IOException("closed");
@@ -192,7 +192,7 @@ public final class k implements Closeable {
         this.f6186b.flush();
     }
 
-    public final synchronized void S(n nVar) {
+    public final synchronized void S(n nVar) throws IOException {
         int i4;
         e3.f.e(nVar, "settings");
         if (this.f6190f) {
@@ -215,7 +215,7 @@ public final class k implements Closeable {
         this.f6186b.flush();
     }
 
-    public final synchronized void T(int i4, long j4) {
+    public final synchronized void T(int i4, long j4) throws IOException {
         if (this.f6190f) {
             throw new IOException("closed");
         }
@@ -232,19 +232,19 @@ public final class k implements Closeable {
     }
 
     @Override // java.io.Closeable, java.lang.AutoCloseable
-    public synchronized void close() {
+    public synchronized void close() throws IOException {
         this.f6190f = true;
         this.f6186b.close();
     }
 
-    public final synchronized void flush() {
+    public final synchronized void flush() throws IOException {
         if (this.f6190f) {
             throw new IOException("closed");
         }
         this.f6186b.flush();
     }
 
-    public final synchronized void i(n nVar) {
+    public final synchronized void i(n nVar) throws IOException {
         e3.f.e(nVar, "peerSettings");
         if (this.f6190f) {
             throw new IOException("closed");

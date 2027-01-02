@@ -158,25 +158,25 @@ public final class i implements Closeable {
     }
 
     public interface c {
-        void a(int i4, t3.b bVar, b4.g gVar);
+        void a(int i4, t3.b bVar, b4.g gVar) throws IOException;
 
-        void b(boolean z4, int i4, int i5, List<d> list);
+        void b(boolean z4, int i4, int i5, List<d> list) throws IOException;
 
-        void c(boolean z4, int i4, b4.f fVar, int i5);
+        void c(boolean z4, int i4, b4.f fVar, int i5) throws IOException;
 
-        void e(int i4, t3.b bVar);
+        void e(int i4, t3.b bVar) throws IOException;
 
-        void f();
+        void f() throws IOException;
 
-        void g(int i4, long j4);
+        void g(int i4, long j4) throws IOException;
 
-        void h(int i4, int i5, List<d> list);
+        void h(int i4, int i5, List<d> list) throws IOException;
 
-        void i(boolean z4, int i4, int i5);
+        void i(boolean z4, int i4, int i5) throws IOException;
 
-        void j(int i4, int i5, int i6, boolean z4);
+        void j(int i4, int i5, int i6, boolean z4) throws IOException;
 
-        void k(boolean z4, n nVar);
+        void k(boolean z4, n nVar) throws IOException;
     }
 
     static {
@@ -262,7 +262,7 @@ public final class i implements Closeable {
         cVar.i((i5 & 1) != 0, this.f6147b.s(), this.f6147b.s());
     }
 
-    private final void P(c cVar, int i4) {
+    private final void P(c cVar, int i4) throws IOException {
         int iS = this.f6147b.s();
         cVar.j(i4, iS & Integer.MAX_VALUE, p.b(this.f6147b.H(), 255) + 1, (Integer.MIN_VALUE & iS) != 0);
     }
@@ -348,7 +348,7 @@ public final class i implements Closeable {
         cVar.k(false, nVar);
     }
 
-    private final void U(c cVar, int i4, int i5, int i6) throws Exception {
+    private final void U(c cVar, int i4, int i5, int i6) throws IOException {
         try {
             if (i4 != 4) {
                 throw new IOException("TYPE_WINDOW_UPDATE length !=4: " + i4);
@@ -368,7 +368,7 @@ public final class i implements Closeable {
         }
     }
 
-    public final boolean I(boolean z4, c cVar) throws Exception {
+    public final boolean I(boolean z4, c cVar) throws IOException {
         e3.f.e(cVar, "handler");
         try {
             this.f6147b.w(9L);
@@ -447,7 +447,7 @@ public final class i implements Closeable {
     }
 
     @Override // java.io.Closeable, java.lang.AutoCloseable
-    public void close() {
+    public void close() throws IOException {
         this.f6147b.close();
     }
 }

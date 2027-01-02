@@ -76,6 +76,12 @@ public final class g {
         /* JADX INFO: renamed from: c, reason: collision with root package name */
         private final b4.g f4660c;
 
+        c(String str, String str2, b4.g gVar) {
+            this.f4658a = str;
+            this.f4659b = str2;
+            this.f4660c = gVar;
+        }
+
         public final b4.g a() {
             return this.f4660c;
         }
@@ -140,7 +146,7 @@ public final class g {
         /* JADX WARN: Multi-variable type inference failed */
         d(List<? extends Certificate> list, String str) {
             super(0);
-            this.f4662d = list;
+            this.f4662d = (List<Certificate>) (List<?>) list;
             this.f4663e = str;
         }
 
@@ -149,8 +155,17 @@ public final class g {
         public final List<X509Certificate> d() {
             List<Certificate> listA;
             a4.c cVarD = g.this.d();
-            if (cVarD == null || (listA = cVarD.a(this.f4662d, this.f4663e)) == null) {
+            if (cVarD == null) {
                 listA = this.f4662d;
+            } else {
+                try {
+                    listA = cVarD.a(this.f4662d, this.f4663e);
+                } catch (SSLPeerUnverifiedException e) {
+                    throw e3.Throwables.sneaky(e);
+                }
+                if (listA == null) {
+                    listA = this.f4662d;
+                }
             }
             ArrayList arrayList = new ArrayList(v2.p.r(listA, 10));
             for (Certificate certificate : listA) {
@@ -171,7 +186,7 @@ public final class g {
         this(set, (i4 & 2) != 0 ? null : cVar);
     }
 
-    public final void a(String str, List<? extends Certificate> list) {
+    public final void a(String str, List<? extends Certificate> list) throws SSLPeerUnverifiedException {
         e3.f.e(str, "hostname");
         e3.f.e(list, "peerCertificates");
         b(str, new d(list, str));

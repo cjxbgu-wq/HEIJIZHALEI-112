@@ -350,6 +350,10 @@ final class j extends androidx.fragment.app.i implements LayoutInflater.Factory2
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
         final boolean f1549a;
+
+        private i() {
+            this.f1549a = false;
+        }
     }
 
     /* JADX INFO: renamed from: androidx.fragment.app.j$j, reason: collision with other inner class name */
@@ -1377,8 +1381,8 @@ final class j extends androidx.fragment.app.i implements LayoutInflater.Factory2
         Fragment fragment2;
         int i8;
         ViewGroup viewGroup;
-        int i9;
-        int i10;
+        int i9 = 0;
+        int i10 = 0;
         ViewGroup viewGroup2;
         String resourceName;
         int i11;

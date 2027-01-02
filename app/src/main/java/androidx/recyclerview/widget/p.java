@@ -164,33 +164,26 @@ class p {
     /* JADX WARN: Code duplicated, block: B:16:0x0040  */
     /* JADX WARN: Code duplicated, block: B:6:0x0021  */
     void o(b bVar) {
-        RecyclerView.l.c cVar;
-        RecyclerView.l.c cVar2;
         for (int size = this.f2096a.size() - 1; size >= 0; size--) {
             RecyclerView.d0 d0VarI = this.f2096a.i(size);
             a aVarK = this.f2096a.k(size);
             int i4 = aVarK.f2099a;
-            if ((i4 & 3) != 3) {
-                if ((i4 & 1) != 0) {
-                    cVar = aVarK.f2100b;
-                    if (cVar == null) {
-                        bVar.a(d0VarI);
-                    } else {
-                        cVar2 = aVarK.f2101c;
-                    }
-                } else if ((i4 & 14) == 14) {
-                    bVar.b(d0VarI, aVarK.f2100b, aVarK.f2101c);
-                } else if ((i4 & 12) == 12) {
-                    bVar.d(d0VarI, aVarK.f2100b, aVarK.f2101c);
-                } else if ((i4 & 4) != 0) {
-                    cVar = aVarK.f2100b;
-                    cVar2 = null;
-                } else if ((i4 & 8) != 0) {
-                    bVar.b(d0VarI, aVarK.f2100b, aVarK.f2101c);
-                }
-                bVar.c(d0VarI, cVar, cVar2);
-            } else {
+            if ((i4 & 3) == 3) {
                 bVar.a(d0VarI);
+            } else if ((i4 & 1) != 0) {
+                if (aVarK.f2100b == null) {
+                    bVar.a(d0VarI);
+                } else {
+                    bVar.c(d0VarI, aVarK.f2100b, aVarK.f2101c);
+                }
+            } else if ((i4 & 14) == 14) {
+                bVar.b(d0VarI, aVarK.f2100b, aVarK.f2101c);
+            } else if ((i4 & 12) == 12) {
+                bVar.d(d0VarI, aVarK.f2100b, aVarK.f2101c);
+            } else if ((i4 & 4) != 0) {
+                bVar.c(d0VarI, aVarK.f2100b, null);
+            } else if ((i4 & 8) != 0) {
+                bVar.b(d0VarI, aVarK.f2100b, aVarK.f2101c);
             }
             a.c(aVarK);
         }

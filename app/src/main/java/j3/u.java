@@ -49,14 +49,13 @@ public class u extends t {
                         z4 = true;
                         break;
                     }
-                    if (!b.c(charSequence.charAt(((b0) it).a()))) {
+                    if (!j3.b.c(charSequence.charAt(((b0) it).a()))) {
                         z4 = false;
                         break;
                     }
                 }
             } else {
                 z4 = true;
-                break;
             }
             if (!z4) {
                 return false;

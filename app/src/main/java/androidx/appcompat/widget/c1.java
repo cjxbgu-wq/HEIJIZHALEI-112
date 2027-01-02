@@ -15,10 +15,9 @@ public class c1 {
         try {
             Method declaredMethod = View.class.getDeclaredMethod("computeFitSystemWindows", Rect.class, Rect.class);
             f966a = declaredMethod;
-            if (declaredMethod.isAccessible()) {
-                return;
+            if (!declaredMethod.isAccessible()) {
+                f966a.setAccessible(true);
             }
-            f966a.setAccessible(true);
         } catch (NoSuchMethodException unused) {
             Log.d("ViewUtils", "Could not find method computeFitSystemWindows. Oh well.");
         }

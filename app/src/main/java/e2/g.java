@@ -68,7 +68,7 @@ final class g {
         while (true) {
             byte[] bArr3 = f3618b;
             if (i4 >= bArr3.length) {
-                return;
+                break;
             }
             byte b6 = bArr3[i4];
             if (b6 > 0) {
@@ -264,111 +264,87 @@ final class g {
     /* JADX WARN: Code duplicated, block: B:77:0x00ed A[EDGE_INSN: B:77:0x00ed->B:56:0x00ed BREAK  A[LOOP:0: B:3:0x0011->B:94:0x0011], SYNTHETIC] */
     /* JADX WARN: Code duplicated, block: B:96:0x0011 A[SYNTHETIC] */
     private static int g(CharSequence charSequence, int i4, int i5, StringBuilder sb, int i6) {
-        byte b5;
-        int i7;
-        char c5;
         StringBuilder sb2 = new StringBuilder(i5);
         int i8 = i6;
         int i9 = 0;
         while (true) {
-            int i10 = i4 + i9;
-            char cCharAt = charSequence.charAt(i10);
-            if (i8 == 0) {
-                if (!j(cCharAt)) {
-                    if (!i(cCharAt)) {
-                        if (!l(cCharAt)) {
-                            sb2.append((char) 29);
-                            b5 = f3620d[cCharAt];
-                            c5 = (char) b5;
-                            sb2.append(c5);
-                            i9++;
-                            if (i9 >= i5) {
-                                break;
-                                break;
-                            }
+            char cCharAt = charSequence.charAt(i4 + i9);
+            switch (i8) {
+                case 0:
+                    if (j(cCharAt)) {
+                        if (cCharAt == ' ') {
+                            sb2.append((char) 26);
                         } else {
-                            sb2.append((char) 28);
-                            i8 = 2;
+                            sb2.append((char) (cCharAt - 'A'));
                         }
-                    } else {
-                        sb2.append((char) 27);
+                    } else if (i(cCharAt)) {
                         i8 = 1;
-                    }
-                } else {
-                    if (cCharAt == ' ') {
-                        sb2.append((char) 26);
+                        sb2.append((char) 27);
+                        continue;
+                    } else if (l(cCharAt)) {
+                        i8 = 2;
+                        sb2.append((char) 28);
+                        continue;
                     } else {
-                        i7 = cCharAt - 'A';
-                        c5 = (char) i7;
-                        sb2.append(c5);
+                        sb2.append((char) 29);
+                        sb2.append((char) f3620d[cCharAt]);
                     }
-                    i9++;
-                    if (i9 >= i5) {
-                        break;
-                        break;
-                    }
-                }
-            } else {
-                if (i8 == 1) {
+                    break;
+                case 1:
                     if (i(cCharAt)) {
                         if (cCharAt == ' ') {
                             sb2.append((char) 26);
                         } else {
-                            i7 = cCharAt - 'a';
-                        }
-                        i9++;
-                        if (i9 >= i5) {
-                            break;
+                            sb2.append((char) (cCharAt - 'a'));
                         }
                     } else if (j(cCharAt)) {
                         sb2.append((char) 27);
-                        i7 = cCharAt - 'A';
+                        sb2.append((char) (cCharAt - 'A'));
+                        break;
                     } else if (l(cCharAt)) {
-                        sb2.append((char) 28);
                         i8 = 2;
+                        sb2.append((char) 28);
+                        continue;
                     } else {
                         sb2.append((char) 29);
-                        b5 = f3620d[cCharAt];
-                    }
-                    c5 = (char) i7;
-                    sb2.append(c5);
-                    i9++;
-                    if (i9 >= i5) {
-                        break;
+                        sb2.append((char) f3620d[cCharAt]);
                         break;
                     }
-                } else if (i8 != 2) {
-                    if (m(cCharAt)) {
-                        b5 = f3620d[cCharAt];
-                    } else {
-                        sb2.append((char) 29);
+                    break;
+                case 2:
+                    if (l(cCharAt)) {
+                        sb2.append((char) f3619c[cCharAt]);
+                    } else if (j(cCharAt)) {
                         i8 = 0;
-                    }
-                } else if (l(cCharAt)) {
-                    b5 = f3619c[cCharAt];
-                } else if (j(cCharAt)) {
-                    sb2.append((char) 28);
-                    i8 = 0;
-                } else if (i(cCharAt)) {
-                    sb2.append((char) 27);
-                    i8 = 1;
-                } else {
-                    int i11 = i10 + 1;
-                    if (i11 >= i5 || !m(charSequence.charAt(i11))) {
-                        sb2.append((char) 29);
-                        b5 = f3620d[cCharAt];
+                        sb2.append((char) 28);
+                        continue;
+                    } else if (i(cCharAt)) {
+                        i8 = 1;
+                        sb2.append((char) 27);
+                        continue;
                     } else {
-                        i8 = 3;
-                        sb2.append((char) 25);
+                        if (i4 + i9 + 1 < i5 && m(charSequence.charAt(i4 + i9 + 1))) {
+                            i8 = 3;
+                            sb2.append((char) 25);
+                            continue;
+                        }
+                        sb2.append((char) 29);
+                        sb2.append((char) f3620d[cCharAt]);
                     }
-                }
-                c5 = (char) b5;
-                sb2.append(c5);
-                i9++;
-                if (i9 >= i5) {
                     break;
+                default:
+                    if (m(cCharAt)) {
+                        sb2.append((char) f3620d[cCharAt]);
+                    } else {
+                        i8 = 0;
+                        sb2.append((char) 29);
+                        continue;
+                    }
                     break;
-                }
+            }
+            i9++;
+            if (i9 >= i5) {
+                break;
             }
         }
         int length = sb2.length();
@@ -388,24 +364,19 @@ final class g {
     }
 
     private static void h(int i4, StringBuilder sb) throws v {
-        char c5;
-        if (i4 < 0 || i4 >= 900) {
-            if (i4 < 810900) {
-                sb.append((char) 926);
-                sb.append((char) ((i4 / 900) - 1));
-                i4 %= 900;
-            } else {
-                if (i4 >= 811800) {
-                    throw new v("ECI number not in valid range from 0..811799, but was ".concat(String.valueOf(i4)));
-                }
-                sb.append((char) 925);
-                c5 = (char) (810900 - i4);
-            }
-            sb.append(c5);
+        if (i4 >= 0 && i4 < 900) {
+            sb.append((char) 927);
+            sb.append((char) i4);
+        } else if (i4 < 810900) {
+            sb.append((char) 926);
+            sb.append((char) ((i4 / 900) - 1));
+            sb.append((char) (i4 % 900));
+        } else if (i4 < 811800) {
+            sb.append((char) 925);
+            sb.append((char) (810900 - i4));
+        } else {
+            throw new v("ECI number not in valid range from 0..811799, but was ".concat(String.valueOf(i4)));
         }
-        sb.append((char) 927);
-        c5 = (char) i4;
-        sb.append(c5);
     }
 
     private static boolean i(char c5) {

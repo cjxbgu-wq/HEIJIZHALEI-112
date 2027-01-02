@@ -234,61 +234,39 @@ public abstract class FabTransformationBehavior extends ExpandableTransformation
     }
 
     private float Q(View view, View view2, j jVar) {
-        float fCenterX;
-        float fCenterX2;
-        float f4;
         RectF rectF = this.f3348d;
         RectF rectF2 = this.f3349e;
         M(view, rectF);
         T(view2, rectF2);
         int i4 = jVar.f5258a & 7;
         if (i4 == 1) {
-            fCenterX = rectF2.centerX();
-            fCenterX2 = rectF.centerX();
-        } else {
-            if (i4 != 3) {
-                if (i4 != 5) {
-                    f4 = 0.0f;
-                } else {
-                    fCenterX = rectF2.right;
-                    fCenterX2 = rectF.right;
-                }
-                return f4 + jVar.f5259b;
-            }
-            fCenterX = rectF2.left;
-            fCenterX2 = rectF.left;
+            return (rectF2.centerX() - rectF.centerX()) + jVar.f5259b;
         }
-        f4 = fCenterX - fCenterX2;
-        return f4 + jVar.f5259b;
+        if (i4 == 3) {
+            return (rectF2.left - rectF.left) + jVar.f5259b;
+        }
+        if (i4 == 5) {
+            return (rectF2.right - rectF.right) + jVar.f5259b;
+        }
+        return jVar.f5259b;
     }
 
     private float R(View view, View view2, j jVar) {
-        float fCenterY;
-        float fCenterY2;
-        float f4;
         RectF rectF = this.f3348d;
         RectF rectF2 = this.f3349e;
         M(view, rectF);
         T(view2, rectF2);
         int i4 = jVar.f5258a & 112;
         if (i4 == 16) {
-            fCenterY = rectF2.centerY();
-            fCenterY2 = rectF.centerY();
-        } else {
-            if (i4 != 48) {
-                if (i4 != 80) {
-                    f4 = 0.0f;
-                } else {
-                    fCenterY = rectF2.bottom;
-                    fCenterY2 = rectF.bottom;
-                }
-                return f4 + jVar.f5260c;
-            }
-            fCenterY = rectF2.top;
-            fCenterY2 = rectF.top;
+            return (rectF2.centerY() - rectF.centerY()) + jVar.f5260c;
         }
-        f4 = fCenterY - fCenterY2;
-        return f4 + jVar.f5260c;
+        if (i4 == 48) {
+            return (rectF2.top - rectF.top) + jVar.f5260c;
+        }
+        if (i4 == 80) {
+            return (rectF2.bottom - rectF.bottom) + jVar.f5260c;
+        }
+        return jVar.f5260c;
     }
 
     private float S(e eVar, i iVar, float f4, float f5) {
@@ -533,7 +511,7 @@ public abstract class FabTransformationBehavior extends ExpandableTransformation
         animatorSet.addListener(new a(z4, view2, view));
         int size = arrayList2.size();
         for (int i4 = 0; i4 < size; i4++) {
-            animatorSet.addListener(arrayList2.get(i4));
+            animatorSet.addListener((android.animation.Animator.AnimatorListener) arrayList2.get(i4));
         }
         return animatorSet;
     }

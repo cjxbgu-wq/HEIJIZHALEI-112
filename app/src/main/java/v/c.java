@@ -218,7 +218,7 @@ public class c {
             throw new InterruptedException("timeout");
         } catch (Throwable th) {
             reentrantLock.unlock();
-            throw th;
+            throw e3.Throwables.sneaky(th);
         }
     }
 }

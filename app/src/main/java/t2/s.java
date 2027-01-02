@@ -1,6 +1,7 @@
 package t2;
 
 import java.io.BufferedReader;
+import java.io.IOException;
 import java.io.InputStream;
 import java.io.InputStreamReader;
 import java.nio.charset.StandardCharsets;
@@ -22,7 +23,7 @@ abstract class s<T> implements Callable<T> {
 
         @Override // java.util.concurrent.Callable
         /* JADX INFO: renamed from: c, reason: merged with bridge method [inline-methods] */
-        public Void call() {
+        public Void call() throws Exception {
             b(false);
             return null;
         }
@@ -35,7 +36,7 @@ abstract class s<T> implements Callable<T> {
 
         @Override // java.util.concurrent.Callable
         /* JADX INFO: renamed from: c, reason: merged with bridge method [inline-methods] */
-        public Integer call() {
+        public Integer call() throws Exception {
             int i4;
             String strB = b(true);
             if (strB == null) {
@@ -80,7 +81,7 @@ abstract class s<T> implements Callable<T> {
         return !zStartsWith;
     }
 
-    protected String b(boolean z4) {
+    protected String b(boolean z4) throws IOException {
         BufferedReader bufferedReader = new BufferedReader(new InputStreamReader(this.f5994a, StandardCharsets.UTF_8));
         while (a(bufferedReader.readLine())) {
         }

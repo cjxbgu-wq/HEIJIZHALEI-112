@@ -136,7 +136,7 @@ class q extends p {
     /* JADX WARN: Code duplicated, block: B:72:0x00f7  */
     @Override // j2.p, j2.o, j2.n, j2.m, j2.l
     public boolean c(Context context, String str) {
-        String str2;
+        String str2 = "android.permission.BODY_SENSORS";
         if (c.f()) {
             if (!c.e()) {
                 if (a0.g(str, "android.permission.BLUETOOTH_SCAN")) {

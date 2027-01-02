@@ -405,7 +405,7 @@ public final class c {
         }
     }
 
-    private static j t(g2.f fVar, h hVar, n1.a aVar, n1.a aVar2) {
+    private static j t(g2.f fVar, h hVar, n1.a aVar, n1.a aVar2) throws v {
         return m(i(hVar, aVar, aVar2, m(i(hVar, aVar, aVar2, j.i(1)), fVar)), fVar);
     }
 

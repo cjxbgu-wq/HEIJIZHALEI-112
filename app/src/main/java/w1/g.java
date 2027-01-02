@@ -47,10 +47,7 @@ public final class g extends r {
         }
     }
 
-    /* JADX WARN: Can't fix incorrect switch cases order, some code will duplicate */
-    /* JADX WARN: Code duplicated, block: B:12:0x002c  */
     private static String k(CharSequence charSequence) throws g1.h {
-        int i4;
         int length = charSequence.length();
         StringBuilder sb = new StringBuilder(length);
         int i5 = 0;
@@ -62,61 +59,59 @@ public final class g extends r {
                 }
                 i5++;
                 char cCharAt2 = charSequence.charAt(i5);
+                char decoded;
                 switch (cCharAt) {
                     case 'a':
                         if (cCharAt2 < 'A' || cCharAt2 > 'Z') {
                             throw g1.h.a();
                         }
-                        i4 = cCharAt2 - '@';
-                        cCharAt = (char) i4;
+                        decoded = (char) (cCharAt2 - '@');
                         break;
                     case 'b':
                         if (cCharAt2 >= 'A' && cCharAt2 <= 'E') {
-                            i4 = cCharAt2 - '&';
+                            decoded = (char) (cCharAt2 - '&');
                         } else if (cCharAt2 >= 'F' && cCharAt2 <= 'J') {
-                            i4 = cCharAt2 - 11;
+                            decoded = (char) (cCharAt2 - 11);
                         } else if (cCharAt2 >= 'K' && cCharAt2 <= 'O') {
-                            i4 = cCharAt2 + 16;
+                            decoded = (char) (cCharAt2 + 16);
                         } else if (cCharAt2 >= 'P' && cCharAt2 <= 'T') {
-                            i4 = cCharAt2 + '+';
+                            decoded = (char) (cCharAt2 + '+');
                         } else if (cCharAt2 == 'U') {
-                            cCharAt = 0;
+                            decoded = 0;
                         } else if (cCharAt2 == 'V') {
-                            cCharAt = '@';
+                            decoded = '@';
                         } else if (cCharAt2 == 'W') {
-                            cCharAt = '`';
+                            decoded = '`';
                         } else {
                             if (cCharAt2 < 'X' || cCharAt2 > 'Z') {
                                 throw g1.h.a();
                             }
-                            cCharAt = 127;
+                            decoded = 127;
                         }
-                        cCharAt = (char) i4;
                         break;
                     case 'c':
                         if (cCharAt2 >= 'A' && cCharAt2 <= 'O') {
-                            i4 = cCharAt2 - ' ';
-                            cCharAt = (char) i4;
+                            decoded = (char) (cCharAt2 - ' ');
+                        } else if (cCharAt2 == 'Z') {
+                            decoded = ':';
                         } else {
-                            if (cCharAt2 != 'Z') {
-                                throw g1.h.a();
-                            }
-                            cCharAt = ':';
+                            throw g1.h.a();
                         }
                         break;
                     case 'd':
                         if (cCharAt2 < 'A' || cCharAt2 > 'Z') {
                             throw g1.h.a();
                         }
-                        i4 = cCharAt2 + ' ';
-                        cCharAt = (char) i4;
+                        decoded = (char) (cCharAt2 + ' ');
                         break;
                     default:
-                        cCharAt = 0;
+                        decoded = 0;
                         break;
                 }
+                sb.append(decoded);
+            } else {
+                sb.append(cCharAt);
             }
-            sb.append(cCharAt);
             i5++;
         }
         return sb.toString();

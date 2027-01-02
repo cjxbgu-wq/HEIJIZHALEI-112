@@ -192,7 +192,7 @@ class i {
     /* JADX WARN: Code duplicated, block: B:22:0x0063  */
     /* JADX WARN: Code duplicated, block: B:24:? A[RETURN, SYNTHETIC] */
     void f(List<androidx.recyclerview.widget.a.b> list, int i4, androidx.recyclerview.widget.a.b bVar, int i5, androidx.recyclerview.widget.a.b bVar2) {
-        androidx.recyclerview.widget.a.b bVarB;
+        androidx.recyclerview.widget.a.b bVarB = null;
         int i6;
         int i7;
         int i8;

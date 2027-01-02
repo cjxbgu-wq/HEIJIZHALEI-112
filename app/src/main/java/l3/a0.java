@@ -79,7 +79,7 @@ public final class a0 {
         }
 
         public final Map<h3.a<?>, Object> f() {
-            return this.f4577e;
+            return (Map) this.f4577e;
         }
 
         public final v g() {

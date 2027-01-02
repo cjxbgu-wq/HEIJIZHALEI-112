@@ -39,7 +39,7 @@ public final class k extends f {
                 e3.f.c(cls2, "null cannot be cast to non-null type java.lang.Class<in javax.net.ssl.SSLSocketFactory>");
                 Class<?> cls3 = Class.forName(str + ".SSLParametersImpl");
                 e3.f.b(cls3);
-                return new k(cls, cls2, cls3);
+                return new k((Class) cls, (Class) cls2, (Class) cls3);
             } catch (Exception e4) {
                 c cVar = c.f6498a;
                 String name = y.class.getName();
@@ -51,7 +51,7 @@ public final class k extends f {
     }
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public k(Class<? super SSLSocket> cls, Class<? super SSLSocketFactory> cls2, Class<?> cls3) {
+    public k(Class<? super SSLSocket> cls, Class<? super SSLSocketFactory> cls2, Class<?> cls3) throws NoSuchMethodException {
         super(cls);
         e3.f.e(cls, "sslSocketClass");
         e3.f.e(cls2, "sslSocketFactoryClass");

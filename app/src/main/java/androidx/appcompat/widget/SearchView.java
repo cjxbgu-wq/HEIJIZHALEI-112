@@ -628,7 +628,7 @@ public class SearchView extends i0 implements pkg_f.c {
             boolean z4;
             float width;
             int height;
-            boolean z5;
+            boolean z5 = false;
             int x4 = (int) motionEvent.getX();
             int y4 = (int) motionEvent.getY();
             int action = motionEvent.getAction();

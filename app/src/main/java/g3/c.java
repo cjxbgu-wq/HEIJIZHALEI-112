@@ -6,7 +6,7 @@ public final class c extends g3.a {
     public static final a f4042f = new a(null);
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    private static final c f4043g = new c(1, 0);
+    private static final c f4043g = new c((char) 1, (char) 0);
 
     public static final class a {
         private a() {

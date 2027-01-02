@@ -119,7 +119,7 @@ public final class e extends a {
             }
         }
         int i5 = (iD + iD2) - i4;
-        boolean z10 = (iD & 1) == z4;
+        boolean z10 = (iD & 1) != 0;
         boolean z11 = (iD2 & 1) == 1;
         if (i5 != -1) {
             if (i5 != 0) {

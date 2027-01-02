@@ -1,6 +1,7 @@
 package c4;
 
 import b4.y;
+import java.io.IOException;
 import java.util.ArrayList;
 import v2.t;
 import v2.w;
@@ -135,6 +136,14 @@ public final class c {
     /* JADX WARN: Code duplicated, block: B:82:0x00e5 A[SYNTHETIC] */
     /* JADX WARN: Code duplicated, block: B:93:0x00b8 A[SYNTHETIC] */
     public static final y q(b4.d dVar, boolean z4) {
+        try {
+            return q0(dVar, z4);
+        } catch (IOException e) {
+            throw e3.Throwables.sneaky(e);
+        }
+    }
+
+    private static final y q0(b4.d dVar, boolean z4) throws IOException {
         b4.g gVar;
         boolean z5;
         ArrayList arrayList;

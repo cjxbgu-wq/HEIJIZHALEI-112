@@ -159,7 +159,7 @@ public final class i extends t3.g.d implements l3.j, r3.d.a {
         return false;
     }
 
-    private final void z() throws SocketException {
+    private final void z() throws IOException {
         Socket socket = this.f5702g;
         e3.f.b(socket);
         b4.f fVar = this.f5705j;
@@ -186,7 +186,7 @@ public final class i extends t3.g.d implements l3.j, r3.d.a {
     }
 
     @Override // t3.g.d
-    public void b(t3.j jVar) {
+    public void b(t3.j jVar) throws IOException {
         e3.f.e(jVar, "stream");
         jVar.e(t3.b.REFUSED_STREAM, null);
     }
@@ -352,7 +352,7 @@ public final class i extends t3.g.d implements l3.j, r3.d.a {
         return this.f5709n != null;
     }
 
-    public final r3.d r(y yVar, r3.g gVar) {
+    public final r3.d r(y yVar, r3.g gVar) throws IOException {
         e3.f.e(yVar, "client");
         e3.f.e(gVar, "chain");
         Socket socket = this.f5702g;
@@ -419,7 +419,7 @@ public final class i extends t3.g.d implements l3.j, r3.d.a {
         return socket;
     }
 
-    public final void y() throws SocketException {
+    public final void y() throws IOException {
         this.f5717v = System.nanoTime();
         z zVar = this.f5704i;
         if (zVar == z.HTTP_2 || zVar == z.H2_PRIOR_KNOWLEDGE) {

@@ -1,6 +1,7 @@
 package b4;
 
 import java.io.File;
+import java.io.FileNotFoundException;
 import java.io.FileInputStream;
 import java.io.IOException;
 import java.io.InputStream;
@@ -30,7 +31,7 @@ final /* synthetic */ class u {
         return f0Var.z(new x(outputStream, f0Var));
     }
 
-    public static final g0 d(File file) {
+    public static final g0 d(File file) throws FileNotFoundException {
         e3.f.e(file, "<this>");
         return new p(new FileInputStream(file), h0.f2350e);
     }

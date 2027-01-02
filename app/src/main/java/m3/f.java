@@ -75,268 +75,148 @@ public final class f {
     /* JADX WARN: Code duplicated, block: B:65:0x019a  */
     /* JADX WARN: Code duplicated, block: B:67:0x01a3  */
     public static final l3.d h(l3.d.b bVar, u uVar) {
-        int iJ;
-        int iJ2;
-        String string;
-        int i4;
-        String string2;
-        u uVar2 = uVar;
         e3.f.e(bVar, "<this>");
-        e3.f.e(uVar2, "headers");
+        e3.f.e(uVar, "headers");
+        boolean noCache = false;
+        boolean noStore = false;
+        int maxAge = -1;
+        int sMaxAge = -1;
+        boolean isPrivate = false;
+        boolean isPublic = false;
+        boolean mustRevalidate = false;
+        int maxStale = -1;
+        int minFresh = -1;
+        boolean onlyIfCached = false;
+        boolean noTransform = false;
+        boolean immutable = false;
+        boolean canUseHeaderValue = true;
+        String headerValue = null;
         int size = uVar.size();
-        boolean z4 = true;
-        boolean z5 = true;
-        int i5 = 0;
-        String str = null;
-        boolean z6 = false;
-        boolean z7 = false;
-        int iE = -1;
-        int iE2 = -1;
-        boolean z8 = false;
-        boolean z9 = false;
-        boolean z10 = false;
-        int iE3 = -1;
-        int iE4 = -1;
-        boolean z11 = false;
-        boolean z12 = false;
-        boolean z13 = false;
-        while (i5 < size) {
-            String strC = uVar2.c(i5);
-            String strE = uVar2.e(i5);
-            if (j3.u.l(strC, "Cache-Control", z4)) {
-                if (str == null) {
-                    str = strE;
-                }
-                iJ = 0;
-                while (iJ < strE.length()) {
-                    iJ2 = j(strE, "=,;", iJ);
-                    String strSubstring = strE.substring(iJ, iJ2);
-                    e3.f.d(strSubstring, "substring(...)");
-                    string = v.o0(strSubstring).toString();
-                    if (iJ2 != strE.length()) {
-                        i4 = size;
-                        if (strE.charAt(iJ2) == ',' && strE.charAt(iJ2) != ';') {
-                            int iV = p.v(strE, iJ2 + 1);
-                            if (iV >= strE.length() || strE.charAt(iV) != '\"') {
-                                iJ = j(strE, ",;", iV);
-                                String strSubstring2 = strE.substring(iV, iJ);
-                                e3.f.d(strSubstring2, "substring(...)");
-                                string2 = v.o0(strSubstring2).toString();
-                            } else {
-                                int i6 = iV + 1;
-                                int iM = v.M(strE, '\"', i6, false, 4, null);
-                                string2 = strE.substring(i6, iM);
-                                e3.f.d(string2, "substring(...)");
-                                iJ = iM + 1;
-                            }
-                        }
-                        z4 = true;
-                        if (j3.u.l("no-cache", string, true)) {
-                            z6 = true;
-                        } else if (j3.u.l("no-store", string, true)) {
-                            z7 = true;
-                        } else if (j3.u.l("max-age", string, true)) {
-                            iE = p.E(string2, -1);
-                        } else if (j3.u.l("s-maxage", string, true)) {
-                            iE2 = p.E(string2, -1);
-                        } else if (j3.u.l("private", string, true)) {
-                            z8 = true;
-                        } else if (j3.u.l("public", string, true)) {
-                            z9 = true;
-                        } else if (j3.u.l("must-revalidate", string, true)) {
-                            z10 = true;
-                        } else if (j3.u.l("max-stale", string, true)) {
-                            iE3 = p.E(string2, Integer.MAX_VALUE);
-                        } else if (j3.u.l("min-fresh", string, true)) {
-                            iE4 = p.E(string2, -1);
-                        } else if (j3.u.l("only-if-cached", string, true)) {
-                            z11 = true;
-                        } else if (j3.u.l("no-transform", string, true)) {
-                            z12 = true;
-                        } else if (j3.u.l("immutable", string, true)) {
-                            z13 = true;
-                        }
-                        size = i4;
-                    } else {
-                        i4 = size;
-                    }
-                    iJ = iJ2 + 1;
-                    string2 = null;
-                    z4 = true;
-                    if (j3.u.l("no-cache", string, true)) {
-                        z6 = true;
-                    } else if (j3.u.l("no-store", string, true)) {
-                        z7 = true;
-                    } else if (j3.u.l("max-age", string, true)) {
-                        iE = p.E(string2, -1);
-                    } else if (j3.u.l("s-maxage", string, true)) {
-                        iE2 = p.E(string2, -1);
-                    } else if (j3.u.l("private", string, true)) {
-                        z8 = true;
-                    } else if (j3.u.l("public", string, true)) {
-                        z9 = true;
-                    } else if (j3.u.l("must-revalidate", string, true)) {
-                        z10 = true;
-                    } else if (j3.u.l("max-stale", string, true)) {
-                        iE3 = p.E(string2, Integer.MAX_VALUE);
-                    } else if (j3.u.l("min-fresh", string, true)) {
-                        iE4 = p.E(string2, -1);
-                    } else if (j3.u.l("only-if-cached", string, true)) {
-                        z11 = true;
-                    } else if (j3.u.l("no-transform", string, true)) {
-                        z12 = true;
-                    } else if (j3.u.l("immutable", string, true)) {
-                        z13 = true;
-                    }
-                    size = i4;
-                }
-                i5++;
-                uVar2 = uVar;
-                size = size;
-            } else {
-                if (j3.u.l(strC, "Pragma", z4)) {
-                }
-                i5++;
-                uVar2 = uVar;
-                size = size;
-            }
-            z5 = false;
-            iJ = 0;
-            while (iJ < strE.length()) {
-                iJ2 = j(strE, "=,;", iJ);
-                String strSubstring3 = strE.substring(iJ, iJ2);
-                e3.f.d(strSubstring3, "substring(...)");
-                string = v.o0(strSubstring3).toString();
-                if (iJ2 != strE.length()) {
-                    i4 = size;
-                    if (strE.charAt(iJ2) == ',') {
-                    }
-                    z4 = true;
-                    if (j3.u.l("no-cache", string, true)) {
-                        z6 = true;
-                    } else if (j3.u.l("no-store", string, true)) {
-                        z7 = true;
-                    } else if (j3.u.l("max-age", string, true)) {
-                        iE = p.E(string2, -1);
-                    } else if (j3.u.l("s-maxage", string, true)) {
-                        iE2 = p.E(string2, -1);
-                    } else if (j3.u.l("private", string, true)) {
-                        z8 = true;
-                    } else if (j3.u.l("public", string, true)) {
-                        z9 = true;
-                    } else if (j3.u.l("must-revalidate", string, true)) {
-                        z10 = true;
-                    } else if (j3.u.l("max-stale", string, true)) {
-                        iE3 = p.E(string2, Integer.MAX_VALUE);
-                    } else if (j3.u.l("min-fresh", string, true)) {
-                        iE4 = p.E(string2, -1);
-                    } else if (j3.u.l("only-if-cached", string, true)) {
-                        z11 = true;
-                    } else if (j3.u.l("no-transform", string, true)) {
-                        z12 = true;
-                    } else if (j3.u.l("immutable", string, true)) {
-                        z13 = true;
-                    }
-                    size = i4;
+        for (int i4 = 0; i4 < size; i4++) {
+            String name = uVar.c(i4);
+            String value = uVar.e(i4);
+            if (j3.u.l(name, "Cache-Control", true)) {
+                if (headerValue != null) {
+                    canUseHeaderValue = false;
                 } else {
-                    i4 = size;
+                    headerValue = value;
                 }
-                iJ = iJ2 + 1;
-                string2 = null;
-                z4 = true;
-                if (j3.u.l("no-cache", string, true)) {
-                    z6 = true;
-                } else if (j3.u.l("no-store", string, true)) {
-                    z7 = true;
-                } else if (j3.u.l("max-age", string, true)) {
-                    iE = p.E(string2, -1);
-                } else if (j3.u.l("s-maxage", string, true)) {
-                    iE2 = p.E(string2, -1);
-                } else if (j3.u.l("private", string, true)) {
-                    z8 = true;
-                } else if (j3.u.l("public", string, true)) {
-                    z9 = true;
-                } else if (j3.u.l("must-revalidate", string, true)) {
-                    z10 = true;
-                } else if (j3.u.l("max-stale", string, true)) {
-                    iE3 = p.E(string2, Integer.MAX_VALUE);
-                } else if (j3.u.l("min-fresh", string, true)) {
-                    iE4 = p.E(string2, -1);
-                } else if (j3.u.l("only-if-cached", string, true)) {
-                    z11 = true;
-                } else if (j3.u.l("no-transform", string, true)) {
-                    z12 = true;
-                } else if (j3.u.l("immutable", string, true)) {
-                    z13 = true;
-                }
-                size = i4;
+            } else if (j3.u.l(name, "Pragma", true)) {
+                canUseHeaderValue = false;
+            } else {
+                continue;
             }
-            i5++;
-            uVar2 = uVar;
-            size = size;
+            int pos = 0;
+            while (pos < value.length()) {
+                int tokenStart = pos;
+                pos = j(value, "=,;", pos);
+                String directive = value.substring(tokenStart, pos).trim();
+                String parameter;
+                if (pos == value.length() || value.charAt(pos) == ',' || value.charAt(pos) == ';') {
+                    pos++;
+                    parameter = null;
+                } else {
+                    pos++;
+                    pos = p.v(value, pos);
+                    if (pos < value.length() && value.charAt(pos) == '"') {
+                        pos++;
+                        int parameterStart = pos;
+                        int quoteEnd = value.indexOf('"', pos);
+                        if (quoteEnd == -1) {
+                            quoteEnd = value.length();
+                        }
+                        parameter = value.substring(parameterStart, quoteEnd);
+                        pos = quoteEnd + 1;
+                    } else {
+                        int parameterStart = pos;
+                        pos = j(value, ",;", pos);
+                        parameter = value.substring(parameterStart, pos).trim();
+                    }
+                }
+                if (j3.u.l("no-cache", directive, true)) {
+                    noCache = true;
+                } else if (j3.u.l("no-store", directive, true)) {
+                    noStore = true;
+                } else if (j3.u.l("max-age", directive, true)) {
+                    maxAge = p.E(parameter, -1);
+                } else if (j3.u.l("s-maxage", directive, true)) {
+                    sMaxAge = p.E(parameter, -1);
+                } else if (j3.u.l("private", directive, true)) {
+                    isPrivate = true;
+                } else if (j3.u.l("public", directive, true)) {
+                    isPublic = true;
+                } else if (j3.u.l("must-revalidate", directive, true)) {
+                    mustRevalidate = true;
+                } else if (j3.u.l("max-stale", directive, true)) {
+                    maxStale = p.E(parameter, Integer.MAX_VALUE);
+                } else if (j3.u.l("min-fresh", directive, true)) {
+                    minFresh = p.E(parameter, -1);
+                } else if (j3.u.l("only-if-cached", directive, true)) {
+                    onlyIfCached = true;
+                } else if (j3.u.l("no-transform", directive, true)) {
+                    noTransform = true;
+                } else if (j3.u.l("immutable", directive, true)) {
+                    immutable = true;
+                }
+            }
         }
-        return new l3.d(z6, z7, iE, iE2, z8, z9, z10, iE3, iE4, z11, z12, z13, !z5 ? null : str);
+        if (!canUseHeaderValue) {
+            headerValue = null;
+        }
+        return new l3.d(noCache, noStore, maxAge, sMaxAge, isPrivate, isPublic, mustRevalidate, maxStale, minFresh, onlyIfCached, noTransform, immutable, headerValue);
     }
 
     public static final String i(l3.d dVar) {
         e3.f.e(dVar, "<this>");
-        String strA = dVar.a();
-        if (strA != null) {
-            return strA;
+        String str = dVar.a();
+        if (str != null) {
+            return str;
         }
-        StringBuilder sb = new StringBuilder();
+        StringBuilder result = new StringBuilder();
         if (dVar.i()) {
-            sb.append("no-cache, ");
+            result.append("no-cache, ");
         }
         if (dVar.j()) {
-            sb.append("no-store, ");
+            result.append("no-store, ");
         }
         if (dVar.e() != -1) {
-            sb.append("max-age=");
-            sb.append(dVar.e());
-            sb.append(", ");
+            result.append("max-age=").append(dVar.e()).append(", ");
         }
         if (dVar.m() != -1) {
-            sb.append("s-maxage=");
-            sb.append(dVar.m());
-            sb.append(", ");
+            result.append("s-maxage=").append(dVar.m()).append(", ");
         }
         if (dVar.c()) {
-            sb.append("private, ");
+            result.append("private, ");
         }
         if (dVar.d()) {
-            sb.append("public, ");
+            result.append("public, ");
         }
         if (dVar.h()) {
-            sb.append("must-revalidate, ");
+            result.append("must-revalidate, ");
         }
         if (dVar.f() != -1) {
-            sb.append("max-stale=");
-            sb.append(dVar.f());
-            sb.append(", ");
+            result.append("max-stale=").append(dVar.f()).append(", ");
         }
         if (dVar.g() != -1) {
-            sb.append("min-fresh=");
-            sb.append(dVar.g());
-            sb.append(", ");
+            result.append("min-fresh=").append(dVar.g()).append(", ");
         }
         if (dVar.l()) {
-            sb.append("only-if-cached, ");
+            result.append("only-if-cached, ");
         }
         if (dVar.k()) {
-            sb.append("no-transform, ");
+            result.append("no-transform, ");
         }
         if (dVar.b()) {
-            sb.append("immutable, ");
+            result.append("immutable, ");
         }
-        if (sb.length() == 0) {
-            return "";
+        if (result.length() == 0) {
+            str = "";
+        } else {
+            result.delete(result.length() - 2, result.length());
+            str = result.toString();
         }
-        e3.f.d(sb.delete(sb.length() - 2, sb.length()), "delete(...)");
-        String string = sb.toString();
-        e3.f.d(string, "toString(...)");
-        dVar.n(string);
-        return string;
+        dVar.n(str);
+        return str;
     }
 
     private static final int j(String str, String str2, int i4) {

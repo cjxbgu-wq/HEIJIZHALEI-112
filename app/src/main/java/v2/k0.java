@@ -12,7 +12,7 @@ class k0 extends j0 {
         e3.f.e(set, "<this>");
         int size = set.size();
         if (size != 0) {
-            return size != 1 ? set : j0.a(set.iterator().next());
+            return size != 1 ? (Set<T>) (Set<?>) set : j0.a(set.iterator().next());
         }
         return b();
     }

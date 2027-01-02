@@ -40,7 +40,7 @@ public final class g implements w.a {
         e3.f.e(list, "interceptors");
         e3.f.e(a0Var, "request");
         this.f5865a = hVar;
-        this.f5866b = list;
+        this.f5866b = (List<w>) (List<?>) list;
         this.f5867c = i4;
         this.f5868d = cVar;
         this.f5869e = a0Var;
@@ -76,7 +76,7 @@ public final class g implements w.a {
     }
 
     @Override // l3.w.a
-    public c0 a(a0 a0Var) {
+    public c0 a(a0 a0Var) throws java.io.IOException {
         e3.f.e(a0Var, "request");
         if (!(this.f5867c < this.f5866b.size())) {
             throw new IllegalStateException("Check failed.".toString());

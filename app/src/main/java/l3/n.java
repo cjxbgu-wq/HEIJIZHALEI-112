@@ -67,14 +67,14 @@ public final class n {
 
         /* JADX WARN: Code duplicated, block: B:30:0x0043  */
         private final int a(String str, int i4, int i5, boolean z4) {
-            boolean z5;
             while (i4 < i5) {
                 char cCharAt = str.charAt(i4);
+                boolean z5 = false;
                 if ((cCharAt >= ' ' || cCharAt == '\t') && cCharAt < 127) {
-                    if (!('0' <= cCharAt && cCharAt < ':')) {
-                        if (!('a' <= cCharAt && cCharAt < '{')) {
-                            z5 = ('A' <= cCharAt && cCharAt < '[') || cCharAt == ':';
-                        }
+                    if (('0' <= cCharAt && cCharAt < ':') || ('a' <= cCharAt && cCharAt < '{')) {
+                        z5 = true;
+                    } else {
+                        z5 = ('A' <= cCharAt && cCharAt < '[') || cCharAt == ':';
                     }
                 }
                 if (z5 == (!z4)) {
@@ -92,7 +92,7 @@ public final class n {
             return j3.u.k(str, str2, false, 2, null) && str.charAt((str.length() - str2.length()) - 1) == '.' && !m3.i.a(str);
         }
 
-        private final String f(String str) throws EOFException {
+        private final String f(String str) {
             if (!(!j3.u.k(str, ".", false, 2, null))) {
                 throw new IllegalArgumentException("Failed requirement.".toString());
             }
@@ -246,7 +246,7 @@ public final class n {
                     try {
                         jG = g(strF4, 0, strF4.length());
                         z6 = true;
-                    } catch (NumberFormatException | IllegalArgumentException unused) {
+                    } catch (IllegalArgumentException unused) {
                     }
                 } else if (j3.u.l(strF3, "max-age", true)) {
                     jH = h(strF4);

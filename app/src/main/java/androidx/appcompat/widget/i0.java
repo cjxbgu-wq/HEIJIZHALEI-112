@@ -494,11 +494,11 @@ public class i0 extends ViewGroup {
     /* JADX WARN: Code duplicated, block: B:47:0x0110  */
     void u(int i4, int i5, int i6, int i7) {
         int paddingLeft;
-        int i8;
-        int i9;
-        boolean z4;
-        int baseline;
-        int i10;
+        int i8 = 0;
+        int i9 = 0;
+        boolean z4 = false;
+        int baseline = 0;
+        int i10 = 0;
         int i11;
         int measuredHeight;
         boolean zB = c1.b(this);
@@ -635,9 +635,9 @@ public class i0 extends ViewGroup {
     /* JADX WARN: Code duplicated, block: B:29:0x00a6  */
     void v(int i4, int i5, int i6, int i7) {
         int paddingTop;
-        int i8;
-        int i9;
-        int i10;
+        int i8 = 0;
+        int i9 = 0;
+        int i10 = 0;
         int paddingLeft = getPaddingLeft();
         int i11 = i6 - i4;
         int paddingRight = i11 - getPaddingRight();
@@ -722,25 +722,25 @@ public class i0 extends ViewGroup {
         int[] iArr;
         int i6;
         int iMax;
-        int iMax2;
+        int iMax2 = 0;
         int i7;
-        int i8;
-        int baseline;
-        int i9;
-        int i10;
+        int i8 = 0;
+        int baseline = 0;
+        int i9 = 0;
+        int i10 = 0;
         byte b5;
         int i11;
         int i12;
-        boolean z4;
-        boolean z5;
+        boolean z4 = false;
+        boolean z5 = false;
         View view;
         int iMax3;
-        int i13;
+        int i13 = 0;
         boolean z6;
         int i14;
         int measuredHeight;
-        int iP;
-        int baseline2;
+        int iP = 0;
+        int baseline2 = 0;
         int i15;
         this.f1025g = 0;
         int virtualChildCount = getVirtualChildCount();
@@ -1122,15 +1122,15 @@ public class i0 extends ViewGroup {
         int iCombineMeasuredStates;
         int iMax;
         int i7;
-        int i8;
-        int i9;
-        boolean z4;
-        boolean z5;
-        int i10;
-        int iMax2;
+        int i8 = 0;
+        int i9 = 0;
+        boolean z4 = false;
+        boolean z5 = false;
+        int i10 = 0;
+        int iMax2 = 0;
         int i11;
         int i12;
-        int i13;
+        int i13 = 0;
         int i14;
         int i15;
         int i16;

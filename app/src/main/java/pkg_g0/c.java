@@ -383,8 +383,6 @@ public class c extends l {
         Rect rect;
         ObjectAnimator objectAnimator;
         Animator animatorC;
-        Path pathA;
-        Property<View, PointF> property;
         if (rVar == null || rVar2 == null) {
             return null;
         }
@@ -395,6 +393,7 @@ public class c extends l {
         if (viewGroup2 == null || viewGroup3 == null) {
             return null;
         }
+        view = rVar.f3881b;
         View view2 = rVar2.f3881b;
         if (!e0(viewGroup2, viewGroup3)) {
             int iIntValue = ((Integer) rVar.f3880a.get("android:changeBounds:windowX")).intValue();
@@ -480,8 +479,7 @@ public class c extends l {
             y.f(view, i6, i8, i10, i12);
             if (i4 == 2) {
                 if (i14 == i16 && i15 == i17) {
-                    pathA = w().a(i6, i8, i7, i9);
-                    property = T;
+                    animatorC = pkg_g0.f.a(view, T, w().a(i6, i8, i7, i9));
                 } else {
                     k kVar = new k(view);
                     ObjectAnimator objectAnimatorA2 = pkg_g0.f.a(kVar, P, w().a(i6, i8, i7, i9));
@@ -492,13 +490,10 @@ public class c extends l {
                     animatorC = animatorSet;
                 }
             } else if (i6 == i7 && i8 == i9) {
-                pathA = w().a(i10, i12, i11, i13);
-                property = R;
+                animatorC = pkg_g0.f.a(view, R, w().a(i10, i12, i11, i13));
             } else {
-                pathA = w().a(i6, i8, i7, i9);
-                property = S;
+                animatorC = pkg_g0.f.a(view, S, w().a(i6, i8, i7, i9));
             }
-            animatorC = pkg_g0.f.a(view, property, pathA);
         }
         if (view.getParent() instanceof ViewGroup) {
             ViewGroup viewGroup4 = (ViewGroup) view.getParent();

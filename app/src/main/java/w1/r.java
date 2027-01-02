@@ -5,107 +5,54 @@ import java.util.EnumMap;
 import java.util.Map;
 
 public abstract class r implements g1.o {
-    /* JADX WARN: Code duplicated, block: B:38:0x0080  */
     private g1.q e(g1.c cVar, Map<g1.e, ?> map) throws g1.m {
-        Map<g1.e, ?> map2;
-        int i4;
-        int i5;
-        Map<g1.e, ?> map3 = map;
-        int iD = cVar.d();
-        int iC = cVar.c();
-        n1.a aVar = new n1.a(iD);
-        int i6 = 0;
-        int i7 = 1;
-        boolean z4 = map3 != null && map3.containsKey(g1.e.TRY_HARDER);
-        int iMax = Math.max(1, iC >> (z4 ? 8 : 5));
-        int i8 = z4 ? iC : 15;
-        int i9 = iC / 2;
-        int i10 = 0;
-        while (i10 < i8) {
-            int i11 = i10 + 1;
-            int i12 = i11 / 2;
-            if (((i10 & 1) == 0 ? i7 : i6) == 0) {
-                i12 = -i12;
-            }
-            int i13 = (i12 * iMax) + i9;
-            if (i13 < 0 || i13 >= iC) {
+        int width = cVar.d();
+        int height = cVar.c();
+        n1.a row = new n1.a(width);
+        Map<g1.e, ?> hints = map;
+        boolean tryHarder = hints != null && hints.containsKey(g1.e.TRY_HARDER);
+        int rowStep = Math.max(1, height >> (tryHarder ? 8 : 5));
+        int maxLines = tryHarder ? height : 15;
+        int middle = height / 2;
+        for (int x = 0; x < maxLines; x++) {
+            int rowStepsAboveOrBelow = (x + 1) / 2;
+            boolean isAbove = (x & 1) == 0;
+            int rowNumber = middle + rowStep * (isAbove ? rowStepsAboveOrBelow : -rowStepsAboveOrBelow);
+            if (rowNumber < 0 || rowNumber >= height) {
                 break;
             }
             try {
-                aVar = cVar.b(i13, aVar);
-                int i14 = i6;
-                while (i14 < 2) {
-                    if (i14 == i7) {
-                        aVar.p();
-                        if (map3 != null) {
-                            g1.e eVar = g1.e.NEED_RESULT_POINT_CALLBACK;
-                            if (map3.containsKey(eVar)) {
-                                EnumMap enumMap = new EnumMap(g1.e.class);
-                                enumMap.putAll(map3);
-                                enumMap.remove(eVar);
-                                map3 = enumMap;
-                            }
-                        }
-                    }
-                    try {
-                        g1.q qVarD = d(i13, aVar, map3);
-                        if (i14 == i7) {
-                            try {
-                                qVarD.h(g1.r.ORIENTATION, 180);
-                                g1.s[] sVarArrE = qVarD.e();
-                                if (sVarArrE != null) {
-                                    map2 = map3;
-                                    float f4 = iD;
-                                    try {
-                                        i4 = iD;
-                                        try {
-                                            sVarArrE[0] = new g1.s((f4 - sVarArrE[i6].c()) - 1.0f, sVarArrE[i6].d());
-                                            i5 = 1;
-                                            try {
-                                                sVarArrE[1] = new g1.s((f4 - sVarArrE[1].c()) - 1.0f, sVarArrE[1].d());
-                                            } catch (g1.p unused) {
-                                                continue;
-                                                i14++;
-                                                i7 = i5;
-                                                map3 = map2;
-                                                iD = i4;
-                                                i6 = 0;
-                                            }
-                                        } catch (g1.p unused2) {
-                                            i5 = 1;
-                                            i14++;
-                                            i7 = i5;
-                                            map3 = map2;
-                                            iD = i4;
-                                            i6 = 0;
-                                        }
-                                    } catch (g1.p unused3) {
-                                        i4 = iD;
-                                        i5 = 1;
-                                        i14++;
-                                        i7 = i5;
-                                        map3 = map2;
-                                        iD = i4;
-                                        i6 = 0;
-                                    }
-                                }
-                            } catch (g1.p unused4) {
-                                map2 = map3;
-                            }
-                        }
-                        return qVarD;
-                    } catch (g1.p unused5) {
-                        map2 = map3;
-                        i4 = iD;
-                        i5 = i7;
+                row = cVar.b(rowNumber, row);
+            } catch (g1.m ignored) {
+                continue;
+            }
+            for (int attempt = 0; attempt < 2; attempt++) {
+                if (attempt == 1) {
+                    row.p();
+                    if (hints != null && hints.containsKey(g1.e.NEED_RESULT_POINT_CALLBACK)) {
+                        EnumMap<g1.e, Object> newHints = new EnumMap<>(g1.e.class);
+                        newHints.putAll(hints);
+                        newHints.remove(g1.e.NEED_RESULT_POINT_CALLBACK);
+                        hints = newHints;
                     }
                 }
-            } catch (g1.m unused6) {
+                try {
+                    g1.q result = d(rowNumber, row, hints);
+                    if (attempt == 1) {
+                        result.h(g1.r.ORIENTATION, 180);
+                        g1.s[] points = result.e();
+                        if (points != null) {
+                            for (int i = 0; i < points.length; i++) {
+                                if (points[i] != null) {
+                                    points[i] = new g1.s((width - points[i].c()) - 1.0f, points[i].d());
+                                }
+                            }
+                        }
+                    }
+                    return result;
+                } catch (g1.p ignored) {
+                }
             }
-            i10 = i11;
-            i7 = i7;
-            iD = iD;
-            i6 = 0;
         }
         throw g1.m.a();
     }

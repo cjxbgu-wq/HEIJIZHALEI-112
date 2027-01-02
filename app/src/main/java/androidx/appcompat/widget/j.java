@@ -113,8 +113,8 @@ public final class j {
         /* JADX WARN: Code duplicated, block: B:28:0x006b A[RETURN] */
         @Override // androidx.appcompat.widget.m0.c
         public boolean b(Context context, int i4, Drawable drawable) {
-            int iRound;
-            boolean z4;
+            int iRound = -1;
+            boolean z4 = false;
             PorterDuff.Mode mode = j.f1037b;
             boolean zF = f(this.f1040a, i4);
             int i5 = android.R.attr.colorBackground;

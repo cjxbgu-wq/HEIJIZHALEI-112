@@ -107,47 +107,23 @@ class b {
     /* JADX WARN: Code duplicated, block: B:30:0x0069 A[SYNTHETIC] */
     /* JADX WARN: Code duplicated, block: B:31:0x0069 A[SYNTHETIC] */
     public static <L, T> T c(L l4, InterfaceC0022b<L, T> interfaceC0022b, a<T> aVar, T t4, Rect rect, int i4) {
-        int iWidth;
-        T t5;
-        int iA;
-        Rect rect2;
-        T tB;
-        int iHeight;
         Rect rect3 = new Rect(rect);
-        if (i4 != 17) {
-            if (i4 == 33) {
-                iHeight = rect.height() + 1;
-            } else if (i4 == 66) {
-                iWidth = -(rect.width() + 1);
-            } else {
-                if (i4 != 130) {
-                    throw new IllegalArgumentException("direction must be one of {FOCUS_UP, FOCUS_DOWN, FOCUS_LEFT, FOCUS_RIGHT}.");
-                }
-                iHeight = -(rect.height() + 1);
-            }
-            rect3.offset(0, iHeight);
-            t5 = null;
-            iA = interfaceC0022b.a(l4);
-            rect2 = new Rect();
-            for (int i5 = 0; i5 < iA; i5++) {
-                tB = interfaceC0022b.b(l4, i5);
-                if (tB == t4) {
-                    aVar.a(tB, rect2);
-                    if (h(i4, rect, rect2, rect3)) {
-                        rect3.set(rect2);
-                        t5 = tB;
-                    }
-                }
-            }
-            return t5;
+        if (i4 == 17) {
+            rect3.offset(rect.width() + 1, 0);
+        } else if (i4 == 33) {
+            rect3.offset(0, rect.height() + 1);
+        } else if (i4 == 66) {
+            rect3.offset(-(rect.width() + 1), 0);
+        } else if (i4 == 130) {
+            rect3.offset(0, -(rect.height() + 1));
+        } else {
+            throw new IllegalArgumentException("direction must be one of {FOCUS_UP, FOCUS_DOWN, FOCUS_LEFT, FOCUS_RIGHT}.");
         }
-        iWidth = rect.width() + 1;
-        rect3.offset(iWidth, 0);
-        t5 = null;
-        iA = interfaceC0022b.a(l4);
-        rect2 = new Rect();
+        T t5 = null;
+        int iA = interfaceC0022b.a(l4);
+        Rect rect2 = new Rect();
         for (int i5 = 0; i5 < iA; i5++) {
-            tB = interfaceC0022b.b(l4, i5);
+            T tB = interfaceC0022b.b(l4, i5);
             if (tB == t4) {
                 aVar.a(tB, rect2);
                 if (h(i4, rect, rect2, rect3)) {

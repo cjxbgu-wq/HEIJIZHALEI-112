@@ -23,13 +23,13 @@ public interface d {
 
     u b();
 
-    void c();
+    void c() throws IOException;
 
     void cancel();
 
     b4.e0 d(a0 a0Var, long j4) throws IOException;
 
-    void e();
+    void e() throws IOException;
 
     g0 f(c0 c0Var) throws IOException;
 

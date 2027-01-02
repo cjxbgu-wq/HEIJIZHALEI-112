@@ -7,6 +7,6 @@ public class b extends p {
 
     private void q0() {
         n0(1);
-        f0(new d(2)).f0(new c()).f0(new d(1));
+        f0(new pkg_g0.d(2)).f0(new pkg_g0.c()).f0(new pkg_g0.d(1));
     }
 }

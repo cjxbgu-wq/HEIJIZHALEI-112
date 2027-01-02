@@ -23,188 +23,89 @@ public final class b extends s {
         f6361e = cArr[0];
     }
 
-    /* JADX WARN: Code duplicated, block: B:23:0x0084  */
-    /* JADX WARN: Code duplicated, block: B:35:0x00d0  */
-    /* JADX WARN: Code duplicated, block: B:40:0x00e7  */
-    /* JADX WARN: Code duplicated, block: B:44:0x00f8  */
-    /* JADX WARN: Code duplicated, block: B:46:0x00fc  */
-    /* JADX WARN: Code duplicated, block: B:48:0x0100  */
-    /* JADX WARN: Code duplicated, block: B:50:0x0104  */
-    /* JADX WARN: Code duplicated, block: B:53:0x010b  */
-    /* JADX WARN: Code duplicated, block: B:54:0x0110  */
-    /* JADX WARN: Code duplicated, block: B:55:0x0115  */
-    /* JADX WARN: Code duplicated, block: B:56:0x011a  */
-    /* JADX WARN: Code duplicated, block: B:60:0x0122  */
-    /* JADX WARN: Code duplicated, block: B:63:0x012d A[LOOP:2: B:58:0x011d->B:63:0x012d, LOOP_END] */
-    /* JADX WARN: Code duplicated, block: B:68:0x0139  */
-    /* JADX WARN: Code duplicated, block: B:76:0x015d  */
-    /* JADX WARN: Code duplicated, block: B:87:0x0161 A[SYNTHETIC] */
-    /* JADX WARN: Code duplicated, block: B:88:0x0132 A[SYNTHETIC] */
-    /* JADX WARN: Code duplicated, block: B:89:0x0126 A[SYNTHETIC] */
     @Override // w1.s
     public boolean[] d(String str) {
-        StringBuilder sb;
-        int i4;
-        int i5;
-        boolean[] zArr;
-        int i6;
-        int i7;
-        char upperCase;
-        int i8;
-        char[] cArr;
-        int i9;
-        int i10;
-        int i11;
-        boolean z4;
-        if (str.length() >= 2) {
-            char upperCase2 = Character.toUpperCase(str.charAt(0));
-            char upperCase3 = Character.toUpperCase(str.charAt(str.length() - 1));
-            char[] cArr2 = f6358b;
-            boolean zI = a.i(cArr2, upperCase2);
-            boolean zI2 = a.i(cArr2, upperCase3);
-            char[] cArr3 = f6359c;
-            boolean zI3 = a.i(cArr3, upperCase2);
-            boolean zI4 = a.i(cArr3, upperCase3);
-            if (zI) {
-                if (!zI2) {
+        if (str.length() < 2) {
+            str = f6361e + str + f6361e;
+        } else {
+            char firstChar = Character.toUpperCase(str.charAt(0));
+            char lastChar = Character.toUpperCase(str.charAt(str.length() - 1));
+            boolean startsNormal = a.i(f6358b, firstChar);
+            boolean endsNormal = a.i(f6358b, lastChar);
+            boolean startsAlt = a.i(f6359c, firstChar);
+            boolean endsAlt = a.i(f6359c, lastChar);
+            if (startsNormal) {
+                if (!endsNormal) {
                     throw new IllegalArgumentException("Invalid start/end guards: ".concat(str));
                 }
-            } else if (!zI3) {
-                if (zI2 || zI4) {
+            } else if (startsAlt) {
+                if (!endsAlt) {
                     throw new IllegalArgumentException("Invalid start/end guards: ".concat(str));
                 }
-                sb = new StringBuilder();
-            } else if (!zI4) {
-                throw new IllegalArgumentException("Invalid start/end guards: ".concat(str));
-            }
-            i4 = 20;
-            for (i5 = 1; i5 < str.length() - 1; i5++) {
-                if (!Character.isDigit(str.charAt(i5)) || str.charAt(i5) == '-' || str.charAt(i5) == '$') {
-                    i4 += 9;
-                } else {
-                    if (!a.i(f6360d, str.charAt(i5))) {
-                        throw new IllegalArgumentException("Cannot encode : '" + str.charAt(i5) + '\'');
-                    }
-                    i4 += 10;
-                }
-            }
-            zArr = new boolean[i4 + (str.length() - 1)];
-            i7 = 0;
-            for (i6 = 0; i6 < str.length(); i6++) {
-                upperCase = Character.toUpperCase(str.charAt(i6));
-                if (i6 != 0 || i6 == str.length() - 1) {
-                    if (upperCase == '*') {
-                        upperCase = 'C';
-                    } else if (upperCase == 'E') {
-                        upperCase = 'D';
-                    } else if (upperCase == 'N') {
-                        upperCase = 'B';
-                    } else if (upperCase == 'T') {
-                        upperCase = 'A';
-                    }
-                }
-                i8 = 0;
-                while (true) {
-                    cArr = a.f6349d;
-                    if (i8 < cArr.length) {
-                        i9 = 0;
-                        break;
-                    }
-                    if (upperCase == cArr[i8]) {
-                        i9 = a.f6350e[i8];
-                        break;
-                    }
-                    i8++;
-                }
-                i10 = 0;
-                i11 = 0;
-                z4 = true;
-                while (i10 < 7) {
-                    zArr[i7] = z4;
-                    i7++;
-                    if (((i9 >> (6 - i10)) & 1) != 0 || i11 == 1) {
-                        z4 = !z4;
-                        i10++;
-                        i11 = 0;
-                    } else {
-                        i11++;
-                    }
-                }
-                if (i6 < str.length() - 1) {
-                    zArr[i7] = false;
-                    i7++;
-                }
-            }
-            return zArr;
-        }
-        sb = new StringBuilder();
-        char c5 = f6361e;
-        sb.append(c5);
-        sb.append(str);
-        sb.append(c5);
-        str = sb.toString();
-        i4 = 20;
-        while (i5 < str.length() - 1) {
-            if (Character.isDigit(str.charAt(i5))) {
-                i4 += 9;
             } else {
-                i4 += 9;
+                if (endsNormal || endsAlt) {
+                    throw new IllegalArgumentException("Invalid start/end guards: ".concat(str));
+                }
+                str = f6361e + str + f6361e;
             }
         }
-        zArr = new boolean[i4 + (str.length() - 1)];
-        i7 = 0;
-        while (i6 < str.length()) {
-            upperCase = Character.toUpperCase(str.charAt(i6));
-            if (i6 != 0) {
-                if (upperCase == '*') {
-                    upperCase = 'C';
-                } else if (upperCase == 'E') {
-                    upperCase = 'D';
-                } else if (upperCase == 'N') {
-                    upperCase = 'B';
-                } else if (upperCase == 'T') {
-                    upperCase = 'A';
-                }
-            } else if (upperCase == '*') {
-                upperCase = 'C';
-            } else if (upperCase == 'E') {
-                upperCase = 'D';
-            } else if (upperCase == 'N') {
-                upperCase = 'B';
-            } else if (upperCase == 'T') {
-                upperCase = 'A';
-            }
-            i8 = 0;
-            while (true) {
-                cArr = a.f6349d;
-                if (i8 < cArr.length) {
-                    i9 = 0;
-                    break;
-                }
-                if (upperCase == cArr[i8]) {
-                    i9 = a.f6350e[i8];
-                    break;
-                }
-                i8++;
-            }
-            i10 = 0;
-            i11 = 0;
-            z4 = true;
-            while (i10 < 7) {
-                zArr[i7] = z4;
-                i7++;
-                if (((i9 >> (6 - i10)) & 1) != 0) {
-                }
-                z4 = !z4;
-                i10++;
-                i11 = 0;
-            }
-            if (i6 < str.length() - 1) {
-                zArr[i7] = false;
-                i7++;
+
+        int resultLength = 20;
+        for (int i = 1; i < str.length() - 1; i++) {
+            char c = str.charAt(i);
+            if ((c >= '0' && c <= '9') || c == '-' || c == '$') {
+                resultLength += 9;
+            } else if (a.i(f6360d, c)) {
+                resultLength += 10;
+            } else {
+                throw new IllegalArgumentException("Cannot encode : '" + c + '\'');
             }
         }
-        return zArr;
+        resultLength += str.length() - 1;
+        boolean[] result = new boolean[resultLength];
+        int position = 0;
+        for (int index = 0; index < str.length(); index++) {
+            char c = Character.toUpperCase(str.charAt(index));
+            if (index == 0 || index == str.length() - 1) {
+                if (c == 'T') {
+                    c = 'A';
+                } else if (c == 'N') {
+                    c = 'B';
+                } else if (c == '*') {
+                    c = 'C';
+                } else if (c == 'E') {
+                    c = 'D';
+                }
+            }
+
+            int code = 0;
+            for (int i = 0; i < a.f6349d.length; i++) {
+                if (c == a.f6349d[i]) {
+                    code = a.f6350e[i];
+                    break;
+                }
+            }
+
+            boolean color = true;
+            int counter = 0;
+            int bit = 0;
+            while (bit < 7) {
+                result[position] = color;
+                position++;
+                if (((code >> (6 - bit)) & 1) == 0 || counter == 1) {
+                    color = !color;
+                    bit++;
+                    counter = 0;
+                } else {
+                    counter++;
+                }
+            }
+            if (index < str.length() - 1) {
+                result[position] = false;
+                position++;
+            }
+        }
+        return result;
     }
 
     @Override // w1.s

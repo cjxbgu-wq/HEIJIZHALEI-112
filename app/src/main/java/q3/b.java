@@ -169,7 +169,11 @@ public final class b implements n.b, r3.d.a {
         public final List<Certificate> d() {
             a4.c cVarD = this.f5644c.d();
             e3.f.b(cVarD);
-            return cVarD.a(this.f5645d.d(), this.f5646e.l().j());
+            try {
+                return cVarD.a(this.f5645d.d(), this.f5646e.l().j());
+            } catch (SSLPeerUnverifiedException e4) {
+                throw e3.Throwables.sneaky(e4);
+            }
         }
     }
 
@@ -226,7 +230,7 @@ public final class b implements n.b, r3.d.a {
         }
     }
 
-    private final void k(SSLSocket sSLSocket, l3.m mVar) {
+    private final void k(SSLSocket sSLSocket, l3.m mVar) throws IOException {
         l3.a aVarA = c().a();
         try {
             if (mVar.h()) {
@@ -264,7 +268,7 @@ public final class b implements n.b, r3.d.a {
         } catch (Throwable th) {
             w3.h.f6456a.g().b(sSLSocket);
             m3.s.f(sSLSocket);
-            throw th;
+            throw e3.Throwables.sneaky(th);
         }
     }
 
@@ -353,10 +357,7 @@ public final class b implements n.b, r3.d.a {
 
     @Override // q3.n.b
     public n.a d() {
-        Socket socket;
-        Socket socket2;
-        boolean z4 = true;
-        if (!(this.f5635n == null)) {
+        if (this.f5635n != null) {
             throw new IllegalStateException("TCP already connected".toString());
         }
         this.f5623b.r().add(this);
@@ -364,199 +365,106 @@ public final class b implements n.b, r3.d.a {
             this.f5633l.i(this.f5623b, c().d(), c().b());
             this.f5632k.d(c(), this.f5623b);
             j();
-            try {
-                try {
-                    n.a aVar = new n.a(this, null, null, 6, null);
-                    this.f5623b.r().remove(this);
-                    return aVar;
-                } catch (IOException e4) {
-                    this.f5633l.h(this.f5623b, c().d(), c().b(), null, e4);
-                    this.f5632k.c(c(), this.f5623b, e4);
-                    n.a aVar2 = new n.a(this, null, e4, 2, null);
-                    this.f5623b.r().remove(this);
-                    if (!z4 && (socket2 = this.f5635n) != null) {
-                        m3.s.f(socket2);
-                    }
-                    return aVar2;
-                }
-            } catch (Throwable th) {
-                this.f5623b.r().remove(this);
-                if (!z4 && (socket = this.f5635n) != null) {
-                    m3.s.f(socket);
-                }
-                throw e3.Throwables.sneaky(th);
-            }
-        } catch (IOException e5) {
-            z4 = false;
-        } catch (Throwable th2) {
-            z4 = false;
+            return new n.a(this, null, null, 6, null);
+        } catch (IOException e4) {
+            this.f5633l.h(this.f5623b, c().d(), c().b(), null, e4);
+            this.f5632k.c(c(), this.f5623b, e4);
+            return new n.a(this, null, e4, 2, null);
+        } catch (Throwable th) {
+            throw e3.Throwables.sneaky(th);
+        } finally {
             this.f5623b.r().remove(this);
-            if (!z4) {
+            Socket socket = this.f5635n;
+            if (socket != null && !(this.f5636o != null)) {
                 m3.s.f(socket);
             }
-            throw th2;
         }
     }
 
-    /* JADX WARN: Code duplicated, block: B:78:0x01f4  */
-    /* JADX WARN: Code duplicated, block: B:80:0x01f8  */
-    /* JADX WARN: Code duplicated, block: B:83:0x01ff  */
-    /* JADX WARN: Code duplicated, block: B:88:0x020f  */
-    /* JADX WARN: Code duplicated, block: B:90:0x0213  */
-    /* JADX WARN: Code duplicated, block: B:93:0x021a  */
     @Override // q3.n.b
     public n.a e() {
-        b bVarQ;
-        Socket socket;
-        Socket socket2;
-        Socket socket3;
-        Socket socket4;
-        b bVar;
-        b4.d dVarA;
-        b4.d dVarA2;
-        boolean z4 = true;
-        if (!(this.f5635n != null)) {
+        if (this.f5635n == null) {
             throw new IllegalStateException("TCP not connected".toString());
         }
-        if (!(!b())) {
+        if (b()) {
             throw new IllegalStateException("already connected".toString());
         }
-        List<l3.m> listB = c().a().b();
+        List<l3.m> list = c().a().b();
         this.f5623b.r().add(this);
-        b bVar2 = null;
+        boolean z4 = false;
+        b bVar = null;
         try {
-            try {
-                try {
-                    if (this.f5629h != null) {
-                        n.a aVarL = l();
-                        if (aVarL.c() != null || aVarL.e() != null) {
-                            this.f5623b.r().remove(this);
-                            Socket socket5 = this.f5636o;
-                            if (socket5 != null) {
-                                m3.s.f(socket5);
-                            }
-                            Socket socket6 = this.f5635n;
-                            if (socket6 != null) {
-                                m3.s.f(socket6);
-                            }
-                            return aVarL;
-                        }
-                    }
-                    if (c().a().k() != null) {
-                        b4.f fVar = this.f5639r;
-                        if (!((fVar == null || (dVarA2 = fVar.a()) == null || dVarA2.z()) ? false : true)) {
-                            b4.e eVar = this.f5640s;
-                            if (!((eVar == null || (dVarA = eVar.a()) == null || dVarA.z()) ? false : true)) {
-                                this.f5633l.B(this.f5623b);
-                                Socket socketCreateSocket = c().a().k().createSocket(this.f5635n, c().a().l().j(), c().a().l().o(), true);
-                                e3.f.c(socketCreateSocket, "null cannot be cast to non-null type javax.net.ssl.SSLSocket");
-                                SSLSocket sSLSocket = (SSLSocket) socketCreateSocket;
-                                b bVarR = r(listB, sSLSocket);
-                                l3.m mVar = listB.get(bVarR.f5630i);
-                                bVarQ = bVarR.q(listB, sSLSocket);
-                                try {
-                                    mVar.b(sSLSocket, bVarR.f5631j);
-                                    k(sSLSocket, mVar);
-                                    this.f5633l.A(this.f5623b, this.f5637p);
-                                    bVar = bVarQ;
-                                } catch (IOException e4) {
-                                    z4 = false;
-                                    this.f5633l.h(this.f5623b, c().d(), c().b(), null, e4);
-                                    this.f5632k.c(c(), this.f5623b, e4);
-                                    if (this.f5622a.C() && q.a(e4)) {
-                                        bVar2 = bVarQ;
-                                    }
-                                    n.a aVar = new n.a(this, bVar2, e4);
-                                    this.f5623b.r().remove(this);
-                                    if (!z4) {
-                                        socket3 = this.f5636o;
-                                        if (socket3 != null) {
-                                            m3.s.f(socket3);
-                                        }
-                                        socket4 = this.f5635n;
-                                        if (socket4 != null) {
-                                            m3.s.f(socket4);
-                                        }
-                                    }
-                                    return aVar;
-                                }
-                            }
-                        }
-                        throw new IOException("TLS tunnel buffered too many bytes!");
-                    }
-                    this.f5636o = this.f5635n;
-                    List<z> listF = c().a().f();
-                    z zVar = z.H2_PRIOR_KNOWLEDGE;
-                    if (!listF.contains(zVar)) {
-                        zVar = z.HTTP_1_1;
-                    }
-                    this.f5638q = zVar;
-                    bVar = null;
-                    try {
-                        i iVar = new i(this.f5622a.r(), this.f5622a.h().b(), c(), this.f5635n, this.f5636o, this.f5637p, this.f5638q, this.f5639r, this.f5640s, this.f5622a.w(), this.f5622a.h().a());
-                        this.f5641t = iVar;
-                        iVar.y();
-                        this.f5633l.g(this.f5623b, c().d(), c().b(), this.f5638q);
-                        try {
-                            n.a aVar2 = new n.a(this, null, null, 6, null);
-                            this.f5623b.r().remove(this);
-                            return aVar2;
-                        } catch (IOException e5) {
-                            bVarQ = bVar;
-                            this.f5633l.h(this.f5623b, c().d(), c().b(), null, e5);
-                            this.f5632k.c(c(), this.f5623b, e5);
-                            if (this.f5622a.C()) {
-                                bVar2 = bVarQ;
-                            }
-                            n.a aVar3 = new n.a(this, bVar2, e5);
-                            this.f5623b.r().remove(this);
-                            if (!z4) {
-                                socket3 = this.f5636o;
-                                if (socket3 != null) {
-                                    m3.s.f(socket3);
-                                }
-                                socket4 = this.f5635n;
-                                if (socket4 != null) {
-                                    m3.s.f(socket4);
-                                }
-                            }
-                            return aVar3;
-                        }
-                    } catch (IOException e6) {
-                        z4 = false;
-                    }
-                } catch (Throwable th) {
-                    this.f5623b.r().remove(this);
-                    if (!z4) {
-                        socket = this.f5636o;
-                        if (socket != null) {
-                            m3.s.f(socket);
-                        }
-                        socket2 = this.f5635n;
-                        if (socket2 != null) {
-                            m3.s.f(socket2);
-                        }
-                    }
-                    throw e3.Throwables.sneaky(th);
+            if (this.f5629h != null) {
+                n.a aVarL = l();
+                if (aVarL.c() != null || aVarL.e() != null) {
+                    return aVarL;
                 }
-            } catch (Throwable th2) {
-                z4 = false;
-                this.f5623b.r().remove(this);
-                if (!z4) {
-                    socket = this.f5636o;
-                    if (socket != null) {
-                        m3.s.f(socket);
-                    }
-                    socket2 = this.f5635n;
-                    if (socket2 != null) {
-                        m3.s.f(socket2);
-                    }
-                }
-                throw th2;
             }
+            if (c().a().k() != null) {
+                b4.f fVar = this.f5639r;
+                if (fVar != null && !fVar.a().z()) {
+                    throw new IOException("TLS tunnel buffered too many bytes!");
+                }
+                b4.e eVar = this.f5640s;
+                if (eVar != null && !eVar.a().z()) {
+                    throw new IOException("TLS tunnel buffered too many bytes!");
+                }
+                this.f5633l.B(this.f5623b);
+                Socket socket = c().a().k().createSocket(this.f5635n, c().a().l().j(), c().a().l().o(), true);
+                e3.f.c(socket, "null cannot be cast to non-null type javax.net.ssl.SSLSocket");
+                SSLSocket sSLSocket = (SSLSocket) socket;
+                b bVarR = r(list, sSLSocket);
+                l3.m mVar = list.get(bVarR.f5630i);
+                b bVarQ = bVarR.q(list, sSLSocket);
+                try {
+                    mVar.b(sSLSocket, bVarR.f5631j);
+                    k(sSLSocket, mVar);
+                    this.f5633l.A(this.f5623b, this.f5637p);
+                } catch (IOException e4) {
+                    this.f5633l.h(this.f5623b, c().d(), c().b(), null, e4);
+                    this.f5632k.c(c(), this.f5623b, e4);
+                    if (this.f5622a.C() && q.a(e4)) {
+                        bVar = bVarQ;
+                    }
+                    return new n.a(this, bVar, e4);
+                }
+                z4 = true;
+                return new n.a(this, null, null, 6, null);
+            }
+            this.f5636o = this.f5635n;
+            List<z> listF = c().a().f();
+            z zVar = listF.contains(z.H2_PRIOR_KNOWLEDGE) ? z.H2_PRIOR_KNOWLEDGE : z.HTTP_1_1;
+            this.f5638q = zVar;
+            try {
+                i iVar = new i(this.f5622a.r(), this.f5622a.h().b(), c(), this.f5635n, this.f5636o, this.f5637p, this.f5638q, this.f5639r, this.f5640s, this.f5622a.w(), this.f5622a.h().a());
+                this.f5641t = iVar;
+                iVar.y();
+                this.f5633l.g(this.f5623b, c().d(), c().b(), this.f5638q);
+            } catch (IOException e5) {
+                this.f5633l.h(this.f5623b, c().d(), c().b(), null, e5);
+                this.f5632k.c(c(), this.f5623b, e5);
+                return new n.a(this, null, e5, 2, null);
+            }
+            z4 = true;
+            return new n.a(this, null, null, 6, null);
         } catch (IOException e7) {
-            z4 = false;
-            bVarQ = null;
+            this.f5633l.h(this.f5623b, c().d(), c().b(), null, e7);
+            this.f5632k.c(c(), this.f5623b, e7);
+            return new n.a(this, bVar, e7);
+        } catch (Throwable th) {
+            throw e3.Throwables.sneaky(th);
+        } finally {
+            this.f5623b.r().remove(this);
+            if (!z4) {
+                Socket socket2 = this.f5636o;
+                if (socket2 != null) {
+                    m3.s.f(socket2);
+                }
+                Socket socket3 = this.f5635n;
+                if (socket3 != null) {
+                    m3.s.f(socket3);
+                }
+            }
         }
     }
 

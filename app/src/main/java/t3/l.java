@@ -1,5 +1,6 @@
 package t3;
 
+import java.io.IOException;
 import m3.p;
 
 public final class l {
@@ -87,7 +88,7 @@ public final class l {
         v2.i.k(aVarArrA2, aVar, i9, (1 << i8) + i9);
     }
 
-    public final void b(b4.f fVar, long j4, b4.e eVar) {
+    public final void b(b4.f fVar, long j4, b4.e eVar) throws IOException {
         e3.f.e(fVar, "source");
         e3.f.e(eVar, "sink");
         a aVar = f6195d;

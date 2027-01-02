@@ -53,7 +53,11 @@ public final class a implements b {
     private final InetAddress b(Proxy proxy, v vVar, r rVar) {
         Proxy.Type type = proxy.type();
         if ((type == null ? -1 : C0062a.f5346a[type.ordinal()]) == 1) {
-            return (InetAddress) w.A(rVar.a(vVar.j()));
+            try {
+                return (InetAddress) w.A(rVar.a(vVar.j()));
+            } catch (java.net.UnknownHostException e) {
+                throw e3.Throwables.sneaky(e);
+            }
         }
         SocketAddress socketAddressAddress = proxy.address();
         f.c(socketAddressAddress, "null cannot be cast to non-null type java.net.InetSocketAddress");

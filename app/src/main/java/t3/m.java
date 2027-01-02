@@ -1,5 +1,6 @@
 package t3;
 
+import java.io.IOException;
 import java.util.List;
 
 public interface m {
@@ -35,7 +36,7 @@ public interface m {
             }
 
             @Override // t3.m
-            public boolean d(int i4, b4.f fVar, int i5, boolean z4) {
+            public boolean d(int i4, b4.f fVar, int i5, boolean z4) throws IOException {
                 e3.f.e(fVar, "source");
                 fVar.o(i5);
                 return true;
@@ -52,5 +53,5 @@ public interface m {
 
     void c(int i4, b bVar);
 
-    boolean d(int i4, b4.f fVar, int i5, boolean z4);
+    boolean d(int i4, b4.f fVar, int i5, boolean z4) throws IOException;
 }

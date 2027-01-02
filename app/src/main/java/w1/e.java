@@ -35,66 +35,60 @@ public final class e extends r {
         this.f6372d = new int[9];
     }
 
-    /* JADX WARN: Code duplicated, block: B:15:0x0035  */
     private static String i(CharSequence charSequence) throws g1.h {
-        int i4;
         int length = charSequence.length();
         StringBuilder sb = new StringBuilder(length);
-        int i5 = 0;
-        while (i5 < length) {
-            char cCharAt = charSequence.charAt(i5);
-            if (cCharAt == '+' || cCharAt == '$' || cCharAt == '%' || cCharAt == '/') {
-                i5++;
-                char cCharAt2 = charSequence.charAt(i5);
-                if (cCharAt != '$') {
-                    if (cCharAt != '%') {
-                        if (cCharAt != '+') {
-                            if (cCharAt != '/') {
-                                cCharAt = 0;
-                            } else if (cCharAt2 >= 'A' && cCharAt2 <= 'O') {
-                                i4 = cCharAt2 - ' ';
-                            } else {
-                                if (cCharAt2 != 'Z') {
-                                    throw g1.h.a();
-                                }
-                                cCharAt = ':';
-                            }
-                        } else {
-                            if (cCharAt2 < 'A' || cCharAt2 > 'Z') {
-                                throw g1.h.a();
-                            }
-                            i4 = cCharAt2 + ' ';
-                        }
-                    } else if (cCharAt2 >= 'A' && cCharAt2 <= 'E') {
-                        i4 = cCharAt2 - '&';
-                    } else if (cCharAt2 >= 'F' && cCharAt2 <= 'J') {
-                        i4 = cCharAt2 - 11;
-                    } else if (cCharAt2 >= 'K' && cCharAt2 <= 'O') {
-                        i4 = cCharAt2 + 16;
-                    } else if (cCharAt2 >= 'P' && cCharAt2 <= 'T') {
-                        i4 = cCharAt2 + '+';
-                    } else if (cCharAt2 == 'U') {
-                        cCharAt = 0;
-                    } else if (cCharAt2 == 'V') {
-                        cCharAt = '@';
-                    } else if (cCharAt2 == 'W') {
-                        cCharAt = '`';
-                    } else {
-                        if (cCharAt2 != 'X' && cCharAt2 != 'Y' && cCharAt2 != 'Z') {
-                            throw g1.h.a();
-                        }
-                        cCharAt = 127;
-                    }
-                } else {
-                    if (cCharAt2 < 'A' || cCharAt2 > 'Z') {
+        for (int i = 0; i < length; i++) {
+            char c = charSequence.charAt(i);
+            if (c == '+' || c == '$' || c == '%' || c == '/') {
+                if (i + 1 >= length) {
+                    throw g1.h.a();
+                }
+                char next = charSequence.charAt(++i);
+                char decoded;
+                if (c == '+') {
+                    if (next < 'A' || next > 'Z') {
                         throw g1.h.a();
                     }
-                    i4 = cCharAt2 - '@';
+                    decoded = (char) (next + ' ');
+                } else if (c == '$') {
+                    if (next < 'A' || next > 'Z') {
+                        throw g1.h.a();
+                    }
+                    decoded = (char) (next - '@');
+                } else if (c == '%') {
+                    if (next >= 'A' && next <= 'E') {
+                        decoded = (char) (next - '&');
+                    } else if (next >= 'F' && next <= 'J') {
+                        decoded = (char) (next - 11);
+                    } else if (next >= 'K' && next <= 'O') {
+                        decoded = (char) (next + 16);
+                    } else if (next >= 'P' && next <= 'T') {
+                        decoded = (char) (next + '+');
+                    } else if (next == 'U') {
+                        decoded = 0;
+                    } else if (next == 'V') {
+                        decoded = '@';
+                    } else if (next == 'W') {
+                        decoded = '`';
+                    } else if (next == 'X' || next == 'Y' || next == 'Z') {
+                        decoded = 127;
+                    } else {
+                        throw g1.h.a();
+                    }
+                } else {
+                    if (next >= 'A' && next <= 'O') {
+                        decoded = (char) (next - ' ');
+                    } else if (next == 'Z') {
+                        decoded = ':';
+                    } else {
+                        throw g1.h.a();
+                    }
                 }
-                cCharAt = (char) i4;
+                sb.append(decoded);
+            } else {
+                sb.append(c);
             }
-            sb.append(cCharAt);
-            i5++;
         }
         return sb.toString();
     }

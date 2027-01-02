@@ -52,7 +52,7 @@ public final class a {
 
     /* JADX WARN: Multi-variable type inference failed */
     public static <T extends Drawable> T l(Drawable drawable) {
-        return drawable instanceof b ? (T) ((b) drawable).a() : drawable;
+        return drawable instanceof b ? (T) ((b) drawable).a() : (T) drawable;
     }
 
     public static Drawable m(Drawable drawable) {

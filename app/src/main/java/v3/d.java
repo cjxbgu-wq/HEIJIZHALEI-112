@@ -5,6 +5,7 @@ import e3.f;
 import g3.l;
 import j3.u;
 import j3.v;
+import java.io.IOException;
 import java.util.ArrayList;
 import java.util.Iterator;
 import java.util.List;
@@ -43,10 +44,10 @@ public final class d {
         ArrayList arrayList = new ArrayList();
         while (i4 < i5) {
             int iCharAt = str.charAt(i4);
-            if (j3.c.e(iCharAt)) {
+            if (j3.c.e((char) iCharAt)) {
                 int i6 = i4 + 1;
                 char cCharAt = i6 < i5 ? str.charAt(i6) : (char) 0;
-                if (Character.isLowSurrogate(iCharAt) || !Character.isLowSurrogate(cCharAt)) {
+                if (Character.isLowSurrogate((char) iCharAt) || !Character.isLowSurrogate((char) cCharAt)) {
                     iCharAt = 63;
                 } else {
                     iCharAt = (((iCharAt & 1023) << 10) | (cCharAt & 1023)) + 65536;
@@ -199,7 +200,7 @@ public final class d {
         int i10 = 0;
         int i11 = i9;
         while (i11 < listB.size()) {
-            Iterator<T> it2 = listB.iterator();
+            Iterator<?> it2 = listB.iterator();
             if (!it2.hasNext()) {
                 throw new NoSuchElementException();
             }
@@ -299,7 +300,7 @@ public final class d {
         return false;
     }
 
-    public final String c(String str) {
+    public final String c(String str) throws IOException {
         int iM;
         f.e(str, "string");
         int length = str.length();
@@ -320,7 +321,7 @@ public final class d {
         return dVar.Z();
     }
 
-    public final String e(String str) {
+    public final String e(String str) throws IOException {
         int iM;
         f.e(str, "string");
         int length = str.length();

@@ -2,6 +2,7 @@ package s3;
 
 import b4.f;
 import e3.d;
+import java.io.IOException;
 import l3.u;
 
 public final class a {
@@ -31,7 +32,7 @@ public final class a {
         this.f5890b = 262144L;
     }
 
-    public final u a() {
+    public final u a() throws IOException {
         u.a aVar = new u.a();
         while (true) {
             String strB = b();
@@ -42,7 +43,7 @@ public final class a {
         }
     }
 
-    public final String b() {
+    public final String b() throws IOException {
         String strN = this.f5889a.n(this.f5890b);
         this.f5890b -= (long) strN.length();
         return strN;

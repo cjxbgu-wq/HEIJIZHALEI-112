@@ -198,12 +198,14 @@ public class g implements Serializable, Comparable<g> {
         for (int i4 = 0; i4 < iMin; i4++) {
             int iE = e(i4) & 255;
             int iE2 = gVar.e(i4) & 255;
-            if (iE == iE2) {
+            if (iE != iE2) {
+                return iE < iE2 ? -1 : 1;
             }
         }
         if (iY == iY2) {
             return 0;
         }
+        return iY < iY2 ? -1 : 1;
     }
 
     public g c(String str) throws NoSuchAlgorithmException {
@@ -354,6 +356,7 @@ public class g implements Serializable, Comparable<g> {
             }
             if (f().length <= 64) {
                 str = "[hex=" + j() + ']';
+                return str;
             } else {
                 sb = new StringBuilder();
                 sb.append("[size=");
@@ -384,11 +387,19 @@ public class g implements Serializable, Comparable<g> {
     }
 
     public final g w() {
-        return c("SHA-1");
+        try {
+            return c("SHA-1");
+        } catch (NoSuchAlgorithmException e) {
+            throw new AssertionError(e);
+        }
     }
 
     public final g x() {
-        return c("SHA-256");
+        try {
+            return c("SHA-256");
+        } catch (NoSuchAlgorithmException e) {
+            throw new AssertionError(e);
+        }
     }
 
     public final int y() {

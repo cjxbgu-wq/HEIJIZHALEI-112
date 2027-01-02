@@ -187,7 +187,7 @@ public abstract class b<E> extends v2.a<E> implements List<E> {
         /* JADX WARN: Multi-variable type inference failed */
         public d(b<? extends E> bVar, int i4, int i5) {
             e3.f.e(bVar, "list");
-            this.f6285c = bVar;
+            this.f6285c = (b<E>) bVar;
             this.f6286d = i4;
             b.f6281b.d(i4, i5, bVar.size());
             this.f6287e = i5 - i4;

@@ -24,6 +24,12 @@ public class b implements Spannable {
     /* JADX INFO: renamed from: d, reason: collision with root package name */
     private final PrecomputedText f6326d;
 
+    private b(Spannable spannable, a aVar) {
+        this.f6324b = spannable;
+        this.f6325c = aVar;
+        this.f6326d = spannable instanceof PrecomputedText ? (PrecomputedText) spannable : null;
+    }
+
     public static final class a {
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */

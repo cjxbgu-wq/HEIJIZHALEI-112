@@ -111,7 +111,7 @@ public final class b implements r3.d {
         }
 
         @Override // b4.e0
-        public void F(b4.d dVar, long j4) {
+        public void F(b4.d dVar, long j4) throws IOException {
             e3.f.e(dVar, "source");
             if (!(!this.f5903c)) {
                 throw new IllegalStateException("closed".toString());
@@ -174,7 +174,7 @@ public final class b implements r3.d {
             this.f5907g = true;
         }
 
-        private final void K() throws ProtocolException {
+        private final void K() throws IOException {
             if (this.f5906f != -1) {
                 this.f5908h.f5894c.v();
             }
@@ -325,7 +325,7 @@ public final class b implements r3.d {
         }
 
         @Override // b4.e0
-        public void F(b4.d dVar, long j4) {
+        public void F(b4.d dVar, long j4) throws IOException {
             e3.f.e(dVar, "source");
             if (!(!this.f5912c)) {
                 throw new IllegalStateException("closed".toString());
@@ -484,7 +484,7 @@ public final class b implements r3.d {
         throw new IllegalStateException(("state: " + this.f5896e).toString());
     }
 
-    public final void A(c0 c0Var) {
+    public final void A(c0 c0Var) throws IOException {
         e3.f.e(c0Var, "response");
         long jI = s.i(c0Var);
         if (jI == -1) {
@@ -529,7 +529,7 @@ public final class b implements r3.d {
     }
 
     @Override // r3.d
-    public void c() {
+    public void c() throws IOException {
         this.f5895d.flush();
     }
 
@@ -555,7 +555,7 @@ public final class b implements r3.d {
     }
 
     @Override // r3.d
-    public void e() {
+    public void e() throws IOException {
         this.f5895d.flush();
     }
 

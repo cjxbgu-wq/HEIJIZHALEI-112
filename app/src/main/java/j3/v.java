@@ -63,7 +63,7 @@ public class v extends u {
             e3.f.e(charSequence, "$this$$receiver");
             u2.g gVarF = v.F(charSequence, this.f4282c, i4, this.f4283d, false);
             if (gVarF != null) {
-                return u2.i.a(gVarF.c(), Integer.valueOf(((String) gVarF.d()).length()));
+                return u2.i.a((Integer) gVarF.c(), Integer.valueOf(((String) gVarF.d()).length()));
             }
             return null;
         }
@@ -151,7 +151,7 @@ public class v extends u {
             int iC = fVar.c();
             if ((iC > 0 && iA <= iB) || (iC < 0 && iB <= iA)) {
                 while (true) {
-                    Iterator<T> it = collection.iterator();
+                    Iterator<?> it = collection.iterator();
                     do {
                         if (!it.hasNext()) {
                             next2 = null;
@@ -177,7 +177,7 @@ public class v extends u {
         int iC2 = fVar.c();
         if ((iC2 > 0 && iA <= iB2) || (iC2 < 0 && iB2 <= iA)) {
             while (true) {
-                Iterator<T> it2 = collection.iterator();
+                Iterator<?> it2 = collection.iterator();
                 do {
                     if (!it2.hasNext()) {
                         next = null;
@@ -398,12 +398,12 @@ public class v extends u {
 
     private static final i3.c<g3.f> Y(CharSequence charSequence, char[] cArr, int i4, boolean z4, int i5) {
         f0(i5);
-        return new e(charSequence, i4, i5, new a(cArr, z4));
+        return new e(charSequence, i4, i5, (d3.c) new a(cArr, z4));
     }
 
     private static final i3.c<g3.f> Z(CharSequence charSequence, String[] strArr, int i4, boolean z4, int i5) {
         f0(i5);
-        return new e(charSequence, i4, i5, new b(v2.i.c(strArr), z4));
+        return new e(charSequence, i4, i5, (d3.c) new b(v2.i.c(strArr), z4));
     }
 
     static /* synthetic */ i3.c a0(CharSequence charSequence, char[] cArr, int i4, boolean z4, int i5, int i6, Object obj) {

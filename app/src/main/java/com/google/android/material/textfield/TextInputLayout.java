@@ -1143,9 +1143,6 @@ public class TextInputLayout extends LinearLayout {
     }
 
     private void p0(boolean z4, boolean z5) {
-        ColorStateList textColors;
-        com.google.android.material.internal.a aVar;
-        TextView textView;
         boolean zIsEnabled = isEnabled();
         EditText editText = this.f3216f;
         boolean z6 = (editText == null || TextUtils.isEmpty(editText.getText())) ? false : true;
@@ -1164,14 +1161,10 @@ public class TextInputLayout extends LinearLayout {
             this.D0.R(ColorStateList.valueOf(colorForState));
         } else if (zK) {
             this.D0.K(this.f3220h.p());
-        } else {
-            if (this.f3226k && (textView = this.f3228l) != null) {
-                aVar = this.D0;
-                textColors = textView.getTextColors();
-            } else if (z7 && (textColors = this.f3243s0) != null) {
-                aVar = this.D0;
-            }
-            aVar.K(textColors);
+        } else if (this.f3226k && this.f3228l != null) {
+            this.D0.K(this.f3228l.getTextColors());
+        } else if (z7 && this.f3243s0 != null) {
+            this.D0.K(this.f3243s0);
         }
         if (z6 || (isEnabled() && (z7 || zK))) {
             if (z5 || this.C0) {
@@ -1186,8 +1179,6 @@ public class TextInputLayout extends LinearLayout {
     }
 
     private Rect q(Rect rect) {
-        int paddingTop;
-        int iG;
         if (this.f3216f == null) {
             throw new IllegalStateException();
         }
@@ -1195,23 +1186,24 @@ public class TextInputLayout extends LinearLayout {
         boolean z4 = p.t(this) == 1;
         rect2.bottom = rect.bottom;
         int i4 = this.G;
-        if (i4 != 1) {
-            if (i4 != 2) {
-                rect2.left = F(rect.left, z4);
-                paddingTop = getPaddingTop();
-            } else {
-                rect2.left = rect.left + this.f3216f.getPaddingLeft();
-                rect2.top = rect.top - u();
-                iG = rect.right - this.f3216f.getPaddingRight();
-            }
-            rect2.right = iG;
+        if (i4 == 0) {
+            rect2.left = F(rect.left, z4);
+            rect2.top = getPaddingTop();
+            rect2.right = G(rect.right, z4);
             return rect2;
         }
+        if (i4 == 2) {
+            rect2.left = rect.left + this.f3216f.getPaddingLeft();
+            rect2.top = rect.top - u();
+            rect2.right = rect.right - this.f3216f.getPaddingRight();
+            return rect2;
+        }
+        if (i4 != 1) {
+            throw new IllegalArgumentException(this.G + " is illegal; only @BoxBackgroundMode constants are supported.");
+        }
         rect2.left = F(rect.left, z4);
-        paddingTop = rect.top + this.H;
-        rect2.top = paddingTop;
-        iG = G(rect.right, z4);
-        rect2.right = iG;
+        rect2.top = rect.top + this.H;
+        rect2.right = G(rect.right, z4);
         return rect2;
     }
 
@@ -1917,19 +1909,14 @@ public class TextInputLayout extends LinearLayout {
     }
 
     public void setBoxStrokeColorStateList(ColorStateList colorStateList) {
-        int defaultColor;
-        if (!colorStateList.isStateful()) {
-            if (this.f3249v0 != colorStateList.getDefaultColor()) {
-                defaultColor = colorStateList.getDefaultColor();
-            }
-            y0();
-        } else {
+        if (colorStateList.isStateful()) {
             this.f3245t0 = colorStateList.getDefaultColor();
             this.B0 = colorStateList.getColorForState(new int[]{-16842910}, -1);
             this.f3247u0 = colorStateList.getColorForState(new int[]{android.R.attr.state_hovered, android.R.attr.state_enabled}, -1);
-            defaultColor = colorStateList.getColorForState(new int[]{android.R.attr.state_focused, android.R.attr.state_enabled}, -1);
+            this.f3249v0 = colorStateList.getColorForState(new int[]{android.R.attr.state_focused, android.R.attr.state_enabled}, -1);
+        } else if (this.f3249v0 != colorStateList.getDefaultColor()) {
+            this.f3249v0 = colorStateList.getDefaultColor();
         }
-        this.f3249v0 = defaultColor;
         y0();
     }
 

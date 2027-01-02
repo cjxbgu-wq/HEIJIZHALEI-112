@@ -104,7 +104,11 @@ public class h {
                 dVar.B(str.length());
                 dVar.x(str);
             }
-            return dVar.U();
+            try {
+                return dVar.U();
+            } catch (IOException e) {
+                throw e3.Throwables.sneaky(e);
+            }
         }
 
         public final h g() {

@@ -109,7 +109,7 @@ public class j {
         if (a.f1699c.d(cls)) {
             return 1;
         }
-        Class<? super Object> superclass = cls.getSuperclass();
+        Class<?> superclass = cls.getSuperclass();
         ArrayList arrayList = null;
         if (e(superclass)) {
             if (d(superclass) == 1) {

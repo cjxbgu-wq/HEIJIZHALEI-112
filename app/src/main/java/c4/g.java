@@ -11,6 +11,7 @@ import java.io.FileNotFoundException;
 import java.io.IOException;
 import java.io.InputStream;
 import java.net.URI;
+import java.net.URISyntaxException;
 import java.net.URL;
 import java.util.ArrayList;
 import java.util.Collections;
@@ -58,7 +59,11 @@ public final class g extends j {
         /* JADX INFO: renamed from: c, reason: merged with bridge method [inline-methods] */
         public final List<u2.g<j, y>> d() {
             g gVar = g.this;
-            return gVar.h(gVar.f2469e);
+            try {
+                return gVar.h(gVar.f2469e);
+            } catch (IOException e) {
+                throw e3.Throwables.sneaky(e);
+            }
         }
     }
 
@@ -133,12 +138,16 @@ public final class g extends j {
 
     private final u2.g<j, y> i(URL url) {
         if (e3.f.a(url.getProtocol(), "file")) {
-            return u2.i.a(this.f2470f, y.a.c(y.f2393c, new File(url.toURI()), false, 1, null));
+            try {
+                return u2.i.a(this.f2470f, y.a.c(y.f2393c, new File(url.toURI()), false, 1, null));
+            } catch (URISyntaxException e) {
+                throw e3.Throwables.sneaky(e);
+            }
         }
         return null;
     }
 
-    private final u2.g<j, y> j(URL url) {
+    private final u2.g<j, y> j(URL url) throws IOException {
         int iS;
         String string = url.toString();
         e3.f.d(string, "toString(...)");

@@ -68,6 +68,10 @@ public abstract class d0 implements Closeable {
     }
 
     public final InputStream i() {
-        return L().G();
+        try {
+            return L().G();
+        } catch (IOException e) {
+            throw e3.Throwables.sneaky(e);
+        }
     }
 }

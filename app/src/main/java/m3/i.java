@@ -122,7 +122,6 @@ public final class i {
                     iA = p.A(str.charAt(i8));
                     if (iA != -1) {
                         break;
-                        break;
                     }
                     i6 = (i6 << 4) + iA;
                     i8++;
@@ -172,28 +171,32 @@ public final class i {
         return bArr;
     }
 
-    public static final String g(String str) throws EOFException {
+    public static final String g(String str) {
         e3.f.e(str, "host");
-        b4.d dVarQ0 = new b4.d().x(str);
-        b4.d dVar = new b4.d();
-        while (!dVarQ0.z()) {
-            if (!v3.b.a().c(dVarQ0.a0(), dVar)) {
-                return null;
+        try {
+            b4.d dVarQ0 = new b4.d().x(str);
+            b4.d dVar = new b4.d();
+            while (!dVarQ0.z()) {
+                if (!v3.b.a().c(dVarQ0.a0(), dVar)) {
+                    return null;
+                }
             }
+            dVarQ0.x(k.a(dVar.Z()));
+            v3.d dVar2 = v3.d.f6303a;
+            String strC = dVar2.c(dVarQ0.Z());
+            if (strC != null && e3.f.a(strC, k.a(strC))) {
+                return dVar2.e(strC);
+            }
+            return null;
+        } catch (java.io.IOException e4) {
+            throw e3.Throwables.sneaky(e4);
         }
-        dVarQ0.x(k.a(dVar.Z()));
-        v3.d dVar2 = v3.d.f6303a;
-        String strC = dVar2.c(dVarQ0.Z());
-        if (strC != null && e3.f.a(strC, k.a(strC))) {
-            return dVar2.e(strC);
-        }
-        return null;
     }
 
     public static final String h(byte[] bArr) {
         e3.f.e(bArr, "address");
         if (bArr.length == 4) {
-            return new b4.d().l0(p.b(bArr[0], 255)).B(46).l0(p.b(bArr[1], 255)).B(46).l0(p.b(bArr[2], 255)).B(46).l0(p.b(bArr[3], 255)).Z();
+            return p.b(bArr[0], 255) + "." + p.b(bArr[1], 255) + "." + p.b(bArr[2], 255) + "." + p.b(bArr[3], 255);
         }
         throw new IllegalArgumentException("Failed requirement.".toString());
     }
@@ -232,7 +235,11 @@ public final class i {
                 i4 += 2;
             }
         }
-        return dVar.Z();
+        try {
+            return dVar.Z();
+        } catch (java.io.IOException e4) {
+            throw e3.Throwables.sneaky(e4);
+        }
     }
 
     private static final boolean j(byte[] bArr) {
@@ -247,7 +254,7 @@ public final class i {
         return bArr[10] == -1 && bArr[11] == -1;
     }
 
-    public static final String k(String str) throws EOFException {
+    public static final String k(String str) {
         e3.f.e(str, "<this>");
         if (!v.C(str, ":", false, 2, null)) {
             String strG = g(str);

@@ -1,5 +1,6 @@
 package j3;
 
+import java.io.IOException;
 import java.util.ArrayList;
 import java.util.List;
 
@@ -102,7 +103,12 @@ public class n extends m {
             }
             i5 = i6;
         }
-        String string = ((StringBuilder) v2.w.B(arrayList, new StringBuilder(length), (124 & 2) != 0 ? ", " : "\n", (124 & 4) != 0 ? "" : null, (124 & 8) == 0 ? null : "", (124 & 16) != 0 ? -1 : 0, (124 & 32) != 0 ? "..." : null, (124 & 64) != 0 ? null : null)).toString();
+        String string;
+        try {
+            string = ((StringBuilder) v2.w.B(arrayList, new StringBuilder(length), (124 & 2) != 0 ? ", " : "\n", (124 & 4) != 0 ? "" : null, (124 & 8) == 0 ? null : "", (124 & 16) != 0 ? -1 : 0, (124 & 32) != 0 ? "..." : null, (124 & 64) != 0 ? null : null)).toString();
+        } catch (IOException e4) {
+            throw e3.Throwables.sneaky(e4);
+        }
         e3.f.d(string, "toString(...)");
         return string;
     }

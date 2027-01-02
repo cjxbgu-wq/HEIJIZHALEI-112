@@ -8,8 +8,6 @@
 |---|---|
 | `assets/bin64/CHMP4-1364`、`assets/bin/CHMP4-1032` | 原有注入、Binder 服务和媒体播放可执行文件 |
 | `assets/bin64/libCHMP4-1364.so`、`assets/bin/libCHMP4-1032.so` | 注入 cameraserver 的相机 Hook 库 |
-| `assets/bin64/libshadowhook-1364.so`、`assets/bin/libshadowhook-1032.so` | ShadowHook 内联 Hook 运行时 |
-| `assets/bin64/libhookProxy-1364.so`、`assets/bin/libhookProxy-1032.so` | 注入后的入口代理 |
 | `assets/sh` | 原始 shell 可执行文件 |
 | `assets/chmp4.sh` | 原始替换/注入脚本 |
 
@@ -19,6 +17,7 @@
 - `CHMP4-1364`、`libCHMP4-1364.so` 带有阶段一离线授权补丁，来自仓库历史提交 `0b81365`，不是本次新编译生成；
 - 其余二进制与原始 APK 对应文件逐字节一致，校验值见 [`SHA256SUMS`](SHA256SUMS)；
 - `CHMP4-1364` 是静态链接 FFmpeg 等库的 18MB ELF 可执行文件；`libCHMP4` 是带 Android 私有 Camera/Binder 依赖的 C++ Hook 库。当前没有把它们还原成可重新编译的 native 源码。
+- `libhookProxy.so` 已由 `app/src/main/cpp/hook_proxy.cpp` 编译生成；`libshadowhook.so` 改由 Gradle 依赖 `com.bytedance.android:shadowhook:1.0.10` 提供，两者都不再存放于本目录。
 
 ## 为什么不能直接删除
 

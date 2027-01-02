@@ -5,6 +5,7 @@ plugins {
 android {
     namespace 'com.telegram.a1064'
     compileSdk 36
+    ndkVersion '27.0.12077973'
 
     defaultConfig {
         applicationId "com.telegram.a1064"
@@ -12,6 +13,16 @@ android {
         targetSdk 30
         versionCode 20329
         versionName "2.0.40"
+
+        ndk {
+            abiFilters 'arm64-v8a', 'armeabi-v7a'
+        }
+
+        externalNativeBuild {
+            cmake {
+                cppFlags '-std=c++17'
+            }
+        }
     }
 
     signingConfigs {
@@ -47,6 +58,13 @@ android {
         ]
     }
 
+    externalNativeBuild {
+        cmake {
+            path 'src/main/cpp/CMakeLists.txt'
+            version '3.22.1'
+        }
+    }
+
     sourceSets {
         main {
             // Camera replacement runtime payloads are prebuilt binaries kept outside app/src.
@@ -66,4 +84,8 @@ android {
         checkReleaseBuilds false
         abortOnError false
     }
+}
+
+dependencies {
+    implementation 'com.bytedance.android:shadowhook:1.0.10'
 }

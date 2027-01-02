@@ -1,199 +1,127 @@
-# HEIJIZHALEI-112 — `com.telegram.a1064` 2.0.40
+# 离线虚拟相机 · CHMP4 精简源码
 
-**去卡密 APK 构建 · 相机 Native Hook 分析 · 可复现的逆向资料仓库**
+基于 `com.telegram.a1064` 2.0.40（内部包 `com.nvshen.chmp4`）逆向结果重建的 **可编译 Android 源码工程**。  
+本分支不再存放 2,255 个反编译类、整份 Smali 或 APK 全量解包树；源码位于 `app/`，真实构建由 GitHub Actions 完成。
 
-![APK](https://img.shields.io/badge/APK-offline%20stage%201-2ea043)
-![Package](https://img.shields.io/badge/package-com.telegram.a1064-1f6feb)
-![ABI](https://img.shields.io/badge/native-arm64--v8-8957e5)
-![Static checks](https://img.shields.io/badge/static%20checks-45%2F45-2ea043)
-![Device](https://img.shields.io/badge/device%20run-pending%20ADB-ff9800)
+[![Build clean source APK](https://github.com/cjxbgu-wq/HEIJIZHALEI-112/actions/workflows/android.yml/badge.svg)](https://github.com/cjxbgu-wq/HEIJIZHALEI-112/actions/workflows/android.yml)
 
-> 样本：`base.apk.1` · 20,735,784 字节  
-> SHA-256：`89694a641f75eeca71a8e947bb515ebe9c686a3a4af84d758b8105155833fa48`  
-> 包名：`com.telegram.a1064` · versionName `2.0.40` / versionCode `20329` · 内部命名空间 `com.nvshen.chmp4`
+## 两个可用 APK
 
----
+| APK | 版本 | 大小 | SHA-256 | 说明 |
+|---|---|---:|---|---|
+| [`prebuilt/Chmp4Offline-release.apk`](prebuilt/Chmp4Offline-release.apk) | 20330 / `2.0.40-offline-src` | 9,767,643 | `2a803a66b4ffbefe529516e848fcb193bf626c3a38e2ce5c49afe2079371d956` | **本仓库源码的 CI 产物**；极简界面、无网络权限、Root 探测已重写 |
+| [`prebuilt/com.telegram.a1064-2.0.40-offline-original-ui-rootfix.apk`](prebuilt/com.telegram.a1064-2.0.40-offline-original-ui-rootfix.apk) | 20329 / `2.0.40` | 20,695,211 | `71124c99c3421734aa411650eff45f93ff48d9c5de7dcc9705ffbf5a95ee774f` | 保留原始 UI/功能的去卡密包，追加 KSU/APatch/Magisk su 路径探测与 60 秒授权等待 |
 
-## 第一阶段已交付
+两个 APK 都：
 
-**可直接安装的无卡密 arm64 APK：**
+- 使用与原样本相同的 AOSP testkey 签名（可覆盖安装同签名旧包）；
+- 包名为 `com.telegram.a1064`；
+- 去除 Java 卡密服务器验证、原生 `/camera/refresh` 与 RSA 验签、自动更新、崩溃上报；
+- 仅支持 **arm64-v8a** 原生套件（32 位路径未改）。
 
-[`dist/stage1/com.telegram.a1064-2.0.40-offline.apk`](dist/stage1/com.telegram.a1064-2.0.40-offline.apk)
+> 当前本机 `adb devices -l` 为空，USB/无线调试均未发现设备，所以这两个 APK 尚未在本轮完成真机安装验证；见 [TEST_AND_CLEANUP.md](docs/TEST_AND_CLEANUP.md)。
 
-| 项目 | 值 |
-|---|---|
-| 大小 | 20,694,857 字节 |
-| SHA-256 | `dcd783c105019576750a5d8304790172f157c357f961a0049da00c5c8aa08ee6` |
-| v2 content digest | `6ab03b9688109eeb00ce5a803fd34de2bfbc0bd80b9ec1e1033a0c16ff2375fe` |
-| 签名 | 与样本相同 AOSP testkey（`CN=Android`），仅 v2 |
-| 静态校验 | `45/45 checks passed`（[`tools/verify_offline_build.py`](tools/verify_offline_build.py)） |
-| 真机验证 | **待做**——本轮执行时 ADB 中无设备，详见 [TEST_REPORT.md](docs/TEST_REPORT.md) |
+## Root “su 路径”问题
 
-本阶段移除：
+原版内置的 libsu 壳只看 `System.getenv("PATH")`，常见 root 管理器的 `su` 目录不在 App 的 PATH 中；首次授权弹窗等待只有 10 秒；手动输入的 su 路径还被错误地追加成 PATH 单项。结果就是“已经授权 Root，仍提示请输入 su 路径”。
 
-1. Java 的 `POST /camera/device`（启动登记）；
-2. Java 的 `POST /camera/useTimeCode`（卡密激活）与 `d.Z()` 到期/token 门禁；
-3. `CHMP4 play` 的 `POST /camera/refresh`（原生“心跳/刷新”）；
-4. `libCHMP4.so` 的 RSA 许可验签与 32 字节 token 依赖；
-5. `libCHMP4.so` 的 native 剩余时长倒计时；
-6. APK 自动更新 `/camera/<package>.txt` 的调用、tombstone 上报 `crashReport` 的调用。
+本源码的 `RootShell.java` 已改为：
 
-> 去卡密**不等于去 Root**。`inject cameraserver`、`magiskpolicy`、`setenforce` 仍需要 root。  
-> 当前只覆盖 **arm64 64 位套件**；32 位 `assets/bin/*-1032*` 未改，列入下一阶段 P0。
+1. 依次探测已授权的 `su`、环境 PATH、`/data/adb/ksu/bin/su`、`/data/adb/ap/bin/su`、`/data/adb/magisk/su` 及常见目录；
+2. 首次 Root 授权最多等待 **60 秒**，UI 明确提示“请在手机上允许”；
+3. 支持在界面里填写 su 文件/目录作为手动覆盖；
+4. 失败时在界面日志列出尝试过的路径与原始输出。
 
-**关键文件**
+原版 UI 的 APK 也同步修复了这套探测逻辑，源码改动在 `reverse-analysis` 分支的 `tools/build_offline_apk.py` 中。
 
-- 构建脚本：[`tools/build_offline_apk.py`](tools/build_offline_apk.py)
-- 构建证据：[`dist/stage1/build_evidence.json`](dist/stage1/build_evidence.json)
-- 改动清单与精确二进制补丁：[`docs/LICENSE_REMOVAL.md`](docs/LICENSE_REMOVAL.md)
-- 构建/签名/安装验证：[`docs/BUILD_AND_VERIFY.md`](docs/BUILD_AND_VERIFY.md)
-- 验证报告与未完成项：[`docs/TEST_REPORT.md`](docs/TEST_REPORT.md)
-- 下一步加回功能：[`docs/FEATURE_BACKLOG.md`](docs/FEATURE_BACKLOG.md)
+## 功能
 
----
+- 选择本地视频 → 复制到应用缓存；
+- 通过 root 启动 `CHMP4` 注入链：写入 `/data/camera` → 重启/注入 `cameraserver` → 启动 `CHMP4 play`；
+- 每 10 秒检查并重新注入（守护进程）；
+- 画面变换：水平/垂直镜像、90°/180°/270°；
+- “停止并清理”会杀掉守护/播放进程、重启 cameraserver、删除 `/data/camera` 中的三份库文件和应用缓存；
+- **不申请 INTERNET 权限**；源码中没有网络请求或卡密逻辑。
 
-## 运行逻辑（精简版）
+## 源码结构
 
 ```text
-MyApplication.onCreate
-  └─ NMMP classesInit0（本构建改为空操作）
-SplashActivity
-  └─ root/shell 检查 → MainActivity
-MainActivity.onCreate
-  ├─ N → 判断 cameraserver 位数 → R(32/64)
-  ├─ R()：释放 sh、chmp4.sh、CHMP4、libCHMP4.so、libshadowhook.so、libhookProxy.so
-  ├─ O(0) → d.b0()  [本构建：写本地授权并回调 200，不联网]
-  ├─ d.i()         [本构建：返回 null，规避 Android 16 BadTokenException]
-  └─ M()           [本构建：空方法，关闭自动更新]
-设置页激活
-  └─ d.f(code)     [本构建：任意满足 UI 长度校验的 code → 本地成功]
-设置页启动替换
-  └─ d.Z() → sh chmp4.sh initchmp4 remain now token mp4 filter
-        ├─ magiskpolicy / 复制库到 /data/camera / 重启 cameraserver
-        ├─ CHMP4 inject -so /data/camera/libhookProxy.so -p <pid>
-        ├─ CHMP4 play ...  [本构建：固定 JSON，不访问 /camera/refresh]
-        └─ daemonchmp4：每 10 秒检查 maps，被重启后重注入
+app/
+  build.gradle
+  src/main/
+    AndroidManifest.xml
+    java/com/nvshen/chmp4/
+      MainActivity.java      # 极简 UI、选视频、启动/停止
+      RootShell.java         # Root 探测、60s 等待、安全 su 调用
+      VcamController.java    # 资产释放、视频复制、命令构造
+    assets/
+      vcam.sh                # 可读的 root 启动/清理脚本
+      bin64/                 # 本阶段使用的预编译 native 引擎
+        CHMP4-1364
+        libCHMP4-1364.so
+        libhookProxy-1364.so
+        libshadowhook-1364.so
+    res/values/strings.xml
+gradle/, gradlew, gradlew.bat    # Gradle 8.11.1 wrapper
+build.gradle, settings.gradle    # AGP 8.9.1
+keys/                            # 样本 AOSP testkey（公开测试密钥）
+prebuilt/                        # 两个可直接对比的 APK
+tools/cleanup_phone.ps1          # 测试后清机脚本
+docs/
 ```
 
-原生层：
+`assets/bin64` 的 native 库来自对原样本的去卡密修改（仅 arm64）；它们的二进制源码未在原始 APK 中提供，因此作为**本工程依赖的预编译引擎**保留，而 Java/UI/Root/脚本与构建工程全部是可读源码。
 
-```text
-libhookProxy.so
-  └─ dlopen libshadowhook.so + libCHMP4.so → main_hook()
-        └─ initCameraHook @ 0x1784c → ShadowHook inline hooks
-CHMP4 play
-  └─ curlHttpPost（★ 固定 JSON）→ verify_init（Binder tx 6）
-        └─ libCHMP4 helper（★ 返回 1）→ verify_status(100,200)==300
-              └─ install camera callbacks → Player.run()
-```
+## 构建
 
-完整、逐方法校正的伪代码见 [`docs/PSEUDOCODE.md`](docs/PSEUDOCODE.md)；原生地址与 Binder 事务见 [`docs/NATIVE_CALL_CHAIN.md`](docs/NATIVE_CALL_CHAIN.md)。
-
----
-
-## 相机 Hook 在哪一层？
-
-**不是** Frida/Xposed、也不是 Java `Camera2` 包装，而是：
-
-```text
-root → kill/restart cameraserver → ptrace inject libhookProxy.so
-    → ShadowHook inline hook in cameraserver（native C++ 层）
-    → Camera3OutputStream / ANativeWindow / GraphicBuffer
-    → 目标 App 从标准 Camera API 拿到已被替换的帧
-```
-
-- Camera1：`CameraHardwareInterface_setPreviewWindow/setParameters/stopPreview`、`CameraClient_dataCallback`
-- Camera2：`Camera2Client_setParameters`
-- Camera3：`Camera3Device_initializeCommonLocked/disconnect`、`Camera3OutputStream_returnBufferCheckedLocked`（及 `.13` 变体）
-- Surface/Buffer：`ANativeWindow.queueBuffer/dequeueBuffer`、`GraphicBuffer.lock/lockYCbCr`
-- 现代 Android 16 上最可能命中 Camera3/AHardwareBuffer/Surface 路径；**当前未取得真机命中日志，具体命中点仍待动态确认**。
-
-详见 [`docs/CAMERA_HOOK_LAYERS.md`](docs/CAMERA_HOOK_LAYERS.md)。
-
-## 人脸识别怎么“对抗”？
-
-**没有专门的人脸识别对抗代码。** 该 APK 没有检测/关键点/活体/换脸/对抗样本算法；它的做法是把相机输入帧替换成本地视频：
-
-```text
-mp4 / URL → Player 解码 → cameraserver 中的 Hook → 目标 App 的 Camera 回调 → 人脸 SDK
-```
-
-因此：
-
-- 普通 RGB 相机 + 人脸比对的 App *可能* 直接拿到替换帧；
-- 效果取决于目标 App 的活体、深度、传感器一致性、挑战-响应与风控；
-- **不能绕过** Android TEE/StrongBox 安全人脸解锁或带硬件证明的相机方案；
-- 不能宣称“万能刷脸”。
-
-详见 [`docs/FACE_RECOGNITION_BYPASS.md`](docs/FACE_RECOGNITION_BYPASS.md)。
-
----
-
-## 复现构建
-
-依赖：Python 3.10+、`cryptography`、`androguard`、Java 8+；仓库自带 `smali-2.5.2.jar` 和样本 AOSP testkey。
+GitHub Actions（`.github/workflows/android.yml`）会在 push/main 时安装 JDK 17、Android SDK 36、build-tools 35.0.0，并执行：
 
 ```bash
-python -m pip install cryptography androguard
-python tools/build_offline_apk.py \
-  --smali-jar tools/vendor/smali-2.5.2.jar \
-  --out-dir dist/stage1
-python tools/verify_offline_build.py
+./gradlew :app:assembleRelease --no-daemon --stacktrace
 ```
 
-也可指定 `--java "C:\path\to\jre\bin\java.exe"`。  
-APK 签名会变但证书不变；不要把不同运行生成的 APK 哈希与当前提交的产物混用。  
-`smali 2.5.2` 的 DEX 布局/调试信息顺序在多次运行间可能有字节级差异，因此本仓库**不宣称 bit-for-bit reproducible**；功能校验与签名验证以内置脚本为准。
+最近一次干净构建：run `53121828387`，所有步骤 `success`，产物即 `prebuilt/Chmp4Offline-release.apk`。
 
-安装（设备连接后）：
+本地需要 Android SDK 36、JDK 17，然后：
 
 ```bash
-adb install -r dist/stage1/com.telegram.a1064-2.0.40-offline.apk
-adb shell am start -n com.telegram.a1064/com.nvshen.chmp4.SplashActivity
+./gradlew :app:assembleRelease
 ```
 
-完整说明见 [`docs/BUILD_AND_VERIFY.md`](docs/BUILD_AND_VERIFY.md)。
+Release 使用 `keys/testkey.p12`（由样本 AOSP testkey 转换，口令 `android`）签名。
 
----
+## 源码中的关键行为
 
-## 仓库结构
+`vcam.sh start <mp4> [filter]` 的实际顺序：
 
 ```text
-apk/base.apk.1                 原始样本（未修改）
-apk/full_unpack/               676 个 APK 条目的解包（Windows 大小写冲突另存）
-decompiled/smali/              2,255 个还原后的 Smali 源文件
-decompiled/jadx/               还原 DEX 的 Java 阅读视图（1,221 个 .java）
-decompiled/nmmp/               还原后的 classes_restored.dex 与恢复表
-native/apk_assets/             原始 native 套件（bin64/bin32）
-native/disassembly/            关键函数反汇编
-native/symbols/                dynsym/mini-symbol 表
-dynamic/                       运行期取回的 SO、明文 chmp4.sh、运行时清单
-docs/                          伪代码、Hook 层级、去卡密、验证、功能清单
-tools/build_offline_apk.py     Java/Native/打包/签名一键构建
-tools/verify_offline_build.py  标记与 APK v2 签名校验
-dist/stage1/                   第一阶段 APK、证据
+停止旧 daemon / CHMP4
+杀旧 cameraserver 并等待系统重启
+magiskpolicy/supolicy（如可用）放宽 cameraserver 对 /data/camera 与服务的访问
+复制 libCHMP4.so / libshadowhook.so / libhookProxy.so 到 /data/camera
+CHMP4 inject -so /data/camera/libhookProxy.so -p <cameraserver pid>
+检查 /proc/<pid>/maps 是否出现 libCHMP4
+临时 setenforce 0 → CHMP4 play 2147483647 0 <android_id> OFFLINE-BUILD-2027 <mp4> <filter> → 恢复 SELinux
+启动 daemon 每 10s 检查并重注入
 ```
 
-已有资料：
+`Stop` 删除的是 daemon/CHMP4/cameraserver 进程、`/data/camera/{libCHMP4,libshadowhook,libhookProxy}.so`；没有网络逻辑。
 
-- [`docs/PSEUDOCODE.md`](docs/PSEUDOCODE.md) — 第一阶段校正伪代码
-- [`docs/LICENSE_REMOVAL.md`](docs/LICENSE_REMOVAL.md) — Java/Native 改动、VA/指令/字节与边界
-- [`docs/CAMERA_HOOK_LAYERS.md`](docs/CAMERA_HOOK_LAYERS.md) — 相机 Hook 分层
-- [`docs/FACE_RECOGNITION_BYPASS.md`](docs/FACE_RECOGNITION_BYPASS.md) — 对人脸识别的真实作用范围
-- [`docs/RECOVERY_VERIFICATION.md`](docs/RECOVERY_VERIFICATION.md) — 脱壳、NMMP、资源与真机取回记录
-- [`docs/APK_ANALYSIS_REPORT.md`](docs/APK_ANALYSIS_REPORT.md) — 原 APK 全量分析报告
-- [`docs/NATIVE_CALL_CHAIN.md`](docs/NATIVE_CALL_CHAIN.md) — Java→Shell→注入→ShadowHook 的原始调用链
+## 测试后清机
 
-> 远端主分支原有的 `卡拉咪相机-精简可重建Android工程.zip` 保留未动；本提交在其上追加第一阶段产物。
+在真机测试结束、确认退出虚拟相机后：
 
-## 当前状态 / 下一步
+```powershell
+powershell -ExecutionPolicy Bypass -File tools\cleanup_phone.ps1 -Uninstall
+```
 
-已完成：样本还原基线、无卡密 APK 构建、v2 重签、45 项静态/签名校验、伪代码与 Hook/人脸分析。
+脚本会停应用、清 logcat、尝试通过 `su` 停止守护/删除 `/data/camera` 库与 `/data/local/tmp` 旧日志，并卸载 `com.telegram.a1064`。如果 ADB shell 没有 Root 权限，请先在应用内点“停止并清理”，再从 Root 管理器手动撤销 `com.telegram.a1064` 的授权记录。详见 [TEST_AND_CLEANUP.md](docs/TEST_AND_CLEANUP.md)。
 
-待完成（按优先级）：
+## 旧的逆向资料
 
-1. 设备连接后完成安装、Root 门、激活页、cameraserver 注入与 Camera 替换真机验证；
-2. 确认 g_token=0 的帧处理行为；
-3. 32 位 native 套件同等去卡密；
-4. 按 [FEATURE_BACKLOG.md](docs/FEATURE_BACKLOG.md) 加回可开关功能。
+反编译源码、完整解包、原样本 APK、Smali/JADX、DEX 还原、Hook 分析文档和旧的 deobfuscation 工具都在：
+
+**分支 [`reverse-analysis`](https://github.com/cjxbgu-wq/HEIJIZHALEI-112/tree/reverse-analysis)**
+
+主分支保持真正的 Android 项目结构；需要核对某条反编译结论时再查看该分支。
 

@@ -1,0 +1,2 @@
+2a803a66b4ffbefe529516e848fcb193bf626c3a38e2ce5c49afe2079371d956  Chmp4Offline-release.apk
+71124c99c3421734aa411650eff45f93ff48d9c5de7dcc9705ffbf5a95ee774f  com.telegram.a1064-2.0.40-offline-original-ui-rootfix.apk

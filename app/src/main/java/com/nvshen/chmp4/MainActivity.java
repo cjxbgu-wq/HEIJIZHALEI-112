@@ -95,7 +95,15 @@ public class MainActivity extends androidx.appcompat.app.c {
         public void a(int i4) {
             Fragment gVar;
             String str;
-            androidx.fragment.app.n nVarA = this.f3464a.a();
+            androidx.fragment.app.i fragmentManager = this.f3464a;
+            androidx.fragment.app.n nVarA = fragmentManager.a();
+            for (Fragment fragment : fragmentManager.d()) {
+                nVarA.g(fragment);
+            }
+            android.view.ViewGroup container = (android.view.ViewGroup) MainActivity.this.findViewById(2131296437);
+            if (container != null) {
+                container.removeAllViews();
+            }
             if (i4 == 0) {
                 gVar = new r2.g();
                 str = "index";

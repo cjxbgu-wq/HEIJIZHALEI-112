@@ -12,7 +12,7 @@ import android.view.MenuItem;
 import android.view.SubMenu;
 import android.view.View;
 
-public class a implements s.b {
+public class a implements pkg_s.b {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
     private final int f3724a;
@@ -113,7 +113,7 @@ public class a implements s.b {
     }
 
     @Override // s.b
-    public s.b b(pkg_y.b bVar) {
+    public pkg_s.b b(pkg_y.b bVar) {
         throw new UnsupportedOperationException();
     }
 
@@ -124,13 +124,13 @@ public class a implements s.b {
 
     @Override // s.b, android.view.MenuItem
     /* JADX INFO: renamed from: d, reason: merged with bridge method [inline-methods] */
-    public s.b setActionView(int i4) {
+    public pkg_s.b setActionView(int i4) {
         throw new UnsupportedOperationException();
     }
 
     @Override // s.b, android.view.MenuItem
     /* JADX INFO: renamed from: e, reason: merged with bridge method [inline-methods] */
-    public s.b setActionView(View view) {
+    public pkg_s.b setActionView(View view) {
         throw new UnsupportedOperationException();
     }
 
@@ -141,7 +141,7 @@ public class a implements s.b {
 
     @Override // s.b, android.view.MenuItem
     /* JADX INFO: renamed from: f, reason: merged with bridge method [inline-methods] */
-    public s.b setShowAsActionFlags(int i4) {
+    public pkg_s.b setShowAsActionFlags(int i4) {
         setShowAsAction(i4);
         return this;
     }
@@ -303,7 +303,7 @@ public class a implements s.b {
     }
 
     @Override // android.view.MenuItem
-    public s.b setContentDescription(CharSequence charSequence) {
+    public pkg_s.b setContentDescription(CharSequence charSequence) {
         this.f3739p = charSequence;
         return this;
     }
@@ -415,7 +415,7 @@ public class a implements s.b {
     }
 
     @Override // android.view.MenuItem
-    public s.b setTooltipText(CharSequence charSequence) {
+    public pkg_s.b setTooltipText(CharSequence charSequence) {
         this.f3740q = charSequence;
         return this;
     }

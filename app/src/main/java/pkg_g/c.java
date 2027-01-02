@@ -18,7 +18,7 @@ import java.lang.reflect.Method;
 public class c extends pkg_g.b implements MenuItem {
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    private final s.b f3749d;
+    private final pkg_s.b f3749d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
     private Method f3750e;
@@ -156,7 +156,7 @@ public class c extends pkg_g.b implements MenuItem {
         }
     }
 
-    public c(Context context, s.b bVar) {
+    public c(Context context, pkg_s.b bVar) {
         super(context);
         if (bVar == null) {
             throw new IllegalArgumentException("Wrapped Object can not be null.");
@@ -318,7 +318,7 @@ public class c extends pkg_g.b implements MenuItem {
     @Override // android.view.MenuItem
     public MenuItem setActionProvider(ActionProvider actionProvider) {
         b bVar = new b(this.f3746a, actionProvider);
-        s.b bVar2 = this.f3749d;
+        pkg_s.b bVar2 = this.f3749d;
         if (actionProvider == null) {
             bVar = null;
         }

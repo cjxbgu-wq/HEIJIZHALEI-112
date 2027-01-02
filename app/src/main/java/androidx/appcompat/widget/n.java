@@ -98,7 +98,7 @@ public class n {
         w0 w0VarU = w0.u(this.f1097a.getContext(), attributeSet, pkg_a.j.R, i4, 0);
         try {
             Drawable drawable = this.f1097a.getDrawable();
-            if (drawable == null && (iN = w0VarU.n(pkg_a.j.S, -1)) != -1 && (drawable = c.a.b(this.f1097a.getContext(), iN)) != null) {
+            if (drawable == null && (iN = w0VarU.n(pkg_a.j.S, -1)) != -1 && (drawable = pkg_c.a.b(this.f1097a.getContext(), iN)) != null) {
                 this.f1097a.setImageDrawable(drawable);
             }
             if (drawable != null) {
@@ -119,7 +119,7 @@ public class n {
 
     public void g(int i4) {
         if (i4 != 0) {
-            Drawable drawableB = c.a.b(this.f1097a.getContext(), i4);
+            Drawable drawableB = pkg_c.a.b(this.f1097a.getContext(), i4);
             if (drawableB != null) {
                 e0.b(drawableB);
             }

@@ -93,7 +93,7 @@ public class p extends MultiAutoCompleteTextView {
 
     @Override // android.widget.AutoCompleteTextView
     public void setDropDownBackgroundResource(int i4) {
-        setDropDownBackgroundDrawable(c.a.b(getContext(), i4));
+        setDropDownBackgroundDrawable(pkg_c.a.b(getContext(), i4));
     }
 
     public void setSupportBackgroundTintList(ColorStateList colorStateList) {

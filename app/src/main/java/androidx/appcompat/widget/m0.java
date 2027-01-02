@@ -203,7 +203,7 @@ public final class m0 {
     }
 
     private static boolean p(Drawable drawable) {
-        return (drawable instanceof h0.b) || "android.graphics.drawable.VectorDrawable".equals(drawable.getClass().getName());
+        return (drawable instanceof pkg_h0.b) || "android.graphics.drawable.VectorDrawable".equals(drawable.getClass().getName());
     }
 
     private Drawable q(Context context, int i4) {

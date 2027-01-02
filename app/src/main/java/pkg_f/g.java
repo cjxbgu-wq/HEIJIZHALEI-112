@@ -417,7 +417,7 @@ public class g extends MenuInflater {
 
     @Override // android.view.MenuInflater
     public void inflate(int i4, Menu menu) {
-        if (!(menu instanceof s.a)) {
+        if (!(menu instanceof pkg_s.a)) {
             super.inflate(i4, menu);
             return;
         }

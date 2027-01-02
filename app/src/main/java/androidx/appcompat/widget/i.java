@@ -75,7 +75,7 @@ class i {
             } else {
                 try {
                     CompoundButton compoundButton = this.f1014a;
-                    compoundButton.setButtonDrawable(c.a.b(compoundButton.getContext(), resourceId2));
+                    compoundButton.setButtonDrawable(pkg_c.a.b(compoundButton.getContext(), resourceId2));
                     z4 = true;
                 } catch (Resources.NotFoundException unused) {
                     z4 = false;
@@ -85,7 +85,7 @@ class i {
                 int i6 = pkg_a.j.S0;
                 if (typedArrayObtainStyledAttributes.hasValue(i6) && (resourceId = typedArrayObtainStyledAttributes.getResourceId(i6, 0)) != 0) {
                     CompoundButton compoundButton2 = this.f1014a;
-                    compoundButton2.setButtonDrawable(c.a.b(compoundButton2.getContext(), resourceId));
+                    compoundButton2.setButtonDrawable(pkg_c.a.b(compoundButton2.getContext(), resourceId));
                 }
             }
             int i7 = pkg_a.j.U0;

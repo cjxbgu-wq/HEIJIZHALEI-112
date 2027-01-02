@@ -68,7 +68,7 @@ class c extends androidx.appcompat.view.menu.a implements pkg_y.b.a {
             super(context, mVar, view, false, pkg_a.a.f11l);
             if (!((androidx.appcompat.view.menu.g) mVar.getItem()).l()) {
                 View view2 = c.this.f941l;
-                f(view2 == null ? (View) ((androidx.appcompat.view.menu.a) c.this).f585j : view2);
+                f(view2 == null ? (View) c.this.f585j : view2);
             }
             j(c.this.D);
         }
@@ -108,10 +108,10 @@ class c extends androidx.appcompat.view.menu.a implements pkg_y.b.a {
 
         @Override // java.lang.Runnable
         public void run() {
-            if (((androidx.appcompat.view.menu.a) c.this).f579d != null) {
-                ((androidx.appcompat.view.menu.a) c.this).f579d.d();
+            if (c.this.f579d != null) {
+                c.this.f579d.d();
             }
-            View view = (View) ((androidx.appcompat.view.menu.a) c.this).f585j;
+            View view = (View) c.this.f585j;
             if (view != null && view.getWindowToken() != null && this.f958b.m()) {
                 c.this.f955z = this.f958b;
             }
@@ -218,8 +218,8 @@ class c extends androidx.appcompat.view.menu.a implements pkg_y.b.a {
 
         @Override // androidx.appcompat.view.menu.i
         protected void e() {
-            if (((androidx.appcompat.view.menu.a) c.this).f579d != null) {
-                ((androidx.appcompat.view.menu.a) c.this).f579d.close();
+            if (c.this.f579d != null) {
+                c.this.f579d.close();
             }
             c.this.f955z = null;
             super.e();

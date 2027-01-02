@@ -47,7 +47,7 @@ public class w0 {
     public ColorStateList c(int i4) {
         int resourceId;
         ColorStateList colorStateListA;
-        return (!this.f1214b.hasValue(i4) || (resourceId = this.f1214b.getResourceId(i4, 0)) == 0 || (colorStateListA = c.a.a(this.f1213a, resourceId)) == null) ? this.f1214b.getColorStateList(i4) : colorStateListA;
+        return (!this.f1214b.hasValue(i4) || (resourceId = this.f1214b.getResourceId(i4, 0)) == 0 || (colorStateListA = pkg_c.a.a(this.f1213a, resourceId)) == null) ? this.f1214b.getColorStateList(i4) : colorStateListA;
     }
 
     public float d(int i4, float f4) {
@@ -64,7 +64,7 @@ public class w0 {
 
     public Drawable g(int i4) {
         int resourceId;
-        return (!this.f1214b.hasValue(i4) || (resourceId = this.f1214b.getResourceId(i4, 0)) == 0) ? this.f1214b.getDrawable(i4) : c.a.b(this.f1213a, resourceId);
+        return (!this.f1214b.hasValue(i4) || (resourceId = this.f1214b.getResourceId(i4, 0)) == 0) ? this.f1214b.getDrawable(i4) : pkg_c.a.b(this.f1213a, resourceId);
     }
 
     public Drawable h(int i4) {

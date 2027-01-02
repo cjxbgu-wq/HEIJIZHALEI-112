@@ -71,11 +71,11 @@ public final class a<E> extends c<E> implements RandomAccess, Serializable {
             this.f6422b = aVar;
             this.f6423c = i4;
             this.f6424d = -1;
-            this.f6425e = ((AbstractList) aVar).modCount;
+            this.f6425e = aVar.modCount;
         }
 
         private final void a() {
-            if (((AbstractList) this.f6422b).modCount != this.f6425e) {
+            if (this.f6422b.modCount != this.f6425e) {
                 throw new ConcurrentModificationException();
             }
         }
@@ -88,7 +88,7 @@ public final class a<E> extends c<E> implements RandomAccess, Serializable {
             this.f6423c = i4 + 1;
             aVar.add(i4, e4);
             this.f6424d = -1;
-            this.f6425e = ((AbstractList) this.f6422b).modCount;
+            this.f6425e = this.f6422b.modCount;
         }
 
         @Override // java.util.ListIterator, java.util.Iterator
@@ -146,7 +146,7 @@ public final class a<E> extends c<E> implements RandomAccess, Serializable {
             this.f6422b.remove(i4);
             this.f6423c = this.f6424d;
             this.f6424d = -1;
-            this.f6425e = ((AbstractList) this.f6422b).modCount;
+            this.f6425e = this.f6422b.modCount;
         }
 
         @Override // java.util.ListIterator
@@ -182,7 +182,7 @@ public final class a<E> extends c<E> implements RandomAccess, Serializable {
         this.f6420f = aVar;
         this.f6421g = aVar2;
         if (aVar != null) {
-            ((AbstractList) this).modCount = ((AbstractList) aVar).modCount;
+            this.modCount = aVar.modCount;
         }
     }
 
@@ -217,7 +217,7 @@ public final class a<E> extends c<E> implements RandomAccess, Serializable {
 
     private final void j() {
         a<E> aVar = this.f6421g;
-        if (aVar != null && ((AbstractList) aVar).modCount != ((AbstractList) this).modCount) {
+        if (aVar != null && aVar.modCount != this.modCount) {
             throw new ConcurrentModificationException();
         }
     }
@@ -259,7 +259,7 @@ public final class a<E> extends c<E> implements RandomAccess, Serializable {
     }
 
     private final void q() {
-        ((AbstractList) this).modCount++;
+        this.modCount++;
     }
 
     private final E r(int i4) {
@@ -477,7 +477,7 @@ public final class a<E> extends c<E> implements RandomAccess, Serializable {
         f.e(collection, "elements");
         k();
         j();
-        return t(this.f6417c, this.f6418d, collection, false) > 0;
+        return t(this.f6417c, this.f6418d, (Collection) collection, false) > 0;
     }
 
     /* JADX WARN: Multi-variable type inference failed */
@@ -486,7 +486,7 @@ public final class a<E> extends c<E> implements RandomAccess, Serializable {
         f.e(collection, "elements");
         k();
         j();
-        return t(this.f6417c, this.f6418d, collection, true) > 0;
+        return t(this.f6417c, this.f6418d, (Collection) collection, true) > 0;
     }
 
     @Override // java.util.AbstractList, java.util.List

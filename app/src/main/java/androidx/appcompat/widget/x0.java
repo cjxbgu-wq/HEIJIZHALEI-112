@@ -335,7 +335,7 @@ public class x0 implements d0 {
 
     @Override // androidx.appcompat.widget.d0
     public void k(int i4) {
-        z(i4 != 0 ? c.a.b(o(), i4) : null);
+        z(i4 != 0 ? pkg_c.a.b(o(), i4) : null);
     }
 
     @Override // androidx.appcompat.widget.d0
@@ -396,7 +396,7 @@ public class x0 implements d0 {
 
     @Override // androidx.appcompat.widget.d0
     public void setIcon(int i4) {
-        setIcon(i4 != 0 ? c.a.b(o(), i4) : null);
+        setIcon(i4 != 0 ? pkg_c.a.b(o(), i4) : null);
     }
 
     @Override // androidx.appcompat.widget.d0

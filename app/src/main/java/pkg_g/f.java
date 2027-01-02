@@ -9,9 +9,9 @@ import android.view.View;
 class f extends d implements SubMenu {
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    private final s.c f3761e;
+    private final pkg_s.c f3761e;
 
-    f(Context context, s.c cVar) {
+    f(Context context, pkg_s.c cVar) {
         super(context, cVar);
         this.f3761e = cVar;
     }

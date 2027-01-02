@@ -11,9 +11,9 @@ import android.view.SubMenu;
 public class d extends b implements Menu {
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    private final s.a f3760d;
+    private final pkg_s.a f3760d;
 
-    public d(Context context, s.a aVar) {
+    public d(Context context, pkg_s.a aVar) {
         super(context);
         if (aVar == null) {
             throw new IllegalArgumentException("Wrapped Object can not be null.");

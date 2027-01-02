@@ -8,19 +8,19 @@ import v2.w;
 public final class c {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static final b4.g f2456a;
+    public static final b4.g f2456a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private static final b4.g f2457b;
+    public static final b4.g f2457b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
     private static final b4.g f2458c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    private static final b4.g f2459d;
+    public static final b4.g f2459d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    private static final b4.g f2460e;
+    public static final b4.g f2460e;
 
     static {
         b4.g.a aVar = b4.g.f2337e;

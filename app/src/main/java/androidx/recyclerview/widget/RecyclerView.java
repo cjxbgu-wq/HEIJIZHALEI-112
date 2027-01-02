@@ -1074,28 +1074,28 @@ public class RecyclerView extends ViewGroup implements pkg_y.i {
                 vh.f1813e = d(i4);
             }
             vh.F(1, 519);
-            u.a.a(RecyclerView.TRACE_BIND_VIEW_TAG);
+            pkg_u.a.a(RecyclerView.TRACE_BIND_VIEW_TAG);
             k(vh, i4, vh.o());
             vh.d();
             ViewGroup.LayoutParams layoutParams = vh.f1809a.getLayoutParams();
             if (layoutParams instanceof p) {
                 ((p) layoutParams).f1868c = true;
             }
-            u.a.b();
+            pkg_u.a.b();
         }
 
         public final VH b(ViewGroup viewGroup, int i4) {
             try {
-                u.a.a(RecyclerView.TRACE_CREATE_VIEW_TAG);
+                pkg_u.a.a(RecyclerView.TRACE_CREATE_VIEW_TAG);
                 VH vh = (VH) l(viewGroup, i4);
                 if (vh.f1809a.getParent() != null) {
                     throw new IllegalStateException("ViewHolder views must not be attached when created. Ensure that you are not passing 'true' to the attachToRoot parameter of LayoutInflater.inflate(..., boolean attachToRoot)");
                 }
                 vh.f1814f = i4;
-                u.a.b();
+                pkg_u.a.b();
                 return vh;
             } catch (Throwable th) {
-                u.a.b();
+                pkg_u.a.b();
                 throw th;
             }
         }
@@ -1170,12 +1170,12 @@ public class RecyclerView extends ViewGroup implements pkg_y.i {
         }
 
         public boolean a() {
-            return !((Observable) this).mObservers.isEmpty();
+            return !this.mObservers.isEmpty();
         }
 
         public void b() {
-            for (int size = ((Observable) this).mObservers.size() - 1; size >= 0; size--) {
-                ((i) ((Observable) this).mObservers.get(size)).a();
+            for (int size = this.mObservers.size() - 1; size >= 0; size--) {
+                ((i) this.mObservers.get(size)).a();
             }
         }
     }
@@ -2786,7 +2786,7 @@ public class RecyclerView extends ViewGroup implements pkg_y.i {
                 if (kVar == null) {
                     return;
                 }
-                y.a aVarN = kVar.n();
+                pkg_y.a aVarN = kVar.n();
                 if (aVarN instanceof androidx.recyclerview.widget.k.a) {
                     ((androidx.recyclerview.widget.k.a) aVarN).o(view);
                 }
@@ -3194,7 +3194,7 @@ public class RecyclerView extends ViewGroup implements pkg_y.i {
             View view = d0Var.f1809a;
             androidx.recyclerview.widget.k kVar = RecyclerView.this.mAccessibilityDelegate;
             if (kVar != null) {
-                y.a aVarN = kVar.n();
+                pkg_y.a aVarN = kVar.n();
                 pkg_y.p.a0(view, aVarN instanceof androidx.recyclerview.widget.k.a ? ((androidx.recyclerview.widget.k.a) aVarN).n(view) : null);
             }
             if (z4) {
@@ -3979,7 +3979,7 @@ public class RecyclerView extends ViewGroup implements pkg_y.i {
             }
             String fullClassName = getFullClassName(context, strTrim);
             try {
-                Class<? extends U> clsAsSubclass = Class.forName(fullClassName, false, isInEditMode() ? getClass().getClassLoader() : context.getClassLoader()).asSubclass(o.class);
+                Class<? extends o> clsAsSubclass = Class.forName(fullClassName, false, isInEditMode() ? getClass().getClassLoader() : context.getClassLoader()).asSubclass(o.class);
                 Object[] objArr = null;
                 try {
                     constructor = clsAsSubclass.getConstructor(LAYOUT_MANAGER_CONSTRUCTOR_SIGNATURE);
@@ -4022,7 +4022,7 @@ public class RecyclerView extends ViewGroup implements pkg_y.i {
         }
         AccessibilityEvent accessibilityEventObtain = AccessibilityEvent.obtain();
         accessibilityEventObtain.setEventType(2048);
-        z.b.b(accessibilityEventObtain, i4);
+        pkg_z.b.b(accessibilityEventObtain, i4);
         sendAccessibilityEventUnchecked(accessibilityEventObtain);
     }
 
@@ -4886,14 +4886,14 @@ public class RecyclerView extends ViewGroup implements pkg_y.i {
 
     void consumePendingUpdateOperations() {
         if (!this.mFirstLayoutComplete || this.mDataSetHasChangedAfterLayout) {
-            u.a.a(TRACE_ON_DATA_SET_CHANGE_LAYOUT_TAG);
+            pkg_u.a.a(TRACE_ON_DATA_SET_CHANGE_LAYOUT_TAG);
             dispatchLayout();
-            u.a.b();
+            pkg_u.a.b();
             return;
         }
         if (this.mAdapterHelper.p()) {
             if (this.mAdapterHelper.o(4) && !this.mAdapterHelper.o(11)) {
-                u.a.a(TRACE_HANDLE_ADAPTER_UPDATES_TAG);
+                pkg_u.a.a(TRACE_HANDLE_ADAPTER_UPDATES_TAG);
                 startInterceptRequestLayout();
                 onEnterLayoutOrScroll();
                 this.mAdapterHelper.s();
@@ -4910,10 +4910,10 @@ public class RecyclerView extends ViewGroup implements pkg_y.i {
                 if (!this.mAdapterHelper.p()) {
                     return;
                 }
-                u.a.a(TRACE_ON_DATA_SET_CHANGE_LAYOUT_TAG);
+                pkg_u.a.a(TRACE_ON_DATA_SET_CHANGE_LAYOUT_TAG);
                 dispatchLayout();
             }
-            u.a.b();
+            pkg_u.a.b();
         }
     }
 
@@ -5357,9 +5357,9 @@ public class RecyclerView extends ViewGroup implements pkg_y.i {
         if (this.mLayoutSuppressed) {
             return false;
         }
-        int iK = oVar.k();
+        boolean zK = oVar.k();
         boolean zL = this.mLayout.l();
-        if (iK == 0 || Math.abs(i4) < this.mMinFlingVelocity) {
+        if (!zK || Math.abs(i4) < this.mMinFlingVelocity) {
             i4 = 0;
         }
         if (!zL || Math.abs(i5) < this.mMinFlingVelocity) {
@@ -5371,17 +5371,15 @@ public class RecyclerView extends ViewGroup implements pkg_y.i {
         float f4 = i4;
         float f5 = i5;
         if (!dispatchNestedPreFling(f4, f5)) {
-            boolean z4 = iK != 0 || zL;
+            boolean z4 = zK || zL;
             dispatchNestedFling(f4, f5, z4);
             r rVar = this.mOnFlingListener;
             if (rVar != null && rVar.a(i4, i5)) {
                 return true;
             }
             if (z4) {
-                if (zL) {
-                    iK = (iK == true ? 1 : 0) | 2;
-                }
-                startNestedScroll(iK, 1);
+                int nestedScrollAxis = (zK ? 1 : 0) | (zL ? 2 : 0);
+                startNestedScroll(nestedScrollAxis, 1);
                 int i6 = this.mMaxFlingVelocity;
                 int iMax = Math.max(-i6, Math.min(i4, i6));
                 int i7 = this.mMaxFlingVelocity;
@@ -5998,10 +5996,7 @@ public class RecyclerView extends ViewGroup implements pkg_y.i {
             int[] iArr = this.mNestedOffsets;
             iArr[1] = 0;
             iArr[0] = 0;
-            int i4 = zK;
-            if (zL) {
-                i4 = (zK ? 1 : 0) | 2;
-            }
+            int i4 = (zK ? 1 : 0) | (zL ? 2 : 0);
             startNestedScroll(i4, 0);
         } else if (actionMasked == 1) {
             this.mVelocityTracker.clear();
@@ -6049,9 +6044,9 @@ public class RecyclerView extends ViewGroup implements pkg_y.i {
 
     @Override // android.view.ViewGroup, android.view.View
     protected void onLayout(boolean z4, int i4, int i5, int i6, int i7) {
-        u.a.a(TRACE_ON_LAYOUT_TAG);
+        pkg_u.a.a(TRACE_ON_LAYOUT_TAG);
         dispatchLayout();
-        u.a.b();
+        pkg_u.a.b();
         this.mFirstLayoutComplete = true;
     }
 
@@ -6218,11 +6213,7 @@ public class RecyclerView extends ViewGroup implements pkg_y.i {
             int y4 = (int) (motionEvent.getY() + 0.5f);
             this.mLastTouchY = y4;
             this.mInitialTouchY = y4;
-            if (zL) {
-                i4 = zK;
-                i4 = (zK ? 1 : 0) | 2;
-            }
-            i4 = zK;
+            i4 = (zK ? 1 : 0) | (zL ? 2 : 0);
             startNestedScroll(i4, 0);
         } else if (actionMasked == 1) {
             this.mVelocityTracker.addMovement(motionEventObtain);
@@ -6563,11 +6554,11 @@ public class RecyclerView extends ViewGroup implements pkg_y.i {
     void scrollStep(int i4, int i5, int[] iArr) {
         startInterceptRequestLayout();
         onEnterLayoutOrScroll();
-        u.a.a(TRACE_SCROLL_TAG);
+        pkg_u.a.a(TRACE_SCROLL_TAG);
         fillRemainingScrollValues(this.mState);
         int iW1 = i4 != 0 ? this.mLayout.w1(i4, this.mRecycler, this.mState) : 0;
         int iY1 = i5 != 0 ? this.mLayout.y1(i5, this.mRecycler, this.mState) : 0;
-        u.a.b();
+        pkg_u.a.b();
         repositionShadowingViews();
         onExitLayoutOrScroll();
         stopInterceptRequestLayout(false);
@@ -6781,7 +6772,7 @@ public class RecyclerView extends ViewGroup implements pkg_y.i {
         if (!isComputingLayout()) {
             return false;
         }
-        int iA = accessibilityEvent != null ? z.b.a(accessibilityEvent) : 0;
+        int iA = accessibilityEvent != null ? pkg_z.b.a(accessibilityEvent) : 0;
         this.mEatenAccessibilityChangeFlags |= iA != 0 ? iA : 0;
         return true;
     }

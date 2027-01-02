@@ -20,7 +20,7 @@ import android.view.ViewDebug;
 import android.view.ViewGroup;
 import android.widget.LinearLayout;
 
-public final class g implements s.b {
+public final class g implements pkg_s.b {
     private View A;
     private pkg_y.b B;
     private MenuItem.OnActionExpandListener C;
@@ -160,7 +160,7 @@ public final class g implements s.b {
     }
 
     @Override // s.b
-    public s.b b(pkg_y.b bVar) {
+    public pkg_s.b b(pkg_y.b bVar) {
         pkg_y.b bVar2 = this.B;
         if (bVar2 != null) {
             bVar2.h();
@@ -263,7 +263,7 @@ public final class g implements s.b {
         if (this.f680m == 0) {
             return null;
         }
-        Drawable drawableB = c.a.b(this.f681n.u(), this.f680m);
+        Drawable drawableB = pkg_c.a.b(this.f681n.u(), this.f680m);
         this.f680m = 0;
         this.f679l = drawableB;
         return e(drawableB);
@@ -460,7 +460,7 @@ public final class g implements s.b {
 
     @Override // s.b, android.view.MenuItem
     /* JADX INFO: renamed from: p, reason: merged with bridge method [inline-methods] */
-    public s.b setActionView(int i4) {
+    public pkg_s.b setActionView(int i4) {
         Context contextU = this.f681n.u();
         setActionView(LayoutInflater.from(contextU).inflate(i4, (ViewGroup) new LinearLayout(contextU), false));
         return this;
@@ -468,7 +468,7 @@ public final class g implements s.b {
 
     @Override // s.b, android.view.MenuItem
     /* JADX INFO: renamed from: q, reason: merged with bridge method [inline-methods] */
-    public s.b setActionView(View view) {
+    public pkg_s.b setActionView(View view) {
         int i4;
         this.A = view;
         this.B = null;
@@ -541,7 +541,7 @@ public final class g implements s.b {
     }
 
     @Override // android.view.MenuItem
-    public s.b setContentDescription(CharSequence charSequence) {
+    public pkg_s.b setContentDescription(CharSequence charSequence) {
         this.f685r = charSequence;
         this.f681n.K(false);
         return this;
@@ -681,7 +681,7 @@ public final class g implements s.b {
     }
 
     @Override // android.view.MenuItem
-    public s.b setTooltipText(CharSequence charSequence) {
+    public pkg_s.b setTooltipText(CharSequence charSequence) {
         this.f686s = charSequence;
         this.f681n.K(false);
         return this;
@@ -717,7 +717,7 @@ public final class g implements s.b {
 
     @Override // s.b, android.view.MenuItem
     /* JADX INFO: renamed from: w, reason: merged with bridge method [inline-methods] */
-    public s.b setShowAsActionFlags(int i4) {
+    public pkg_s.b setShowAsActionFlags(int i4) {
         setShowAsAction(i4);
         return this;
     }

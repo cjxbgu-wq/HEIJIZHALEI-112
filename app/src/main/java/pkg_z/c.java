@@ -189,7 +189,7 @@ public class c {
                     } catch (Exception e4) {
                         aVar = aVarNewInstance;
                         Class<? extends f.a> cls2 = this.f6640c;
-                        Log.e4("A11yActionCompat", "Failed to execute command with argument class ViewCommandArgument: " + (cls2 == null ? "null" : cls2.getName()), e4);
+                        Log.e("A11yActionCompat", "Failed to execute command with argument class ViewCommandArgument: " + (cls2 == null ? "null" : cls2.getName()), e4);
                     }
                 } catch (Exception e5) {
                 }

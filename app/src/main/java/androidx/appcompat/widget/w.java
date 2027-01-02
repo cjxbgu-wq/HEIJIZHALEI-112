@@ -593,11 +593,11 @@ public class w extends Spinner {
     /* JADX WARN: Code duplicated, block: B:42:0x00e2  */
     /* JADX WARN: Code duplicated, block: B:48:0x003a A[EXC_TOP_SPLITTER, SYNTHETIC] */
     public w(Context context, AttributeSet attributeSet, int i4, int i5, Resources.Theme theme) throws Throwable {
+        super(context, attributeSet, i4);
         pkg_f.d dVar;
         TypedArray typedArrayObtainStyledAttributes;
         CharSequence[] charSequenceArrQ;
         SpinnerAdapter spinnerAdapter;
-        super(context, attributeSet, i4);
         this.f1197i = new Rect();
         w0 w0VarU = w0.u(context, attributeSet, pkg_a.j.A2, i4, 0);
         this.f1190b = new androidx.appcompat.widget.e(this);
@@ -626,7 +626,7 @@ public class w extends Spinner {
                                 this.f1195g = cVar;
                                 cVar.l(w0VarU.o(pkg_a.j.D2));
                             } else if (i5 == 1) {
-                                e4 eVar = new e4(this.f1191c, attributeSet, i4);
+                                e eVar = new e(this.f1191c, attributeSet, i4);
                                 w0 w0VarU2 = w0.u(this.f1191c, attributeSet, pkg_a.j.A2, i4, 0);
                                 this.f1196h = w0VarU2.m(pkg_a.j.E2, -2);
                                 eVar.c(w0VarU2.g(pkg_a.j.C2));
@@ -648,7 +648,7 @@ public class w extends Spinner {
                                 setAdapter(spinnerAdapter);
                                 this.f1193e = null;
                             }
-                            this.f1190b.e4(attributeSet, i4);
+                            this.f1190b.e(attributeSet, i4);
                         }
                     } catch (Throwable th) {
                         typedArray = typedArrayObtainStyledAttributes;
@@ -971,7 +971,7 @@ public class w extends Spinner {
 
     @Override // android.widget.Spinner
     public void setPopupBackgroundResource(int i4) {
-        setPopupBackgroundDrawable(c.a.b(getPopupContext(), i4));
+        setPopupBackgroundDrawable(pkg_c.a.b(getPopupContext(), i4));
     }
 
     @Override // android.widget.Spinner

@@ -1801,7 +1801,7 @@ public class Toolbar extends ViewGroup {
     }
 
     public void setCollapseIcon(int i4) {
-        setCollapseIcon(c.a.b(getContext(), i4));
+        setCollapseIcon(pkg_c.a.b(getContext(), i4));
     }
 
     public void setCollapseIcon(Drawable drawable) {
@@ -1846,7 +1846,7 @@ public class Toolbar extends ViewGroup {
     }
 
     public void setLogo(int i4) {
-        setLogo(c.a.b(getContext(), i4));
+        setLogo(pkg_c.a.b(getContext(), i4));
     }
 
     public void setLogo(Drawable drawable) {
@@ -1897,7 +1897,7 @@ public class Toolbar extends ViewGroup {
     }
 
     public void setNavigationIcon(int i4) {
-        setNavigationIcon(c.a.b(getContext(), i4));
+        setNavigationIcon(pkg_c.a.b(getContext(), i4));
     }
 
     public void setNavigationIcon(Drawable drawable) {

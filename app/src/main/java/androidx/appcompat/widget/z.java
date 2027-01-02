@@ -286,7 +286,7 @@ public class z extends TextView implements androidx.core.widget.b {
     @Override // android.widget.TextView
     public void setCompoundDrawablesRelativeWithIntrinsicBounds(int i4, int i5, int i6, int i7) {
         Context context = getContext();
-        setCompoundDrawablesRelativeWithIntrinsicBounds(i4 != 0 ? c.a.b(context, i4) : null, i5 != 0 ? c.a.b(context, i5) : null, i6 != 0 ? c.a.b(context, i6) : null, i7 != 0 ? c.a.b(context, i7) : null);
+        setCompoundDrawablesRelativeWithIntrinsicBounds(i4 != 0 ? pkg_c.a.b(context, i4) : null, i5 != 0 ? pkg_c.a.b(context, i5) : null, i6 != 0 ? pkg_c.a.b(context, i6) : null, i7 != 0 ? pkg_c.a.b(context, i7) : null);
         y yVar = this.f1260c;
         if (yVar != null) {
             yVar.o();
@@ -305,7 +305,7 @@ public class z extends TextView implements androidx.core.widget.b {
     @Override // android.widget.TextView
     public void setCompoundDrawablesWithIntrinsicBounds(int i4, int i5, int i6, int i7) {
         Context context = getContext();
-        setCompoundDrawablesWithIntrinsicBounds(i4 != 0 ? c.a.b(context, i4) : null, i5 != 0 ? c.a.b(context, i5) : null, i6 != 0 ? c.a.b(context, i6) : null, i7 != 0 ? c.a.b(context, i7) : null);
+        setCompoundDrawablesWithIntrinsicBounds(i4 != 0 ? pkg_c.a.b(context, i4) : null, i5 != 0 ? pkg_c.a.b(context, i5) : null, i6 != 0 ? pkg_c.a.b(context, i6) : null, i7 != 0 ? pkg_c.a.b(context, i7) : null);
         y yVar = this.f1260c;
         if (yVar != null) {
             yVar.o();

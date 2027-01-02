@@ -48,7 +48,7 @@ public class c extends Fragment implements DialogInterface.OnCancelListener, Dia
 
         @Override // java.lang.Runnable
         public void run() {
-            c cVar = androidx.fragment.app.c.this;
+            androidx.fragment.app.c cVar = androidx.fragment.app.c.this;
             Dialog dialog = cVar.f1479g0;
             if (dialog != null) {
                 cVar.onDismiss(dialog);
@@ -68,7 +68,7 @@ public class c extends Fragment implements DialogInterface.OnCancelListener, Dia
                 }
                 this.f1479g0.setContentView(viewK);
             }
-            d dVarI = i();
+            androidx.fragment.app.d dVarI = i();
             if (dVarI != null) {
                 this.f1479g0.setOwnerActivity(dVarI);
             }

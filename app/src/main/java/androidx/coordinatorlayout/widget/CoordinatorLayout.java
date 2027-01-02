@@ -374,14 +374,14 @@ public class CoordinatorLayout extends ViewGroup implements k, l {
             this.f1309g = 0;
             this.f1310h = 0;
             this.f1319q = new Rect();
-            TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, l.c.f4471e);
-            this.f1305c = typedArrayObtainStyledAttributes.getInteger(l.c.f4472f, 0);
-            this.f1308f = typedArrayObtainStyledAttributes.getResourceId(l.c.f4473g, -1);
-            this.f1306d = typedArrayObtainStyledAttributes.getInteger(l.c.f4474h, 0);
-            this.f1307e = typedArrayObtainStyledAttributes.getInteger(l.c.f4478l, -1);
-            this.f1309g = typedArrayObtainStyledAttributes.getInt(l.c.f4477k, 0);
-            this.f1310h = typedArrayObtainStyledAttributes.getInt(l.c.f4476j, 0);
-            int i4 = l.c.f4475i;
+            TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, pkg_l.c.f4471e);
+            this.f1305c = typedArrayObtainStyledAttributes.getInteger(pkg_l.c.f4472f, 0);
+            this.f1308f = typedArrayObtainStyledAttributes.getResourceId(pkg_l.c.f4473g, -1);
+            this.f1306d = typedArrayObtainStyledAttributes.getInteger(pkg_l.c.f4474h, 0);
+            this.f1307e = typedArrayObtainStyledAttributes.getInteger(pkg_l.c.f4478l, -1);
+            this.f1309g = typedArrayObtainStyledAttributes.getInt(pkg_l.c.f4477k, 0);
+            this.f1310h = typedArrayObtainStyledAttributes.getInt(pkg_l.c.f4476j, 0);
+            int i4 = pkg_l.c.f4475i;
             boolean zHasValue = typedArrayObtainStyledAttributes.hasValue(i4);
             this.f1304b = zHasValue;
             if (zHasValue) {
@@ -692,7 +692,7 @@ public class CoordinatorLayout extends ViewGroup implements k, l {
     }
 
     public CoordinatorLayout(Context context, AttributeSet attributeSet) {
-        this(context, attributeSet, l.a.f4465a);
+        this(context, attributeSet, pkg_l.a.f4465a);
     }
 
     public CoordinatorLayout(Context context, AttributeSet attributeSet, int i4) {
@@ -704,17 +704,17 @@ public class CoordinatorLayout extends ViewGroup implements k, l {
         this.f1286g = new int[2];
         this.f1287h = new int[2];
         this.f1300u = new m(this);
-        int[] iArr = l.c.f4468b;
-        TypedArray typedArrayObtainStyledAttributes = i4 == 0 ? context.obtainStyledAttributes(attributeSet, iArr, 0, l.b.f4466a) : context.obtainStyledAttributes(attributeSet, iArr, i4, 0);
+        int[] iArr = pkg_l.c.f4468b;
+        TypedArray typedArrayObtainStyledAttributes = i4 == 0 ? context.obtainStyledAttributes(attributeSet, iArr, 0, pkg_l.b.f4466a) : context.obtainStyledAttributes(attributeSet, iArr, i4, 0);
         if (Build.VERSION.SDK_INT >= 29) {
-            int[] iArr2 = l.c.f4468b;
+            int[] iArr2 = pkg_l.c.f4468b;
             if (i4 == 0) {
-                saveAttributeDataForStyleable(context, iArr2, attributeSet, typedArrayObtainStyledAttributes, 0, l.b.f4466a);
+                saveAttributeDataForStyleable(context, iArr2, attributeSet, typedArrayObtainStyledAttributes, 0, pkg_l.b.f4466a);
             } else {
                 saveAttributeDataForStyleable(context, iArr2, attributeSet, typedArrayObtainStyledAttributes, i4, 0);
             }
         }
-        int resourceId = typedArrayObtainStyledAttributes.getResourceId(l.c.f4469c, 0);
+        int resourceId = typedArrayObtainStyledAttributes.getResourceId(pkg_l.c.f4469c, 0);
         if (resourceId != 0) {
             Resources resources = context.getResources();
             this.f1290k = resources.getIntArray(resourceId);
@@ -725,7 +725,7 @@ public class CoordinatorLayout extends ViewGroup implements k, l {
                 iArr3[i5] = (int) (iArr3[i5] * f4);
             }
         }
-        this.f1297r = typedArrayObtainStyledAttributes.getDrawable(l.c.f4470d);
+        this.f1297r = typedArrayObtainStyledAttributes.getDrawable(pkg_l.c.f4470d);
         typedArrayObtainStyledAttributes.recycle();
         Y();
         super.setOnHierarchyChangeListener(new e());

@@ -40,14 +40,14 @@ public class f extends ActionMode {
             if (menu2 != null) {
                 return menu2;
             }
-            pkg_g.d dVar = new pkg_g.d(this.f3652b, (s.a) menu);
+            pkg_g.d dVar = new pkg_g.d(this.f3652b, (pkg_s.a) menu);
             this.f3654d.put(menu, dVar);
             return dVar;
         }
 
         @Override // f.b.a
         public boolean a(b bVar, MenuItem menuItem) {
-            return this.f3651a.onActionItemClicked(e(bVar), new pkg_g.c(this.f3652b, (s.b) menuItem));
+            return this.f3651a.onActionItemClicked(e(bVar), new pkg_g.c(this.f3652b, (pkg_s.b) menuItem));
         }
 
         @Override // f.b.a
@@ -96,7 +96,7 @@ public class f extends ActionMode {
 
     @Override // android.view.ActionMode
     public Menu getMenu() {
-        return new pkg_g.d(this.f3649a, (s.a) this.f3650b.e());
+        return new pkg_g.d(this.f3649a, (pkg_s.a) this.f3650b.e());
     }
 
     @Override // android.view.ActionMode

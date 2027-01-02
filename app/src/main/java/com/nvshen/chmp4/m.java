@@ -82,7 +82,7 @@ public class m extends Fragment {
         }
     }
 
-    class c implements n2.e.a<Button> {
+    static class c implements n2.e.a<Button> {
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
         final /* synthetic */ n2.e.a f3540a;
@@ -103,7 +103,7 @@ public class m extends Fragment {
         }
     }
 
-    class d implements n2.e.a<Button> {
+    static class d implements n2.e.a<Button> {
         static {
             NativeUtil.classesInit0(35);
         }
@@ -118,7 +118,7 @@ public class m extends Fragment {
         }
     }
 
-    class e implements n2.e.a<Button> {
+    static class e implements n2.e.a<Button> {
         static {
             NativeUtil.classesInit0(3);
         }
@@ -153,7 +153,7 @@ public class m extends Fragment {
         }
     }
 
-    class f implements n2.e.a<Button> {
+    static class f implements n2.e.a<Button> {
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
         final /* synthetic */ Activity f3541a;
@@ -191,7 +191,7 @@ public class m extends Fragment {
         }
     }
 
-    class g implements n2.e.a<Button> {
+    static class g implements n2.e.a<Button> {
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
         final /* synthetic */ Activity f3542a;
@@ -237,7 +237,7 @@ public class m extends Fragment {
         }
     }
 
-    class h implements n2.e.a<Button> {
+    static class h implements n2.e.a<Button> {
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
         final /* synthetic */ Application f3543a;
@@ -331,7 +331,7 @@ public class m extends Fragment {
         }
     }
 
-    class i implements n2.e.a<Button> {
+    static class i implements n2.e.a<Button> {
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
         final /* synthetic */ Activity f3548a;
@@ -354,7 +354,7 @@ public class m extends Fragment {
         }
     }
 
-    class j implements n2.e.a<Button> {
+    static class j implements n2.e.a<Button> {
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
         final /* synthetic */ Activity f3549a;
@@ -394,7 +394,7 @@ public class m extends Fragment {
         }
     }
 
-    class l implements n2.e.a<Button> {
+    static class l implements n2.e.a<Button> {
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
         final /* synthetic */ Activity f3551a;
@@ -424,7 +424,7 @@ public class m extends Fragment {
     }
 
     /* JADX INFO: renamed from: com.nvshen.chmp4.m$m, reason: collision with other inner class name */
-    class C0038m implements n2.e.a<Button> {
+    static class C0038m implements n2.e.a<Button> {
         static {
             NativeUtil.classesInit0(19);
         }
@@ -443,7 +443,7 @@ public class m extends Fragment {
         }
     }
 
-    class n implements n2.e.a<ImageView> {
+    static class n implements n2.e.a<ImageView> {
         static {
             NativeUtil.classesInit0(17);
         }
@@ -565,7 +565,7 @@ public class m extends Fragment {
 
                 @Override // com.nvshen.chmp4.d.f
                 public final void a(int i4) {
-                    this.f3572a.b(textView, i4);
+                    q.this.b(textView, i4);
                 }
             });
         }
@@ -818,7 +818,7 @@ public class m extends Fragment {
         dVarI.runOnUiThread(new Runnable() { // from class: r2.l
             @Override // java.lang.Runnable
             public final void run() {
-                this.f5854b.w1(textView);
+                m.this.w1(textView);
             }
         });
     }
@@ -916,7 +916,7 @@ public class m extends Fragment {
 
             @Override // com.nvshen.chmp4.d.g
             public final void a() {
-                this.f3532a.v1(view);
+                m.this.v1(view);
             }
         });
         v1(view);

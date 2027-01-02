@@ -79,7 +79,7 @@ public class i {
                     }
                 } catch (IOException e4) {
                     fileOutputStream = fileOutputStream2;
-                    Log.e4("TypefaceCompatUtil", "Error copying resource contents to temp file: " + e4.getMessage());
+                    Log.e("TypefaceCompatUtil", "Error copying resource contents to temp file: " + e4.getMessage());
                     a(fileOutputStream);
                     StrictMode.setThreadPolicy(threadPolicyAllowThreadDiskWrites);
                     return false;

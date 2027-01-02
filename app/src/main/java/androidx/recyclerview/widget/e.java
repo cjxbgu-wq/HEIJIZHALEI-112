@@ -260,14 +260,14 @@ final class e implements Runnable {
         bVar.c(recyclerView, true);
         if (bVar.f2049d != 0) {
             try {
-                u.a.a("RV Nested Prefetch");
+                pkg_u.a.a("RV Nested Prefetch");
                 recyclerView.mState.f(recyclerView.mAdapter);
                 for (int i4 = 0; i4 < bVar.f2049d * 2; i4 += 2) {
                     i(recyclerView, bVar.f2048c[i4], j4);
                 }
-                u.a.b();
+                pkg_u.a.b();
             } catch (Throwable th) {
-                u.a.b();
+                pkg_u.a.b();
                 throw th;
             }
         }
@@ -318,7 +318,7 @@ final class e implements Runnable {
     @Override // java.lang.Runnable
     public void run() {
         try {
-            u.a.a("RV Prefetch");
+            pkg_u.a.a("RV Prefetch");
             if (!this.f2042b.isEmpty()) {
                 int size = this.f2042b.size();
                 long jMax = 0;
@@ -334,7 +334,7 @@ final class e implements Runnable {
             }
         } finally {
             this.f2043c = 0L;
-            u.a.b();
+            pkg_u.a.b();
         }
     }
 }

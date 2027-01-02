@@ -107,7 +107,7 @@ public class g extends CheckBox {
 
     @Override // android.widget.CompoundButton
     public void setButtonDrawable(int i4) {
-        setButtonDrawable(c.a.b(getContext(), i4));
+        setButtonDrawable(pkg_c.a.b(getContext(), i4));
     }
 
     @Override // android.widget.CompoundButton

@@ -12,20 +12,20 @@ abstract class b {
     final Context f3746a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private Map<s.b, MenuItem> f3747b;
+    private Map<pkg_s.b, MenuItem> f3747b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private Map<s.c, SubMenu> f3748c;
+    private Map<pkg_s.c, SubMenu> f3748c;
 
     b(Context context) {
         this.f3746a = context;
     }
 
     final MenuItem c(MenuItem menuItem) {
-        if (!(menuItem instanceof s.b)) {
+        if (!(menuItem instanceof pkg_s.b)) {
             return menuItem;
         }
-        s.b bVar = (s.b) menuItem;
+        pkg_s.b bVar = (pkg_s.b) menuItem;
         if (this.f3747b == null) {
             this.f3747b = new pkg_k.a();
         }
@@ -39,10 +39,10 @@ abstract class b {
     }
 
     final SubMenu d(SubMenu subMenu) {
-        if (!(subMenu instanceof s.c)) {
+        if (!(subMenu instanceof pkg_s.c)) {
             return subMenu;
         }
-        s.c cVar = (s.c) subMenu;
+        pkg_s.c cVar = (pkg_s.c) subMenu;
         if (this.f3748c == null) {
             this.f3748c = new pkg_k.a();
         }
@@ -56,22 +56,22 @@ abstract class b {
     }
 
     final void e() {
-        Map<s.b, MenuItem> map = this.f3747b;
+        Map<pkg_s.b, MenuItem> map = this.f3747b;
         if (map != null) {
             map.clear();
         }
-        Map<s.c, SubMenu> map2 = this.f3748c;
+        Map<pkg_s.c, SubMenu> map2 = this.f3748c;
         if (map2 != null) {
             map2.clear();
         }
     }
 
     final void f(int i4) {
-        Map<s.b, MenuItem> map = this.f3747b;
+        Map<pkg_s.b, MenuItem> map = this.f3747b;
         if (map == null) {
             return;
         }
-        Iterator<s.b> it = map.keySet().iterator();
+        Iterator<pkg_s.b> it = map.keySet().iterator();
         while (it.hasNext()) {
             if (i4 == it.next().getGroupId()) {
                 it.remove();
@@ -80,11 +80,11 @@ abstract class b {
     }
 
     final void g(int i4) {
-        Map<s.b, MenuItem> map = this.f3747b;
+        Map<pkg_s.b, MenuItem> map = this.f3747b;
         if (map == null) {
             return;
         }
-        Iterator<s.b> it = map.keySet().iterator();
+        Iterator<pkg_s.b> it = map.keySet().iterator();
         while (it.hasNext()) {
             if (i4 == it.next().getItemId()) {
                 it.remove();

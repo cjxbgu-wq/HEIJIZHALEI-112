@@ -11,7 +11,7 @@ import java.util.logging.Logger;
 final /* synthetic */ class u {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static final Logger f2387a = Logger.getLogger("okio.Okio");
+    public static final Logger f2387a = Logger.getLogger("okio.Okio");
 
     public static final boolean b(AssertionError assertionError) {
         e3.f.e(assertionError, "<this>");

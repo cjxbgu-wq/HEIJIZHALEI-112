@@ -50,7 +50,7 @@ public class p extends s2.b {
         }
 
         void i() throws IOException {
-            ((FilterInputStream) this).in.close();
+            this.in.close();
         }
     }
 
@@ -61,7 +61,7 @@ public class p extends s2.b {
 
         @Override // java.io.FilterOutputStream, java.io.OutputStream, java.io.Closeable, java.lang.AutoCloseable
         public void close() throws IOException {
-            ((FilterOutputStream) this).out.flush();
+            this.out.flush();
         }
 
         void i() throws IOException {

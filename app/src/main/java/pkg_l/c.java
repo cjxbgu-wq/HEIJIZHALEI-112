@@ -1,4 +1,4 @@
-package l;
+package pkg_l;
 public final class c {
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */

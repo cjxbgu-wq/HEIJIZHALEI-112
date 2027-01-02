@@ -1,4 +1,4 @@
-package s;
+package pkg_s;
 
 import android.view.SubMenu;
 

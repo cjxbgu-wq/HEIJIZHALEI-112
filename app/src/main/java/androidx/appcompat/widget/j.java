@@ -165,10 +165,10 @@ public final class j {
         @Override // androidx.appcompat.widget.m0.c
         public ColorStateList c(Context context, int i4) {
             if (i4 == pkg_a.e.f58m) {
-                return c.a.a(context, pkg_a.c.f30d);
+                return pkg_c.a.a(context, pkg_a.c.f30d);
             }
             if (i4 == pkg_a.e.G) {
-                return c.a.a(context, pkg_a.c.f33g);
+                return pkg_c.a.a(context, pkg_a.c.f33g);
             }
             if (i4 == pkg_a.e.F) {
                 return k(context);
@@ -183,19 +183,19 @@ public final class j {
                 return i(context);
             }
             if (i4 == pkg_a.e.D || i4 == pkg_a.e.E) {
-                return c.a.a(context, pkg_a.c.f32f);
+                return pkg_c.a.a(context, pkg_a.c.f32f);
             }
             if (f(this.f1041b, i4)) {
                 return r0.d(context, pkg_a.a.f22w);
             }
             if (f(this.f1044e, i4)) {
-                return c.a.a(context, pkg_a.c.f29c);
+                return pkg_c.a.a(context, pkg_a.c.f29c);
             }
             if (f(this.f1045f, i4)) {
-                return c.a.a(context, pkg_a.c.f28b);
+                return pkg_c.a.a(context, pkg_a.c.f28b);
             }
             if (i4 == pkg_a.e.A) {
-                return c.a.a(context, pkg_a.c.f31e);
+                return pkg_c.a.a(context, pkg_a.c.f31e);
             }
             return null;
         }

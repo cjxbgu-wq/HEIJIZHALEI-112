@@ -31,6 +31,20 @@ import pkg_z.f;
 
 public class AppBarLayout extends LinearLayout implements CoordinatorLayout.b {
 
+    public AppBarLayout(Context context) {
+        this(context, null);
+    }
+
+    public AppBarLayout(Context context, AttributeSet attributeSet) {
+        this(context, attributeSet, 0);
+    }
+
+    public AppBarLayout(Context context, AttributeSet attributeSet, int i4) {
+        super(context, attributeSet, i4);
+        setOrientation(LinearLayout.VERTICAL);
+        setWillNotDraw(false);
+    }
+
     /* JADX INFO: renamed from: s, reason: collision with root package name */
     private static final int f2664s = j.f5036b;
 
@@ -123,7 +137,7 @@ public class AppBarLayout extends LinearLayout implements CoordinatorLayout.b {
 
             @Override // android.animation.ValueAnimator.AnimatorUpdateListener
             public void onAnimationUpdate(ValueAnimator valueAnimator) {
-                BaseBehavior.this.P(this.f2689a, this.f2690b, ((Integer) valueAnimator.getAnimatedValue()).intValue());
+                BaseBehavior.this.P(this.f2689a, (T) this.f2690b, ((Integer) valueAnimator.getAnimatedValue()).intValue());
             }
         }
 
@@ -161,7 +175,7 @@ public class AppBarLayout extends LinearLayout implements CoordinatorLayout.b {
              */
             @Override // z.f
             public boolean a(View view, f.a aVar) {
-                BaseBehavior.this.q(this.f2692a, this.f2693b, this.f2694c, 0, this.f2695d, new int[]{0, 0}, 1);
+                BaseBehavior.this.q(this.f2692a, (T) this.f2693b, this.f2694c, 0, this.f2695d, new int[]{0, 0}, 1);
                 return true;
             }
         }
@@ -337,7 +351,7 @@ public class AppBarLayout extends LinearLayout implements CoordinatorLayout.b {
                 View childAt = t4.getChildAt(i5);
                 int top = childAt.getTop();
                 int bottom = childAt.getBottom();
-                c cVar = (c) childAt.getLayoutParams();
+                AppBarLayout.c cVar = (AppBarLayout.c) childAt.getLayoutParams();
                 if (Y(cVar.a(), 32)) {
                     top -= ((LinearLayout.LayoutParams) cVar).topMargin;
                     bottom += ((LinearLayout.LayoutParams) cVar).bottomMargin;
@@ -356,7 +370,7 @@ public class AppBarLayout extends LinearLayout implements CoordinatorLayout.b {
             int topInset = 0;
             for (int i5 = 0; i5 < childCount; i5++) {
                 View childAt = t4.getChildAt(i5);
-                c cVar = (c) childAt.getLayoutParams();
+                AppBarLayout.c cVar = (AppBarLayout.c) childAt.getLayoutParams();
                 Interpolator interpolatorB = cVar.b();
                 if (iAbs >= childAt.getTop() && iAbs <= childAt.getBottom()) {
                     if (interpolatorB == null) {
@@ -399,7 +413,7 @@ public class AppBarLayout extends LinearLayout implements CoordinatorLayout.b {
             int iB0 = b0(t4, iM);
             if (iB0 >= 0) {
                 View childAt = t4.getChildAt(iB0);
-                c cVar = (c) childAt.getLayoutParams();
+                AppBarLayout.c cVar = (AppBarLayout.c) childAt.getLayoutParams();
                 int iA = cVar.a();
                 if ((iA & 17) == 17) {
                     int i4 = -childAt.getTop();
@@ -442,7 +456,7 @@ public class AppBarLayout extends LinearLayout implements CoordinatorLayout.b {
         private void s0(CoordinatorLayout coordinatorLayout, T t4, int i4, int i5, boolean z4) {
             View viewA0 = a0(t4, i4);
             if (viewA0 != null) {
-                int iA = ((c) viewA0.getLayoutParams()).a();
+                int iA = ((AppBarLayout.c) viewA0.getLayoutParams()).a();
                 boolean zR = false;
                 if ((iA & 1) != 0) {
                     int iU = p.u(viewA0);
@@ -1081,7 +1095,7 @@ public class AppBarLayout extends LinearLayout implements CoordinatorLayout.b {
         int i5 = 0;
         for (int childCount = getChildCount() - 1; childCount >= 0; childCount--) {
             View childAt = getChildAt(childCount);
-            c cVar = (c) childAt.getLayoutParams();
+            AppBarLayout.c cVar = (AppBarLayout.c) childAt.getLayoutParams();
             int measuredHeight = childAt.getMeasuredHeight();
             int i6 = cVar.f2705a;
             if ((i6 & 5) != 5) {
@@ -1124,7 +1138,7 @@ public class AppBarLayout extends LinearLayout implements CoordinatorLayout.b {
         int iU = 0;
         for (int i5 = 0; i5 < childCount; i5++) {
             View childAt = getChildAt(i5);
-            c cVar = (c) childAt.getLayoutParams();
+            AppBarLayout.c cVar = (AppBarLayout.c) childAt.getLayoutParams();
             int measuredHeight = childAt.getMeasuredHeight() + ((LinearLayout.LayoutParams) cVar).topMargin + ((LinearLayout.LayoutParams) cVar).bottomMargin;
             int i6 = cVar.f2705a;
             if ((i6 & 1) == 0) {
@@ -1188,7 +1202,7 @@ public class AppBarLayout extends LinearLayout implements CoordinatorLayout.b {
         int iU = 0;
         for (int i5 = 0; i5 < childCount; i5++) {
             View childAt = getChildAt(i5);
-            c cVar = (c) childAt.getLayoutParams();
+            AppBarLayout.c cVar = (AppBarLayout.c) childAt.getLayoutParams();
             int measuredHeight = childAt.getMeasuredHeight();
             int i6 = cVar.f2705a;
             if ((i6 & 1) == 0) {

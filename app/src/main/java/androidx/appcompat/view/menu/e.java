@@ -24,7 +24,7 @@ import java.util.List;
 import java.util.concurrent.CopyOnWriteArrayList;
 import pkg_y.q;
 
-public class e implements s.a {
+public class e implements pkg_s.a {
     private static final int[] A = {1, 4, 5, 3, 2, 0};
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */

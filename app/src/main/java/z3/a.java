@@ -35,7 +35,7 @@ public final class a {
     private static final List<String> f6696j = n.d("*");
 
     /* JADX INFO: renamed from: k, reason: collision with root package name */
-    private static final a f6697k = new a(0 == true ? 1 : 0, 0 == true ? 1 : 0, 3, 0 == true ? 1 : 0);
+    private static final a f6697k = new a(null, null, 3, null);
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
     private final y f6698a;
@@ -147,7 +147,7 @@ public final class a {
 
     /* JADX WARN: Multi-variable type inference failed */
     public a() {
-        this(null, 0 == true ? 1 : 0, 3, 0 == true ? 1 : 0);
+        this(null, null, 3, null);
     }
 
     public a(y yVar, j jVar) {
@@ -209,29 +209,29 @@ public final class a {
         }
         if (size <= 1) {
             str2 = null;
-            break;
-        }
-        byte[][] bArr3 = (byte[][]) bArr.clone();
-        int length = bArr3.length - 1;
-        int i6 = 0;
-        while (true) {
-            if (i6 >= length) {
-                str2 = null;
-                break;
+        } else {
+            byte[][] bArr3 = (byte[][]) bArr.clone();
+            int length = bArr3.length - 1;
+            int i6 = 0;
+            while (true) {
+                if (i6 >= length) {
+                    str2 = null;
+                    break;
+                }
+                bArr3[i6] = f6695i;
+                C0101a c0101a2 = f6693g;
+                byte[] bArr4 = this.f6702e;
+                if (bArr4 == null) {
+                    f.o("publicSuffixListBytes");
+                    bArr4 = null;
+                }
+                String strB2 = c0101a2.b(bArr4, bArr3, i6);
+                if (strB2 != null) {
+                    str2 = strB2;
+                    break;
+                }
+                i6++;
             }
-            bArr3[i6] = f6695i;
-            C0101a c0101a2 = f6693g;
-            byte[] bArr4 = this.f6702e;
-            if (bArr4 == null) {
-                f.o("publicSuffixListBytes");
-                bArr4 = null;
-            }
-            String strB2 = c0101a2.b(bArr4, bArr3, i6);
-            if (strB2 != null) {
-                str2 = strB2;
-                break;
-            }
-            i6++;
         }
         if (str2 != null) {
             int i7 = size - 1;

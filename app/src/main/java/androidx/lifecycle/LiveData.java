@@ -1,5 +1,8 @@
 package androidx.lifecycle;
 
+import java.util.Iterator;
+import java.util.Map;
+
 public abstract class LiveData<T> {
 
     /* JADX INFO: renamed from: j, reason: collision with root package name */
@@ -30,7 +33,7 @@ public abstract class LiveData<T> {
     private boolean f1687h;
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    private final Runnable f1688i;
+    private final Runnable f1688i = new a();
 
     class LifecycleBoundObserver extends LiveData<T>.b implements e {
 
@@ -48,10 +51,16 @@ public abstract class LiveData<T> {
 
         @Override // androidx.lifecycle.e
         public void d(g gVar, d.a aVar) {
-            if (this.f1689e.a().b() == d.b.DESTROYED) {
+            d.b bVarB = this.f1689e.a().b();
+            if (bVarB == d.b.DESTROYED) {
                 this.f1690f.f(this.f1692a);
-            } else {
+                return;
+            }
+            d.b bVar = null;
+            while (bVar != bVarB) {
+                bVar = bVarB;
                 h(j());
+                bVarB = this.f1689e.a().b();
             }
         }
 
@@ -63,6 +72,11 @@ public abstract class LiveData<T> {
         @Override // androidx.lifecycle.LiveData.b
         boolean j() {
             return this.f1689e.a().b().a(d.b.STARTED);
+        }
+
+        @Override // androidx.lifecycle.LiveData.b
+        boolean k(g gVar) {
+            return this.f1689e == gVar;
         }
     }
 
@@ -126,6 +140,21 @@ public abstract class LiveData<T> {
         }
 
         abstract boolean j();
+
+        boolean k(g gVar) {
+            return false;
+        }
+    }
+
+    private final class AlwaysActiveObserver extends LiveData<T>.b {
+        AlwaysActiveObserver(m<? super T> mVar) {
+            super(mVar);
+        }
+
+        @Override // androidx.lifecycle.LiveData.b
+        boolean j() {
+            return true;
+        }
     }
 
     public LiveData() {
@@ -133,7 +162,12 @@ public abstract class LiveData<T> {
         this.f1683d = obj;
         this.f1684e = obj;
         this.f1685f = -1;
-        this.f1688i = new a();
+    }
+
+    public LiveData(T t4) {
+        this();
+        this.f1683d = t4;
+        this.f1685f = 0;
     }
 
     private static void a(String str) {
@@ -204,5 +238,73 @@ public abstract class LiveData<T> {
         this.f1685f++;
         this.f1683d = t4;
         c(null);
+    }
+
+    public void observe(g gVar, m<? super T> mVar) {
+        a("observe");
+        if (gVar.a().b() == d.b.DESTROYED) {
+            return;
+        }
+        LifecycleBoundObserver lifecycleBoundObserver = new LifecycleBoundObserver(gVar, mVar);
+        LiveData<T>.b bVarPutIfAbsent = this.f1681b.putIfAbsent(mVar, lifecycleBoundObserver);
+        if (bVarPutIfAbsent != null && !bVarPutIfAbsent.k(gVar)) {
+            throw new IllegalArgumentException("Cannot add the same observer with different lifecycles");
+        }
+        if (bVarPutIfAbsent != null) {
+            return;
+        }
+        gVar.a().a(lifecycleBoundObserver);
+    }
+
+    public void observeForever(m<? super T> mVar) {
+        a("observeForever");
+        AlwaysActiveObserver alwaysActiveObserver = new AlwaysActiveObserver(mVar);
+        LiveData<T>.b bVarPutIfAbsent = this.f1681b.putIfAbsent(mVar, alwaysActiveObserver);
+        if (bVarPutIfAbsent instanceof LiveData.LifecycleBoundObserver) {
+            throw new IllegalArgumentException("Cannot add the same observer with different lifecycles");
+        }
+        if (bVarPutIfAbsent != null) {
+            return;
+        }
+        alwaysActiveObserver.h(true);
+    }
+
+    public void removeObservers(g gVar) {
+        a("removeObservers");
+        Iterator<Map.Entry<m<? super T>, LiveData<T>.b>> iterator = this.f1681b.iterator();
+        while (iterator.hasNext()) {
+            Map.Entry<m<? super T>, LiveData<T>.b> next = iterator.next();
+            if (next.getValue().k(gVar)) {
+                f(next.getKey());
+            }
+        }
+    }
+
+    protected void postValue(T t4) {
+        boolean z4;
+        synchronized (this.f1680a) {
+            z4 = this.f1684e == f1679j;
+            this.f1684e = t4;
+        }
+        if (!z4) {
+            return;
+        }
+        pkg_h.a.d().c(this.f1688i);
+    }
+
+    public T getValue() {
+        Object obj = this.f1683d;
+        if (obj != f1679j) {
+            return (T) obj;
+        }
+        return null;
+    }
+
+    public boolean hasObservers() {
+        return this.f1681b.size() > 0;
+    }
+
+    public boolean hasActiveObservers() {
+        return this.f1682c > 0;
     }
 }

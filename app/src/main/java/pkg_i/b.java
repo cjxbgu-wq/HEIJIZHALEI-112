@@ -308,6 +308,15 @@ public class b<K, V> implements Iterable<Map.Entry<K, V>> {
         return cVarC.f4106c;
     }
 
+    public V putIfAbsent(K k4, V v4) {
+        c<K, V> cVarC = c(k4);
+        if (cVarC != null) {
+            return cVarC.f4106c;
+        }
+        f(k4, v4);
+        return null;
+    }
+
     public int hashCode() {
         Iterator<Map.Entry<K, V>> it = iterator();
         int iHashCode = 0;

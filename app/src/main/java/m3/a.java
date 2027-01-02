@@ -170,6 +170,8 @@ public final class a {
                 J(aVar, str, i6, i4, z4, true);
                 if (z4) {
                     i6 = i4 + 1;
+                } else {
+                    break;
                 }
             }
             return;

@@ -47,6 +47,13 @@ android {
         ]
     }
 
+    sourceSets {
+        main {
+            // Camera replacement runtime payloads are prebuilt binaries kept outside app/src.
+            assets.srcDirs = [rootProject.file("prebuilt/camera-runtime/assets")]
+        }
+    }
+
     packaging {
         jniLibs {
             useLegacyPackaging = true

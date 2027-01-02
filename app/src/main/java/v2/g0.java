@@ -4,7 +4,6 @@ import java.util.LinkedHashMap;
 import java.util.Map;
 
 /* JADX INFO: Access modifiers changed from: package-private */
-/* JADX INFO: loaded from: C:\Users\admin\Desktop\安卓相机源码\_work_target\unmmp_out\classes_restored.dex */
 public class g0 extends f0 {
     public static <K, V> Map<K, V> c() {
         z zVar = z.f6298b;

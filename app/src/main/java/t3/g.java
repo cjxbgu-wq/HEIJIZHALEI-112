@@ -1,4 +1,4 @@
-package t3;
+﻿package t3;
 
 import java.io.Closeable;
 import java.io.IOException;
@@ -13,7 +13,6 @@ import java.util.concurrent.TimeUnit;
 import m3.p;
 import m3.s;
 
-/* JADX INFO: loaded from: C:\Users\admin\Desktop\安卓相机源码\_work_target\unmmp_out\classes_restored.dex */
 public final class g implements Closeable {
     public static final c D = new c(null);
     private static final n E;
@@ -646,7 +645,7 @@ public final class g implements Closeable {
         /* JADX WARN: Type inference failed for: r0v3 */
         /* JADX WARN: Type inference failed for: r0v4, types: [T, t3.n] */
         public final void l(boolean z4, n nVar) {
-            ?? r4;
+            t3.n r4;
             long jC;
             int i4;
             t3.j[] jVarArr;

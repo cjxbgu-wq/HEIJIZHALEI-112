@@ -2,7 +2,6 @@ package v2;
 
 import java.util.Set;
 
-/* JADX INFO: loaded from: C:\Users\admin\Desktop\安卓相机源码\_work_target\unmmp_out\classes_restored.dex */
 class k0 extends j0 {
     public static final <T> Set<T> b() {
         return a0.f6280b;

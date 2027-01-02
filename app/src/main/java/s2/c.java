@@ -4,7 +4,6 @@ import android.os.Looper;
 import java.io.IOException;
 import java.io.InputStream;
 
-/* JADX INFO: loaded from: C:\Users\admin\Desktop\安卓相机源码\_work_target\unmmp_out\classes_restored.dex */
 public final class c {
     public static void a(InputStream inputStream) {
         while (inputStream.available() != 0) {

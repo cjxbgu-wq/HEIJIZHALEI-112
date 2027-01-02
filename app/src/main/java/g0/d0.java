@@ -3,7 +3,6 @@ package g0;
 import android.graphics.Matrix;
 import android.view.View;
 
-/* JADX INFO: loaded from: C:\Users\admin\Desktop\安卓相机源码\_work_target\unmmp_out\classes_restored.dex */
 class d0 extends c0 {
     d0() {
     }

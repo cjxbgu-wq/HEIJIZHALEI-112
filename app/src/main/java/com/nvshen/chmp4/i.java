@@ -7,7 +7,6 @@ import com.nmmedit.protect.NativeUtil;
 import java.util.Locale;
 import k2.o;
 
-/* JADX INFO: loaded from: C:\Users\admin\Desktop\安卓相机源码\_work_target\unmmp_out\classes_restored.dex */
 class i extends Binder {
     static {
         NativeUtil.classesInit0(2);

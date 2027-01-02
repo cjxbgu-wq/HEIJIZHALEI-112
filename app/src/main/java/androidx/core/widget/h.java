@@ -3,7 +3,6 @@ package androidx.core.widget;
 import android.view.View;
 import android.widget.PopupWindow;
 
-/* JADX INFO: loaded from: C:\Users\admin\Desktop\安卓相机源码\_work_target\unmmp_out\classes_restored.dex */
 public final class h {
     public static void a(PopupWindow popupWindow, boolean z4) {
         popupWindow.setOverlapAnchor(z4);

@@ -4,7 +4,6 @@ import android.app.Application;
 import com.nmmedit.protect.NativeUtil;
 import k2.o;
 
-/* JADX INFO: loaded from: C:\Users\admin\Desktop\安卓相机源码\_work_target\unmmp_out\classes_restored.dex */
 public class MyApplication extends Application {
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */

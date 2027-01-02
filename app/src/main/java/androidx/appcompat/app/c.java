@@ -15,7 +15,6 @@ import android.view.ViewGroup;
 import android.view.Window;
 import androidx.appcompat.widget.b1;
 
-/* JADX INFO: loaded from: C:\Users\admin\Desktop\安卓相机源码\_work_target\unmmp_out\classes_restored.dex */
 public class c extends androidx.fragment.app.d implements b.a, n.g.a {
 
     /* JADX INFO: renamed from: s, reason: collision with root package name */

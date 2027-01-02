@@ -5,7 +5,6 @@ import android.view.View;
 import android.view.ViewParent;
 import android.view.accessibility.AccessibilityEvent;
 
-/* JADX INFO: loaded from: C:\Users\admin\Desktop\安卓相机源码\_work_target\unmmp_out\classes_restored.dex */
 public final class s {
     public static boolean a(ViewParent viewParent, View view, float f4, float f5, boolean z4) {
         try {

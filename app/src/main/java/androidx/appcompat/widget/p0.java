@@ -22,7 +22,6 @@ import android.widget.Spinner;
 import android.widget.SpinnerAdapter;
 import android.widget.TextView;
 
-/* JADX INFO: loaded from: C:\Users\admin\Desktop\安卓相机源码\_work_target\unmmp_out\classes_restored.dex */
 public class p0 extends HorizontalScrollView implements AdapterView.OnItemSelectedListener {
 
     /* JADX INFO: renamed from: k, reason: collision with root package name */

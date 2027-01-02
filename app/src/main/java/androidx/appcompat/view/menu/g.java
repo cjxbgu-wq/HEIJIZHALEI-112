@@ -20,7 +20,6 @@ import android.view.ViewDebug;
 import android.view.ViewGroup;
 import android.widget.LinearLayout;
 
-/* JADX INFO: loaded from: C:\Users\admin\Desktop\安卓相机源码\_work_target\unmmp_out\classes_restored.dex */
 public final class g implements s.b {
     private View A;
     private y.b B;

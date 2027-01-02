@@ -7,7 +7,6 @@ import java.util.List;
 import java.util.ListIterator;
 import java.util.RandomAccess;
 
-/* JADX INFO: loaded from: C:\Users\admin\Desktop\安卓相机源码\_work_target\unmmp_out\classes_restored.dex */
 public final class y implements List, Serializable, RandomAccess, f3.a {
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */

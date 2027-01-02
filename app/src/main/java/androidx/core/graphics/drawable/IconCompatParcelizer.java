@@ -4,7 +4,6 @@ import android.content.res.ColorStateList;
 import android.os.Parcelable;
 import androidx.versionedparcelable.a;
 
-/* JADX INFO: loaded from: C:\Users\admin\Desktop\安卓相机源码\_work_target\unmmp_out\classes_restored.dex */
 public class IconCompatParcelizer {
     public static IconCompat read(a aVar) {
         IconCompat iconCompat = new IconCompat();

@@ -7,7 +7,6 @@ import android.view.View;
 import android.view.ViewParent;
 import y.p;
 
-/* JADX INFO: loaded from: C:\Users\admin\Desktop\安卓相机源码\_work_target\unmmp_out\classes_restored.dex */
 public class j {
     public static float a(Context context, int i4) {
         return TypedValue.applyDimension(1, i4, context.getResources().getDisplayMetrics());

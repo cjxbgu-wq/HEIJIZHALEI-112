@@ -6,7 +6,6 @@ import android.os.Parcel;
 import android.os.Parcelable;
 import android.util.Log;
 
-/* JADX INFO: loaded from: C:\Users\admin\Desktop\安卓相机源码\_work_target\unmmp_out\classes_restored.dex */
 @SuppressLint({"BanParcelableUsage"})
 final class m implements Parcelable {
     public static final Parcelable.Creator<m> CREATOR = new a();

@@ -34,7 +34,6 @@ import q2.l;
 import q2.m;
 import q2.n;
 
-/* JADX INFO: loaded from: C:\Users\admin\Desktop\安卓相机源码\_work_target\unmmp_out\classes_restored.dex */
 public class a extends ViewGroup {
     private static final String B = a.class.getSimpleName();
     private final f A;

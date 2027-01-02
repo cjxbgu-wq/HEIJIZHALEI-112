@@ -7,7 +7,6 @@ import android.util.AttributeSet;
 import android.view.View;
 import androidx.appcompat.widget.z;
 
-/* JADX INFO: loaded from: C:\Users\admin\Desktop\安卓相机源码\_work_target\unmmp_out\classes_restored.dex */
 @SuppressLint({"Instantiatable"})
 class BadgeTextView extends z {
 

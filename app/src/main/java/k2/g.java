@@ -4,7 +4,6 @@ import android.os.Handler;
 import android.os.Message;
 import android.view.WindowManager;
 
-/* JADX INFO: loaded from: C:\Users\admin\Desktop\安卓相机源码\_work_target\unmmp_out\classes_restored.dex */
 final class g extends Handler {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */

@@ -1,6 +1,5 @@
 package m0;
 
-/* JADX INFO: loaded from: C:\Users\admin\Desktop\安卓相机源码\_work_target\unmmp_out\classes_restored.dex */
 public final class b {
     public static final int A = 2130969174;
     public static final int B = 2130969204;

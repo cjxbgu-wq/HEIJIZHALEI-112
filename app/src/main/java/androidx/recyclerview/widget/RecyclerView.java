@@ -42,7 +42,6 @@ import java.util.ArrayList;
 import java.util.Collections;
 import java.util.List;
 
-/* JADX INFO: loaded from: C:\Users\admin\Desktop\安卓相机源码\_work_target\unmmp_out\classes_restored.dex */
 public class RecyclerView extends ViewGroup implements y.i {
     static final boolean DEBUG = false;
     static final int DEFAULT_ORIENTATION = 1;

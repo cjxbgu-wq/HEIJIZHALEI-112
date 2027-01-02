@@ -15,7 +15,6 @@ import java.util.Arrays;
 import java.util.BitSet;
 import java.util.List;
 
-/* JADX INFO: loaded from: C:\Users\admin\Desktop\安卓相机源码\_work_target\unmmp_out\classes_restored.dex */
 public class StaggeredGridLayoutManager extends RecyclerView.o implements RecyclerView.z.b {
     private BitSet B;
     private boolean G;
@@ -1277,7 +1276,7 @@ public class StaggeredGridLayoutManager extends RecyclerView.o implements Recycl
         int i6;
         int i7;
         boolean z4;
-        ?? r9 = 0;
+        int r9 = 0;
         this.B.set(0, this.f1901s, true);
         if (this.f1907y.f2063i) {
             i4 = fVar.f2059e == 1 ? Integer.MAX_VALUE : RecyclerView.UNDEFINED_DURATION;
@@ -1287,13 +1286,13 @@ public class StaggeredGridLayoutManager extends RecyclerView.o implements Recycl
         int i8 = i4;
         K2(fVar.f2059e, i8);
         int i9 = this.A ? this.f1903u.i() : this.f1903u.m();
-        ?? r4 = false;
+        boolean r4 = false;
         while (fVar.a(a0Var) && (this.f1907y.f2063i || !this.B.isEmpty())) {
             View viewB = fVar.b(vVar);
             c cVar = (c) viewB.getLayoutParams();
             int iA = cVar.a();
             int iG = this.E.g(iA);
-            ?? r5 = iG == -1 ? 1 : r9;
+            int r5 = iG == -1 ? 1 : r9;
             if (r5 != 0) {
                 fVarP2 = cVar.f1918f ? this.f1902t[r9] : p2(fVar);
                 this.E.n(iA, fVarP2);
@@ -1307,7 +1306,7 @@ public class StaggeredGridLayoutManager extends RecyclerView.o implements Recycl
             } else {
                 e(viewB, r9);
             }
-            v2(viewB, cVar, r9);
+            v2(viewB, cVar, r9 != 0);
             if (fVar.f2059e == 1) {
                 int iL3 = cVar.f1918f ? l2(i9) : fVar2.l(i9);
                 int iE4 = this.f1903u.e(viewB) + iL3;
@@ -1378,10 +1377,10 @@ public class StaggeredGridLayoutManager extends RecyclerView.o implements Recycl
                 z4 = false;
                 this.B.set(fVar2.f1939e, false);
             }
-            r9 = z4;
+            r9 = z4 ? 1 : 0;
             r4 = true;
         }
-        ?? r6 = r9;
+        boolean r6 = r9 != 0;
         if (r4 == false) {
             A2(vVar, this.f1907y);
         }

@@ -25,7 +25,6 @@ import m0.j;
 import n0.h;
 import y.p;
 
-/* JADX INFO: loaded from: C:\Users\admin\Desktop\安卓相机源码\_work_target\unmmp_out\classes_restored.dex */
 public class FloatingActionButton extends k implements v0.a, n, CoordinatorLayout.b {
 
     /* JADX INFO: renamed from: q, reason: collision with root package name */

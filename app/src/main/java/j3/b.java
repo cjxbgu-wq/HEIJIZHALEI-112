@@ -1,7 +1,6 @@
 package j3;
 
 /* JADX INFO: Access modifiers changed from: package-private */
-/* JADX INFO: loaded from: C:\Users\admin\Desktop\安卓相机源码\_work_target\unmmp_out\classes_restored.dex */
 public class b {
     public static int a(int i4) {
         if (new g3.f(2, 36).f(i4)) {

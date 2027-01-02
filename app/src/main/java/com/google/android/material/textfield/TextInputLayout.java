@@ -40,7 +40,6 @@ import java.util.LinkedHashSet;
 import m0.j;
 import y.p;
 
-/* JADX INFO: loaded from: C:\Users\admin\Desktop\安卓相机源码\_work_target\unmmp_out\classes_restored.dex */
 public class TextInputLayout extends LinearLayout {
     private static final int I0 = j.f5040f;
     private CharSequence A;
@@ -424,7 +423,7 @@ public class TextInputLayout extends LinearLayout {
     /* JADX WARN: Type inference failed for: r2v40, types: [boolean, int] */
     /* JADX WARN: Type inference failed for: r2v74 */
     public TextInputLayout(Context context, AttributeSet attributeSet, int i4) {
-        ?? r4;
+        int r4 = 0;
         int colorForState;
         int i5 = I0;
         super(e1.a.c(context, attributeSet, i4, i5), attributeSet, i4);
@@ -549,10 +548,10 @@ public class TextInputLayout extends LinearLayout {
         }
         int iN = w0VarI.n(i8, r4);
         CharSequence charSequenceP = w0VarI.p(m0.k.W3);
-        boolean zA = w0VarI.a(m0.k.X3, r4);
+        boolean zA = w0VarI.a(m0.k.X3, r4 != 0);
         LayoutInflater layoutInflaterFrom = LayoutInflater.from(getContext());
         int i14 = m0.h.f5015b;
-        CheckableImageButton checkableImageButton = (CheckableImageButton) layoutInflaterFrom.inflate(i14, linearLayout2, (boolean) r4);
+        CheckableImageButton checkableImageButton = (CheckableImageButton) layoutInflaterFrom.inflate(i14, linearLayout2, r4 != 0);
         this.f3237p0 = checkableImageButton;
         checkableImageButton.setVisibility(8);
         int i15 = m0.k.Y3;

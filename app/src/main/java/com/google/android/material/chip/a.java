@@ -31,7 +31,6 @@ import y0.c;
 import y0.d;
 import z0.b;
 
-/* JADX INFO: loaded from: C:\Users\admin\Desktop\安卓相机源码\_work_target\unmmp_out\classes_restored.dex */
 public class a extends g implements Drawable.Callback, h.b {
     private static final int[] I0 = {R.attr.state_enabled};
     private static final ShapeDrawable J0 = new ShapeDrawable(new OvalShape());

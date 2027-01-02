@@ -11,7 +11,6 @@ import android.view.accessibility.AccessibilityEvent;
 import android.view.accessibility.AccessibilityNodeInfo;
 import android.widget.Button;
 
-/* JADX INFO: loaded from: C:\Users\admin\Desktop\安卓相机源码\_work_target\unmmp_out\classes_restored.dex */
 public class f extends Button implements androidx.core.widget.b {
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */

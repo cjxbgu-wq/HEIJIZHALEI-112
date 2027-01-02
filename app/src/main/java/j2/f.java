@@ -6,7 +6,6 @@ import android.content.Intent;
 import android.provider.Settings;
 import android.text.TextUtils;
 
-/* JADX INFO: loaded from: C:\Users\admin\Desktop\安卓相机源码\_work_target\unmmp_out\classes_restored.dex */
 final class f {
     static Intent a(Context context) {
         a.d dVar;

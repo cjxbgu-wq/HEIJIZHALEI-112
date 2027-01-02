@@ -8,7 +8,6 @@ import androidx.coordinatorlayout.widget.CoordinatorLayout;
 import y.p;
 import z.f;
 
-/* JADX INFO: loaded from: C:\Users\admin\Desktop\安卓相机源码\_work_target\unmmp_out\classes_restored.dex */
 public class SwipeDismissBehavior<V extends View> extends CoordinatorLayout.c<V> {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */

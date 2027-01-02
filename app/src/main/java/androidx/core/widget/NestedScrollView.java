@@ -32,7 +32,6 @@ import y.l;
 import y.m;
 import y.p;
 
-/* JADX INFO: loaded from: C:\Users\admin\Desktop\安卓相机源码\_work_target\unmmp_out\classes_restored.dex */
 public class NestedScrollView extends FrameLayout implements l, y.i {
     private static final a B = new a();
     private static final int[] C = {R.attr.fillViewport};

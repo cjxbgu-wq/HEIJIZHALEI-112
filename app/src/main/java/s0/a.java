@@ -6,7 +6,6 @@ import android.util.TypedValue;
 import android.view.View;
 import y0.b;
 
-/* JADX INFO: loaded from: C:\Users\admin\Desktop\安卓相机源码\_work_target\unmmp_out\classes_restored.dex */
 public class a {
     public static int a(Context context, int i4, int i5) {
         TypedValue typedValueA = b.a(context, i4);

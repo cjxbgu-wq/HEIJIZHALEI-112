@@ -18,7 +18,6 @@ import android.widget.ImageView;
 import android.widget.TextView;
 import n2.e;
 
-/* JADX INFO: loaded from: C:\Users\admin\Desktop\安卓相机源码\_work_target\unmmp_out\classes_restored.dex */
 public class e<X extends e<?>> implements Runnable, f.a {
 
     /* JADX INFO: renamed from: m, reason: collision with root package name */

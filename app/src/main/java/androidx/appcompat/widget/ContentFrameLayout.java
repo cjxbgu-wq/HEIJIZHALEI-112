@@ -8,7 +8,6 @@ import android.util.TypedValue;
 import android.view.View;
 import android.widget.FrameLayout;
 
-/* JADX INFO: loaded from: C:\Users\admin\Desktop\安卓相机源码\_work_target\unmmp_out\classes_restored.dex */
 public class ContentFrameLayout extends FrameLayout {
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */

@@ -1,6 +1,5 @@
 package x1;
 
-/* JADX INFO: loaded from: C:\Users\admin\Desktop\安卓相机源码\_work_target\unmmp_out\classes_restored.dex */
 public final class f {
     private static int a(int i4, int i5) {
         int i6 = i4 - i5;

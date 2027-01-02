@@ -4,7 +4,6 @@ import android.content.Context;
 import android.os.Process;
 import n.c;
 
-/* JADX INFO: loaded from: C:\Users\admin\Desktop\安卓相机源码\_work_target\unmmp_out\classes_restored.dex */
 public final class b {
     public static int a(Context context, String str, int i4, int i5, String str2) {
         if (context.checkPermission(str, i4, i5) == -1) {

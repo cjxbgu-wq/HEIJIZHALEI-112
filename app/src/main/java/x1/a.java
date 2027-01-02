@@ -4,7 +4,6 @@ import androidx.recyclerview.widget.RecyclerView;
 import g1.m;
 import w1.r;
 
-/* JADX INFO: loaded from: C:\Users\admin\Desktop\安卓相机源码\_work_target\unmmp_out\classes_restored.dex */
 public abstract class a extends r {
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */

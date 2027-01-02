@@ -12,7 +12,6 @@ import java.io.ByteArrayOutputStream;
 import java.lang.reflect.InvocationTargetException;
 import java.nio.charset.Charset;
 
-/* JADX INFO: loaded from: C:\Users\admin\Desktop\安卓相机源码\_work_target\unmmp_out\classes_restored.dex */
 public class IconCompat extends CustomVersionedParcelable {
 
     /* JADX INFO: renamed from: j, reason: collision with root package name */

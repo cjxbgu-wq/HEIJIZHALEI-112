@@ -4,7 +4,6 @@ import android.graphics.Canvas;
 import android.graphics.drawable.Drawable;
 import q0.d;
 
-/* JADX INFO: loaded from: C:\Users\admin\Desktop\安卓相机源码\_work_target\unmmp_out\classes_restored.dex */
 public class a extends com.google.android.material.card.a implements d {
     @Override // q0.d
     public void a() {

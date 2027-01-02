@@ -3,7 +3,6 @@ package b4;
 import java.io.Closeable;
 import java.util.concurrent.locks.ReentrantLock;
 
-/* JADX INFO: loaded from: C:\Users\admin\Desktop\安卓相机源码\_work_target\unmmp_out\classes_restored.dex */
 public abstract class h implements Closeable {
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */

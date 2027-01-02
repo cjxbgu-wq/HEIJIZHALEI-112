@@ -11,7 +11,6 @@ import android.os.CancellationSignal;
 import android.os.ParcelFileDescriptor;
 import java.io.IOException;
 
-/* JADX INFO: loaded from: C:\Users\admin\Desktop\安卓相机源码\_work_target\unmmp_out\classes_restored.dex */
 public class g extends h {
     @Override // q.h
     public Typeface a(Context context, p.a.b bVar, Resources resources, int i4) {

@@ -2,7 +2,6 @@ package x2;
 
 import java.util.Comparator;
 
-/* JADX INFO: loaded from: C:\Users\admin\Desktop\安卓相机源码\_work_target\unmmp_out\classes_restored.dex */
 final class f implements Comparator<Comparable<? super Object>> {
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */

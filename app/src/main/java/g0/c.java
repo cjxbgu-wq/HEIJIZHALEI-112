@@ -16,7 +16,6 @@ import android.view.View;
 import android.view.ViewGroup;
 import java.util.Map;
 
-/* JADX INFO: loaded from: C:\Users\admin\Desktop\安卓相机源码\_work_target\unmmp_out\classes_restored.dex */
 public class c extends l {
     private static final String[] N = {"android:changeBounds:bounds", "android:changeBounds:clip", "android:changeBounds:parent", "android:changeBounds:windowX", "android:changeBounds:windowY"};
     private static final Property<Drawable, PointF> O = new b(PointF.class, "boundsOrigin");

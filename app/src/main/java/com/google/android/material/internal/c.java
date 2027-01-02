@@ -7,7 +7,6 @@ import android.view.View;
 import android.view.ViewGroup;
 import y.p;
 
-/* JADX INFO: loaded from: C:\Users\admin\Desktop\安卓相机源码\_work_target\unmmp_out\classes_restored.dex */
 public class c extends ViewGroup {
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */

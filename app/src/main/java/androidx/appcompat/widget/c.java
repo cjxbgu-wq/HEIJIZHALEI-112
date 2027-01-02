@@ -11,7 +11,6 @@ import android.view.ViewGroup;
 import androidx.appcompat.view.menu.ActionMenuItemView;
 import java.util.ArrayList;
 
-/* JADX INFO: loaded from: C:\Users\admin\Desktop\安卓相机源码\_work_target\unmmp_out\classes_restored.dex */
 class c extends androidx.appcompat.view.menu.a implements y.b.a {
     a A;
     RunnableC0008c B;
@@ -382,11 +381,11 @@ class c extends androidx.appcompat.view.menu.a implements y.b.a {
         int size;
         int i4;
         int iL;
-        ?? r4;
+        boolean r4 = false;
         c cVar = this;
         androidx.appcompat.view.menu.e eVar = cVar.f579d;
         View view = null;
-        ?? r5 = 0;
+        int r5 = 0;
         if (eVar != null) {
             arrayListE = eVar.E();
             size = arrayListE.size();
@@ -430,7 +429,7 @@ class c extends androidx.appcompat.view.menu.a implements y.b.a {
         }
         int i12 = 0;
         int i13 = 0;
-        ?? r6 = cVar;
+        c r6 = cVar;
         while (i12 < size) {
             androidx.appcompat.view.menu.g gVar2 = arrayListE.get(i12);
             if (gVar2.o()) {
@@ -450,7 +449,7 @@ class c extends androidx.appcompat.view.menu.a implements y.b.a {
                     sparseBooleanArray.put(groupId, true);
                 }
                 gVar2.u(true);
-                r4 = r5;
+                r4 = r5 != 0;
             } else if (gVar2.n()) {
                 int groupId2 = gVar2.getGroupId();
                 boolean z5 = sparseBooleanArray.get(groupId2);
@@ -493,13 +492,13 @@ class c extends androidx.appcompat.view.menu.a implements y.b.a {
                     i10--;
                 }
                 gVar2.u(z6);
-                r4 = 0;
+                r4 = false;
             } else {
-                r4 = r5;
+                r4 = r5 != 0;
                 gVar2.u(r4);
             }
             i12++;
-            r5 = r4;
+            r5 = r4 ? 1 : 0;
             size = size;
             view = null;
             r6 = this;

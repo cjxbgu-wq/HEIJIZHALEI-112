@@ -3,7 +3,6 @@ package b1;
 import android.graphics.drawable.Drawable;
 import android.view.View;
 
-/* JADX INFO: loaded from: C:\Users\admin\Desktop\安卓相机源码\_work_target\unmmp_out\classes_restored.dex */
 public class h {
     static d a(int i4) {
         if (i4 != 0) {

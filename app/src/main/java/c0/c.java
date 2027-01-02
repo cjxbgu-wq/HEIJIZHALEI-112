@@ -12,7 +12,6 @@ import android.widget.OverScroller;
 import java.util.Arrays;
 import y.p;
 
-/* JADX INFO: loaded from: C:\Users\admin\Desktop\安卓相机源码\_work_target\unmmp_out\classes_restored.dex */
 public class c {
 
     /* JADX INFO: renamed from: w, reason: collision with root package name */
@@ -190,28 +189,19 @@ public class c {
     	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.visit(FixTypesVisitor.java:94)
      */
     private void B(float f4, float f5, int i4) {
-        int i5;
-        boolean zC = c(f4, f5, i4, 1);
-        ?? r4 = zC;
+        int flags = c(f4, f5, i4, 1) ? 1 : 0;
         if (c(f5, f4, i4, 4)) {
-            r4 = (zC ? 1 : 0) | 4;
+            flags |= 4;
         }
-        ?? r5 = r4;
         if (c(f4, f5, i4, 2)) {
-            r5 = (r4 == true ? 1 : 0) | 2;
+            flags |= 2;
         }
-        ?? r6 = r5;
         if (c(f5, f4, i4, 8)) {
-            i5 = (r5 == true ? 1 : 0) | 8;
+            flags |= 8;
         }
-        if (r6 == 0) {
-            r6 = i5;
-            return;
-        }
-        r6 = i5;
         int[] iArr = this.f2429i;
-        iArr[i4] = (iArr[i4] | r6) == true ? 1 : 0;
-        this.f2438r.f(r6, i4);
+        iArr[i4] = iArr[i4] | flags;
+        this.f2438r.f(flags, i4);
     }
 
     private void C(float f4, float f5, int i4) {

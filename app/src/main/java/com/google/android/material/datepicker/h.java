@@ -4,7 +4,6 @@ import android.R;
 import android.content.Context;
 import android.content.res.TypedArray;
 
-/* JADX INFO: loaded from: C:\Users\admin\Desktop\安卓相机源码\_work_target\unmmp_out\classes_restored.dex */
 public final class h<S> extends androidx.fragment.app.c {
 
     /* JADX INFO: renamed from: k0, reason: collision with root package name */

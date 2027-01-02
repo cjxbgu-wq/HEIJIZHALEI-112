@@ -2,7 +2,6 @@ package androidx.recyclerview.widget;
 
 import android.view.View;
 
-/* JADX INFO: loaded from: C:\Users\admin\Desktop\安卓相机源码\_work_target\unmmp_out\classes_restored.dex */
 class l {
     static int a(RecyclerView.a0 a0Var, j jVar, View view, View view2, RecyclerView.o oVar, boolean z4) {
         if (oVar.J() == 0 || a0Var.b() == 0 || view == null || view2 == null) {

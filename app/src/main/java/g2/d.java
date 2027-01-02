@@ -6,7 +6,6 @@ import java.util.Collection;
 import java.util.Map;
 import n1.l;
 
-/* JADX INFO: loaded from: C:\Users\admin\Desktop\安卓相机源码\_work_target\unmmp_out\classes_restored.dex */
 final class d {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
@@ -88,14 +87,14 @@ final class d {
     /* JADX WARN: Type inference failed for: r13v8 */
     /* JADX WARN: Type inference failed for: r13v9 */
     static n1.e a(byte[] bArr, j jVar, f fVar, Map<g1.e, ?> map) throws g1.h {
-        ?? r13;
+        boolean r13 = false;
         ArrayList arrayList;
         String string;
         n1.c cVar = new n1.c(bArr);
         StringBuilder sb = new StringBuilder(50);
         int i4 = 1;
         ArrayList arrayList2 = new ArrayList(1);
-        ?? r14 = 0;
+        boolean r14 = false;
         int i5 = -1;
         int iD = -1;
         n1.d dVarB = null;
@@ -103,7 +102,7 @@ final class d {
             try {
                 h hVarA = cVar.a() < 4 ? h.TERMINATOR : h.a(cVar.d(4));
                 int[] iArr = a.f3998a;
-                ?? r15 = r14;
+                boolean r15 = r14;
                 switch (iArr[hVarA.ordinal()]) {
                     case 5:
                         r13 = r15;
@@ -126,7 +125,7 @@ final class d {
                         break;
                     case 6:
                     case 7:
-                        r15 = i4;
+                        r15 = i4 != 0;
                         r13 = r15;
                         if (hVarA == h.TERMINATOR) {
                             String string3 = sb.toString();

@@ -15,7 +15,6 @@ import android.view.View;
 import android.widget.FrameLayout;
 import java.lang.reflect.Method;
 
-/* JADX INFO: loaded from: C:\Users\admin\Desktop\安卓相机源码\_work_target\unmmp_out\classes_restored.dex */
 public class c extends g.b implements MenuItem {
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */

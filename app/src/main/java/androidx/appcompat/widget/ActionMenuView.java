@@ -15,7 +15,6 @@ import android.view.accessibility.AccessibilityEvent;
 import androidx.appcompat.view.menu.ActionMenuItemView;
 import androidx.recyclerview.widget.RecyclerView;
 
-/* JADX INFO: loaded from: C:\Users\admin\Desktop\安卓相机源码\_work_target\unmmp_out\classes_restored.dex */
 public class ActionMenuView extends i0 implements androidx.appcompat.view.menu.e.b, androidx.appcompat.view.menu.k {
     private int A;
     e B;
@@ -184,7 +183,7 @@ public class ActionMenuView extends i0 implements androidx.appcompat.view.menu.e
         int i6;
         int i7;
         boolean z5;
-        ?? r14;
+        int r14;
         int mode = View.MeasureSpec.getMode(i5);
         int size = View.MeasureSpec.getSize(i4);
         int size2 = View.MeasureSpec.getSize(i5);
@@ -222,10 +221,10 @@ public class ActionMenuView extends i0 implements androidx.appcompat.view.menu.e
                     r14 = 0;
                 }
                 c cVar = (c) childAt.getLayoutParams();
-                cVar.f798h = r14;
+                cVar.f798h = r14 != 0;
                 cVar.f795e = r14;
                 cVar.f794d = r14;
-                cVar.f796f = r14;
+                cVar.f796f = r14 != 0;
                 ((ViewGroup.MarginLayoutParams) cVar).leftMargin = r14;
                 ((ViewGroup.MarginLayoutParams) cVar).rightMargin = r14;
                 cVar.f797g = z7 && ((ActionMenuItemView) childAt).f();

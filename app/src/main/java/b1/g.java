@@ -22,7 +22,6 @@ import android.util.AttributeSet;
 import android.util.Log;
 import java.util.BitSet;
 
-/* JADX INFO: loaded from: C:\Users\admin\Desktop\安卓相机源码\_work_target\unmmp_out\classes_restored.dex */
 public class g extends Drawable implements n {
 
     /* JADX INFO: renamed from: x, reason: collision with root package name */

@@ -1,6 +1,5 @@
 package z2;
 
-/* JADX INFO: loaded from: C:\Users\admin\Desktop\安卓相机源码\_work_target\unmmp_out\classes_restored.dex */
 public final class c {
     private static final int a(int i4, int i5, int i6) {
         return e(e(i4, i6) - e(i5, i6), i6);

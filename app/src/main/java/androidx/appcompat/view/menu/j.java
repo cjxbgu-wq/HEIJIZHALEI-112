@@ -2,7 +2,6 @@ package androidx.appcompat.view.menu;
 
 import android.content.Context;
 
-/* JADX INFO: loaded from: C:\Users\admin\Desktop\安卓相机源码\_work_target\unmmp_out\classes_restored.dex */
 public interface j {
 
     public interface a {

@@ -12,7 +12,6 @@ import androidx.lifecycle.s;
 import androidx.savedstate.SavedStateRegistry;
 import n.d;
 
-/* JADX INFO: loaded from: C:\Users\admin\Desktop\安卓相机源码\_work_target\unmmp_out\classes_restored.dex */
 public class ComponentActivity extends d implements s, androidx.savedstate.b, c {
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */

@@ -16,7 +16,6 @@ import java.util.List;
 import n0.b;
 import n0.i;
 
-/* JADX INFO: loaded from: C:\Users\admin\Desktop\安卓相机源码\_work_target\unmmp_out\classes_restored.dex */
 public class FabTransformationScrimBehavior extends ExpandableTransformationBehavior {
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */

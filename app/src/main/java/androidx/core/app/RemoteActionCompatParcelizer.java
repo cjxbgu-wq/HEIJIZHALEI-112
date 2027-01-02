@@ -4,7 +4,6 @@ import android.app.PendingIntent;
 import androidx.core.graphics.drawable.IconCompat;
 import androidx.versionedparcelable.a;
 
-/* JADX INFO: loaded from: C:\Users\admin\Desktop\安卓相机源码\_work_target\unmmp_out\classes_restored.dex */
 public class RemoteActionCompatParcelizer {
     public static RemoteActionCompat read(a aVar) {
         RemoteActionCompat remoteActionCompat = new RemoteActionCompat();

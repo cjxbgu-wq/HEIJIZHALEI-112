@@ -1,6 +1,5 @@
 package b4;
 
-/* JADX INFO: loaded from: C:\Users\admin\Desktop\安卓相机源码\_work_target\unmmp_out\classes_restored.dex */
 public abstract class l implements g0 {
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */

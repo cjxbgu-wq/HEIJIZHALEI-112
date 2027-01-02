@@ -8,7 +8,6 @@ import androidx.coordinatorlayout.widget.CoordinatorLayout;
 import java.util.List;
 import y.p;
 
-/* JADX INFO: loaded from: C:\Users\admin\Desktop\安卓相机源码\_work_target\unmmp_out\classes_restored.dex */
 public abstract class ExpandableBehavior extends CoordinatorLayout.c<View> {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */

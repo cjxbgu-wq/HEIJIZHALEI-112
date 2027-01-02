@@ -7,7 +7,6 @@ import android.graphics.drawable.Drawable;
 import android.util.TypedValue;
 import androidx.appcompat.widget.w0;
 
-/* JADX INFO: loaded from: C:\Users\admin\Desktop\安卓相机源码\_work_target\unmmp_out\classes_restored.dex */
 public class c {
     public static ColorStateList a(Context context, TypedArray typedArray, int i4) {
         int resourceId;

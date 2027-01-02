@@ -27,7 +27,6 @@ import m0.j;
 import n0.k;
 import y.p;
 
-/* JADX INFO: loaded from: C:\Users\admin\Desktop\安卓相机源码\_work_target\unmmp_out\classes_restored.dex */
 public class BottomAppBar extends Toolbar implements CoordinatorLayout.b {
 
     /* JADX INFO: renamed from: j0, reason: collision with root package name */

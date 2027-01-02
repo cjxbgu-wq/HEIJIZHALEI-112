@@ -5,7 +5,6 @@ import android.os.Looper;
 import android.os.Message;
 import java.lang.ref.WeakReference;
 
-/* JADX INFO: loaded from: C:\Users\admin\Desktop\安卓相机源码\_work_target\unmmp_out\classes_restored.dex */
 class e {
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */

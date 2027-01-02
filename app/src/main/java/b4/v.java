@@ -1,6 +1,5 @@
 package b4;
 
-/* JADX INFO: loaded from: C:\Users\admin\Desktop\安卓相机源码\_work_target\unmmp_out\classes_restored.dex */
 final /* synthetic */ class v {
     public static final e a(e0 e0Var) {
         e3.f.e(e0Var, "<this>");

@@ -6,7 +6,6 @@ import android.os.Build;
 import android.util.Property;
 import android.view.View;
 
-/* JADX INFO: loaded from: C:\Users\admin\Desktop\安卓相机源码\_work_target\unmmp_out\classes_restored.dex */
 class y {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */

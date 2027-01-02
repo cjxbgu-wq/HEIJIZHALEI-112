@@ -43,7 +43,6 @@ import y.p;
 import y0.d;
 import y0.f;
 
-/* JADX INFO: loaded from: C:\Users\admin\Desktop\安卓相机源码\_work_target\unmmp_out\classes_restored.dex */
 public class Chip extends g implements com.google.android.material.chip.a.InterfaceC0027a, n {
 
     /* JADX INFO: renamed from: u, reason: collision with root package name */
@@ -343,7 +342,7 @@ public class Chip extends g implements com.google.android.material.chip.a.Interf
     /* JADX WARN: Multi-variable type inference failed */
     /* JADX WARN: Type inference failed for: r0v0, types: [boolean, int] */
     private int[] j() {
-        ?? IsEnabled = isEnabled();
+        int IsEnabled = isEnabled() ? 1 : 0;
         int i4 = IsEnabled;
         if (this.f2883m) {
             i4 = IsEnabled + 1;

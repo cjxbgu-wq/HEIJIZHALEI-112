@@ -6,7 +6,6 @@ import android.content.res.TypedArray;
 import android.text.Layout;
 import android.util.AttributeSet;
 
-/* JADX INFO: loaded from: C:\Users\admin\Desktop\安卓相机源码\_work_target\unmmp_out\classes_restored.dex */
 public class DialogTitle extends z {
     public DialogTitle(Context context, AttributeSet attributeSet) {
         super(context, attributeSet);

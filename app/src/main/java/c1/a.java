@@ -5,7 +5,6 @@ import android.os.Parcel;
 import android.os.Parcelable;
 import k.g;
 
-/* JADX INFO: loaded from: C:\Users\admin\Desktop\安卓相机源码\_work_target\unmmp_out\classes_restored.dex */
 public class a extends b0.a {
     public static final Parcelable.Creator<a> CREATOR = new C0024a();
 

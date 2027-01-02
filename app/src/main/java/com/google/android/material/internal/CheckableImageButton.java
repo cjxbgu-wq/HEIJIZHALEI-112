@@ -12,7 +12,6 @@ import android.widget.ImageButton;
 import androidx.appcompat.widget.m;
 import y.p;
 
-/* JADX INFO: loaded from: C:\Users\admin\Desktop\安卓相机源码\_work_target\unmmp_out\classes_restored.dex */
 public class CheckableImageButton extends m implements Checkable {
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */

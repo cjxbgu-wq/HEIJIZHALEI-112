@@ -3,7 +3,6 @@ package r2;
 import android.util.Log;
 import java.util.concurrent.LinkedBlockingQueue;
 
-/* JADX INFO: loaded from: C:\Users\admin\Desktop\安卓相机源码\_work_target\unmmp_out\classes_restored.dex */
 public class j extends Thread {
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */

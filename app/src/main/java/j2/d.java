@@ -8,7 +8,6 @@ import android.content.pm.PackageManager;
 import android.content.pm.PermissionInfo;
 import android.provider.Settings;
 
-/* JADX INFO: loaded from: C:\Users\admin\Desktop\安卓相机源码\_work_target\unmmp_out\classes_restored.dex */
 final class d {
     static Intent a(Context context) {
         if (b0.l()) {

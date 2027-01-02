@@ -17,7 +17,6 @@ import android.widget.TextView;
 import java.util.concurrent.ExecutionException;
 import java.util.concurrent.Future;
 
-/* JADX INFO: loaded from: C:\Users\admin\Desktop\安卓相机源码\_work_target\unmmp_out\classes_restored.dex */
 public class z extends TextView implements androidx.core.widget.b {
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */

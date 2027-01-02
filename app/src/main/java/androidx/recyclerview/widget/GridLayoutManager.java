@@ -9,7 +9,6 @@ import android.view.View;
 import android.view.ViewGroup;
 import java.util.Arrays;
 
-/* JADX INFO: loaded from: C:\Users\admin\Desktop\安卓相机源码\_work_target\unmmp_out\classes_restored.dex */
 public class GridLayoutManager extends LinearLayoutManager {
     boolean I;
     int J;
@@ -916,7 +915,7 @@ public class GridLayoutManager extends LinearLayoutManager {
         int iK2;
         View viewD;
         int iL = this.f1750u.l();
-        ?? r5 = 0;
+        int r5 = 0;
         boolean z4 = iL != 1073741824;
         int i9 = J() > 0 ? this.K[this.J] : 0;
         if (z4) {

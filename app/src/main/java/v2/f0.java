@@ -3,7 +3,6 @@ package v2;
 import java.util.Collections;
 import java.util.Map;
 
-/* JADX INFO: loaded from: C:\Users\admin\Desktop\安卓相机源码\_work_target\unmmp_out\classes_restored.dex */
 class f0 extends e0 {
     public static final int a(int i4) {
         if (i4 < 0) {

@@ -10,7 +10,6 @@ import android.view.ViewGroup;
 import android.widget.TextView;
 import l2.d;
 
-/* JADX INFO: loaded from: C:\Users\admin\Desktop\安卓相机源码\_work_target\unmmp_out\classes_restored.dex */
 public class a implements d<View> {
     @Override // l2.d
     public View a(Context context) {

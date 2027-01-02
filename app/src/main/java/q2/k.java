@@ -3,7 +3,6 @@ package q2;
 import android.os.Handler;
 import android.os.HandlerThread;
 
-/* JADX INFO: loaded from: C:\Users\admin\Desktop\安卓相机源码\_work_target\unmmp_out\classes_restored.dex */
 class k {
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */

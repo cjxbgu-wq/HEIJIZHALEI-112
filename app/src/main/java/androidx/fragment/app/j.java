@@ -41,7 +41,6 @@ import java.util.List;
 import java.util.Objects;
 import java.util.concurrent.CopyOnWriteArrayList;
 
-/* JADX INFO: loaded from: C:\Users\admin\Desktop\安卓相机源码\_work_target\unmmp_out\classes_restored.dex */
 final class j extends androidx.fragment.app.i implements LayoutInflater.Factory2 {
     static boolean I;
     static final Interpolator J = new DecelerateInterpolator(2.5f);

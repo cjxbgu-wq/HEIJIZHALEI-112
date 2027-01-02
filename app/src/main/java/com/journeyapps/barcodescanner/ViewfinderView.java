@@ -16,7 +16,6 @@ import l1.j;
 import l1.o;
 import p2.q;
 
-/* JADX INFO: loaded from: C:\Users\admin\Desktop\安卓相机源码\_work_target\unmmp_out\classes_restored.dex */
 public class ViewfinderView extends View {
 
     /* JADX INFO: renamed from: o, reason: collision with root package name */

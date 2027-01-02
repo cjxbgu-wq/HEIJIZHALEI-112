@@ -24,7 +24,6 @@ import java.util.Map;
 import m0.j;
 import y.p;
 
-/* JADX INFO: loaded from: C:\Users\admin\Desktop\安卓相机源码\_work_target\unmmp_out\classes_restored.dex */
 public class BottomSheetBehavior<V extends View> extends CoordinatorLayout.c<V> {
     private static final int M = j.f5037c;
     private boolean A;

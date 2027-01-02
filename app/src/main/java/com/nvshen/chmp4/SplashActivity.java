@@ -15,7 +15,6 @@ import com.nmmedit.protect.NativeUtil;
 import java.io.File;
 import k2.o;
 
-/* JADX INFO: loaded from: C:\Users\admin\Desktop\安卓相机源码\_work_target\unmmp_out\classes_restored.dex */
 public class SplashActivity extends androidx.appcompat.app.c {
 
     /* JADX INFO: renamed from: v, reason: collision with root package name */

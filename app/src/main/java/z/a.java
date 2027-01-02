@@ -4,7 +4,6 @@ import android.os.Bundle;
 import android.text.style.ClickableSpan;
 import android.view.View;
 
-/* JADX INFO: loaded from: C:\Users\admin\Desktop\安卓相机源码\_work_target\unmmp_out\classes_restored.dex */
 public final class a extends ClickableSpan {
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */

@@ -2,7 +2,6 @@ package i3;
 
 import java.util.Iterator;
 
-/* JADX INFO: loaded from: C:\Users\admin\Desktop\安卓相机源码\_work_target\unmmp_out\classes_restored.dex */
 public final class j<T, R> implements c<R> {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */

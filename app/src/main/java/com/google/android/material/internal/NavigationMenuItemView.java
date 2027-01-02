@@ -18,7 +18,6 @@ import androidx.appcompat.widget.i0;
 import androidx.appcompat.widget.y0;
 import y.p;
 
-/* JADX INFO: loaded from: C:\Users\admin\Desktop\安卓相机源码\_work_target\unmmp_out\classes_restored.dex */
 public class NavigationMenuItemView extends d implements androidx.appcompat.view.menu.k.a {
     private static final int[] G = {R.attr.state_checked};
     private FrameLayout A;

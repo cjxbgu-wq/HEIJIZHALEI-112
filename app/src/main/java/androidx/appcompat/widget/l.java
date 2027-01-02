@@ -5,7 +5,6 @@ import android.view.ViewParent;
 import android.view.inputmethod.EditorInfo;
 import android.view.inputmethod.InputConnection;
 
-/* JADX INFO: loaded from: C:\Users\admin\Desktop\安卓相机源码\_work_target\unmmp_out\classes_restored.dex */
 class l {
     static InputConnection a(InputConnection inputConnection, EditorInfo editorInfo, View view) {
         if (inputConnection != null && editorInfo.hintText == null) {

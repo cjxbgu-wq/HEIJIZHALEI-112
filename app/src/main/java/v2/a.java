@@ -3,7 +3,6 @@ package v2;
 import java.util.Collection;
 import java.util.Iterator;
 
-/* JADX INFO: loaded from: C:\Users\admin\Desktop\安卓相机源码\_work_target\unmmp_out\classes_restored.dex */
 public abstract class a<E> implements Collection<E>, f3.a {
 
     /* JADX INFO: renamed from: v2.a$a, reason: collision with other inner class name */

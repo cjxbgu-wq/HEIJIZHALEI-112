@@ -12,7 +12,6 @@ import android.util.Property;
 import android.view.View;
 import java.util.ArrayList;
 
-/* JADX INFO: loaded from: C:\Users\admin\Desktop\安卓相机源码\_work_target\unmmp_out\classes_restored.dex */
 class b extends a {
     b(FloatingActionButton floatingActionButton, a1.b bVar) {
         super(floatingActionButton, bVar);

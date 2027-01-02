@@ -41,7 +41,6 @@ import android.widget.TextView;
 import java.lang.reflect.Method;
 import java.util.WeakHashMap;
 
-/* JADX INFO: loaded from: C:\Users\admin\Desktop\安卓相机源码\_work_target\unmmp_out\classes_restored.dex */
 public class SearchView extends i0 implements f.c {
 
     /* JADX INFO: renamed from: r0, reason: collision with root package name */

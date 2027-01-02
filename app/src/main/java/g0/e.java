@@ -7,7 +7,6 @@ import android.view.ViewGroup;
 import java.util.ArrayList;
 import java.util.List;
 
-/* JADX INFO: loaded from: C:\Users\admin\Desktop\安卓相机源码\_work_target\unmmp_out\classes_restored.dex */
 @SuppressLint({"RestrictedApi"})
 public class e extends androidx.fragment.app.q {
 

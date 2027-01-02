@@ -29,7 +29,6 @@ import y.p;
 import y.x;
 import z.f;
 
-/* JADX INFO: loaded from: C:\Users\admin\Desktop\安卓相机源码\_work_target\unmmp_out\classes_restored.dex */
 public class AppBarLayout extends LinearLayout implements CoordinatorLayout.b {
 
     /* JADX INFO: renamed from: s, reason: collision with root package name */

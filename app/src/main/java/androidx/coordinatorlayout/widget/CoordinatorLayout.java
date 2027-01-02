@@ -38,7 +38,6 @@ import y.n;
 import y.p;
 import y.x;
 
-/* JADX INFO: loaded from: C:\Users\admin\Desktop\安卓相机源码\_work_target\unmmp_out\classes_restored.dex */
 public class CoordinatorLayout extends ViewGroup implements k, l {
 
     /* JADX INFO: renamed from: v, reason: collision with root package name */

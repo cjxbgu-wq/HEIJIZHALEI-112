@@ -5,7 +5,6 @@ import android.os.Handler;
 import android.util.Log;
 import p2.s;
 
-/* JADX INFO: loaded from: C:\Users\admin\Desktop\安卓相机源码\_work_target\unmmp_out\classes_restored.dex */
 public class g {
 
     /* JADX INFO: renamed from: n, reason: collision with root package name */

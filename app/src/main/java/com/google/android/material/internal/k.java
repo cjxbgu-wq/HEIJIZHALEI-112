@@ -3,7 +3,6 @@ package com.google.android.material.internal;
 import android.annotation.SuppressLint;
 import android.widget.ImageButton;
 
-/* JADX INFO: loaded from: C:\Users\admin\Desktop\安卓相机源码\_work_target\unmmp_out\classes_restored.dex */
 @SuppressLint({"AppCompatCustomView"})
 public class k extends ImageButton {
 

@@ -2,7 +2,6 @@ package b4;
 
 import java.util.concurrent.locks.ReentrantLock;
 
-/* JADX INFO: loaded from: C:\Users\admin\Desktop\安卓相机源码\_work_target\unmmp_out\classes_restored.dex */
 public final class k0 {
     public static final byte[] a(String str) {
         e3.f.e(str, "<this>");

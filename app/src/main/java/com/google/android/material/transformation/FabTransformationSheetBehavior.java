@@ -12,7 +12,6 @@ import n0.h;
 import n0.j;
 import y.p;
 
-/* JADX INFO: loaded from: C:\Users\admin\Desktop\安卓相机源码\_work_target\unmmp_out\classes_restored.dex */
 public class FabTransformationSheetBehavior extends FabTransformationBehavior {
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */

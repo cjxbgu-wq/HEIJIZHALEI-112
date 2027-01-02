@@ -3,7 +3,6 @@ package e3;
 import java.util.Iterator;
 import java.util.NoSuchElementException;
 
-/* JADX INFO: loaded from: C:\Users\admin\Desktop\安卓相机源码\_work_target\unmmp_out\classes_restored.dex */
 final class a<T> implements Iterator<T>, f3.a {
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */

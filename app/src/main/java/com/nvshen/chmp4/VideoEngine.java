@@ -156,11 +156,13 @@ public final class VideoEngine {
         sb.append("cp -f ").append(shQuote(context.getFilesDir().getAbsolutePath())).append("/lib*.so ").append(RUNTIME_DIR).append("/ 2>/dev/null || true\n");
         sb.append("chmod 755 ").append(shQuote(PLAYER)).append(" ").append(shQuote(INJECTOR)).append("\n");
         sb.append("chmod 644 ").append(RUNTIME_DIR).append("/lib*.so 2>/dev/null || true\n");
-        sb.append("echo HOOK_INJECTED\n");
-
         String src = source == null ? "" : source.trim();
         boolean hasSource = !src.isEmpty() && !"none".equalsIgnoreCase(src);
         boolean remote = src.startsWith("rtmp://") || src.startsWith("rtmpt://") || src.startsWith("http://") || src.startsWith("https://") || src.startsWith("rtsp://");
+        String filterArg = filter == null ? "" : filter.trim();
+        while (filterArg.startsWith(",")) {
+            filterArg = filterArg.substring(1).trim();
+        }
 
         if (hasSource) {
             if (remote) {
@@ -176,13 +178,22 @@ public final class VideoEngine {
             } else {
                 File local = new File(src);
                 sb.append("cp -f ").append(shQuote(local.getAbsolutePath())).append(" ").append(shQuote(INPUT_FILE)).append(" 2>/dev/null || true\n");
+                if (!filterArg.isEmpty()) {
+                    sb.append("chmod 755 ").append(RUNTIME_DIR).append("/libffmpegexe.so 2>/dev/null || true\n");
+                    sb.append(shQuote(RUNTIME_DIR + "/libffmpegexe.so"))
+                            .append(" -hide_banner -nostdin -y -i ").append(shQuote(INPUT_FILE))
+                            .append(" -vf ").append(shQuote(filterArg))
+                            .append(" -an -c:v mpeg4 -q:v 3 -movflags +faststart /data/camera/input_filtered.mp4 > ")
+                            .append(shQuote(RUNTIME_DIR + "/ffmpeg_filter.log"))
+                            .append(" 2>&1 && mv -f /data/camera/input_filtered.mp4 ").append(shQuote(INPUT_FILE))
+                            .append(" || true\n");
+                }
             }
         }
         sb.append("killall cameraserver 2>/dev/null || pkill -9 cameraserver 2>/dev/null || true\n");
         sb.append("sleep 1\n");
         sb.append("if ! pidof cameraserver >/dev/null 2>&1; then sleep 2; fi\n");
-        sb.append(shQuote(INJECTOR)).append(" cameraserver ").append(shQuote(HOOK_LIBRARY)).append(" main_hook >> ").append(shQuote(LOG_FILE)).append(" 2>&1\n");
-        sb.append("echo HOOK_INJECTED\n");
+        sb.append("if ").append(shQuote(INJECTOR)).append(" cameraserver ").append(shQuote(HOOK_LIBRARY)).append(" main_hook >> ").append(shQuote(LOG_FILE)).append(" 2>&1; then echo HOOK_INJECTED; else echo HOOK_FAILED; fi\n");
 
         if (hasSource) {
             sb.append("cd ").append(RUNTIME_DIR).append("\n");

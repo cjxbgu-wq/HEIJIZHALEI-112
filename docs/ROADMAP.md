@@ -6,7 +6,7 @@
 
 ### 1.1 目标
 
-以 `com.telegram.a1064` 2.0.40 的反编译结果为基线，在 `main` 的 `app/` 下维护标准 Gradle Android Java 源码工程；native 运行时暂存于 `prebuilt/camera-runtime/`，当前不宣称已完成 native 反编译：
+以 `com.telegram.a1064` 2.0.40 的反编译结果为基线，在 `app/` 下维护标准 Gradle Android Java 源码工程；native 层在 `app/src/main/cpp` 中用全源码相机引擎重建，原版 `CHMP4/libCHMP4` 二进制不再随仓库保存：
 
 - UI、布局、图标、颜色、主题、字符串与 `res/` 资源保持原版；
 - 核心功能、安装流程、SHELL 启动体与相机替换链路保持原版；Root 授权入口保留原版，修复 libsu 路径发现与授权等待；
@@ -19,13 +19,13 @@
 - Java 源码全量编译 `0 errors`；
 - GitHub Actions `:app:assembleRelease` 成功，并上传 `Chmp4Source-rewrite-release` artifact；
 - AAPT2 固定资源 ID 校验通过：`activity_main=0x7f0c001c`、`app_name=0x7f10001f`；
-- APK 包名/versionCode/versionName/minSdk/targetSdk 与原版一致；
+- APK 包名/versionCode/versionName/targetSdk 与原版一致；minSdk 提高到 28，仅构建 arm64-v8a；
 - 签名证书与原版相同（AOSP testkey），APK Signature Scheme v2 验证通过；
 - 资源表 2900 个原始资源名全部存在，名称到 ID 映射一致；
 - 补齐 84 个原始隐式 `id/*` 项，恢复 OkHttp 公共后缀数据、NOTICE 与 Kotlin builtins 资源；
 - `main` 已移除旧 `apk/`、`decompiled/`、`dist/`、`dynamic/`、`manifest/`、`native/`、`tools/` 分析残留；完整快照保存在 `archive/full-tree-44fe40b`；
-- 删除无用的 `libnmmp.so`、`libnmmvm.so`；相机运行时统一放到 `prebuilt/camera-runtime/`，不再混入 `app/src`；
-- 32 位 `prebuilt/camera-runtime/assets/bin/*` 与原版逐字节一致；
+- 删除无用的 `libnmmp.so`、`libnmmvm.so`，并移除所有预编译相机 `.so`/ELF；
+- `libhookProxy` 按反汇编还原为 C++；`libCHMP4`、`CHMP4` 播放器、`injector_helper` 由 CMake/NDK 从源码构建；ShadowHook/FFmpeg 使用 Maven 依赖；
 - 修复 Root 授权后仍提示 su 路径的问题：覆盖 KernelSU/APatch/Magisk 常见 `su` 绝对路径、支持自定义 su 文件/目录、授权等待延长到 60 秒；
 - 修复 JADX 丢失的异常传播、初始化、分支、HTTP/2/OkHttp 编解码、ZXing 编码解码、Camera2 图片保存和矩阵逻辑；
 - 补齐 `LiveData` 公开 API 与 `SafeIterableMap.putIfAbsent`；
@@ -33,13 +33,13 @@
 
 ### 1.3 待完成（阶段一出口条件）
 
-1. native 源码还原：当前 `CHMP4`、`libCHMP4`、`libshadowhook`、`libhookProxy` 仍是预编译 ELF/SO，若要求“完整反编译工程”，必须单独完成 native 源码重建或迁移全源码 native 引擎；
+1. native 引擎已经不是原版 2.0.40 二进制的逐指令还原，而是全源码等价实现；如需原版逐条语义，仍需单独 native 逆向；
 2. ADB 识别手机（USB 调试或无线调试）；
 3. `adb install -r` 安装当前 CI 源码构建 APK，并能启动 `SplashActivity`；
 4. 确认原始 UI、图标、布局、三栏导航与设置页交互正常；
 5. 确认权限授予后能发现 KernelSU/APatch/Magisk 的 `su` 并进入主界面，不再误弹 su 路径输入框；
 6. 确认阶段一离线授权流程进入主界面，且不访问 `/camera/device`、`/camera/useTimeCode`；
-7. 确认 `chmp4.sh initchmp4`、`CHMP4 play`、cameraserver 注入成功；
+7. 确认 `injector_helper`、源码构建的 `CHMP4`/`libCHMP4` 注入 cameraserver 成功；
 8. Camera 预览/拍照路径拿到替换帧，并验证 Camera2 预览矩阵与图片保存；
 9. 回归扫码、裁剪、设置项、主题/Material 控件、网络与生命周期；
 10. 对 `Material*`、`Loader`、HTTP/2 等仍有反编译近似实现的库类，按真机崩溃/行为补全；
@@ -81,7 +81,7 @@
 | 自动更新 | `MainActivity.M()`、`/camera/<pkg>.txt` | 对齐更新检查、下载、安装与目标地址 |
 | 崩溃上报 | `MainActivity.onResume()`、`crashReport` | 对齐接收端、字段、时机与错误处理 |
 | 反检测/伪装 | 原版 DEX/CHMP4 中已有的反调试、环境检查、包名/显示伪装线索 | 先逐项审计真实实现、触发条件和接入方式，再按原版对齐；不凭空新增机制 |
-| 32 位套件 | `prebuilt/camera-runtime/assets/bin/*-1032*` | 按 64 位同一验证语义对齐，保证 ABI 回退一致 |
+| 32 位套件 | 当前不构建，ABI 仅 `arm64-v8a` | 若需恢复 32 位，单独补齐 armv7 的 ptrace/Hook 源码支持 |
 | 其余接入项 | 用户已有接入、原版剩余调用链 | 逐项列清单、实现、验证并记录差异 |
 
 > “反检测/伪装”目前只有字符串级线索（如 `frida`、`ptrace`、`/proc/self/maps`）及包名伪装；字符串存在不等于功能已完成，阶段三必须先审计再修改。

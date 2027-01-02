@@ -1,114 +1,109 @@
-# HEIJIZHALEI-112 — `com.telegram.a1064` 2.0.40 Java 源码重建工程
+# HEIJIZHALEI-112 — `com.telegram.a1064` 2.0.40 全源码构建工程
 
-**当前状态：Java 层已按反编译结果重建并通过 CI release 构建；native 层仍是预编译二进制，尚未还原为可编译源码。因此本项目当前只能称为“Java 源码重建工程”，不能称为“完整反编译工程”。**
+**当前状态：Java 层按原版反编译重建，native 层使用全源码相机引擎；仓库不再跟踪预编译 `.so` 或 `CHMP4` ELF，APK 由 CMake/NDK + Maven 依赖从源码构建。真机回归尚未完成。**
 
 ![Package](https://img.shields.io/badge/package-com.telegram.a1064-1f6feb)
 ![Version](https://img.shields.io/badge/version-2.0.40%20%2820329%29-8957e5)
+![ABI](https://img.shields.io/badge/ABI-arm64--v8-8957e5)
 ![Build](https://img.shields.io/badge/GitHub%20Actions-assembleRelease-2ea043)
 ![Device](https://img.shields.io/badge/device%20run-pending-ff9800)
 
-> 输入样本：`com.telegram.a1064` 2.0.40  
 > 包名：`com.telegram.a1064` · versionCode `20329` · versionName `2.0.40`  
 > 内部命名空间：`com.nvshen.chmp4`
 
-## 当前完成度
+## 重要说明
 
-| 层 | 状态 |
-|---|---|
-| Java 源码 | 反编译还原、补齐缺漏并修复到全量编译 `0 errors` |
-| 布局/资源 | 原版布局、图标、主题、字符串与 2900 个资源 ID 已对齐 |
-| Manifest/权限/组件 | 与原版语义一致 |
-| 签名 | 与原版相同的 AOSP testkey，APK v2 验签通过 |
-| Root 流程 | 已修复 KernelSU/APatch/Magisk su 路径发现和 60 秒授权等待 |
-| native `.so`/ELF | **未还原为源码，仍为预编译运行时** |
+这个工程现在可以从 `app/src/main/cpp` 的 C++ 源码完整编译 native 层，仓库里不再保存 `libCHMP4.so`、`CHMP4` 可执行文件、`libnmmp.so`、`libshadowhook.so`、`libhookProxy.so` 等预编译产物。
 
-阶段一真机完整回归尚未结束；阶段二卡密/心跳服务器和阶段三更新、反检测/伪装均未开始。
+但 native 引擎**不是原版 2.0.40 native 二进制的逐指令反编译**。原版 `CHMP4-1364` 是静态链接 FFmpeg 的 18MB ELF，`libCHMP4` 是依赖 Android 私有 Camera/Binder API 的闭源 C++ Hook 库；当前源码层采用同架构的开源源实现（参考 `huynambka/awesomeCAM`）加原版 Java 控制层的兼容适配，完成相同的“视频帧注入相机”目标。本项目不把该 native 引擎声称为原版 native 反编译。
 
-## 仓库分层
+## 构建架构
 
 ```text
-app/
-  src/main/java/                 反编译还原并修复的 Java 源码
-  src/main/res/                  布局、图标、主题、字符串、values/ids.xml
-  src/main/resources/            公共后缀数据、Kotlin metadata 等 classpath 资源
-  build.gradle                   源码/资源/prebuilt assets 打包配置
-  stable-ids.txt                 原版资源 ID 固定表
-prebuilt/camera-runtime/         相机替换用的预编译 ELF/SO 与原始脚本，不是源码
-docs/ROADMAP.md                  三阶段计划与当前状态
-keys/                            与原版相同的 testkey 签名
-.github/workflows/android.yml    CI release 构建
+app/src/main/java/                 原版 2.0.40 反编译还原的 Java 源码
+app/src/main/cpp/hook_proxy.cpp    按原版 libhookProxy 反汇编还原的注入入口
+app/src/main/cpp/engine/            全源码相机引擎
+  hook.cpp                          cameraserver 注入与 Camera3/GraphicBuffer Hook
+  video2camera_service.cpp          Binder 服务与共享内存帧通道
+  awesomecam_player.cpp             FFmpeg/MediaCodec 视频播放器
+  injector_helper 源文件             ptrace 注入器
+app/src/main/res/                  原版资源与补齐的 values/ids.xml
+app/src/main/resources/            OkHttp 公共后缀数据、Kotlin metadata
+app/build.gradle                   Gradle/NDK/CMake/stable IDs 配置
 ```
 
-`app/src/main` 中已经不再放 `jniLibs`、`assets/bin*` 或任何 `.so`/`CHMP4` 可执行文件。相机运行时由 `prebuilt/camera-runtime/assets` 通过 Gradle `sourceSets.main.assets` 打包进 APK。
+CMake 目标：
 
-仓库原始的分析树（旧 APK、Smali、JADX 阅读树、native 反汇编、旧验证脚本等）不再放在 `main`，完整快照保存在归档分支：
+| 目标 | 产物 | 来源 |
+|---|---|---|
+| `hookProxy` | `libhookProxy.so` | `app/src/main/cpp/hook_proxy.cpp` |
+| `camhook` | `libCHMP4.so` | `app/src/main/cpp/engine/hook.cpp` 等 |
+| `camplayer` | `assets/bin64/CHMP4` | `app/src/main/cpp/engine/awesomecam_player.cpp` |
+| `caminjector` | `assets/bin64/injector_helper` | ptrace 注入器源码 |
 
-```text
-archive/full-tree-44fe40b
-```
+第三方原生依赖：
 
-## native 运行时边界
+- ShadowHook `1.0.10`：Maven `com.bytedance.android:shadowhook`；
+- FFmpeg 7.1：Maven `io.github.yearsyan:ffmpeg-standard:7.1-beta.16`，Prefab 提供 `ffmpeg::ffmpeg`。
 
-`prebuilt/camera-runtime/` 保存以下不可编译源码替代的运行载荷：
+仓库不跟踪上述依赖的二进制。
 
-- `CHMP4-1364` / `CHMP4-1032`：静态链接 FFmpeg 等库的 ELF 可执行文件；
-- `libCHMP4-*.so`：带 Android 私有 Camera/Binder 依赖的 C++ Hook 库；
-- `libshadowhook-*.so`：ShadowHook 内联 Hook 运行时；
-- `libhookProxy-*.so`：注入入口代理；
-- `sh`、`chmp4.sh`：原始 shell 与替换脚本。
+## 与原版的静态对齐
 
-这些文件不是“解出来的反编译文件”。`CHMP4-1364` 与 `libCHMP4-1364.so` 还包含阶段一离线授权补丁（来自历史提交 `0b81365`）。校验值见 [`prebuilt/camera-runtime/SHA256SUMS`](prebuilt/camera-runtime/SHA256SUMS)。
+- 包名、versionCode、versionName 一致；
+- 资源表 2900 个名称/ID 与原版一致（6 个 AVD drawable 内部名由 AAPT2 规范化，ID 不变）；
+- Manifest 权限与组件语义一致（compileSdk 36 与原版 31 不同）；
+- 签名证书与原版相同（AOSP testkey），v2 验签通过；
+- Java 层累计修复 228 个文件，编译 `0 errors`；
+- Root 流程已修复 KernelSU/APatch/Magisk su 路径发现与 60 秒授权等待。
 
-当前不能直接删除它们：Java 侧的 `MainActivity.R()`、`d.Z()` 和 `chmp4.sh` 仍依赖这套运行时完成 cameraserver 注入和相机帧替换。删除后相机替换会直接失效。
+## 与原版的功能差异
 
-已删除的二进制：`libnmmp.so`、`libnmmvm.so`。阶段一把 `NativeUtil.classesInit0()` 改为空操作后，没有任何 Java 代码加载这两个库，它们属于 NMMP 虚拟化残留，不是相机替换所需依赖。
+- **native 引擎**：不再使用原版 `CHMP4`/`libCHMP4` 二进制，改为全源码引擎；
+- **ABI**：当前只构建 `arm64-v8a`，不再提供 32 位套件；
+- **minSdk**：从 25 提升到 28，因为源码播放器使用 `ASharedMemory`（API 26）和 `AMediaFormat`/`AMediaCodec` buffer-format API（API 28）；
+- **Binder 控制层**：原版 `k` 的 `Video2CameraService` Binder 事务改为 `VideoEngine` 本地控制/状态；
+- **视频源**：支持本地视频、RTMP/HTTP/RTSP 字符串交给 FFmpeg 播放器；
+- **旋转/镜像**：本地视频启动前通过 FFmpeg `-vf` 预处理；RTMP 源当前不应用滤镜；
+- **原版 `sh`/`chmp4.sh`**：已被源码构建的 `injector_helper` + `CHMP4` 启动流程替代。
 
 ## 构建
 
-### GitHub Actions
-
-推送到 `main` 会自动执行：
+CI 依赖 JDK 17、Android SDK Platform 36、build-tools 35.0.0、NDK `27.0.12077973`、CMake `3.22.1`。工作流：
 
 ```text
 .github/workflows/android.yml
 ```
 
-步骤包括 JDK 17、Android SDK Platform 36、build-tools 35.0.0、`:app:assembleRelease`、AAPT2 固定资源 ID 校验和 APK artifact 上传。
+推送到 `main` / `source-rewrite` / `native-source` 会执行 `:app:assembleRelease`。
 
-### 本地
-
-要求 JDK 17、Android SDK Platform 36、build-tools 35.0.0。
+本地：
 
 ```powershell
 .\gradlew.bat :app:assembleRelease
 ```
 
 ```bash
-chmod +x gradlew
 ./gradlew :app:assembleRelease
 ```
 
-产物：
+APK 输出：
 
 ```text
 app/build/outputs/apk/release/app-release.apk
 ```
 
-## Root 修复
+## 历史资料
 
-当前源码已修复“已授权 Root 仍提示输入 su 路径”的问题：
+完整逆向资料（旧 APK、Smali、JADX、旧 CHMP4 分析、native 反汇编、旧验证脚本）保存在归档分支：
 
-- `t2/w.java` 优先探测 KernelSU/APatch/Magisk 常见绝对路径，如 `/data/adb/ksu/bin/su`、`/data/adb/ap/bin/su`、`/data/adb/magisk/su`；
-- 也接受手动注册的 su 绝对路径；
-- `SplashActivity.java` 支持手动填写 su 文件或目录，文件路径会把父目录加入 PATH；
-- Root 授权等待从 10 秒改为 60 秒。
+```text
+archive/full-tree-44fe40b
+```
 
-## 当前已知限制
+## 尚未完成
 
-- native 二进制尚未还原成可编译源码，这是当前最大的未完成项；
-- `CHMP4-1364` 的 18MB FFmpeg 可执行文件没有可直接重建的源码，不能通过简单反编译得到可编译 C/C++；
-- 项目没有携带一份完整的 native 构建链（NDK/CMake 目标、私有 Android Camera/Binder 头文件和源码）；
-- 阶段一真机回归仍受 ADB 设备连接影响，尚未完成全流程验证；
-- 阶段二、阶段三未开始。
-
-如果要做到“仓库中完全没有 SO/ELF 且全部可编译”，需要单独完成 native 源码还原，或迁移到独立的全源码 native 相机引擎；后者会改变 2.0.40 的相机替换实现，不能称为原版反编译。
+- 没有 ADB 设备，全源码 native 引擎尚未做真机注入/相机替换/旋转镜像/RTMP 回归；
+- 新 native 引擎与原版 2.0.40 的内部行为不是逐条一致，尤其 Android 版本适配、SELinux 策略、Camera HAL 兼容性需要实测；
+- `viewsize`、`heightPadding` 等原版显示参数尚未接入新引擎；
+- 阶段二卡密/心跳服务器、阶段三更新/反检测对齐仍未开始。

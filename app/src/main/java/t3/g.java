@@ -550,8 +550,12 @@ public final class g implements Closeable {
         }
 
         @Override // d3.a
-        public /* bridge */ /* synthetic */ u2.l d() throws Throwable {
-            m();
+        public /* bridge */ /* synthetic */ u2.l d() {
+            try {
+                m();
+            } catch (Throwable th) {
+                throw e3.Throwables.sneaky(th);
+            }
             return u2.l.f6223a;
         }
 

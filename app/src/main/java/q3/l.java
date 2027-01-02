@@ -26,7 +26,7 @@ public final class l implements n.b {
 
     @Override // q3.n.b, r3.d.a
     /* JADX INFO: renamed from: c, reason: merged with bridge method [inline-methods] */
-    public Void cancel() {
+    public void cancel() {
         throw new IllegalStateException("unexpected cancel".toString());
     }
 
@@ -45,11 +45,11 @@ public final class l implements n.b {
         return this.f5736a;
     }
 
-    public Void g() {
+    public n.a g() {
         throw new IllegalStateException("already connected".toString());
     }
 
-    public Void h() {
+    public n.a h() {
         throw new IllegalStateException("already connected".toString());
     }
 
@@ -57,7 +57,7 @@ public final class l implements n.b {
         return this.f5736a;
     }
 
-    public Void j() {
+    public n.b j() {
         throw new IllegalStateException("unexpected retry".toString());
     }
 }

@@ -19,11 +19,10 @@ import v2.w;
 
 public final class i {
 
-    public static final class a<T> implements Comparator {
-        /* JADX WARN: Multi-variable type inference failed */
+    public static final class a implements Comparator<h> {
         @Override // java.util.Comparator
-        public final int compare(T t4, T t5) {
-            return x2.b.a(((h) t4).a(), ((h) t5).a());
+        public final int compare(h hVar, h hVar2) {
+            return x2.b.a(hVar.a(), hVar2.a());
         }
     }
 
@@ -59,8 +58,12 @@ public final class i {
         }
 
         @Override // d3.c
-        public /* bridge */ /* synthetic */ l a(Integer num, Long l4) throws IOException {
-            c(num.intValue(), l4.longValue());
+        public /* bridge */ /* synthetic */ l a(Integer num, Long l4) {
+            try {
+                c(num.intValue(), l4.longValue());
+            } catch (IOException e) {
+                throw e3.Throwables.sneaky(e);
+            }
             return l.f6223a;
         }
 
@@ -112,8 +115,12 @@ public final class i {
         }
 
         @Override // d3.c
-        public /* bridge */ /* synthetic */ l a(Integer num, Long l4) throws IOException {
-            c(num.intValue(), l4.longValue());
+        public /* bridge */ /* synthetic */ l a(Integer num, Long l4) {
+            try {
+                c(num.intValue(), l4.longValue());
+            } catch (IOException e) {
+                throw e3.Throwables.sneaky(e);
+            }
             return l.f6223a;
         }
 
@@ -242,12 +249,6 @@ public final class i {
                                             throw th2;
                                         }
                                     }
-                                    try {
-                                        throw th;
-                                    } catch (Throwable th3) {
-                                        c3.a.a(hVarA, th);
-                                        throw th3;
-                                    }
                                 }
                                 l lVar2 = l.f6223a;
                                 c3.a.a(fVarB2, null);
@@ -296,6 +297,7 @@ public final class i {
             } while (jQ >= jMax);
             throw new IOException("not a zip: end of central directory signature not found");
         } catch (Throwable th9) {
+            c3.a.a(hVarA, th9);
             throw th9;
         }
     }

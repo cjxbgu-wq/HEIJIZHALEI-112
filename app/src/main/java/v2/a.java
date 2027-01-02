@@ -46,7 +46,7 @@ public abstract class a<E> implements Collection<E>, f3.a {
     }
 
     @Override // java.util.Collection, java.util.List
-    public boolean contains(E e4) {
+    public boolean contains(Object e4) {
         if (isEmpty()) {
             return false;
         }
@@ -66,7 +66,7 @@ public abstract class a<E> implements Collection<E>, f3.a {
         if (collection.isEmpty()) {
             return true;
         }
-        Iterator<T> it = collection.iterator();
+        Iterator<?> it = collection.iterator();
         while (it.hasNext()) {
             if (!contains(it.next())) {
                 return false;

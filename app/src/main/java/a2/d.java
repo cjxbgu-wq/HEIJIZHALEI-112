@@ -91,6 +91,10 @@ public final class d implements u {
                 eVar.k(Charset.forName(map.get(gVar6).toString()));
             }
         }
-        return c(eVar, str, i7, i4, i5, i6);
+        try {
+            return c(eVar, str, i7, i4, i5, i6);
+        } catch (v e4) {
+            throw e3.Throwables.sneaky(e4);
+        }
     }
 }

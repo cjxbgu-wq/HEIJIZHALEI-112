@@ -1,5 +1,7 @@
 package q3;
 
+import java.io.IOException;
+
 import l3.v;
 
 public interface n {
@@ -77,7 +79,7 @@ public interface n {
     public interface b {
         b a();
 
-        boolean b();
+        boolean b() throws IOException;
 
         void cancel();
 

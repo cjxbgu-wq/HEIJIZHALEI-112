@@ -59,7 +59,7 @@ public final class d {
     private final Runnable f5500j;
 
     public interface a {
-        void a(d dVar, long j4);
+        void a(d dVar, long j4) throws InterruptedException;
 
         void b(d dVar, Runnable runnable);
 

@@ -1,5 +1,7 @@
 package b4;
 
+import java.io.FileNotFoundException;
+
 public abstract class j {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
@@ -41,7 +43,7 @@ public abstract class j {
         f2365d = new c4.g(classLoader, false, null, 4, null);
     }
 
-    public abstract h a(y yVar);
+    public abstract h a(y yVar) throws FileNotFoundException;
 
-    public abstract g0 b(y yVar);
+    public abstract g0 b(y yVar) throws FileNotFoundException;
 }

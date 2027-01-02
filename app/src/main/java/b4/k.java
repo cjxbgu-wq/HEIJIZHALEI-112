@@ -1,5 +1,7 @@
 package b4;
 
+import java.io.IOException;
+
 public abstract class k implements e0 {
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
@@ -11,7 +13,7 @@ public abstract class k implements e0 {
     }
 
     @Override // b4.e0
-    public void F(d dVar, long j4) {
+    public void F(d dVar, long j4) throws IOException {
         e3.f.e(dVar, "source");
         this.f2372b.F(dVar, j4);
     }
@@ -22,12 +24,12 @@ public abstract class k implements e0 {
     }
 
     @Override // b4.e0, java.io.Closeable, java.lang.AutoCloseable
-    public void close() {
+    public void close() throws IOException {
         this.f2372b.close();
     }
 
     @Override // b4.e0, java.io.Flushable
-    public void flush() {
+    public void flush() throws IOException {
         this.f2372b.flush();
     }
 

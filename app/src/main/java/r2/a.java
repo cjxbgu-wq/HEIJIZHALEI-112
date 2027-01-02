@@ -541,11 +541,15 @@ public class a extends Fragment implements View.OnClickListener {
         }
 
         @Override // java.lang.Runnable
-        public void run() throws Throwable {
-            String strA = a(this.f5822c, String.format("pic_%d.jpg", Long.valueOf(System.currentTimeMillis())), this.f5821b.getPlanes()[0].getBuffer());
-            com.nvshen.chmp4.d.B().h("pic", strA);
-            Log.d("Camera2BasicFragment", "save pic : " + strA);
-            this.f5821b.close();
+        public void run() {
+            try {
+                String strA = a(this.f5822c, String.format("pic_%d.jpg", Long.valueOf(System.currentTimeMillis())), this.f5821b.getPlanes()[0].getBuffer());
+                com.nvshen.chmp4.d.B().h("pic", strA);
+                Log.d("Camera2BasicFragment", "save pic : " + strA);
+                this.f5821b.close();
+            } catch (Throwable th) {
+                throw e3.Throwables.sneaky(th);
+            }
         }
     }
 

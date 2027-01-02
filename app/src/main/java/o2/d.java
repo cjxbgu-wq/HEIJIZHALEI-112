@@ -95,7 +95,7 @@ public abstract class d implements View.OnTouchListener {
         int i4 = this.f5366g - this.f5368i;
         int i5 = this.f5367h - this.f5369j;
         float f5 = i4;
-        final float f6 = 1.0f;
+        float f6 = 1.0f;
         if (f5 < 1.0f) {
             f4 = 0.0f;
         } else {
@@ -110,7 +110,7 @@ public abstract class d implements View.OnTouchListener {
         e().o(new Runnable() { // from class: o2.c
             @Override // java.lang.Runnable
             public final void run() {
-                this.f5357b.k(f4, width, f6);
+                o2.d.this.k(f4, width, f6);
             }
         }, 100L);
     }
@@ -137,7 +137,7 @@ public abstract class d implements View.OnTouchListener {
         viewH.setOnTouchListener(new View.OnTouchListener() { // from class: o2.a
             @Override // android.view.View.OnTouchListener
             public final boolean onTouch(View view, MotionEvent motionEvent) {
-                return this.f5355b.l(view, motionEvent);
+                return o2.d.this.l(view, motionEvent);
             }
         });
         this.f5362c.post(new b(this));

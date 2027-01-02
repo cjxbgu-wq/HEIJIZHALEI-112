@@ -65,7 +65,7 @@ public final class k implements n {
         return a0VarA == null ? a0VarB : a0VarA;
     }
 
-    private final b i() throws IOException {
+    private final q3.b i() throws IOException {
         e0 e0Var = this.f5734i;
         if (e0Var != null) {
             this.f5734i = null;
@@ -92,7 +92,7 @@ public final class k implements n {
     }
 
     /* JADX WARN: Multi-variable type inference failed */
-    public static /* synthetic */ b k(k kVar, e0 e0Var, List list, int i4, Object obj) {
+    public static /* synthetic */ q3.b k(k kVar, e0 e0Var, List list, int i4, Object obj) {
         if ((i4 & 2) != 0) {
             list = null;
         }
@@ -141,7 +141,7 @@ public final class k implements n {
     }
 
     /* JADX WARN: Multi-variable type inference failed */
-    public static /* synthetic */ l n(k kVar, b bVar, List list, int i4, Object obj) {
+    public static /* synthetic */ l n(k kVar, q3.b bVar, List list, int i4, Object obj) {
         if ((i4 & 1) != 0) {
             bVar = null;
         }
@@ -180,7 +180,7 @@ public final class k implements n {
         if (!a().isEmpty()) {
             return a().l();
         }
-        b bVarI = i();
+        q3.b bVarI = i();
         l lVarM = m(bVarI, bVarI.p());
         return lVarM != null ? lVarM : bVarI;
     }
@@ -237,10 +237,10 @@ public final class k implements n {
         } else if (e0Var.a().f().contains(z.H2_PRIOR_KNOWLEDGE)) {
             throw new UnknownServiceException("H2_PRIOR_KNOWLEDGE cannot be used with HTTPS");
         }
-        return new b(this.f5726a, this.f5728c, this.f5729d, this, e0Var, list, 0, e0Var.c() ? h(e0Var) : null, -1, false, this.f5730e);
+        return new q3.b(this.f5726a, this.f5728c, this.f5729d, this, e0Var, list, 0, e0Var.c() ? h(e0Var) : null, -1, false, this.f5730e);
     }
 
-    public final l m(b bVar, List<e0> list) {
+    public final l m(q3.b bVar, List<e0> list) {
         i iVarA = this.f5726a.h().b().a(this.f5731f, e(), this.f5728c, list, bVar != null && bVar.b());
         if (iVarA == null) {
             return null;

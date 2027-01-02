@@ -25,7 +25,7 @@ public final class e implements n.b {
 
     @Override // q3.n.b, r3.d.a
     /* JADX INFO: renamed from: c, reason: merged with bridge method [inline-methods] */
-    public Void cancel() {
+    public void cancel() {
         throw new IllegalStateException("unexpected cancel".toString());
     }
 
@@ -48,11 +48,11 @@ public final class e implements n.b {
         return this.f5664a;
     }
 
-    public Void h() {
+    public i h() {
         throw new IllegalStateException("unexpected call".toString());
     }
 
-    public Void i() {
+    public n.b i() {
         throw new IllegalStateException("unexpected retry".toString());
     }
 }

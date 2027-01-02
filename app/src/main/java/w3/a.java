@@ -36,13 +36,13 @@ public final class a extends h {
 
         public final h a() {
             if (b()) {
-                return new a();
+                return new w3.a();
             }
             return null;
         }
 
         public final boolean b() {
-            return a.f6427f;
+            return w3.a.f6427f;
         }
     }
 
@@ -69,11 +69,11 @@ public final class a extends h {
     }
 
     @Override // w3.h
-    public void e(SSLSocket sSLSocket, String str, List<? extends z> list) {
+    public void e(SSLSocket sSLSocket, String str, List<z> list) {
         Object next;
         e3.f.e(sSLSocket, "sslSocket");
         e3.f.e(list, "protocols");
-        Iterator<T> it = this.f6428d.iterator();
+        Iterator<j> it = this.f6428d.iterator();
         do {
             if (!it.hasNext()) {
                 next = null;
@@ -91,7 +91,7 @@ public final class a extends h {
     public String g(SSLSocket sSLSocket) {
         Object next;
         e3.f.e(sSLSocket, "sslSocket");
-        Iterator<T> it = this.f6428d.iterator();
+        Iterator<j> it = this.f6428d.iterator();
         do {
             if (!it.hasNext()) {
                 next = null;

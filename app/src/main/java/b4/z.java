@@ -69,7 +69,7 @@ public final class z implements e {
     }
 
     @Override // b4.e0, java.io.Closeable, java.lang.AutoCloseable
-    public void close() throws Throwable {
+    public void close() {
         if (this.f2398d) {
             return;
         }
@@ -81,16 +81,20 @@ public final class z implements e {
                 e0Var.F(dVar, dVar.c0());
             }
         } catch (Throwable th2) {
+            th = th2;
         }
         try {
             this.f2396b.close();
         } catch (Throwable th3) {
-            if (th3 == null) {
+            if (th == null) {
+                th = th3;
+            } else {
+                u2.b.a(th, th3);
             }
         }
         this.f2398d = true;
         if (th != null) {
-            throw th;
+            throw e3.Throwables.sneaky(th);
         }
     }
 

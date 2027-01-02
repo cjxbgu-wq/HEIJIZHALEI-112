@@ -145,7 +145,7 @@ public final class b extends h {
         Object next;
         e3.f.e(sSLSocket, "sslSocket");
         e3.f.e(list, "protocols");
-        Iterator<T> it = this.f6431d.iterator();
+        Iterator<j> it = this.f6431d.iterator();
         do {
             if (!it.hasNext()) {
                 next = null;
@@ -177,7 +177,7 @@ public final class b extends h {
     public String g(SSLSocket sSLSocket) {
         Object next;
         e3.f.e(sSLSocket, "sslSocket");
-        Iterator<T> it = this.f6431d.iterator();
+        Iterator<j> it = this.f6431d.iterator();
         do {
             if (!it.hasNext()) {
                 next = null;

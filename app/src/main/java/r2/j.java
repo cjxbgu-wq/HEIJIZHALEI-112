@@ -18,7 +18,7 @@ public class j extends Thread {
     }
 
     @Override // java.lang.Thread, java.lang.Runnable
-    public void run() throws InterruptedException {
+    public void run() {
         while (true) {
             byte[] bArrTake = null;
             try {

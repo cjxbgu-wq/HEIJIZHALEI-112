@@ -35,7 +35,7 @@ final class c<T extends Enum<T>> extends v2.b<T> implements a<T>, Serializable {
     @Override // v2.a, java.util.Collection, java.util.List
     public final /* bridge */ boolean contains(Object obj) {
         if (obj instanceof Enum) {
-            return b((Enum) obj);
+            return b((T) obj);
         }
         return false;
     }
@@ -57,7 +57,7 @@ final class c<T extends Enum<T>> extends v2.b<T> implements a<T>, Serializable {
     @Override // v2.b, java.util.List
     public final /* bridge */ int indexOf(Object obj) {
         if (obj instanceof Enum) {
-            return d((Enum) obj);
+            return d((T) obj);
         }
         return -1;
     }
@@ -65,7 +65,7 @@ final class c<T extends Enum<T>> extends v2.b<T> implements a<T>, Serializable {
     @Override // v2.b, java.util.List
     public final /* bridge */ int lastIndexOf(Object obj) {
         if (obj instanceof Enum) {
-            return e((Enum) obj);
+            return e((T) obj);
         }
         return -1;
     }

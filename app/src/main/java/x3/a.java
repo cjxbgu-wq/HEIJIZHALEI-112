@@ -64,7 +64,7 @@ public final class a implements j {
 
     @Override // x3.j
     @SuppressLint({"NewApi"})
-    public void d(SSLSocket sSLSocket, String str, List<? extends z> list) throws IOException {
+    public void d(SSLSocket sSLSocket, String str, List<? extends z> list) {
         e3.f.e(sSLSocket, "sslSocket");
         e3.f.e(list, "protocols");
         try {
@@ -73,7 +73,7 @@ public final class a implements j {
             sSLParameters.setApplicationProtocols((String[]) w3.h.f6456a.b(list).toArray(new String[0]));
             sSLSocket.setSSLParameters(sSLParameters);
         } catch (IllegalArgumentException e4) {
-            throw new IOException("Android internal error", e4);
+            throw e3.Throwables.sneaky(new IOException("Android internal error", e4));
         }
     }
 }

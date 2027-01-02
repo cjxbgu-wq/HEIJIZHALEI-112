@@ -26,7 +26,7 @@ public class MaterialToolbar extends Toolbar {
     private void O(Context context) {
         Drawable background = getBackground();
         if (background == null || (background instanceof ColorDrawable)) {
-            g gVar = new g();
+            b1.g gVar = new b1.g();
             gVar.V(ColorStateList.valueOf(background != null ? ((ColorDrawable) background).getColor() : 0));
             gVar.M(context);
             gVar.U(p.p(this));

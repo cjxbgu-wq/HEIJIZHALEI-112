@@ -352,7 +352,7 @@ public final class b implements n.b, r3.d.a {
     }
 
     @Override // q3.n.b
-    public n.a d() throws Throwable {
+    public n.a d() {
         Socket socket;
         Socket socket2;
         boolean z4 = true;
@@ -384,7 +384,7 @@ public final class b implements n.b, r3.d.a {
                 if (!z4 && (socket = this.f5635n) != null) {
                     m3.s.f(socket);
                 }
-                throw th;
+                throw e3.Throwables.sneaky(th);
             }
         } catch (IOException e5) {
             z4 = false;
@@ -405,7 +405,7 @@ public final class b implements n.b, r3.d.a {
     /* JADX WARN: Code duplicated, block: B:90:0x0213  */
     /* JADX WARN: Code duplicated, block: B:93:0x021a  */
     @Override // q3.n.b
-    public n.a e() throws Throwable {
+    public n.a e() {
         b bVarQ;
         Socket socket;
         Socket socket2;
@@ -537,7 +537,7 @@ public final class b implements n.b, r3.d.a {
                             m3.s.f(socket2);
                         }
                     }
-                    throw th;
+                    throw e3.Throwables.sneaky(th);
                 }
             } catch (Throwable th2) {
                 z4 = false;

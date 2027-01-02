@@ -236,7 +236,7 @@ public abstract class b<E> extends v2.a<E> implements List<E> {
         return f6281b.g(this);
     }
 
-    public int indexOf(E e4) {
+    public int indexOf(Object e4) {
         Iterator<E> it = iterator();
         int i4 = 0;
         while (it.hasNext()) {
@@ -253,7 +253,7 @@ public abstract class b<E> extends v2.a<E> implements List<E> {
         return new C0085b();
     }
 
-    public int lastIndexOf(E e4) {
+    public int lastIndexOf(Object e4) {
         ListIterator<E> listIterator = listIterator(size());
         while (listIterator.hasPrevious()) {
             if (e3.f.a(listIterator.previous(), e4)) {

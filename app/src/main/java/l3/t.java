@@ -39,7 +39,7 @@ public final class t {
             /* JADX WARN: Multi-variable type inference failed */
             C0059a(List<? extends Certificate> list) {
                 super(0);
-                this.f4791c = list;
+                this.f4791c = (List<Certificate>) list;
             }
 
             @Override // d3.a
@@ -97,7 +97,7 @@ public final class t {
         /* JADX WARN: Multi-variable type inference failed */
         b(d3.a<? extends List<? extends Certificate>> aVar) {
             super(0);
-            this.f4792c = aVar;
+            this.f4792c = (d3.a<List<Certificate>>) aVar;
         }
 
         @Override // d3.a
@@ -119,7 +119,7 @@ public final class t {
         e3.f.e(aVar, "peerCertificatesFn");
         this.f4787a = f0Var;
         this.f4788b = iVar;
-        this.f4789c = list;
+        this.f4789c = (List<Certificate>) list;
         this.f4790d = u2.e.a(new b(aVar));
     }
 
@@ -165,7 +165,7 @@ public final class t {
     public String toString() {
         List<Certificate> listD = d();
         ArrayList arrayList = new ArrayList(v2.p.r(listD, 10));
-        Iterator<T> it = listD.iterator();
+        Iterator<Certificate> it = listD.iterator();
         while (it.hasNext()) {
             arrayList.add(b((Certificate) it.next()));
         }
@@ -180,7 +180,7 @@ public final class t {
         sb.append(" localCertificates=");
         List<Certificate> list = this.f4789c;
         ArrayList arrayList2 = new ArrayList(v2.p.r(list, 10));
-        Iterator<T> it2 = list.iterator();
+        Iterator<Certificate> it2 = list.iterator();
         while (it2.hasNext()) {
             arrayList2.add(b((Certificate) it2.next()));
         }

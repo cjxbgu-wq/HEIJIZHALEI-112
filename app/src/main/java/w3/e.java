@@ -171,7 +171,7 @@ public final class e extends h {
     }
 
     @Override // w3.h
-    public void e(SSLSocket sSLSocket, String str, List<? extends z> list) {
+    public void e(SSLSocket sSLSocket, String str, List<z> list) {
         e3.f.e(sSLSocket, "sslSocket");
         e3.f.e(list, "protocols");
         try {

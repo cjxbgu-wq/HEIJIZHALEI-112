@@ -38,5 +38,5 @@ public interface r {
         }
     }
 
-    List<InetAddress> a(String str);
+    List<InetAddress> a(String str) throws UnknownHostException;
 }

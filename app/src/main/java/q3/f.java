@@ -110,7 +110,7 @@ public final class f implements d {
     }
 
     @Override // q3.d
-    public i a() throws IOException {
+    public i a() {
         n.a aVarG;
         long j4;
         IOException iOException = null;
@@ -119,10 +119,10 @@ public final class f implements d {
                 if (!(!this.f5670e.isEmpty()) && !n.d(b(), null, 1, null)) {
                     f();
                     e3.f.b(iOException);
-                    throw iOException;
+                    throw e3.Throwables.sneaky(iOException);
                 }
                 if (b().g()) {
-                    throw new IOException("Canceled");
+                    throw e3.Throwables.sneaky(new IOException("Canceled"));
                 }
                 long jE = this.f5667b.f().e();
                 long j5 = this.f5669d - jE;
@@ -149,7 +149,7 @@ public final class f implements d {
                     Throwable thE = aVarG.e();
                     if (thE != null) {
                         if (!(thE instanceof IOException)) {
-                            throw thE;
+                            throw e3.Throwables.sneaky(thE);
                         }
                         if (iOException == null) {
                             iOException = (IOException) thE;
@@ -164,7 +164,7 @@ public final class f implements d {
                 }
             } catch (Throwable th) {
                 f();
-                throw th;
+                throw e3.Throwables.sneaky(th);
             }
         }
     }

@@ -54,7 +54,7 @@ public final class j0 extends j {
     }
 
     @Override // b4.j
-    public g0 b(y yVar) throws Throwable {
+    public g0 b(y yVar) throws FileNotFoundException {
         f fVarB;
         e3.f.e(yVar, "file");
         c4.h hVar = this.f2370g.get(c(yVar));
@@ -82,7 +82,7 @@ public final class j0 extends j {
             fVarB = null;
         }
         if (th != null) {
-            throw th;
+            throw e3.Throwables.sneaky(th);
         }
         e3.f.b(fVarB);
         c4.i.j(fVarB);

@@ -1,5 +1,7 @@
 package b4;
 
+import java.io.IOException;
+
 public abstract class l implements g0 {
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
@@ -16,7 +18,7 @@ public abstract class l implements g0 {
     }
 
     @Override // b4.g0, java.io.Closeable, java.lang.AutoCloseable, java.nio.channels.Channel
-    public void close() {
+    public void close() throws IOException {
         this.f2373b.close();
     }
 
@@ -29,7 +31,7 @@ public abstract class l implements g0 {
     }
 
     @Override // b4.g0
-    public long u(d dVar, long j4) {
+    public long u(d dVar, long j4) throws IOException {
         e3.f.e(dVar, "sink");
         return this.f2373b.u(dVar, j4);
     }

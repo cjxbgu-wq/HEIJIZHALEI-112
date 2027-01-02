@@ -13,7 +13,7 @@ public final class p implements d {
     }
 
     @Override // q3.d
-    public i a() throws Throwable {
+    public i a() {
         IOException iOException = null;
         while (!b().g()) {
             try {
@@ -26,7 +26,7 @@ public final class p implements d {
                     n.b bVarA = aVarD.a();
                     Throwable thB = aVarD.b();
                     if (thB != null) {
-                        throw thB;
+                        throw e3.Throwables.sneaky(thB);
                     }
                     if (bVarA != null) {
                         b().a().c(bVarA);
@@ -40,11 +40,11 @@ public final class p implements d {
                     u2.b.a(iOException, e4);
                 }
                 if (!n.d(b(), null, 1, null)) {
-                    throw iOException;
+                    throw e3.Throwables.sneaky(iOException);
                 }
             }
         }
-        throw new IOException("Canceled");
+        throw e3.Throwables.sneaky(new IOException("Canceled"));
     }
 
     @Override // q3.d

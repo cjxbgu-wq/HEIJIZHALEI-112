@@ -49,7 +49,7 @@ public class f extends Button implements androidx.core.widget.b {
 
     @Override // android.widget.TextView
     public int getAutoSizeMaxTextSize() {
-        if (androidx.core.widget.b.f1401a) {
+        if (androidx.core.widget.Compat.f1401a) {
             return super.getAutoSizeMaxTextSize();
         }
         y yVar = this.f981c;
@@ -61,7 +61,7 @@ public class f extends Button implements androidx.core.widget.b {
 
     @Override // android.widget.TextView
     public int getAutoSizeMinTextSize() {
-        if (androidx.core.widget.b.f1401a) {
+        if (androidx.core.widget.Compat.f1401a) {
             return super.getAutoSizeMinTextSize();
         }
         y yVar = this.f981c;
@@ -73,7 +73,7 @@ public class f extends Button implements androidx.core.widget.b {
 
     @Override // android.widget.TextView
     public int getAutoSizeStepGranularity() {
-        if (androidx.core.widget.b.f1401a) {
+        if (androidx.core.widget.Compat.f1401a) {
             return super.getAutoSizeStepGranularity();
         }
         y yVar = this.f981c;
@@ -85,7 +85,7 @@ public class f extends Button implements androidx.core.widget.b {
 
     @Override // android.widget.TextView
     public int[] getAutoSizeTextAvailableSizes() {
-        if (androidx.core.widget.b.f1401a) {
+        if (androidx.core.widget.Compat.f1401a) {
             return super.getAutoSizeTextAvailableSizes();
         }
         y yVar = this.f981c;
@@ -95,7 +95,7 @@ public class f extends Button implements androidx.core.widget.b {
     @Override // android.widget.TextView
     @SuppressLint({"WrongConstant"})
     public int getAutoSizeTextType() {
-        if (androidx.core.widget.b.f1401a) {
+        if (androidx.core.widget.Compat.f1401a) {
             return super.getAutoSizeTextType() == 1 ? 1 : 0;
         }
         y yVar = this.f981c;
@@ -146,7 +146,7 @@ public class f extends Button implements androidx.core.widget.b {
     protected void onTextChanged(CharSequence charSequence, int i4, int i5, int i6) {
         super.onTextChanged(charSequence, i4, i5, i6);
         y yVar = this.f981c;
-        if (yVar == null || androidx.core.widget.b.f1401a || !yVar.l()) {
+        if (yVar == null || androidx.core.widget.Compat.f1401a || !yVar.l()) {
             return;
         }
         this.f981c.c();
@@ -154,7 +154,7 @@ public class f extends Button implements androidx.core.widget.b {
 
     @Override // android.widget.TextView
     public void setAutoSizeTextTypeUniformWithConfiguration(int i4, int i5, int i6, int i7) {
-        if (androidx.core.widget.b.f1401a) {
+        if (androidx.core.widget.Compat.f1401a) {
             super.setAutoSizeTextTypeUniformWithConfiguration(i4, i5, i6, i7);
             return;
         }
@@ -166,7 +166,7 @@ public class f extends Button implements androidx.core.widget.b {
 
     @Override // android.widget.TextView
     public void setAutoSizeTextTypeUniformWithPresetSizes(int[] iArr, int i4) {
-        if (androidx.core.widget.b.f1401a) {
+        if (androidx.core.widget.Compat.f1401a) {
             super.setAutoSizeTextTypeUniformWithPresetSizes(iArr, i4);
             return;
         }
@@ -178,7 +178,7 @@ public class f extends Button implements androidx.core.widget.b {
 
     @Override // android.widget.TextView
     public void setAutoSizeTextTypeWithDefaults(int i4) {
-        if (androidx.core.widget.b.f1401a) {
+        if (androidx.core.widget.Compat.f1401a) {
             super.setAutoSizeTextTypeWithDefaults(i4);
             return;
         }
@@ -243,7 +243,7 @@ public class f extends Button implements androidx.core.widget.b {
 
     @Override // android.widget.TextView
     public void setTextSize(int i4, float f4) {
-        if (androidx.core.widget.b.f1401a) {
+        if (androidx.core.widget.Compat.f1401a) {
             super.setTextSize(i4, f4);
             return;
         }

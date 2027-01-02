@@ -453,7 +453,7 @@ class y {
             this.f1240a.setTextLocales(LocaleList.forLanguageTags(strO2));
         }
         this.f1248i.p(attributeSet, i4);
-        if (androidx.core.widget.b.f1401a && this.f1248i.k() != 0) {
+        if (androidx.core.widget.Compat.f1401a && this.f1248i.k() != 0) {
             int[] iArrJ = this.f1248i.j();
             if (iArrJ.length > 0) {
                 if (this.f1240a.getAutoSizeStepGranularity() != -1.0f) {
@@ -500,7 +500,7 @@ class y {
     }
 
     void n(boolean z4, int i4, int i5, int i6, int i7) {
-        if (androidx.core.widget.b.f1401a) {
+        if (androidx.core.widget.Compat.f1401a) {
             return;
         }
         c();
@@ -577,7 +577,7 @@ class y {
     }
 
     void z(int i4, float f4) {
-        if (androidx.core.widget.b.f1401a || l()) {
+        if (androidx.core.widget.Compat.f1401a || l()) {
             return;
         }
         A(i4, f4);

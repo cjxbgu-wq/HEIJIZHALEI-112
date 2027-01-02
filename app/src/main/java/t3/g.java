@@ -1,4 +1,4 @@
-﻿package t3;
+package t3;
 
 import java.io.Closeable;
 import java.io.IOException;

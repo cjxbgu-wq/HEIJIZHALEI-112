@@ -6,7 +6,7 @@ import java.util.Iterator;
 public abstract class a<E> implements Collection<E>, f3.a {
 
     /* JADX INFO: renamed from: v2.a$a, reason: collision with other inner class name */
-    static final class C0084a extends e3.g implements d3.b<E, CharSequence> {
+    static final class C0084a<E> extends e3.g implements d3.b<E, CharSequence> {
 
         /* JADX INFO: renamed from: c, reason: collision with root package name */
         final /* synthetic */ a<E> f6279c;

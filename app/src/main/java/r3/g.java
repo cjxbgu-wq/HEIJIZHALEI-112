@@ -5,7 +5,7 @@ import l3.a0;
 import l3.c0;
 import l3.w;
 
-public final class g implements pkg_w.a {
+public final class g implements w.a {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
     private final q3.h f5865a;

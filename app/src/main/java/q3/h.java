@@ -77,7 +77,7 @@ public final class h implements l3.e, Cloneable {
     private volatile q3.c f5690r;
 
     /* JADX INFO: renamed from: s, reason: collision with root package name */
-    private final CopyOnWriteArrayList<pkg_n.b> f5691s;
+    private final CopyOnWriteArrayList<n.b> f5691s;
 
     public final class a implements Runnable {
 
@@ -370,7 +370,7 @@ public final class h implements l3.e, Cloneable {
         if (cVar != null) {
             cVar.b();
         }
-        Iterator<pkg_n.b> it = this.f5691s.iterator();
+        Iterator<n.b> it = this.f5691s.iterator();
         while (it.hasNext()) {
             it.next().cancel();
         }
@@ -451,7 +451,7 @@ public final class h implements l3.e, Cloneable {
         return this.f5675c;
     }
 
-    public final CopyOnWriteArrayList<pkg_n.b> r() {
+    public final CopyOnWriteArrayList<n.b> r() {
         return this.f5691s;
     }
 

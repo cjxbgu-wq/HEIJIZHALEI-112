@@ -8,7 +8,7 @@ import android.text.TextUtils;
 
 final class f {
     static Intent a(Context context) {
-        pkg_a.d dVar;
+        a.d dVar;
         Intent intent = null;
         if (c.d()) {
             a aVarJ = a0.j(context);
@@ -17,7 +17,7 @@ final class f {
                 break;
             }
             dVar = null;
-            for (pkg_a.d dVar2 : aVarJ.f4194f) {
+            for (a.d dVar2 : aVarJ.f4194f) {
                 if (TextUtils.equals(dVar2.f4203b, "android.permission.BIND_NOTIFICATION_LISTENER_SERVICE")) {
                     if (dVar != null) {
                         dVar = null;

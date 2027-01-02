@@ -109,17 +109,17 @@ public final class c {
         Log.i("CameraConfiguration", str);
     }
 
-    public static void g(Camera.Parameters parameters, pkg_i.a aVar, boolean z4) {
+    public static void g(Camera.Parameters parameters, i.a aVar, boolean z4) {
         String strB;
         List<String> supportedFocusModes = parameters.getSupportedFocusModes();
-        if (z4 || aVar == pkg_i.a.AUTO) {
+        if (z4 || aVar == i.a.AUTO) {
             strB = b("focus mode", supportedFocusModes, "auto");
-        } else if (aVar == pkg_i.a.CONTINUOUS) {
+        } else if (aVar == i.a.CONTINUOUS) {
             strB = b("focus mode", supportedFocusModes, "continuous-picture", "continuous-video", "auto");
-        } else if (aVar == pkg_i.a.INFINITY) {
+        } else if (aVar == i.a.INFINITY) {
             strB = b("focus mode", supportedFocusModes, "infinity");
         } else {
-            strB = aVar == pkg_i.a.MACRO ? b("focus mode", supportedFocusModes, "macro") : null;
+            strB = aVar == i.a.MACRO ? b("focus mode", supportedFocusModes, "macro") : null;
         }
         if (!z4 && strB == null) {
             strB = b("focus mode", supportedFocusModes, "macro", "edof");

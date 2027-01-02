@@ -58,14 +58,14 @@ public final class SavedStateRegistry {
         }
         dVar.a(new e() { // from class: androidx.savedstate.SavedStateRegistry.1
             @Override // androidx.lifecycle.e
-            public void d(g gVar, pkg_d.a aVar) {
+            public void d(g gVar, d.a aVar) {
                 SavedStateRegistry savedStateRegistry;
                 boolean z4;
-                if (aVar == pkg_d.a.ON_START) {
+                if (aVar == d.a.ON_START) {
                     savedStateRegistry = SavedStateRegistry.this;
                     z4 = true;
                 } else {
-                    if (aVar != pkg_d.a.ON_STOP) {
+                    if (aVar != d.a.ON_STOP) {
                         return;
                     }
                     savedStateRegistry = SavedStateRegistry.this;

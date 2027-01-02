@@ -160,7 +160,7 @@ public class AppBarLayout extends LinearLayout implements CoordinatorLayout.b {
             	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.visit(FixTypesVisitor.java:94)
              */
             @Override // z.f
-            public boolean a(View view, pkg_f.a aVar) {
+            public boolean a(View view, f.a aVar) {
                 BaseBehavior.this.q(this.f2692a, this.f2693b, this.f2694c, 0, this.f2695d, new int[]{0, 0}, 1);
                 return true;
             }
@@ -180,7 +180,7 @@ public class AppBarLayout extends LinearLayout implements CoordinatorLayout.b {
             }
 
             @Override // z.f
-            public boolean a(View view, pkg_f.a aVar) {
+            public boolean a(View view, f.a aVar) {
                 this.f2697a.setExpanded(this.f2698b);
                 return true;
             }

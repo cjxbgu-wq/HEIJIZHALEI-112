@@ -113,7 +113,7 @@ public class g extends Drawable implements n {
         }
     }
 
-    class b implements pkg_k.c {
+    class b implements k.c {
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
         final /* synthetic */ float f2158a;

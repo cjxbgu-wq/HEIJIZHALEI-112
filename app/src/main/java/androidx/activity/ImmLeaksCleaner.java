@@ -43,8 +43,8 @@ final class ImmLeaksCleaner implements e {
     }
 
     @Override // androidx.lifecycle.e
-    public void d(g gVar, pkg_d.a aVar) {
-        if (aVar != pkg_d.a.ON_DESTROY) {
+    public void d(g gVar, d.a aVar) {
+        if (aVar != d.a.ON_DESTROY) {
             return;
         }
         if (f321b == 0) {

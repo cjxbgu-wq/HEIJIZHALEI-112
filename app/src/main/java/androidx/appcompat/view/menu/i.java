@@ -36,7 +36,7 @@ public class i {
     private boolean f703h;
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    private pkg_j.a f704i;
+    private j.a f704i;
 
     /* JADX INFO: renamed from: j, reason: collision with root package name */
     private h f705j;
@@ -147,7 +147,7 @@ public class i {
         this.f706k = onDismissListener;
     }
 
-    public void j(pkg_j.a aVar) {
+    public void j(j.a aVar) {
         this.f704i = aVar;
         h hVar = this.f705j;
         if (hVar != null) {

@@ -27,7 +27,7 @@ import l3.w;
 import l3.y;
 import l3.z;
 
-public final class b implements pkg_n.b, r3.d.a {
+public final class b implements n.b, r3.d.a {
 
     /* JADX INFO: renamed from: u, reason: collision with root package name */
     public static final a f5621u = new a(null);
@@ -39,7 +39,7 @@ public final class b implements pkg_n.b, r3.d.a {
     private final h f5623b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private final pkg_w.a f5624c;
+    private final w.a f5624c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
     private final k f5625d;
@@ -173,7 +173,7 @@ public final class b implements pkg_n.b, r3.d.a {
         }
     }
 
-    public b(y yVar, h hVar, pkg_w.a aVar, k kVar, e0 e0Var, List<e0> list, int i4, a0 a0Var, int i5, boolean z4, l3.k kVar2) {
+    public b(y yVar, h hVar, w.a aVar, k kVar, e0 e0Var, List<e0> list, int i4, a0 a0Var, int i5, boolean z4, l3.k kVar2) {
         e3.f.e(yVar, "client");
         e3.f.e(hVar, "call");
         e3.f.e(aVar, "chain");
@@ -328,7 +328,7 @@ public final class b implements pkg_n.b, r3.d.a {
     }
 
     @Override // q3.n.b
-    public pkg_n.b a() {
+    public n.b a() {
         return new b(this.f5622a, this.f5623b, this.f5624c, this.f5625d, c(), this.f5627f, this.f5628g, this.f5629h, this.f5630i, this.f5631j, this.f5632k);
     }
 
@@ -352,7 +352,7 @@ public final class b implements pkg_n.b, r3.d.a {
     }
 
     @Override // q3.n.b
-    public pkg_n.a d() throws Throwable {
+    public n.a d() throws Throwable {
         Socket socket;
         Socket socket2;
         boolean z4 = true;
@@ -366,14 +366,14 @@ public final class b implements pkg_n.b, r3.d.a {
             j();
             try {
                 try {
-                    pkg_n.a aVar = new pkg_n.a(this, null, null, 6, null);
+                    n.a aVar = new n.a(this, null, null, 6, null);
                     this.f5623b.r().remove(this);
                     return aVar;
                 } catch (IOException e4) {
                     e = e4;
                     this.f5633l.h(this.f5623b, c().d(), c().b(), null, e);
                     this.f5632k.c(c(), this.f5623b, e);
-                    pkg_n.a aVar2 = new pkg_n.a(this, null, e, 2, null);
+                    n.a aVar2 = new n.a(this, null, e, 2, null);
                     this.f5623b.r().remove(this);
                     if (!z4 && (socket2 = this.f5635n) != null) {
                         m3.s.f(socket2);
@@ -409,7 +409,7 @@ public final class b implements pkg_n.b, r3.d.a {
     /* JADX WARN: Code duplicated, block: B:90:0x0213  */
     /* JADX WARN: Code duplicated, block: B:93:0x021a  */
     @Override // q3.n.b
-    public pkg_n.a e() throws Throwable {
+    public n.a e() throws Throwable {
         b bVarQ;
         Socket socket;
         Socket socket2;
@@ -432,7 +432,7 @@ public final class b implements pkg_n.b, r3.d.a {
             try {
                 try {
                     if (this.f5629h != null) {
-                        pkg_n.a aVarL = l();
+                        n.a aVarL = l();
                         if (aVarL.c() != null || aVarL.e() != null) {
                             this.f5623b.r().remove(this);
                             Socket socket5 = this.f5636o;
@@ -471,7 +471,7 @@ public final class b implements pkg_n.b, r3.d.a {
                                     if (this.f5622a.C() && q.a(e)) {
                                         bVar2 = bVarQ;
                                     }
-                                    pkg_n.a aVar = new pkg_n.a(this, bVar2, e);
+                                    n.a aVar = new n.a(this, bVar2, e);
                                     this.f5623b.r().remove(this);
                                     if (!z4) {
                                         socket3 = this.f5636o;
@@ -503,7 +503,7 @@ public final class b implements pkg_n.b, r3.d.a {
                         iVar.y();
                         this.f5633l.g(this.f5623b, c().d(), c().b(), this.f5638q);
                         try {
-                            pkg_n.a aVar2 = new pkg_n.a(this, null, null, 6, null);
+                            n.a aVar2 = new n.a(this, null, null, 6, null);
                             this.f5623b.r().remove(this);
                             return aVar2;
                         } catch (IOException e5) {
@@ -514,7 +514,7 @@ public final class b implements pkg_n.b, r3.d.a {
                             if (this.f5622a.C()) {
                                 bVar2 = bVarQ;
                             }
-                            pkg_n.a aVar3 = new pkg_n.a(this, bVar2, e);
+                            n.a aVar3 = new n.a(this, bVar2, e);
                             this.f5623b.r().remove(this);
                             if (!z4) {
                                 socket3 = this.f5636o;
@@ -606,10 +606,10 @@ public final class b implements pkg_n.b, r3.d.a {
         }
     }
 
-    public final pkg_n.a l() throws IOException {
+    public final n.a l() throws IOException {
         a0 a0VarO = o();
         if (a0VarO == null) {
-            return new pkg_n.a(this, null, null, 6, null);
+            return new n.a(this, null, null, 6, null);
         }
         Socket socket = this.f5635n;
         if (socket != null) {
@@ -618,12 +618,12 @@ public final class b implements pkg_n.b, r3.d.a {
         int i4 = this.f5628g + 1;
         if (i4 < 21) {
             this.f5633l.g(this.f5623b, c().d(), c().b(), null);
-            return new pkg_n.a(this, n(this, i4, a0VarO, 0, false, 12, null), null, 4, null);
+            return new n.a(this, n(this, i4, a0VarO, 0, false, 12, null), null, 4, null);
         }
         ProtocolException protocolException = new ProtocolException("Too many tunnel connections attempted: 21");
         this.f5633l.h(this.f5623b, c().d(), c().b(), null, protocolException);
         this.f5632k.c(c(), this.f5623b, protocolException);
-        return new pkg_n.a(this, null, protocolException, 2, null);
+        return new n.a(this, null, protocolException, 2, null);
     }
 
     public final List<e0> p() {

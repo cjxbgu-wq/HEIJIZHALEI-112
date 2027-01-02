@@ -13,7 +13,7 @@ public class f implements j {
     public static final a f6502f;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    private static final pkg_i.a f6503g;
+    private static final i.a f6503g;
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
     private final Class<? super SSLSocket> f6504a;
@@ -33,7 +33,7 @@ public class f implements j {
     public static final class a {
 
         /* JADX INFO: renamed from: x3.f$a$a, reason: collision with other inner class name */
-        public static final class C0093a implements pkg_i.a {
+        public static final class C0093a implements i.a {
 
             /* JADX INFO: renamed from: a, reason: collision with root package name */
             final /* synthetic */ String f6509a;
@@ -77,12 +77,12 @@ public class f implements j {
             return new f(superclass);
         }
 
-        public final pkg_i.a c(String str) {
+        public final i.a c(String str) {
             e3.f.e(str, "packageName");
             return new C0093a(str);
         }
 
-        public final pkg_i.a d() {
+        public final i.a d() {
             return f.f6503g;
         }
     }

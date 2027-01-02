@@ -60,14 +60,14 @@ final class k {
         }
     }
 
-    static void d(List<pkg_a.c> list, String str) {
+    static void d(List<a.c> list, String str) {
         e(list, str, Integer.MAX_VALUE);
     }
 
-    static void e(List<pkg_a.c> list, String str, int i4) {
-        pkg_a.c next;
+    static void e(List<a.c> list, String str, int i4) {
+        a.c next;
         String str2;
-        Iterator<pkg_a.c> it = list.iterator();
+        Iterator<a.c> it = list.iterator();
         do {
             if (!it.hasNext()) {
                 next = null;
@@ -104,14 +104,14 @@ final class k {
         if (aVar == null) {
             return;
         }
-        List<pkg_a.c> list2 = aVar.f4191c;
+        List<a.c> list2 = aVar.f4191c;
         if (list2.isEmpty()) {
             throw new IllegalStateException("No permissions are registered in the AndroidManifest.xml file");
         }
         if (c.m()) {
             i4 = context.getApplicationInfo().minSdkVersion;
         } else {
-            pkg_a.e eVar = aVar.f4190b;
+            a.e eVar = aVar.f4190b;
             i4 = eVar != null ? eVar.f4204a : 23;
         }
         for (String str3 : list) {
@@ -180,7 +180,7 @@ final class k {
         if ((!a0.f(list, "android.permission.BLUETOOTH_SCAN") && !a0.f(list, "android.permission.NEARBY_WIFI_DEVICES")) || a0.f(list, "android.permission.ACCESS_FINE_LOCATION") || aVar == null) {
             return;
         }
-        for (pkg_a.c cVar : aVar.f4191c) {
+        for (a.c cVar : aVar.f4191c) {
             if (a0.g(cVar.f4199a, "android.permission.BLUETOOTH_SCAN") || a0.g(cVar.f4199a, "android.permission.NEARBY_WIFI_DEVICES")) {
                 if (!cVar.a()) {
                     String str = cVar.f4200b != Integer.MAX_VALUE ? "android:maxSdkVersion=\"" + cVar.f4200b + "\" " : "";
@@ -192,7 +192,7 @@ final class k {
 
     static void i(List<String> list, a aVar) {
         if (a0.f(list, "android.permission.BIND_NOTIFICATION_LISTENER_SERVICE") && aVar != null) {
-            List<pkg_a.d> list2 = aVar.f4194f;
+            List<a.d> list2 = aVar.f4194f;
             for (int i4 = 0; i4 < list2.size(); i4++) {
                 if (TextUtils.equals(list2.get(i4).f4203b, "android.permission.BIND_NOTIFICATION_LISTENER_SERVICE")) {
                     return;
@@ -246,7 +246,7 @@ final class k {
     }
 
     static void l(Context context, List<String> list, a aVar) {
-        pkg_a.b bVar;
+        a.b bVar;
         if (a0.f(list, "android.permission.READ_MEDIA_IMAGES") || a0.f(list, "android.permission.READ_MEDIA_VIDEO") || a0.f(list, "android.permission.READ_MEDIA_AUDIO") || a0.f(list, "android.permission.MANAGE_EXTERNAL_STORAGE") || a0.f(list, "android.permission.READ_EXTERNAL_STORAGE") || a0.f(list, "android.permission.WRITE_EXTERNAL_STORAGE")) {
             if (c.b(context) >= 33 && a0.f(list, "android.permission.READ_EXTERNAL_STORAGE")) {
                 throw new IllegalArgumentException("When targetSdkVersion >= 33 should use android.permission.READ_MEDIA_IMAGES, android.permission.READ_MEDIA_VIDEO, android.permission.READ_MEDIA_AUDIO instead of android.permission.READ_EXTERNAL_STORAGE");

@@ -10,7 +10,7 @@ class SingleGeneratedAdapterObserver implements e {
     }
 
     @Override // androidx.lifecycle.e
-    public void d(g gVar, pkg_d.a aVar) {
+    public void d(g gVar, d.a aVar) {
         this.f1698a.a(gVar, aVar, false, null);
         this.f1698a.a(gVar, aVar, true, null);
     }

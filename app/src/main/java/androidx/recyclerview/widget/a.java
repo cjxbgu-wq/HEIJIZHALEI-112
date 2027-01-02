@@ -3,7 +3,7 @@ package androidx.recyclerview.widget;
 import java.util.ArrayList;
 import java.util.List;
 
-class a implements pkg_i.a {
+class a implements i.a {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
     private pkg_x.e<b> f1941a;

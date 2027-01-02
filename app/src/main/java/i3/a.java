@@ -11,7 +11,7 @@ public final class a<T> implements c<T>, b<T> {
     private final int f4145b;
 
     /* JADX INFO: renamed from: i3.a$a, reason: collision with other inner class name */
-    public static final class C0048a implements Iterator<T>, f3.a {
+    public static final class C0048a<T> implements Iterator<T>, f3.a {
 
         /* JADX INFO: renamed from: b, reason: collision with root package name */
         private final Iterator<T> f4146b;

@@ -57,7 +57,7 @@ class AlertController {
     private final Context f336a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    final b.b f337b;
+    final pkg_b.b f337b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
     private final Window f338c;
@@ -541,7 +541,7 @@ class AlertController {
         }
     }
 
-    public AlertController(Context context, b.b bVar, Window window) {
+    public AlertController(Context context, pkg_b.b bVar, Window window) {
         this.f336a = context;
         this.f337b = bVar;
         this.f338c = window;

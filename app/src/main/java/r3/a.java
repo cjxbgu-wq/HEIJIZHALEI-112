@@ -46,7 +46,7 @@ public final class a implements w {
     }
 
     @Override // l3.w
-    public c0 a(pkg_w.a aVar) {
+    public c0 a(w.a aVar) {
         d0 d0VarI;
         e3.f.e(aVar, "chain");
         a0 a0VarB = aVar.b();

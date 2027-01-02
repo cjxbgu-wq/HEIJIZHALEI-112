@@ -487,7 +487,7 @@ public class StaggeredGridLayoutManager extends RecyclerView.o implements Recycl
         int[] f1930g;
 
         /* JADX INFO: renamed from: h, reason: collision with root package name */
-        List<pkg_d.a> f1931h;
+        List<d.a> f1931h;
 
         /* JADX INFO: renamed from: i, reason: collision with root package name */
         boolean f1932i;
@@ -538,7 +538,7 @@ public class StaggeredGridLayoutManager extends RecyclerView.o implements Recycl
             this.f1932i = parcel.readInt() == 1;
             this.f1933j = parcel.readInt() == 1;
             this.f1934k = parcel.readInt() == 1;
-            this.f1931h = parcel.readArrayList(pkg_d.a.class.getClassLoader());
+            this.f1931h = parcel.readArrayList(d.a.class.getClassLoader());
         }
 
         public e(e eVar) {
@@ -645,7 +645,7 @@ public class StaggeredGridLayoutManager extends RecyclerView.o implements Recycl
         }
 
         void c() {
-            pkg_d.a aVarF;
+            d.a aVarF;
             ArrayList<View> arrayList = this.f1935a;
             View view = arrayList.get(arrayList.size() - 1);
             c cVarN = n(view);
@@ -656,7 +656,7 @@ public class StaggeredGridLayoutManager extends RecyclerView.o implements Recycl
         }
 
         void d() {
-            pkg_d.a aVarF;
+            d.a aVarF;
             View view = this.f1935a.get(0);
             c cVarN = n(view);
             this.f1936b = StaggeredGridLayoutManager.this.f1903u.g(view);
@@ -1230,8 +1230,8 @@ public class StaggeredGridLayoutManager extends RecyclerView.o implements Recycl
         return RecyclerView.UNDEFINED_DURATION;
     }
 
-    private pkg_d.a Y1(int i4) {
-        pkg_d.a aVar = new pkg_d.a();
+    private d.a Y1(int i4) {
+        d.a aVar = new d.a();
         aVar.f1923d = new int[this.f1901s];
         for (int i5 = 0; i5 < this.f1901s; i5++) {
             aVar.f1923d[i5] = i4 - this.f1902t[i5].l(i4);
@@ -1239,8 +1239,8 @@ public class StaggeredGridLayoutManager extends RecyclerView.o implements Recycl
         return aVar;
     }
 
-    private pkg_d.a Z1(int i4) {
-        pkg_d.a aVar = new pkg_d.a();
+    private d.a Z1(int i4) {
+        d.a aVar = new d.a();
         aVar.f1923d = new int[this.f1901s];
         for (int i5 = 0; i5 < this.f1901s; i5++) {
             aVar.f1923d[i5] = this.f1902t[i5].p(i4) - i4;
@@ -1311,7 +1311,7 @@ public class StaggeredGridLayoutManager extends RecyclerView.o implements Recycl
                 int iL3 = cVar.f1918f ? l2(i9) : fVar2.l(i9);
                 int iE4 = this.f1903u.e(viewB) + iL3;
                 if (r5 != 0 && cVar.f1918f) {
-                    pkg_d.a aVarY1 = Y1(iL3);
+                    d.a aVarY1 = Y1(iL3);
                     aVarY1.f1922c = -1;
                     aVarY1.f1921b = iA;
                     this.E.a(aVarY1);
@@ -1322,7 +1322,7 @@ public class StaggeredGridLayoutManager extends RecyclerView.o implements Recycl
                 int iO2 = cVar.f1918f ? o2(i9) : fVar2.p(i9);
                 iE = iO2 - this.f1903u.e(viewB);
                 if (r5 != 0 && cVar.f1918f) {
-                    pkg_d.a aVarZ1 = Z1(iO2);
+                    d.a aVarZ1 = Z1(iO2);
                     aVarZ1.f1922c = 1;
                     aVarZ1.f1921b = iA;
                     this.E.a(aVarZ1);
@@ -1332,7 +1332,7 @@ public class StaggeredGridLayoutManager extends RecyclerView.o implements Recycl
             if (cVar.f1918f && fVar.f2058d == -1) {
                 if (r5 == 0) {
                     if (!(fVar.f2059e == 1 ? O1() : P1())) {
-                        pkg_d.a aVarF = this.E.f(iA);
+                        d.a aVarF = this.E.f(iA);
                         if (aVarF != null) {
                             aVarF.f1924e = true;
                         }
@@ -2106,13 +2106,13 @@ public class StaggeredGridLayoutManager extends RecyclerView.o implements Recycl
             }
             int i4 = this.A ? -1 : 1;
             int i5 = iK2 + 1;
-            pkg_d.a aVarE = this.E.e(iJ2, i5, i4, true);
+            d.a aVarE = this.E.e(iJ2, i5, i4, true);
             if (aVarE == null) {
                 this.M = false;
                 this.E.d(i5);
                 return false;
             }
-            pkg_d.a aVarE2 = this.E.e(iJ2, aVarE.f1921b, i4 * (-1), true);
+            d.a aVarE2 = this.E.e(iJ2, aVarE.f1921b, i4 * (-1), true);
             if (aVarE2 == null) {
                 this.E.d(aVarE.f1921b);
             } else {

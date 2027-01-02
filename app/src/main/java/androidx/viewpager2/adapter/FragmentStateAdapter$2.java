@@ -6,7 +6,7 @@ import androidx.lifecycle.g;
 
 class FragmentStateAdapter$2 implements e {
     @Override // androidx.lifecycle.e
-    public void d(g gVar, pkg_d.a aVar) {
+    public void d(g gVar, d.a aVar) {
         throw null;
     }
 }

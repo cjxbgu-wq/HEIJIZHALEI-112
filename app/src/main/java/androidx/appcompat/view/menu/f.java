@@ -19,7 +19,7 @@ class f implements DialogInterface.OnKeyListener, DialogInterface.OnClickListene
     c f666d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    private pkg_j.a f667e;
+    private j.a f667e;
 
     public f(e eVar) {
         this.f664b = eVar;
@@ -30,7 +30,7 @@ class f implements DialogInterface.OnKeyListener, DialogInterface.OnClickListene
         if (z4 || eVar == this.f664b) {
             c();
         }
-        pkg_j.a aVar = this.f667e;
+        j.a aVar = this.f667e;
         if (aVar != null) {
             aVar.a(eVar, z4);
         }
@@ -38,7 +38,7 @@ class f implements DialogInterface.OnKeyListener, DialogInterface.OnClickListene
 
     @Override // androidx.appcompat.view.menu.j.a
     public boolean b(e eVar) {
-        pkg_j.a aVar = this.f667e;
+        j.a aVar = this.f667e;
         if (aVar != null) {
             return aVar.b(eVar);
         }

@@ -484,7 +484,7 @@ public class TextInputLayout extends LinearLayout {
         float fD2 = w0VarI.d(m0.k.E3, -1.0f);
         float fD3 = w0VarI.d(m0.k.C3, -1.0f);
         float fD4 = w0VarI.d(m0.k.D3, -1.0f);
-        pkg_k.b bVarV = this.E.v();
+        k.b bVarV = this.E.v();
         if (fD >= 0.0f) {
             bVarV.z(fD);
         }

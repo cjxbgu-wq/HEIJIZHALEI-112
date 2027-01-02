@@ -55,7 +55,7 @@ final class l extends h implements PopupWindow.OnDismissListener, View.OnKeyList
     View f722o;
 
     /* JADX INFO: renamed from: p, reason: collision with root package name */
-    private pkg_j.a f723p;
+    private j.a f723p;
 
     /* JADX INFO: renamed from: q, reason: collision with root package name */
     ViewTreeObserver f724q;
@@ -187,7 +187,7 @@ final class l extends h implements PopupWindow.OnDismissListener, View.OnKeyList
             return;
         }
         dismiss();
-        pkg_j.a aVar = this.f723p;
+        j.a aVar = this.f723p;
         if (aVar != null) {
             aVar.a(eVar, z4);
         }
@@ -211,7 +211,7 @@ final class l extends h implements PopupWindow.OnDismissListener, View.OnKeyList
     }
 
     @Override // androidx.appcompat.view.menu.j
-    public void g(pkg_j.a aVar) {
+    public void g(j.a aVar) {
         this.f723p = aVar;
     }
 
@@ -230,7 +230,7 @@ final class l extends h implements PopupWindow.OnDismissListener, View.OnKeyList
                 iE += this.f721n.getWidth();
             }
             if (iVar.n(iE, iG)) {
-                pkg_j.a aVar = this.f723p;
+                j.a aVar = this.f723p;
                 if (aVar == null) {
                     return true;
                 }

@@ -10,7 +10,7 @@ public final class j<T, R> implements c<R> {
     /* JADX INFO: renamed from: b, reason: collision with root package name */
     private final d3.b<T, R> f4150b;
 
-    public static final class a implements Iterator<R>, f3.a {
+    public static final class a<T, R> implements Iterator<R>, f3.a {
 
         /* JADX INFO: renamed from: b, reason: collision with root package name */
         private final Iterator<T> f4151b;

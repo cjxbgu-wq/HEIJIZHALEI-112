@@ -32,11 +32,11 @@ public final class p {
     static {
         byte[] bArr = new byte[0];
         f5201a = bArr;
-        pkg_w.a aVar = w.f2388e;
+        w.a aVar = w.f2388e;
         b4.g.a aVar2 = b4.g.f2337e;
         f5202b = aVar.d(aVar2.a("efbbbf"), aVar2.a("feff"), aVar2.a("fffe"), aVar2.a("0000ffff"), aVar2.a("ffff0000"));
         f5203c = u.f4793c.a(new String[0]);
-        f5204d = pkg_b0.a.d(b0.f4582a, bArr, null, 0, 0, 7, null);
+        f5204d = b0.a.d(b0.f4582a, bArr, null, 0, 0, 7, null);
         f5205e = d0.a.c(d0.f4640b, bArr, null, 1, null);
     }
 

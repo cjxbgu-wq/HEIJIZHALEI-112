@@ -2788,7 +2788,7 @@ public class RecyclerView extends ViewGroup implements pkg_y.i {
                 if (kVar == null) {
                     return;
                 }
-                pkg_y.a aVarN = kVar.n();
+                y.a aVarN = kVar.n();
                 if (aVarN instanceof androidx.recyclerview.widget.k.a) {
                     ((androidx.recyclerview.widget.k.a) aVarN).o(view);
                 }
@@ -3196,7 +3196,7 @@ public class RecyclerView extends ViewGroup implements pkg_y.i {
             View view = d0Var.f1809a;
             androidx.recyclerview.widget.k kVar = RecyclerView.this.mAccessibilityDelegate;
             if (kVar != null) {
-                pkg_y.a aVarN = kVar.n();
+                y.a aVarN = kVar.n();
                 pkg_y.p.a0(view, aVarN instanceof androidx.recyclerview.widget.k.a ? ((androidx.recyclerview.widget.k.a) aVarN).n(view) : null);
             }
             if (z4) {
@@ -4024,7 +4024,7 @@ public class RecyclerView extends ViewGroup implements pkg_y.i {
         }
         AccessibilityEvent accessibilityEventObtain = AccessibilityEvent.obtain();
         accessibilityEventObtain.setEventType(2048);
-        pkg_z.b.b(accessibilityEventObtain, i4);
+        z.b.b(accessibilityEventObtain, i4);
         sendAccessibilityEventUnchecked(accessibilityEventObtain);
     }
 
@@ -6783,7 +6783,7 @@ public class RecyclerView extends ViewGroup implements pkg_y.i {
         if (!isComputingLayout()) {
             return false;
         }
-        int iA = accessibilityEvent != null ? pkg_z.b.a(accessibilityEvent) : 0;
+        int iA = accessibilityEvent != null ? z.b.a(accessibilityEvent) : 0;
         this.mEatenAccessibilityChangeFlags |= iA != 0 ? iA : 0;
         return true;
     }

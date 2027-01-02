@@ -123,7 +123,7 @@ public class d extends ComponentActivity implements pkg_n.a.b {
 
         @Override // androidx.fragment.app.h
         public boolean s(String str) {
-            return pkg_n.a.i(d.this, str);
+            return n.a.i(d.this, str);
         }
 
         @Override // androidx.fragment.app.h
@@ -216,7 +216,7 @@ public class d extends ComponentActivity implements pkg_n.a.b {
         this.f1484i.v();
         int i6 = i4 >> 16;
         if (i6 == 0) {
-            pkg_n.a.InterfaceC0060a interfaceC0060aF = pkg_n.a.f();
+            pkg_n.a.InterfaceC0060a interfaceC0060aF = n.a.f();
             if (interfaceC0060aF == null || !interfaceC0060aF.b(this, i4, i5, intent)) {
                 super.onActivityResult(i4, i5, intent);
                 return;
@@ -490,13 +490,13 @@ public class d extends ComponentActivity implements pkg_n.a.b {
 
     void v(Fragment fragment, String[] strArr, int i4) {
         if (i4 == -1) {
-            pkg_n.a.h(this, strArr, i4);
+            n.a.h(this, strArr, i4);
             return;
         }
         n(i4);
         try {
             this.f1489n = true;
-            pkg_n.a.h(this, strArr, ((m(fragment) + 1) << 16) + (i4 & 65535));
+            n.a.h(this, strArr, ((m(fragment) + 1) << 16) + (i4 & 65535));
         } finally {
             this.f1489n = false;
         }

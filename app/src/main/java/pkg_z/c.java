@@ -73,16 +73,16 @@ public class c {
         public static final a f6623l = new a(128, null);
 
         /* JADX INFO: renamed from: m, reason: collision with root package name */
-        public static final a f6624m = new a(256, null, pkg_f.b.class);
+        public static final a f6624m = new a(256, null, f.b.class);
 
         /* JADX INFO: renamed from: n, reason: collision with root package name */
-        public static final a f6625n = new a(512, null, pkg_f.b.class);
+        public static final a f6625n = new a(512, null, f.b.class);
 
         /* JADX INFO: renamed from: o, reason: collision with root package name */
-        public static final a f6626o = new a(1024, null, pkg_f.c.class);
+        public static final a f6626o = new a(1024, null, f.c.class);
 
         /* JADX INFO: renamed from: p, reason: collision with root package name */
-        public static final a f6627p = new a(2048, null, pkg_f.c.class);
+        public static final a f6627p = new a(2048, null, f.c.class);
 
         /* JADX INFO: renamed from: q, reason: collision with root package name */
         public static final a f6628q = new a(4096, null);
@@ -100,7 +100,7 @@ public class c {
         public static final a f6632u = new a(65536, null);
 
         /* JADX INFO: renamed from: v, reason: collision with root package name */
-        public static final a f6633v = new a(131072, null, pkg_f.g.class);
+        public static final a f6633v = new a(131072, null, f.g.class);
 
         /* JADX INFO: renamed from: w, reason: collision with root package name */
         public static final a f6634w = new a(262144, null);
@@ -112,7 +112,7 @@ public class c {
         public static final a f6636y = new a(1048576, null);
 
         /* JADX INFO: renamed from: z, reason: collision with root package name */
-        public static final a f6637z = new a(2097152, null, pkg_f.h.class);
+        public static final a f6637z = new a(2097152, null, f.h.class);
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
         final Object f6638a;
@@ -121,7 +121,7 @@ public class c {
         private final int f6639b;
 
         /* JADX INFO: renamed from: c, reason: collision with root package name */
-        private final Class<? extends pkg_f.a> f6640c;
+        private final Class<? extends f.a> f6640c;
 
         /* JADX INFO: renamed from: d, reason: collision with root package name */
         protected final f f6641d;
@@ -129,7 +129,7 @@ public class c {
         static {
             int i4 = Build.VERSION.SDK_INT;
             A = new a(AccessibilityNodeInfo.AccessibilityAction.ACTION_SHOW_ON_SCREEN, R.id.accessibilityActionShowOnScreen, null, null, null);
-            B = new a(AccessibilityNodeInfo.AccessibilityAction.ACTION_SCROLL_TO_POSITION, R.id.accessibilityActionScrollToPosition, null, null, pkg_f.e.class);
+            B = new a(AccessibilityNodeInfo.AccessibilityAction.ACTION_SCROLL_TO_POSITION, R.id.accessibilityActionScrollToPosition, null, null, f.e.class);
             C = new a(AccessibilityNodeInfo.AccessibilityAction.ACTION_SCROLL_UP, R.id.accessibilityActionScrollUp, null, null, null);
             D = new a(AccessibilityNodeInfo.AccessibilityAction.ACTION_SCROLL_LEFT, R.id.accessibilityActionScrollLeft, null, null, null);
             E = new a(AccessibilityNodeInfo.AccessibilityAction.ACTION_SCROLL_DOWN, R.id.accessibilityActionScrollDown, null, null, null);
@@ -140,7 +140,7 @@ public class c {
             J = new a(i4 >= 29 ? AccessibilityNodeInfo.AccessibilityAction.ACTION_PAGE_RIGHT : null, R.id.accessibilityActionPageRight, null, null, null);
             K = new a(AccessibilityNodeInfo.AccessibilityAction.ACTION_CONTEXT_CLICK, R.id.accessibilityActionContextClick, null, null, null);
             L = new a(AccessibilityNodeInfo.AccessibilityAction.ACTION_SET_PROGRESS, R.id.accessibilityActionSetProgress, null, null, f.C0098f.class);
-            M = new a(i4 >= 26 ? AccessibilityNodeInfo.AccessibilityAction.ACTION_MOVE_WINDOW : null, R.id.accessibilityActionMoveWindow, null, null, pkg_f.d.class);
+            M = new a(i4 >= 26 ? AccessibilityNodeInfo.AccessibilityAction.ACTION_MOVE_WINDOW : null, R.id.accessibilityActionMoveWindow, null, null, f.d.class);
             N = new a(i4 >= 28 ? AccessibilityNodeInfo.AccessibilityAction.ACTION_SHOW_TOOLTIP : null, R.id.accessibilityActionShowTooltip, null, null, null);
             O = new a(i4 >= 28 ? AccessibilityNodeInfo.AccessibilityAction.ACTION_HIDE_TOOLTIP : null, R.id.accessibilityActionHideTooltip, null, null, null);
         }
@@ -149,7 +149,7 @@ public class c {
             this(null, i4, charSequence, null, null);
         }
 
-        private a(int i4, CharSequence charSequence, Class<? extends pkg_f.a> cls) {
+        private a(int i4, CharSequence charSequence, Class<? extends f.a> cls) {
             this(null, i4, charSequence, null, cls);
         }
 
@@ -157,7 +157,7 @@ public class c {
             this(obj, 0, null, null, null);
         }
 
-        a(Object obj, int i4, CharSequence charSequence, f fVar, Class<? extends pkg_f.a> cls) {
+        a(Object obj, int i4, CharSequence charSequence, f fVar, Class<? extends f.a> cls) {
             this.f6639b = i4;
             this.f6641d = fVar;
             this.f6638a = obj == null ? new AccessibilityNodeInfo.AccessibilityAction(i4, charSequence) : obj;
@@ -180,18 +180,18 @@ public class c {
             if (this.f6641d == null) {
                 return false;
             }
-            pkg_f.a aVar = null;
-            Class<? extends pkg_f.a> cls = this.f6640c;
+            f.a aVar = null;
+            Class<? extends f.a> cls = this.f6640c;
             if (cls != null) {
                 try {
-                    pkg_f.a aVarNewInstance = cls.getDeclaredConstructor(new Class[0]).newInstance(new Object[0]);
+                    f.a aVarNewInstance = cls.getDeclaredConstructor(new Class[0]).newInstance(new Object[0]);
                     try {
                         aVarNewInstance.a(bundle);
                         aVar = aVarNewInstance;
                     } catch (Exception e4) {
                         e = e4;
                         aVar = aVarNewInstance;
-                        Class<? extends pkg_f.a> cls2 = this.f6640c;
+                        Class<? extends f.a> cls2 = this.f6640c;
                         Log.e("A11yActionCompat", "Failed to execute command with argument class ViewCommandArgument: " + (cls2 == null ? "null" : cls2.getName()), e);
                     }
                 } catch (Exception e5) {

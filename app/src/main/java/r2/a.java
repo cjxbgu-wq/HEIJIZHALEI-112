@@ -306,7 +306,7 @@ public class a extends Fragment implements View.OnClickListener {
             handler.postDelayed(new Runnable() { // from class: r2.b
                 @Override // java.lang.Runnable
                 public final void run() {
-                    pkg_a.g.b(activity);
+                    a.g.b(activity);
                 }
             }, 1000L);
         }

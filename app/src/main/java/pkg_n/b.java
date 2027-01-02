@@ -13,7 +13,7 @@ import java.lang.reflect.Field;
 import java.lang.reflect.Method;
 import java.util.List;
 
-final class b {
+public final class b {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
     protected static final Class<?> f5216a;

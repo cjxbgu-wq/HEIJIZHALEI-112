@@ -19,7 +19,7 @@ final class a extends n implements j.k {
         this.f1455s = jVar;
     }
 
-    private static boolean s(pkg_n.a aVar) {
+    private static boolean s(n.a aVar) {
         Fragment fragment = aVar.f1603b;
         return (fragment == null || !fragment.f1419l || fragment.H == null || fragment.A || fragment.f1433z || !fragment.Q()) ? false : true;
     }
@@ -70,7 +70,7 @@ final class a extends n implements j.k {
             }
             int size = this.f1584a.size();
             for (int i5 = 0; i5 < size; i5++) {
-                pkg_n.a aVar = this.f1584a.get(i5);
+                n.a aVar = this.f1584a.get(i5);
                 Fragment fragment = aVar.f1603b;
                 if (fragment != null) {
                     fragment.f1425r += i4;
@@ -155,7 +155,7 @@ final class a extends n implements j.k {
         printWriter.println("Operations:");
         int size = this.f1584a.size();
         for (int i4 = 0; i4 < size; i4++) {
-            pkg_n.a aVar = this.f1584a.get(i4);
+            n.a aVar = this.f1584a.get(i4);
             switch (aVar.f1602a) {
                 case 0:
                     str2 = "NULL";
@@ -223,7 +223,7 @@ final class a extends n implements j.k {
     void m() {
         int size = this.f1584a.size();
         for (int i4 = 0; i4 < size; i4++) {
-            pkg_n.a aVar = this.f1584a.get(i4);
+            n.a aVar = this.f1584a.get(i4);
             Fragment fragment = aVar.f1603b;
             if (fragment != null) {
                 fragment.j1(this.f1589f, this.f1590g);
@@ -279,7 +279,7 @@ final class a extends n implements j.k {
 
     void n(boolean z4) {
         for (int size = this.f1584a.size() - 1; size >= 0; size--) {
-            pkg_n.a aVar = this.f1584a.get(size);
+            n.a aVar = this.f1584a.get(size);
             Fragment fragment = aVar.f1603b;
             if (fragment != null) {
                 fragment.j1(j.c1(this.f1589f), this.f1590g);
@@ -338,7 +338,7 @@ final class a extends n implements j.k {
         Fragment fragment2 = fragment;
         int i4 = 0;
         while (i4 < this.f1584a.size()) {
-            pkg_n.a aVar = this.f1584a.get(i4);
+            n.a aVar = this.f1584a.get(i4);
             int i5 = aVar.f1602a;
             if (i5 == 1) {
                 arrayList.add(aVar.f1603b);
@@ -353,11 +353,11 @@ final class a extends n implements j.k {
                             z4 = true;
                         } else {
                             if (fragment4 == fragment2) {
-                                this.f1584a.add(i4, new pkg_n.a(9, fragment4));
+                                this.f1584a.add(i4, new n.a(9, fragment4));
                                 i4++;
                                 fragment2 = null;
                             }
-                            pkg_n.a aVar2 = new pkg_n.a(3, fragment4);
+                            n.a aVar2 = new n.a(3, fragment4);
                             aVar2.f1604c = aVar.f1604c;
                             aVar2.f1606e = aVar.f1606e;
                             aVar2.f1605d = aVar.f1605d;
@@ -379,14 +379,14 @@ final class a extends n implements j.k {
                 arrayList.remove(aVar.f1603b);
                 Fragment fragment5 = aVar.f1603b;
                 if (fragment5 == fragment2) {
-                    this.f1584a.add(i4, new pkg_n.a(9, fragment5));
+                    this.f1584a.add(i4, new n.a(9, fragment5));
                     i4++;
                     fragment2 = null;
                 }
             } else if (i5 == 7) {
                 arrayList.add(aVar.f1603b);
             } else if (i5 == 8) {
-                this.f1584a.add(i4, new pkg_n.a(9, fragment2));
+                this.f1584a.add(i4, new n.a(9, fragment2));
                 i4++;
                 fragment2 = aVar.f1603b;
             }
@@ -473,7 +473,7 @@ final class a extends n implements j.k {
 
     void v(Fragment.f fVar) {
         for (int i4 = 0; i4 < this.f1584a.size(); i4++) {
-            pkg_n.a aVar = this.f1584a.get(i4);
+            n.a aVar = this.f1584a.get(i4);
             if (s(aVar)) {
                 aVar.f1603b.k1(fVar);
             }
@@ -484,7 +484,7 @@ final class a extends n implements j.k {
     /* JADX WARN: Code duplicated, block: B:14:0x0037  */
     Fragment w(ArrayList<Fragment> arrayList, Fragment fragment) {
         for (int size = this.f1584a.size() - 1; size >= 0; size--) {
-            pkg_n.a aVar = this.f1584a.get(size);
+            n.a aVar = this.f1584a.get(size);
             int i4 = aVar.f1602a;
             if (i4 == 1) {
                 arrayList.remove(aVar.f1603b);

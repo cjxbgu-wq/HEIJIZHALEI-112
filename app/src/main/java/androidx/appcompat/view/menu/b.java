@@ -71,7 +71,7 @@ final class b extends h implements View.OnKeyListener, PopupWindow.OnDismissList
     private boolean f608x;
 
     /* JADX INFO: renamed from: y, reason: collision with root package name */
-    private pkg_j.a f609y;
+    private j.a f609y;
 
     /* JADX INFO: renamed from: z, reason: collision with root package name */
     ViewTreeObserver f610z;
@@ -444,7 +444,7 @@ final class b extends h implements View.OnKeyListener, PopupWindow.OnDismissList
             return;
         }
         dismiss();
-        pkg_j.a aVar = this.f609y;
+        j.a aVar = this.f609y;
         if (aVar != null) {
             aVar.a(eVar, true);
         }
@@ -484,7 +484,7 @@ final class b extends h implements View.OnKeyListener, PopupWindow.OnDismissList
     }
 
     @Override // androidx.appcompat.view.menu.j
-    public void g(pkg_j.a aVar) {
+    public void g(j.a aVar) {
         this.f609y = aVar;
     }
 
@@ -500,7 +500,7 @@ final class b extends h implements View.OnKeyListener, PopupWindow.OnDismissList
             return false;
         }
         j(mVar);
-        pkg_j.a aVar = this.f609y;
+        j.a aVar = this.f609y;
         if (aVar != null) {
             aVar.b(mVar);
         }

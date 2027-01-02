@@ -19,7 +19,7 @@ import android.widget.TextView;
 import androidx.appcompat.widget.w0;
 import pkg_y.p;
 
-public class ListMenuItemView extends LinearLayout implements pkg_k.a, AbsListView.SelectionBoundsAdjuster {
+public class ListMenuItemView extends LinearLayout implements k.a, AbsListView.SelectionBoundsAdjuster {
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
     private g f559b;

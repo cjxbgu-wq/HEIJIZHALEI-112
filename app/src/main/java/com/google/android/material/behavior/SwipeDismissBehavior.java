@@ -192,7 +192,7 @@ public class SwipeDismissBehavior<V extends View> extends CoordinatorLayout.c<V>
         }
 
         @Override // z.f
-        public boolean a(View view, pkg_f.a aVar) {
+        public boolean a(View view, f.a aVar) {
             boolean z4 = false;
             if (!SwipeDismissBehavior.this.E(view)) {
                 return false;

@@ -32,7 +32,7 @@ import pkg_y.l;
 import pkg_y.m;
 import pkg_y.p;
 
-public class NestedScrollView extends FrameLayout implements l, y.i {
+public class NestedScrollView extends FrameLayout implements l, pkg_y.i {
     private static final a B = new a();
     private static final int[] C = {R.attr.fillViewport};
     private b A;

@@ -372,7 +372,7 @@ public final class g implements s.b {
         return this.f682o != null;
     }
 
-    CharSequence i(pkg_k.a aVar) {
+    CharSequence i(k.a aVar) {
         return (aVar == null || !aVar.d()) ? getTitle() : getTitleCondensed();
     }
 

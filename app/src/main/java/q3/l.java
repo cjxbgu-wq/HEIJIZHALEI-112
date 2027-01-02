@@ -1,6 +1,6 @@
 package q3;
 
-public final class l implements pkg_n.b {
+public final class l implements n.b {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
     private final i f5736a;
@@ -15,8 +15,8 @@ public final class l implements pkg_n.b {
     }
 
     @Override // q3.n.b
-    public /* bridge */ /* synthetic */ pkg_n.b a() {
-        return (pkg_n.b) j();
+    public /* bridge */ /* synthetic */ n.b a() {
+        return (n.b) j();
     }
 
     @Override // q3.n.b
@@ -31,13 +31,13 @@ public final class l implements pkg_n.b {
     }
 
     @Override // q3.n.b
-    public /* bridge */ /* synthetic */ pkg_n.a d() {
-        return (pkg_n.a) g();
+    public /* bridge */ /* synthetic */ n.a d() {
+        return (n.a) g();
     }
 
     @Override // q3.n.b
-    public /* bridge */ /* synthetic */ pkg_n.a e() {
-        return (pkg_n.a) h();
+    public /* bridge */ /* synthetic */ n.a e() {
+        return (n.a) h();
     }
 
     @Override // q3.n.b

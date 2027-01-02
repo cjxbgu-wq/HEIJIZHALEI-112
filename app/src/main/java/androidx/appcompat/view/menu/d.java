@@ -90,7 +90,7 @@ public class d extends BaseAdapter {
         int i5 = i4 - 1;
         ListMenuItemView listMenuItemView = (ListMenuItemView) view;
         listMenuItemView.setGroupDividerEnabled(this.f632b.F() && groupId != (i5 >= 0 ? getItem(i5).getGroupId() : groupId));
-        pkg_k.a aVar = (pkg_k.a) view;
+        k.a aVar = (k.a) view;
         if (this.f634d) {
             listMenuItemView.setForceShowIcon(true);
         }

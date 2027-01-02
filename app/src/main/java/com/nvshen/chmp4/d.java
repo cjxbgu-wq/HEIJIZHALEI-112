@@ -411,7 +411,7 @@ public class d {
         String str5;
         String str6;
         Proxy proxy;
-        pkg_y.a aVar = new pkg_y.a();
+        y.a aVar = new y.a();
         String strC = C();
         if (strC.length() > 4) {
             String[] strArrSplit = strC.split("://");

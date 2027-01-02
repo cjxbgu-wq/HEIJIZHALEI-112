@@ -34,7 +34,7 @@ public class c implements j, AdapterView.OnItemClickListener {
     int f627h;
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    private pkg_j.a f628i;
+    private j.a f628i;
 
     /* JADX INFO: renamed from: j, reason: collision with root package name */
     a f629j;
@@ -92,7 +92,7 @@ public class c implements j, AdapterView.OnItemClickListener {
                 c cVar = c.this;
                 view = cVar.f622c.inflate(cVar.f627h, viewGroup, false);
             }
-            ((pkg_k.a) view).e(getItem(i4), 0);
+            ((k.a) view).e(getItem(i4), 0);
             return view;
         }
 
@@ -116,7 +116,7 @@ public class c implements j, AdapterView.OnItemClickListener {
 
     @Override // androidx.appcompat.view.menu.j
     public void a(e eVar, boolean z4) {
-        pkg_j.a aVar = this.f628i;
+        j.a aVar = this.f628i;
         if (aVar != null) {
             aVar.a(eVar, z4);
         }
@@ -175,7 +175,7 @@ public class c implements j, AdapterView.OnItemClickListener {
     }
 
     @Override // androidx.appcompat.view.menu.j
-    public void g(pkg_j.a aVar) {
+    public void g(j.a aVar) {
         this.f628i = aVar;
     }
 
@@ -185,7 +185,7 @@ public class c implements j, AdapterView.OnItemClickListener {
             return false;
         }
         new f(mVar).d(null);
-        pkg_j.a aVar = this.f628i;
+        j.a aVar = this.f628i;
         if (aVar == null) {
             return true;
         }

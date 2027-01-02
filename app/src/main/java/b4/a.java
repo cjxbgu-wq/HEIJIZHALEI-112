@@ -9,7 +9,7 @@ public final class a {
     private static final byte[] f2292b;
 
     static {
-        pkg_g.a aVar = g.f2337e;
+        g.a aVar = g.f2337e;
         f2291a = aVar.c("ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/").f();
         f2292b = aVar.c("ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_").f();
     }

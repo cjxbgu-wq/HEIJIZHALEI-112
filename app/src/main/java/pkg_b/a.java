@@ -1,4 +1,4 @@
-package b;
+package pkg_b;
 
 public interface a {
     void e(pkg_f.b bVar);

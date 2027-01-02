@@ -41,7 +41,7 @@ public abstract class LiveData<T> {
         final /* synthetic */ LiveData f1690f;
 
         @Override // androidx.lifecycle.e
-        public void d(g gVar, pkg_d.a aVar) {
+        public void d(g gVar, d.a aVar) {
             if (this.f1689e.a().b() == d.b.DESTROYED) {
                 this.f1690f.f(this.f1692a);
             } else {

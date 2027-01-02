@@ -39,8 +39,8 @@ final class Recreator implements e {
     }
 
     @Override // androidx.lifecycle.e
-    public void d(g gVar, pkg_d.a aVar) {
-        if (aVar != pkg_d.a.ON_CREATE) {
+    public void d(g gVar, d.a aVar) {
+        if (aVar != d.a.ON_CREATE) {
             throw new AssertionError("Next event must be ON_CREATE");
         }
         gVar.a().c(this);

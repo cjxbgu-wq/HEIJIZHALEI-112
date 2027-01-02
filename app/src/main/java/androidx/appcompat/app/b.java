@@ -12,7 +12,7 @@ import android.widget.Button;
 import android.widget.ListAdapter;
 import android.widget.ListView;
 
-public class b extends b.b {
+public class b extends pkg_b.b {
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
     final AlertController f414d;

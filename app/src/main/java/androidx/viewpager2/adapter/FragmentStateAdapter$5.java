@@ -14,8 +14,8 @@ class FragmentStateAdapter$5 implements e {
     final /* synthetic */ Runnable f2123b;
 
     @Override // androidx.lifecycle.e
-    public void d(g gVar, pkg_d.a aVar) {
-        if (aVar == pkg_d.a.ON_DESTROY) {
+    public void d(g gVar, d.a aVar) {
+        if (aVar == d.a.ON_DESTROY) {
             this.f2122a.removeCallbacks(this.f2123b);
             gVar.a().c(this);
         }

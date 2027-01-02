@@ -42,7 +42,7 @@ public final class k implements n {
     private e0 f5734i;
 
     /* JADX INFO: renamed from: j, reason: collision with root package name */
-    private final v2.e<pkg_n.b> f5735j;
+    private final v2.e<n.b> f5735j;
 
     public k(y yVar, l3.a aVar, h hVar, r3.g gVar, l3.k kVar) {
         e3.f.e(yVar, "client");
@@ -163,12 +163,12 @@ public final class k implements n {
     }
 
     @Override // q3.n
-    public v2.e<pkg_n.b> a() {
+    public v2.e<n.b> a() {
         return this.f5735j;
     }
 
     @Override // q3.n
-    public pkg_n.b b() throws IOException {
+    public n.b b() throws IOException {
         l lVarL = l();
         if (lVarL != null) {
             return lVarL;

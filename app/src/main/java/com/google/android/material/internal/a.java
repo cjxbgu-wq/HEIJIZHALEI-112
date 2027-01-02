@@ -650,7 +650,7 @@ public final class a {
         StaticLayout staticLayoutA;
         try {
             staticLayoutA = g.b(this.f3139x, this.H, (int) f4).d(TextUtils.TruncateAt.END).f(z4).c(Layout.Alignment.ALIGN_NORMAL).e(false).g(i4).a();
-        } catch (pkg_g.a e4) {
+        } catch (g.a e4) {
             Log.e("CollapsingTextHelper", e4.getCause().getMessage(), e4);
             staticLayoutA = null;
         }

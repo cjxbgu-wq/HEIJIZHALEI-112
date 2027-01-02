@@ -12,13 +12,8 @@ import androidx.fragment.app.Fragment;
 import com.ashokvarma.bottomnavigation.BottomNavigationBar;
 import com.nmmedit.protect.NativeUtil;
 import java.io.File;
-import java.io.FileInputStream;
-import java.io.FileOutputStream;
-import java.io.IOException;
-import java.io.InputStream;
 import java.util.ArrayList;
 import java.util.Iterator;
-import java.util.Locale;
 
 public class MainActivity extends androidx.appcompat.app.c {
 
@@ -235,29 +230,6 @@ public class MainActivity extends androidx.appcompat.app.c {
         });
     }
 
-    private void Q(String str, int i4, int i5) {
-        String str2;
-        String str3;
-        if (i4 < 10) {
-            return;
-        }
-        String absolutePath = getCacheDir().getAbsolutePath();
-        String[] strArrSplit = str.split("\\.");
-        if (strArrSplit.length == 2) {
-            str3 = strArrSplit[0];
-            str2 = "." + strArrSplit[1];
-        } else {
-            str2 = "";
-            str3 = str;
-        }
-        try {
-            P(String.format(Locale.ENGLISH, "%s/%s-%d%d%s", i5 == 32 ? "bin" : "bin64", str3, Integer.valueOf(i4), Integer.valueOf(i5), str2), String.format("%s/%s", absolutePath, str));
-        } catch (IOException e4) {
-            Log.e("mp4Camera", "copyDown err " + e4.getMessage());
-            Q(str, i4 - 1, i5);
-        }
-    }
-
     private void R() {
         VideoEngine.prepareAsync(this, null);
     }
@@ -325,33 +297,6 @@ public class MainActivity extends androidx.appcompat.app.c {
                 MainActivity.this.U(strT, i4, str);
             }
         });
-    }
-
-    protected void P(String str, String str2) throws IOException {
-        InputStream inputStreamOpen = getResources().getAssets().open(new File(str).getPath());
-        File file = new File(str2);
-        if (file.exists()) {
-            file.delete();
-        }
-        FileOutputStream fileOutputStream = new FileOutputStream(file);
-        byte[] bArr = new byte[1024];
-        while (true) {
-            int i4 = inputStreamOpen.read(bArr);
-            if (i4 == -1) {
-                break;
-            }
-            if (i4 == 0) {
-                int i5 = inputStreamOpen.read();
-                if (i5 < 0) {
-                    break;
-                } else {
-                    fileOutputStream.write(i5);
-                }
-            } else {
-                fileOutputStream.write(bArr, 0, i4);
-            }
-        }
-        fileOutputStream.close();
     }
 
     public void S(String str, String str2) {

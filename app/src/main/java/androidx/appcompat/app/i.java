@@ -1,6 +1,6 @@
 package androidx.appcompat.app;
 
-import a.j;
+import pkg_a.j;
 import android.R;
 import android.app.Activity;
 import android.app.Dialog;
@@ -26,11 +26,11 @@ import androidx.appcompat.widget.d0;
 import androidx.appcompat.widget.p0;
 import java.lang.ref.WeakReference;
 import java.util.ArrayList;
-import y.p;
-import y.t;
-import y.u;
-import y.v;
-import y.w;
+import pkg_y.p;
+import pkg_y.t;
+import pkg_y.u;
+import pkg_y.v;
+import pkg_y.w;
 
 public class i extends androidx.appcompat.app.a implements ActionBarOverlayLayout.d {
     private static final Interpolator F = new AccelerateInterpolator();
@@ -75,10 +75,10 @@ public class i extends androidx.appcompat.app.a implements ActionBarOverlayLayou
     d f523n;
 
     /* JADX INFO: renamed from: o, reason: collision with root package name */
-    f.b f524o;
+    pkg_f.b f524o;
 
     /* JADX INFO: renamed from: p, reason: collision with root package name */
-    f.b.a f525p;
+    pkg_f.b.a f525p;
 
     /* JADX INFO: renamed from: q, reason: collision with root package name */
     private boolean f526q;
@@ -96,7 +96,7 @@ public class i extends androidx.appcompat.app.a implements ActionBarOverlayLayou
     private boolean f533x;
 
     /* JADX INFO: renamed from: z, reason: collision with root package name */
-    f.h f535z;
+    pkg_f.h f535z;
 
     /* JADX INFO: renamed from: k, reason: collision with root package name */
     private ArrayList<Object> f520k = new ArrayList<>();
@@ -165,7 +165,7 @@ public class i extends androidx.appcompat.app.a implements ActionBarOverlayLayou
         }
     }
 
-    public class d extends f.b implements androidx.appcompat.view.menu.e.a {
+    public class d extends pkg_f.b implements androidx.appcompat.view.menu.e.a {
 
         /* JADX INFO: renamed from: d, reason: collision with root package name */
         private final Context f539d;
@@ -174,12 +174,12 @@ public class i extends androidx.appcompat.app.a implements ActionBarOverlayLayou
         private final androidx.appcompat.view.menu.e f540e;
 
         /* JADX INFO: renamed from: f, reason: collision with root package name */
-        private f.b.a f541f;
+        private pkg_f.b.a f541f;
 
         /* JADX INFO: renamed from: g, reason: collision with root package name */
         private WeakReference<View> f542g;
 
-        public d(Context context, f.b.a aVar) {
+        public d(Context context, pkg_f.b.a aVar) {
             this.f539d = context;
             this.f541f = aVar;
             androidx.appcompat.view.menu.e eVarS = new androidx.appcompat.view.menu.e(context).S(1);
@@ -189,7 +189,7 @@ public class i extends androidx.appcompat.app.a implements ActionBarOverlayLayou
 
         @Override // androidx.appcompat.view.menu.e.a
         public boolean a(androidx.appcompat.view.menu.e eVar, MenuItem menuItem) {
-            f.b.a aVar = this.f541f;
+            pkg_f.b.a aVar = this.f541f;
             if (aVar != null) {
                 return aVar.a(this, menuItem);
             }
@@ -243,7 +243,7 @@ public class i extends androidx.appcompat.app.a implements ActionBarOverlayLayou
 
         @Override // f.b
         public MenuInflater f() {
-            return new f.g(this.f539d);
+            return new pkg_f.g(this.f539d);
         }
 
         @Override // f.b
@@ -357,14 +357,14 @@ public class i extends androidx.appcompat.app.a implements ActionBarOverlayLayou
     }
 
     private void E(View view) {
-        ActionBarOverlayLayout actionBarOverlayLayout = (ActionBarOverlayLayout) view.findViewById(a.f.f87p);
+        ActionBarOverlayLayout actionBarOverlayLayout = (ActionBarOverlayLayout) view.findViewById(pkg_a.f.f87p);
         this.f514e = actionBarOverlayLayout;
         if (actionBarOverlayLayout != null) {
             actionBarOverlayLayout.setActionBarVisibilityCallback(this);
         }
-        this.f516g = B(view.findViewById(a.f.f72a));
-        this.f517h = (ActionBarContextView) view.findViewById(a.f.f77f);
-        ActionBarContainer actionBarContainer = (ActionBarContainer) view.findViewById(a.f.f74c);
+        this.f516g = B(view.findViewById(pkg_a.f.f72a));
+        this.f517h = (ActionBarContextView) view.findViewById(pkg_a.f.f77f);
+        ActionBarContainer actionBarContainer = (ActionBarContainer) view.findViewById(pkg_a.f.f74c);
         this.f515f = actionBarContainer;
         d0 d0Var = this.f516g;
         if (d0Var == null || this.f517h == null || actionBarContainer == null) {
@@ -375,10 +375,10 @@ public class i extends androidx.appcompat.app.a implements ActionBarOverlayLayou
         if (z4) {
             this.f522m = true;
         }
-        f.a aVarB = f.a.b(this.f510a);
+        pkg_f.a aVarB = pkg_f.a.b(this.f510a);
         K(aVarB.a() || z4);
         I(aVarB.g());
-        TypedArray typedArrayObtainStyledAttributes = this.f510a.obtainStyledAttributes(null, j.f133a, a.a.f2c, 0);
+        TypedArray typedArrayObtainStyledAttributes = this.f510a.obtainStyledAttributes(null, j.f133a, pkg_a.a.f2c, 0);
         if (typedArrayObtainStyledAttributes.getBoolean(j.f183k, false)) {
             J(true);
         }
@@ -456,7 +456,7 @@ public class i extends androidx.appcompat.app.a implements ActionBarOverlayLayou
     public void A(boolean z4) {
         View view;
         View view2;
-        f.h hVar = this.f535z;
+        pkg_f.h hVar = this.f535z;
         if (hVar != null) {
             hVar.a();
         }
@@ -470,7 +470,7 @@ public class i extends androidx.appcompat.app.a implements ActionBarOverlayLayou
                 f4 -= iArr[1];
             }
             this.f515f.setTranslationY(f4);
-            f.h hVar2 = new f.h();
+            pkg_f.h hVar2 = new pkg_f.h();
             t tVarK = p.c(this.f515f).k(0.0f);
             tVarK.i(this.E);
             hVar2.c(tVarK);
@@ -544,7 +544,7 @@ public class i extends androidx.appcompat.app.a implements ActionBarOverlayLayou
 
     @Override // androidx.appcompat.widget.ActionBarOverlayLayout.d
     public void c() {
-        f.h hVar = this.f535z;
+        pkg_f.h hVar = this.f535z;
         if (hVar != null) {
             hVar.a();
             this.f535z = null;
@@ -600,7 +600,7 @@ public class i extends androidx.appcompat.app.a implements ActionBarOverlayLayou
     public Context k() {
         if (this.f511b == null) {
             TypedValue typedValue = new TypedValue();
-            this.f510a.getTheme().resolveAttribute(a.a.f6g, typedValue, true);
+            this.f510a.getTheme().resolveAttribute(pkg_a.a.f6g, typedValue, true);
             int i4 = typedValue.resourceId;
             if (i4 != 0) {
                 this.f511b = new ContextThemeWrapper(this.f510a, i4);
@@ -622,7 +622,7 @@ public class i extends androidx.appcompat.app.a implements ActionBarOverlayLayou
 
     @Override // androidx.appcompat.app.a
     public void n(Configuration configuration) {
-        I(f.a.b(this.f510a).g());
+        I(pkg_f.a.b(this.f510a).g());
     }
 
     @Override // androidx.appcompat.app.a
@@ -646,7 +646,7 @@ public class i extends androidx.appcompat.app.a implements ActionBarOverlayLayou
 
     @Override // androidx.appcompat.app.a
     public void t(boolean z4) {
-        f.h hVar;
+        pkg_f.h hVar;
         this.A = z4;
         if (z4 || (hVar = this.f535z) == null) {
             return;
@@ -660,7 +660,7 @@ public class i extends androidx.appcompat.app.a implements ActionBarOverlayLayou
     }
 
     @Override // androidx.appcompat.app.a
-    public f.b v(f.b.a aVar) {
+    public pkg_f.b v(pkg_f.b.a aVar) {
         d dVar = this.f523n;
         if (dVar != null) {
             dVar.c();
@@ -705,13 +705,13 @@ public class i extends androidx.appcompat.app.a implements ActionBarOverlayLayou
             tVarQ = this.f516g.q(0, 200L);
             tVarF = this.f517h.f(8, 100L);
         }
-        f.h hVar = new f.h();
+        pkg_f.h hVar = new pkg_f.h();
         hVar.d(tVarF, tVarQ);
         hVar.h();
     }
 
     void y() {
-        f.b.a aVar = this.f525p;
+        pkg_f.b.a aVar = this.f525p;
         if (aVar != null) {
             aVar.c(this.f524o);
             this.f524o = null;
@@ -721,7 +721,7 @@ public class i extends androidx.appcompat.app.a implements ActionBarOverlayLayou
 
     public void z(boolean z4) {
         View view;
-        f.h hVar = this.f535z;
+        pkg_f.h hVar = this.f535z;
         if (hVar != null) {
             hVar.a();
         }
@@ -731,7 +731,7 @@ public class i extends androidx.appcompat.app.a implements ActionBarOverlayLayou
         }
         this.f515f.setAlpha(1.0f);
         this.f515f.setTransitioning(true);
-        f.h hVar2 = new f.h();
+        pkg_f.h hVar2 = new pkg_f.h();
         float f4 = -this.f515f.getHeight();
         if (z4) {
             int[] iArr = {0, 0};

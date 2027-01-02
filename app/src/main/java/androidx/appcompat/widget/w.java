@@ -69,7 +69,7 @@ public class w extends Spinner {
         }
 
         @Override // androidx.appcompat.widget.h0
-        public g.e b() {
+        public pkg_g.e b() {
             return this.f1198k;
         }
 
@@ -462,7 +462,7 @@ public class w extends Spinner {
         }
 
         boolean T(View view) {
-            return y.p.G(view) && view.getGlobalVisibleRect(this.M);
+            return pkg_y.p.G(view) && view.getGlobalVisibleRect(this.M);
         }
 
         @Override // androidx.appcompat.widget.w.g
@@ -575,7 +575,7 @@ public class w extends Spinner {
     }
 
     public w(Context context, AttributeSet attributeSet) {
-        this(context, attributeSet, a.a.J);
+        this(context, attributeSet, pkg_a.a.J);
     }
 
     public w(Context context, AttributeSet attributeSet, int i4) {
@@ -595,18 +595,18 @@ public class w extends Spinner {
     /* JADX WARN: Code duplicated, block: B:42:0x00e2  */
     /* JADX WARN: Code duplicated, block: B:48:0x003a A[EXC_TOP_SPLITTER, SYNTHETIC] */
     public w(Context context, AttributeSet attributeSet, int i4, int i5, Resources.Theme theme) throws Throwable {
-        f.d dVar;
+        pkg_f.d dVar;
         TypedArray typedArrayObtainStyledAttributes;
         CharSequence[] charSequenceArrQ;
         SpinnerAdapter spinnerAdapter;
         super(context, attributeSet, i4);
         this.f1197i = new Rect();
-        w0 w0VarU = w0.u(context, attributeSet, a.j.A2, i4, 0);
+        w0 w0VarU = w0.u(context, attributeSet, pkg_a.j.A2, i4, 0);
         this.f1190b = new androidx.appcompat.widget.e(this);
         if (theme == null) {
-            int iN = w0VarU.n(a.j.F2, 0);
+            int iN = w0VarU.n(pkg_a.j.F2, 0);
             if (iN != 0) {
-                dVar = new f.d(context, iN);
+                dVar = new pkg_f.d(context, iN);
             } else {
                 this.f1191c = context;
             }
@@ -627,21 +627,21 @@ public class w extends Spinner {
                             if (i5 == 0) {
                                 c cVar = new c();
                                 this.f1195g = cVar;
-                                cVar.l(w0VarU.o(a.j.D2));
+                                cVar.l(w0VarU.o(pkg_a.j.D2));
                             } else if (i5 == 1) {
                                 e eVar = new e(this.f1191c, attributeSet, i4);
-                                w0 w0VarU2 = w0.u(this.f1191c, attributeSet, a.j.A2, i4, 0);
-                                this.f1196h = w0VarU2.m(a.j.E2, -2);
-                                eVar.c(w0VarU2.g(a.j.C2));
-                                eVar.l(w0VarU.o(a.j.D2));
+                                w0 w0VarU2 = w0.u(this.f1191c, attributeSet, pkg_a.j.A2, i4, 0);
+                                this.f1196h = w0VarU2.m(pkg_a.j.E2, -2);
+                                eVar.c(w0VarU2.g(pkg_a.j.C2));
+                                eVar.l(w0VarU.o(pkg_a.j.D2));
                                 w0VarU2.v();
                                 this.f1195g = eVar;
                                 this.f1192d = new a(this, eVar);
                             }
-                            charSequenceArrQ = w0VarU.q(a.j.B2);
+                            charSequenceArrQ = w0VarU.q(pkg_a.j.B2);
                             if (charSequenceArrQ != null) {
                                 ArrayAdapter arrayAdapter = new ArrayAdapter(context, R.layout.simple_spinner_item, charSequenceArrQ);
-                                arrayAdapter.setDropDownViewResource(a.g.f117t);
+                                arrayAdapter.setDropDownViewResource(pkg_a.g.f117t);
                                 setAdapter((SpinnerAdapter) arrayAdapter);
                             }
                             w0VarU.v();
@@ -676,21 +676,21 @@ public class w extends Spinner {
             if (i5 == 0) {
                 c cVar2 = new c();
                 this.f1195g = cVar2;
-                cVar2.l(w0VarU.o(a.j.D2));
+                cVar2.l(w0VarU.o(pkg_a.j.D2));
             } else if (i5 == 1) {
                 e eVar2 = new e(this.f1191c, attributeSet, i4);
-                w0 w0VarU3 = w0.u(this.f1191c, attributeSet, a.j.A2, i4, 0);
-                this.f1196h = w0VarU3.m(a.j.E2, -2);
-                eVar2.c(w0VarU3.g(a.j.C2));
-                eVar2.l(w0VarU.o(a.j.D2));
+                w0 w0VarU3 = w0.u(this.f1191c, attributeSet, pkg_a.j.A2, i4, 0);
+                this.f1196h = w0VarU3.m(pkg_a.j.E2, -2);
+                eVar2.c(w0VarU3.g(pkg_a.j.C2));
+                eVar2.l(w0VarU.o(pkg_a.j.D2));
                 w0VarU3.v();
                 this.f1195g = eVar2;
                 this.f1192d = new a(this, eVar2);
             }
-            charSequenceArrQ = w0VarU.q(a.j.B2);
+            charSequenceArrQ = w0VarU.q(pkg_a.j.B2);
             if (charSequenceArrQ != null) {
                 ArrayAdapter arrayAdapter2 = new ArrayAdapter(context, R.layout.simple_spinner_item, charSequenceArrQ);
-                arrayAdapter2.setDropDownViewResource(a.g.f117t);
+                arrayAdapter2.setDropDownViewResource(pkg_a.g.f117t);
                 setAdapter((SpinnerAdapter) arrayAdapter2);
             }
             w0VarU.v();
@@ -702,7 +702,7 @@ public class w extends Spinner {
             }
             this.f1190b.e(attributeSet, i4);
         }
-        dVar = new f.d(context, theme);
+        dVar = new pkg_f.d(context, theme);
         this.f1191c = dVar;
         TypedArray typedArray2 = null;
         if (i5 == -1) {
@@ -715,21 +715,21 @@ public class w extends Spinner {
         if (i5 == 0) {
             c cVar3 = new c();
             this.f1195g = cVar3;
-            cVar3.l(w0VarU.o(a.j.D2));
+            cVar3.l(w0VarU.o(pkg_a.j.D2));
         } else if (i5 == 1) {
             e eVar3 = new e(this.f1191c, attributeSet, i4);
-            w0 w0VarU4 = w0.u(this.f1191c, attributeSet, a.j.A2, i4, 0);
-            this.f1196h = w0VarU4.m(a.j.E2, -2);
-            eVar3.c(w0VarU4.g(a.j.C2));
-            eVar3.l(w0VarU.o(a.j.D2));
+            w0 w0VarU4 = w0.u(this.f1191c, attributeSet, pkg_a.j.A2, i4, 0);
+            this.f1196h = w0VarU4.m(pkg_a.j.E2, -2);
+            eVar3.c(w0VarU4.g(pkg_a.j.C2));
+            eVar3.l(w0VarU.o(pkg_a.j.D2));
             w0VarU4.v();
             this.f1195g = eVar3;
             this.f1192d = new a(this, eVar3);
         }
-        charSequenceArrQ = w0VarU.q(a.j.B2);
+        charSequenceArrQ = w0VarU.q(pkg_a.j.B2);
         if (charSequenceArrQ != null) {
             ArrayAdapter arrayAdapter3 = new ArrayAdapter(context, R.layout.simple_spinner_item, charSequenceArrQ);
-            arrayAdapter3.setDropDownViewResource(a.g.f117t);
+            arrayAdapter3.setDropDownViewResource(pkg_a.g.f117t);
             setAdapter((SpinnerAdapter) arrayAdapter3);
         }
         w0VarU.v();

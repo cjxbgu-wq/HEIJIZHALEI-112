@@ -23,12 +23,12 @@ public class ButtonBarLayout extends LinearLayout {
         super(context, attributeSet);
         this.f802c = -1;
         this.f803d = 0;
-        int[] iArr = a.j.O0;
+        int[] iArr = pkg_a.j.O0;
         TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, iArr);
         if (Build.VERSION.SDK_INT >= 29) {
             saveAttributeDataForStyleable(context, iArr, attributeSet, typedArrayObtainStyledAttributes, 0, 0);
         }
-        this.f801b = typedArrayObtainStyledAttributes.getBoolean(a.j.P0, true);
+        this.f801b = typedArrayObtainStyledAttributes.getBoolean(pkg_a.j.P0, true);
         typedArrayObtainStyledAttributes.recycle();
     }
 
@@ -50,7 +50,7 @@ public class ButtonBarLayout extends LinearLayout {
     private void setStacked(boolean z4) {
         setOrientation(z4 ? 1 : 0);
         setGravity(z4 ? 5 : 80);
-        View viewFindViewById = findViewById(a.f.G);
+        View viewFindViewById = findViewById(pkg_a.f.G);
         if (viewFindViewById != null) {
             viewFindViewById.setVisibility(z4 ? 8 : 4);
         }
@@ -108,7 +108,7 @@ public class ButtonBarLayout extends LinearLayout {
                 paddingBottom = paddingTop + getPaddingBottom();
             }
         }
-        if (y.p.u(this) != paddingBottom) {
+        if (pkg_y.p.u(this) != paddingBottom) {
             setMinimumHeight(paddingBottom);
         }
     }

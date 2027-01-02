@@ -745,7 +745,7 @@ public class m extends Fragment {
             return true;
         }
         Log.d("checkCameraPermissions", "No Camera Permissions");
-        n.a.h((Activity) context, new String[]{"android.permission.CAMERA"}, 100);
+        pkg_n.a.h((Activity) context, new String[]{"android.permission.CAMERA"}, 100);
         return false;
     }
 

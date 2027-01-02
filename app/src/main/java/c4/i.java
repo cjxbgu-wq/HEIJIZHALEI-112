@@ -154,7 +154,7 @@ public final class i {
     }
 
     private static final Map<y, h> a(List<h> list) {
-        y yVarD = y.a.d(y.f2393c, "/", false, 1, null);
+        y yVarD = pkg_y.a.d(y.f2393c, "/", false, 1, null);
         Map<y, h> mapD = g0.d(u2.i.a(yVarD, new h(yVarD, true, null, 0L, 0L, 0L, 0, null, 0L, 508, null)));
         for (h hVar : w.K(list, new a())) {
             if (mapD.put(hVar.a(), hVar) == null) {
@@ -339,7 +339,7 @@ public final class i {
         e3.h hVar = new e3.h();
         g(fVar, iF4, new b(hVar, j5, jVar2, fVar, jVar, jVar3));
         if (j5 <= 0 || hVar.f3627b) {
-            return new h(y.a.d(y.f2393c, "/", false, 1, null).k(strE), u.k(strE, "/", false, 2, null), fVar.e(iF5), jY, jVar.f3629b, jVar2.f3629b, iF2, lB, jVar3.f3629b);
+            return new h(pkg_y.a.d(y.f2393c, "/", false, 1, null).k(strE), u.k(strE, "/", false, 2, null), fVar.e(iF5), jY, jVar.f3629b, jVar2.f3629b, iF2, lB, jVar3.f3629b);
         }
         throw new IOException("bad zip: zip64 extra required but absent");
     }

@@ -24,7 +24,7 @@ public final class g extends j {
     private static final a f2467h = new a(null);
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    private static final y f2468i = y.a.d(y.f2393c, "/", false, 1, null);
+    private static final y f2468i = pkg_y.a.d(y.f2393c, "/", false, 1, null);
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
     private final ClassLoader f2469e;
@@ -133,7 +133,7 @@ public final class g extends j {
 
     private final u2.g<j, y> i(URL url) {
         if (e3.f.a(url.getProtocol(), "file")) {
-            return u2.i.a(this.f2470f, y.a.c(y.f2393c, new File(url.toURI()), false, 1, null));
+            return u2.i.a(this.f2470f, pkg_y.a.c(y.f2393c, new File(url.toURI()), false, 1, null));
         }
         return null;
     }
@@ -145,10 +145,10 @@ public final class g extends j {
         if (!u.x(string, "jar:file:", false, 2, null) || (iS = v.S(string, "!", 0, false, 6, null)) == -1) {
             return null;
         }
-        y.a aVar = y.f2393c;
+        pkg_y.a aVar = y.f2393c;
         String strSubstring = string.substring(4, iS);
         e3.f.d(strSubstring, "substring(...)");
-        return u2.i.a(i.d(y.a.c(aVar, new File(URI.create(strSubstring)), false, 1, null), this.f2470f, c.f2473c), f2468i);
+        return u2.i.a(i.d(pkg_y.a.c(aVar, new File(URI.create(strSubstring)), false, 1, null), this.f2470f, c.f2473c), f2468i);
     }
 
     private final String k(y yVar) {

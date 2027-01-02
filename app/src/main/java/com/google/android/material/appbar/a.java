@@ -9,7 +9,7 @@ import android.view.ViewConfiguration;
 import android.widget.OverScroller;
 import androidx.coordinatorlayout.widget.CoordinatorLayout;
 import androidx.recyclerview.widget.RecyclerView;
-import y.p;
+import pkg_y.p;
 
 abstract class a<V extends View> extends c<V> {
 

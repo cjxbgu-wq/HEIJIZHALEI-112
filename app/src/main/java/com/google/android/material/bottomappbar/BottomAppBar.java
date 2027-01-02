@@ -25,7 +25,7 @@ import java.util.Iterator;
 import java.util.List;
 import m0.j;
 import n0.k;
-import y.p;
+import pkg_y.p;
 
 public class BottomAppBar extends Toolbar implements CoordinatorLayout.b {
 
@@ -258,7 +258,7 @@ public class BottomAppBar extends Toolbar implements CoordinatorLayout.b {
         void b(BottomAppBar bottomAppBar);
     }
 
-    static class g extends b0.a {
+    static class g extends pkg_b0.a {
         public static final Parcelable.Creator<g> CREATOR = new a();
 
         /* JADX INFO: renamed from: d, reason: collision with root package name */

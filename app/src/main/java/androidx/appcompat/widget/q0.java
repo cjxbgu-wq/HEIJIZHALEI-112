@@ -97,7 +97,7 @@ class q0 extends a0.c implements View.OnClickListener {
             this.f1152b = (TextView) view.findViewById(R.id.text2);
             this.f1153c = (ImageView) view.findViewById(R.id.icon1);
             this.f1154d = (ImageView) view.findViewById(R.id.icon2);
-            this.f1155e = (ImageView) view.findViewById(a.f.f88q);
+            this.f1155e = (ImageView) view.findViewById(pkg_a.f.f88q);
         }
     }
 
@@ -143,7 +143,7 @@ class q0 extends a0.c implements View.OnClickListener {
     private CharSequence l(CharSequence charSequence) {
         if (this.f1145u == null) {
             TypedValue typedValue = new TypedValue();
-            this.f266e.getTheme().resolveAttribute(a.a.K, typedValue, true);
+            this.f266e.getTheme().resolveAttribute(pkg_a.a.K, typedValue, true);
             this.f1145u = this.f266e.getResources().getColorStateList(typedValue.resourceId);
         }
         SpannableString spannableString = new SpannableString(charSequence);
@@ -443,7 +443,7 @@ class q0 extends a0.c implements View.OnClickListener {
     public View h(Context context, Cursor cursor, ViewGroup viewGroup) {
         View viewH = super.h(context, cursor, viewGroup);
         viewH.setTag(new a(viewH));
-        ((ImageView) viewH.findViewById(a.f.f88q)).setImageResource(this.f1142r);
+        ((ImageView) viewH.findViewById(pkg_a.f.f88q)).setImageResource(this.f1142r);
         return viewH;
     }
 

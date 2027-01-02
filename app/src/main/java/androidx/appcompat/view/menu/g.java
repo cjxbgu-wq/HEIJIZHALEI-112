@@ -22,7 +22,7 @@ import android.widget.LinearLayout;
 
 public final class g implements s.b {
     private View A;
-    private y.b B;
+    private pkg_y.b B;
     private MenuItem.OnActionExpandListener C;
     private ContextMenu.ContextMenuInfo E;
 
@@ -105,7 +105,7 @@ public final class g implements s.b {
     private int f692y = 16;
     private boolean D = false;
 
-    class a implements y.b.InterfaceC0095b {
+    class a implements pkg_y.b.InterfaceC0095b {
         a() {
         }
 
@@ -155,20 +155,20 @@ public final class g implements s.b {
     }
 
     @Override // s.b
-    public y.b a() {
+    public pkg_y.b a() {
         return this.B;
     }
 
     @Override // s.b
-    public s.b b(y.b bVar) {
-        y.b bVar2 = this.B;
+    public s.b b(pkg_y.b bVar) {
+        pkg_y.b bVar2 = this.B;
         if (bVar2 != null) {
             bVar2.h();
         }
         this.A = null;
         this.B = bVar;
         this.f681n.K(true);
-        y.b bVar3 = this.B;
+        pkg_y.b bVar3 = this.B;
         if (bVar3 != null) {
             bVar3.j(new a());
         }
@@ -225,7 +225,7 @@ public final class g implements s.b {
         if (view != null) {
             return view;
         }
-        y.b bVar = this.B;
+        pkg_y.b bVar = this.B;
         if (bVar == null) {
             return null;
         }
@@ -341,27 +341,27 @@ public final class g implements s.b {
         Resources resources = this.f681n.u().getResources();
         StringBuilder sb = new StringBuilder();
         if (ViewConfiguration.get(this.f681n.u()).hasPermanentMenuKey()) {
-            sb.append(resources.getString(a.h.f128k));
+            sb.append(resources.getString(pkg_a.h.f128k));
         }
         int i5 = this.f681n.G() ? this.f678k : this.f676i;
-        d(sb, i5, 65536, resources.getString(a.h.f124g));
-        d(sb, i5, 4096, resources.getString(a.h.f120c));
-        d(sb, i5, 2, resources.getString(a.h.f119b));
-        d(sb, i5, 1, resources.getString(a.h.f125h));
-        d(sb, i5, 4, resources.getString(a.h.f127j));
-        d(sb, i5, 8, resources.getString(a.h.f123f));
+        d(sb, i5, 65536, resources.getString(pkg_a.h.f124g));
+        d(sb, i5, 4096, resources.getString(pkg_a.h.f120c));
+        d(sb, i5, 2, resources.getString(pkg_a.h.f119b));
+        d(sb, i5, 1, resources.getString(pkg_a.h.f125h));
+        d(sb, i5, 4, resources.getString(pkg_a.h.f127j));
+        d(sb, i5, 8, resources.getString(pkg_a.h.f123f));
         if (cG == '\b') {
-            i4 = a.h.f121d;
+            i4 = pkg_a.h.f121d;
         } else {
             if (cG != '\n') {
                 if (cG != ' ') {
                     sb.append(cG);
                 } else {
-                    i4 = a.h.f126i;
+                    i4 = pkg_a.h.f126i;
                 }
                 return sb.toString();
             }
-            i4 = a.h.f122e;
+            i4 = pkg_a.h.f122e;
         }
         sb.append(resources.getString(i4));
         return sb.toString();
@@ -372,7 +372,7 @@ public final class g implements s.b {
         return this.f682o != null;
     }
 
-    CharSequence i(k.a aVar) {
+    CharSequence i(pkg_k.a aVar) {
         return (aVar == null || !aVar.d()) ? getTitle() : getTitleCondensed();
     }
 
@@ -398,7 +398,7 @@ public final class g implements s.b {
 
     @Override // android.view.MenuItem
     public boolean isVisible() {
-        y.b bVar = this.B;
+        pkg_y.b bVar = this.B;
         if (bVar == null || !bVar.g()) {
             return (this.f692y & 8) == 0;
         }
@@ -406,7 +406,7 @@ public final class g implements s.b {
     }
 
     public boolean j() {
-        y.b bVar;
+        pkg_y.b bVar;
         if ((this.f693z & 8) == 0) {
             return false;
         }
@@ -438,7 +438,7 @@ public final class g implements s.b {
                 Log.e("MenuItemImpl", "Can't find activity to handle intent; ignoring", e4);
             }
         }
-        y.b bVar = this.B;
+        pkg_y.b bVar = this.B;
         return bVar != null && bVar.e();
     }
 

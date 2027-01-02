@@ -29,7 +29,7 @@ public class z extends TextView implements androidx.core.widget.b {
     private final x f1261d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    private Future<w.b> f1262e;
+    private Future<pkg_w.b> f1262e;
 
     public z(Context context) {
         this(context, null);
@@ -52,7 +52,7 @@ public class z extends TextView implements androidx.core.widget.b {
     }
 
     private void c() {
-        Future<w.b> future = this.f1262e;
+        Future<pkg_w.b> future = this.f1262e;
         if (future != null) {
             try {
                 this.f1262e = null;
@@ -179,7 +179,7 @@ public class z extends TextView implements androidx.core.widget.b {
         return (Build.VERSION.SDK_INT >= 28 || (xVar = this.f1261d) == null) ? super.getTextClassifier() : xVar.a();
     }
 
-    public w.b.a getTextMetricsParamsCompat() {
+    public pkg_w.b.a getTextMetricsParamsCompat() {
         return androidx.core.widget.i.f(this);
     }
 
@@ -351,7 +351,7 @@ public class z extends TextView implements androidx.core.widget.b {
         androidx.core.widget.i.l(this, i4);
     }
 
-    public void setPrecomputedText(w.b bVar) {
+    public void setPrecomputedText(pkg_w.b bVar) {
         androidx.core.widget.i.m(this, bVar);
     }
 
@@ -398,14 +398,14 @@ public class z extends TextView implements androidx.core.widget.b {
         }
     }
 
-    public void setTextFuture(Future<w.b> future) {
+    public void setTextFuture(Future<pkg_w.b> future) {
         this.f1262e = future;
         if (future != null) {
             requestLayout();
         }
     }
 
-    public void setTextMetricsParamsCompat(w.b.a aVar) {
+    public void setTextMetricsParamsCompat(pkg_w.b.a aVar) {
         androidx.core.widget.i.o(this, aVar);
     }
 

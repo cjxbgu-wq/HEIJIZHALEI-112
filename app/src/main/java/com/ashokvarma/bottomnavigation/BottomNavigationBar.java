@@ -15,8 +15,8 @@ import com.ashokvarma.bottomnavigation.behaviour.BottomNavBarFabBehaviour;
 import com.ashokvarma.bottomnavigation.behaviour.BottomVerticalScrollBehavior;
 import com.google.android.material.floatingactionbutton.FloatingActionButton;
 import java.util.ArrayList;
-import y.p;
-import y.t;
+import pkg_y.p;
+import pkg_y.t;
 
 @CoordinatorLayout.d(BottomVerticalScrollBehavior.class)
 public class BottomNavigationBar extends FrameLayout {

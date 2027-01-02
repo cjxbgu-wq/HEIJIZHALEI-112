@@ -18,10 +18,10 @@ import android.view.Window;
 import android.widget.OverScroller;
 import androidx.recyclerview.widget.RecyclerView;
 
-public class ActionBarOverlayLayout extends ViewGroup implements c0, y.k, y.l {
-    static final int[] C = {a.a.f1b, R.attr.windowContentOverlay};
+public class ActionBarOverlayLayout extends ViewGroup implements c0, pkg_y.k, y.l {
+    static final int[] C = {pkg_a.a.f1b, R.attr.windowContentOverlay};
     private final Runnable A;
-    private final y.m B;
+    private final pkg_y.m B;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
     private int f755b;
@@ -183,7 +183,7 @@ public class ActionBarOverlayLayout extends ViewGroup implements c0, y.k, y.l {
         this.f779z = new b();
         this.A = new c();
         v(context);
-        this.B = new y.m(this);
+        this.B = new pkg_y.m(this);
     }
 
     private void A() {
@@ -331,7 +331,7 @@ public class ActionBarOverlayLayout extends ViewGroup implements c0, y.k, y.l {
     @Override // android.view.View
     protected boolean fitSystemWindows(Rect rect) {
         z();
-        y.p.A(this);
+        pkg_y.p.A(this);
         boolean zQ = q(this.f758e, rect, true, true, false, true);
         this.f771r.set(rect);
         c1.a(this, this.f771r, this.f768o);
@@ -441,7 +441,7 @@ public class ActionBarOverlayLayout extends ViewGroup implements c0, y.k, y.l {
     protected void onConfigurationChanged(Configuration configuration) {
         super.onConfigurationChanged(configuration);
         v(getContext());
-        y.p.Y(this);
+        pkg_y.p.Y(this);
     }
 
     @Override // android.view.ViewGroup, android.view.View
@@ -479,7 +479,7 @@ public class ActionBarOverlayLayout extends ViewGroup implements c0, y.k, y.l {
         int iMax = Math.max(0, this.f758e.getMeasuredWidth() + ((ViewGroup.MarginLayoutParams) eVar).leftMargin + ((ViewGroup.MarginLayoutParams) eVar).rightMargin);
         int iMax2 = Math.max(0, this.f758e.getMeasuredHeight() + ((ViewGroup.MarginLayoutParams) eVar).topMargin + ((ViewGroup.MarginLayoutParams) eVar).bottomMargin);
         int iCombineMeasuredStates = View.combineMeasuredStates(0, this.f758e.getMeasuredState());
-        boolean z4 = (y.p.A(this) & 256) != 0;
+        boolean z4 = (pkg_y.p.A(this) & 256) != 0;
         if (z4) {
             measuredHeight = this.f755b;
             if (this.f763j && this.f758e.getTabContainer() != null) {
@@ -590,7 +590,7 @@ public class ActionBarOverlayLayout extends ViewGroup implements c0, y.k, y.l {
         if ((i5 & 256) == 0 || this.f775v == null) {
             return;
         }
-        y.p.Y(this);
+        pkg_y.p.Y(this);
     }
 
     @Override // android.view.View
@@ -628,7 +628,7 @@ public class ActionBarOverlayLayout extends ViewGroup implements c0, y.k, y.l {
             int i4 = this.f767n;
             if (i4 != 0) {
                 onWindowSystemUiVisibilityChanged(i4);
-                y.p.Y(this);
+                pkg_y.p.Y(this);
             }
         }
     }
@@ -706,9 +706,9 @@ public class ActionBarOverlayLayout extends ViewGroup implements c0, y.k, y.l {
 
     void z() {
         if (this.f757d == null) {
-            this.f757d = (ContentFrameLayout) findViewById(a.f.f73b);
-            this.f758e = (ActionBarContainer) findViewById(a.f.f74c);
-            this.f759f = t(findViewById(a.f.f72a));
+            this.f757d = (ContentFrameLayout) findViewById(pkg_a.f.f73b);
+            this.f758e = (ActionBarContainer) findViewById(pkg_a.f.f74c);
+            this.f759f = t(findViewById(pkg_a.f.f72a));
         }
     }
 }

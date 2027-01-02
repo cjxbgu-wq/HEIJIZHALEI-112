@@ -11,7 +11,7 @@ public class u extends SeekBar {
     private final v f1177b;
 
     public u(Context context, AttributeSet attributeSet) {
-        this(context, attributeSet, a.a.I);
+        this(context, attributeSet, pkg_a.a.I);
     }
 
     public u(Context context, AttributeSet attributeSet, int i4) {

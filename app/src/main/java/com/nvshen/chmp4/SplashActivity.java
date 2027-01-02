@@ -129,11 +129,11 @@ public class SplashActivity extends androidx.appcompat.app.c {
     }
 
     private void L() {
-        if (!n.a.i(this, "android.permission.READ_EXTERNAL_STORAGE")) {
-            n.a.h(this, new String[]{"android.permission.READ_EXTERNAL_STORAGE"}, f3475v);
+        if (!pkg_n.a.i(this, "android.permission.READ_EXTERNAL_STORAGE")) {
+            pkg_n.a.h(this, new String[]{"android.permission.READ_EXTERNAL_STORAGE"}, f3475v);
         } else {
             o.h(getString(2131755140));
-            n.a.h(this, new String[]{"android.permission.READ_EXTERNAL_STORAGE"}, f3475v);
+            pkg_n.a.h(this, new String[]{"android.permission.READ_EXTERNAL_STORAGE"}, f3475v);
         }
     }
 

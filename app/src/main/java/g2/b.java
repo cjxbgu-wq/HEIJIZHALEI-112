@@ -17,15 +17,15 @@ final class b {
         if (bArr.length != jVar.h()) {
             throw new IllegalArgumentException();
         }
-        j.b bVarF = jVar.f(fVar);
-        j.a[] aVarArrA = bVarF.a();
+        pkg_j.b bVarF = jVar.f(fVar);
+        pkg_j.a[] aVarArrA = bVarF.a();
         int iA = 0;
-        for (j.a aVar : aVarArrA) {
+        for (pkg_j.a aVar : aVarArrA) {
             iA += aVar.a();
         }
         b[] bVarArr = new b[iA];
         int i4 = 0;
-        for (j.a aVar2 : aVarArrA) {
+        for (pkg_j.a aVar2 : aVarArrA) {
             int i5 = 0;
             while (i5 < aVar2.a()) {
                 int iB = aVar2.b();

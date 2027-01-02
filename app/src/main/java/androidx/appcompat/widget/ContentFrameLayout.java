@@ -59,7 +59,7 @@ public class ContentFrameLayout extends FrameLayout {
 
     public void b(int i4, int i5, int i6, int i7) {
         this.f810h.set(i4, i5, i6, i7);
-        if (y.p.H(this)) {
+        if (pkg_y.p.H(this)) {
             requestLayout();
         }
     }

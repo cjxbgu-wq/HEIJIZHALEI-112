@@ -1169,7 +1169,7 @@ public class Fragment implements ComponentCallbacks, View.OnCreateContextMenuLis
     public void q0(boolean z4) {
     }
 
-    n.f r() {
+    pkg_n.f r() {
         d dVar = this.L;
         if (dVar == null) {
             return null;
@@ -1192,7 +1192,7 @@ public class Fragment implements ComponentCallbacks, View.OnCreateContextMenuLis
     public void s0(boolean z4) {
     }
 
-    n.f t() {
+    pkg_n.f t() {
         d dVar = this.L;
         if (dVar == null) {
             return null;
@@ -1206,7 +1206,7 @@ public class Fragment implements ComponentCallbacks, View.OnCreateContextMenuLis
 
     public String toString() {
         StringBuilder sb = new StringBuilder(128);
-        x.a.a(this, sb);
+        pkg_x.a.a(this, sb);
         sb.append(" (");
         sb.append(this.f1413f);
         sb.append(")");
@@ -1248,7 +1248,7 @@ public class Fragment implements ComponentCallbacks, View.OnCreateContextMenuLis
             throw new IllegalStateException("onGetLayoutInflater() cannot be executed until the Fragment is attached to the FragmentManager.");
         }
         LayoutInflater layoutInflaterN = hVar.n();
-        y.e.a(layoutInflaterN, this.f1428u.x0());
+        pkg_y.e.a(layoutInflaterN, this.f1428u.x0());
         return layoutInflaterN;
     }
 

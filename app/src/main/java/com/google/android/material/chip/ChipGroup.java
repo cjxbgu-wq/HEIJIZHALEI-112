@@ -13,7 +13,7 @@ import java.util.ArrayList;
 import java.util.List;
 import m0.j;
 import m0.k;
-import y.p;
+import pkg_y.p;
 
 public class ChipGroup extends com.google.android.material.internal.c {
 
@@ -304,7 +304,7 @@ public class ChipGroup extends com.google.android.material.internal.c {
     @Override // android.view.View
     public void onInitializeAccessibilityNodeInfo(AccessibilityNodeInfo accessibilityNodeInfo) {
         super.onInitializeAccessibilityNodeInfo(accessibilityNodeInfo);
-        z.c.t0(accessibilityNodeInfo).Y(z.c.b.a(getRowCount(), c() ? getChipCount() : -1, false, o() ? 1 : 2));
+        pkg_z.c.t0(accessibilityNodeInfo).Y(pkg_z.c.b.a(getRowCount(), c() ? getChipCount() : -1, false, o() ? 1 : 2));
     }
 
     public void setChipSpacing(int i4) {

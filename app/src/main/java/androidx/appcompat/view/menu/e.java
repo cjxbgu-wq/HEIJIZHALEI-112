@@ -22,7 +22,7 @@ import java.lang.ref.WeakReference;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.concurrent.CopyOnWriteArrayList;
-import y.q;
+import pkg_y.q;
 
 public class e implements s.a {
     private static final int[] A = {1, 4, 5, 3, 2, 0};
@@ -292,7 +292,7 @@ public class e implements s.a {
             return false;
         }
         boolean zK = gVar.k();
-        y.b bVarA = gVar.a();
+        pkg_y.b bVarA = gVar.a();
         boolean z4 = bVarA != null && bVarA.a();
         if (gVar.j()) {
             zK |= gVar.expandActionView();

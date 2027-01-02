@@ -183,8 +183,8 @@ public class Toolbar extends ViewGroup {
         @Override // androidx.appcompat.view.menu.j
         public boolean e(androidx.appcompat.view.menu.e eVar, androidx.appcompat.view.menu.g gVar) {
             KeyEvent.Callback callback = Toolbar.this.f875j;
-            if (callback instanceof f.c) {
-                ((f.c) callback).f();
+            if (callback instanceof pkg_f.c) {
+                ((pkg_f.c) callback).f();
             }
             Toolbar toolbar = Toolbar.this;
             toolbar.removeView(toolbar.f875j);
@@ -231,8 +231,8 @@ public class Toolbar extends ViewGroup {
             Toolbar.this.requestLayout();
             gVar.r(true);
             KeyEvent.Callback callback = Toolbar.this.f875j;
-            if (callback instanceof f.c) {
-                ((f.c) callback).c();
+            if (callback instanceof pkg_f.c) {
+                ((pkg_f.c) callback).c();
             }
             return true;
         }
@@ -314,7 +314,7 @@ public class Toolbar extends ViewGroup {
         boolean onMenuItemClick(MenuItem menuItem);
     }
 
-    public static class g extends b0.a {
+    public static class g extends pkg_b0.a {
         public static final Parcelable.Creator<g> CREATOR = new a();
 
         /* JADX INFO: renamed from: d, reason: collision with root package name */
@@ -365,7 +365,7 @@ public class Toolbar extends ViewGroup {
     }
 
     public Toolbar(Context context, AttributeSet attributeSet) {
-        this(context, attributeSet, a.a.M);
+        this(context, attributeSet, pkg_a.a.M);
     }
 
     public Toolbar(Context context, AttributeSet attributeSet, int i4) {
@@ -376,83 +376,83 @@ public class Toolbar extends ViewGroup {
         this.G = new int[2];
         this.I = new a();
         this.P = new b();
-        w0 w0VarU = w0.u(getContext(), attributeSet, a.j.T2, i4, 0);
-        this.f878m = w0VarU.n(a.j.f242v3, 0);
-        this.f879n = w0VarU.n(a.j.f197m3, 0);
-        this.f889x = w0VarU.l(a.j.U2, this.f889x);
-        this.f880o = w0VarU.l(a.j.V2, 48);
-        int iE = w0VarU.e(a.j.f212p3, 0);
-        int i5 = a.j.f237u3;
+        w0 w0VarU = w0.u(getContext(), attributeSet, pkg_a.j.T2, i4, 0);
+        this.f878m = w0VarU.n(pkg_a.j.f242v3, 0);
+        this.f879n = w0VarU.n(pkg_a.j.f197m3, 0);
+        this.f889x = w0VarU.l(pkg_a.j.U2, this.f889x);
+        this.f880o = w0VarU.l(pkg_a.j.V2, 48);
+        int iE = w0VarU.e(pkg_a.j.f212p3, 0);
+        int i5 = pkg_a.j.f237u3;
         iE = w0VarU.r(i5) ? w0VarU.e(i5, iE) : iE;
         this.f885t = iE;
         this.f884s = iE;
         this.f883r = iE;
         this.f882q = iE;
-        int iE2 = w0VarU.e(a.j.f227s3, -1);
+        int iE2 = w0VarU.e(pkg_a.j.f227s3, -1);
         if (iE2 >= 0) {
             this.f882q = iE2;
         }
-        int iE3 = w0VarU.e(a.j.f222r3, -1);
+        int iE3 = w0VarU.e(pkg_a.j.f222r3, -1);
         if (iE3 >= 0) {
             this.f883r = iE3;
         }
-        int iE4 = w0VarU.e(a.j.f232t3, -1);
+        int iE4 = w0VarU.e(pkg_a.j.f232t3, -1);
         if (iE4 >= 0) {
             this.f884s = iE4;
         }
-        int iE5 = w0VarU.e(a.j.f217q3, -1);
+        int iE5 = w0VarU.e(pkg_a.j.f217q3, -1);
         if (iE5 >= 0) {
             this.f885t = iE5;
         }
-        this.f881p = w0VarU.f(a.j.f167g3, -1);
-        int iE6 = w0VarU.e(a.j.f147c3, RecyclerView.UNDEFINED_DURATION);
-        int iE7 = w0VarU.e(a.j.Y2, RecyclerView.UNDEFINED_DURATION);
-        int iF = w0VarU.f(a.j.f137a3, 0);
-        int iF2 = w0VarU.f(a.j.f142b3, 0);
+        this.f881p = w0VarU.f(pkg_a.j.f167g3, -1);
+        int iE6 = w0VarU.e(pkg_a.j.f147c3, RecyclerView.UNDEFINED_DURATION);
+        int iE7 = w0VarU.e(pkg_a.j.Y2, RecyclerView.UNDEFINED_DURATION);
+        int iF = w0VarU.f(pkg_a.j.f137a3, 0);
+        int iF2 = w0VarU.f(pkg_a.j.f142b3, 0);
         h();
         this.f886u.e(iF, iF2);
         if (iE6 != Integer.MIN_VALUE || iE7 != Integer.MIN_VALUE) {
             this.f886u.g(iE6, iE7);
         }
-        this.f887v = w0VarU.e(a.j.f152d3, RecyclerView.UNDEFINED_DURATION);
-        this.f888w = w0VarU.e(a.j.Z2, RecyclerView.UNDEFINED_DURATION);
-        this.f872g = w0VarU.g(a.j.X2);
-        this.f873h = w0VarU.p(a.j.W2);
-        CharSequence charSequenceP = w0VarU.p(a.j.f207o3);
+        this.f887v = w0VarU.e(pkg_a.j.f152d3, RecyclerView.UNDEFINED_DURATION);
+        this.f888w = w0VarU.e(pkg_a.j.Z2, RecyclerView.UNDEFINED_DURATION);
+        this.f872g = w0VarU.g(pkg_a.j.X2);
+        this.f873h = w0VarU.p(pkg_a.j.W2);
+        CharSequence charSequenceP = w0VarU.p(pkg_a.j.f207o3);
         if (!TextUtils.isEmpty(charSequenceP)) {
             setTitle(charSequenceP);
         }
-        CharSequence charSequenceP2 = w0VarU.p(a.j.f192l3);
+        CharSequence charSequenceP2 = w0VarU.p(pkg_a.j.f192l3);
         if (!TextUtils.isEmpty(charSequenceP2)) {
             setSubtitle(charSequenceP2);
         }
         this.f876k = getContext();
-        setPopupTheme(w0VarU.n(a.j.f187k3, 0));
-        Drawable drawableG = w0VarU.g(a.j.f182j3);
+        setPopupTheme(w0VarU.n(pkg_a.j.f187k3, 0));
+        Drawable drawableG = w0VarU.g(pkg_a.j.f182j3);
         if (drawableG != null) {
             setNavigationIcon(drawableG);
         }
-        CharSequence charSequenceP3 = w0VarU.p(a.j.f177i3);
+        CharSequence charSequenceP3 = w0VarU.p(pkg_a.j.f177i3);
         if (!TextUtils.isEmpty(charSequenceP3)) {
             setNavigationContentDescription(charSequenceP3);
         }
-        Drawable drawableG2 = w0VarU.g(a.j.f157e3);
+        Drawable drawableG2 = w0VarU.g(pkg_a.j.f157e3);
         if (drawableG2 != null) {
             setLogo(drawableG2);
         }
-        CharSequence charSequenceP4 = w0VarU.p(a.j.f162f3);
+        CharSequence charSequenceP4 = w0VarU.p(pkg_a.j.f162f3);
         if (!TextUtils.isEmpty(charSequenceP4)) {
             setLogoDescription(charSequenceP4);
         }
-        int i6 = a.j.f247w3;
+        int i6 = pkg_a.j.f247w3;
         if (w0VarU.r(i6)) {
             setTitleTextColor(w0VarU.c(i6));
         }
-        int i7 = a.j.f202n3;
+        int i7 = pkg_a.j.f202n3;
         if (w0VarU.r(i7)) {
             setSubtitleTextColor(w0VarU.c(i7));
         }
-        int i8 = a.j.f172h3;
+        int i8 = pkg_a.j.f172h3;
         if (w0VarU.r(i8)) {
             x(w0VarU.n(i8, 0));
         }
@@ -530,9 +530,9 @@ public class Toolbar extends ViewGroup {
     }
 
     private void b(List<View> list, int i4) {
-        boolean z4 = y.p.t(this) == 1;
+        boolean z4 = pkg_y.p.t(this) == 1;
         int childCount = getChildCount();
-        int iB = y.c.b(i4, y.p.t(this));
+        int iB = pkg_y.c.b(i4, pkg_y.p.t(this));
         list.clear();
         if (!z4) {
             for (int i5 = 0; i5 < childCount; i5++) {
@@ -571,7 +571,7 @@ public class Toolbar extends ViewGroup {
     }
 
     private MenuInflater getMenuInflater() {
-        return new f.g(getContext());
+        return new pkg_f.g(getContext());
     }
 
     private void h() {
@@ -614,7 +614,7 @@ public class Toolbar extends ViewGroup {
 
     private void l() {
         if (this.f870e == null) {
-            this.f870e = new m(getContext(), null, a.a.L);
+            this.f870e = new m(getContext(), null, pkg_a.a.L);
             e eVarGenerateDefaultLayoutParams = generateDefaultLayoutParams();
             eVarGenerateDefaultLayoutParams.f413a = 8388611 | (this.f880o & 112);
             this.f870e.setLayoutParams(eVarGenerateDefaultLayoutParams);
@@ -622,8 +622,8 @@ public class Toolbar extends ViewGroup {
     }
 
     private int p(int i4) {
-        int iT = y.p.t(this);
-        int iB = y.c.b(i4, iT) & 7;
+        int iT = pkg_y.p.t(this);
+        int iB = pkg_y.c.b(i4, iT) & 7;
         if (iB == 1 || iB == 3 || iB == 5) {
             return iB;
         }
@@ -665,7 +665,7 @@ public class Toolbar extends ViewGroup {
 
     private int s(View view) {
         ViewGroup.MarginLayoutParams marginLayoutParams = (ViewGroup.MarginLayoutParams) view.getLayoutParams();
-        return y.f.b(marginLayoutParams) + y.f.a(marginLayoutParams);
+        return pkg_y.f.b(marginLayoutParams) + pkg_y.f.a(marginLayoutParams);
     }
 
     private int t(View view) {
@@ -806,7 +806,7 @@ public class Toolbar extends ViewGroup {
 
     void g() {
         if (this.f874i == null) {
-            m mVar = new m(getContext(), null, a.a.L);
+            m mVar = new m(getContext(), null, pkg_a.a.L);
             this.f874i = mVar;
             mVar.setImageDrawable(this.f872g);
             this.f874i.setContentDescription(this.f873h);
@@ -883,11 +883,11 @@ public class Toolbar extends ViewGroup {
     }
 
     public int getCurrentContentInsetLeft() {
-        return y.p.t(this) == 1 ? getCurrentContentInsetEnd() : getCurrentContentInsetStart();
+        return pkg_y.p.t(this) == 1 ? getCurrentContentInsetEnd() : getCurrentContentInsetStart();
     }
 
     public int getCurrentContentInsetRight() {
-        return y.p.t(this) == 1 ? getCurrentContentInsetStart() : getCurrentContentInsetEnd();
+        return pkg_y.p.t(this) == 1 ? getCurrentContentInsetStart() : getCurrentContentInsetEnd();
     }
 
     public int getCurrentContentInsetStart() {
@@ -1131,7 +1131,7 @@ public class Toolbar extends ViewGroup {
         View view;
         ActionMenuView actionMenuView;
         ImageButton imageButton;
-        boolean z6 = y.p.t(this) == 1;
+        boolean z6 = pkg_y.p.t(this) == 1;
         int width = getWidth();
         int height = getHeight();
         int paddingLeft = getPaddingLeft();
@@ -1142,7 +1142,7 @@ public class Toolbar extends ViewGroup {
         int[] iArr = this.G;
         iArr[1] = 0;
         iArr[0] = 0;
-        int iU = y.p.u(this);
+        int iU = pkg_y.p.u(this);
         int iMin2 = iU >= 0 ? Math.min(iU, i7 - i5) : 0;
         if (M(this.f870e)) {
             ImageButton imageButton2 = this.f870e;

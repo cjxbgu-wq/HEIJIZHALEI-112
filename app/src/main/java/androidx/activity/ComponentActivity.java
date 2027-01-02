@@ -10,7 +10,7 @@ import androidx.lifecycle.o;
 import androidx.lifecycle.r;
 import androidx.lifecycle.s;
 import androidx.savedstate.SavedStateRegistry;
-import n.d;
+import pkg_n.d;
 
 public class ComponentActivity extends d implements s, androidx.savedstate.b, c {
 

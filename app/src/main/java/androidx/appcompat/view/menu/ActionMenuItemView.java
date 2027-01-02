@@ -15,7 +15,7 @@ import androidx.appcompat.widget.h0;
 import androidx.appcompat.widget.y0;
 import androidx.appcompat.widget.z;
 
-public class ActionMenuItemView extends z implements k.a, View.OnClickListener, ActionMenuView.a {
+public class ActionMenuItemView extends z implements pkg_k.a, View.OnClickListener, ActionMenuView.a {
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
     g f544f;
@@ -56,7 +56,7 @@ public class ActionMenuItemView extends z implements k.a, View.OnClickListener, 
         }
 
         @Override // androidx.appcompat.widget.h0
-        public g.e b() {
+        public pkg_g.e b() {
             b bVar = ActionMenuItemView.this.f549k;
             if (bVar != null) {
                 return bVar.a();
@@ -66,7 +66,7 @@ public class ActionMenuItemView extends z implements k.a, View.OnClickListener, 
 
         @Override // androidx.appcompat.widget.h0
         protected boolean c() {
-            g.e eVarB;
+            pkg_g.e eVarB;
             ActionMenuItemView actionMenuItemView = ActionMenuItemView.this;
             e.b bVar = actionMenuItemView.f547i;
             return bVar != null && bVar.a(actionMenuItemView.f544f) && (eVarB = b()) != null && eVarB.b();
@@ -74,7 +74,7 @@ public class ActionMenuItemView extends z implements k.a, View.OnClickListener, 
     }
 
     public static abstract class b {
-        public abstract g.e a();
+        public abstract pkg_g.e a();
     }
 
     public ActionMenuItemView(Context context, AttributeSet attributeSet) {
@@ -85,8 +85,8 @@ public class ActionMenuItemView extends z implements k.a, View.OnClickListener, 
         super(context, attributeSet, i4);
         Resources resources = context.getResources();
         this.f550l = g();
-        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, a.j.f238v, i4, 0);
-        this.f552n = typedArrayObtainStyledAttributes.getDimensionPixelSize(a.j.f243w, 0);
+        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, pkg_a.j.f238v, i4, 0);
+        this.f552n = typedArrayObtainStyledAttributes.getDimensionPixelSize(pkg_a.j.f243w, 0);
         typedArrayObtainStyledAttributes.recycle();
         this.f554p = (int) ((resources.getDisplayMetrics().density * 32.0f) + 0.5f);
         setOnClickListener(this);

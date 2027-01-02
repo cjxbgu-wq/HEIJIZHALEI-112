@@ -43,16 +43,16 @@ class a1 {
         this.f935f = new int[2];
         this.f936g = new int[2];
         this.f930a = context;
-        View viewInflate = LayoutInflater.from(context).inflate(a.g.f116s, (ViewGroup) null);
+        View viewInflate = LayoutInflater.from(context).inflate(pkg_a.g.f116s, (ViewGroup) null);
         this.f931b = viewInflate;
-        this.f932c = (TextView) viewInflate.findViewById(a.f.f90s);
+        this.f932c = (TextView) viewInflate.findViewById(pkg_a.f.f90s);
         layoutParams.setTitle(getClass().getSimpleName());
         layoutParams.packageName = context.getPackageName();
         layoutParams.type = 1002;
         layoutParams.width = -2;
         layoutParams.height = -2;
         layoutParams.format = -3;
-        layoutParams.windowAnimations = a.i.f130a;
+        layoutParams.windowAnimations = pkg_a.i.f130a;
         layoutParams.flags = 24;
     }
 
@@ -60,12 +60,12 @@ class a1 {
         int height;
         int i6;
         layoutParams.token = view.getApplicationWindowToken();
-        int dimensionPixelOffset = this.f930a.getResources().getDimensionPixelOffset(a.d.f43j);
+        int dimensionPixelOffset = this.f930a.getResources().getDimensionPixelOffset(pkg_a.d.f43j);
         if (view.getWidth() < dimensionPixelOffset) {
             i4 = view.getWidth() / 2;
         }
         if (view.getHeight() >= dimensionPixelOffset) {
-            int dimensionPixelOffset2 = this.f930a.getResources().getDimensionPixelOffset(a.d.f42i);
+            int dimensionPixelOffset2 = this.f930a.getResources().getDimensionPixelOffset(pkg_a.d.f42i);
             height = i5 + dimensionPixelOffset2;
             i6 = i5 - dimensionPixelOffset2;
         } else {
@@ -73,7 +73,7 @@ class a1 {
             i6 = 0;
         }
         layoutParams.gravity = 49;
-        int dimensionPixelOffset3 = this.f930a.getResources().getDimensionPixelOffset(z4 ? a.d.f45l : a.d.f44k);
+        int dimensionPixelOffset3 = this.f930a.getResources().getDimensionPixelOffset(z4 ? pkg_a.d.f45l : pkg_a.d.f44k);
         View viewB = b(view);
         if (viewB == null) {
             Log.e("TooltipPopup", "Cannot find app view");

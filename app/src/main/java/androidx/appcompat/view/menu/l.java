@@ -14,12 +14,12 @@ import android.widget.ListView;
 import android.widget.PopupWindow;
 import android.widget.TextView;
 import androidx.appcompat.widget.l0;
-import y.p;
+import pkg_y.p;
 
 final class l extends h implements PopupWindow.OnDismissListener, View.OnKeyListener {
 
     /* JADX INFO: renamed from: w, reason: collision with root package name */
-    private static final int f709w = a.g.f110m;
+    private static final int f709w = pkg_a.g.f110m;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
     private final Context f710c;
@@ -55,7 +55,7 @@ final class l extends h implements PopupWindow.OnDismissListener, View.OnKeyList
     View f722o;
 
     /* JADX INFO: renamed from: p, reason: collision with root package name */
-    private j.a f723p;
+    private pkg_j.a f723p;
 
     /* JADX INFO: renamed from: q, reason: collision with root package name */
     ViewTreeObserver f724q;
@@ -129,7 +129,7 @@ final class l extends h implements PopupWindow.OnDismissListener, View.OnKeyList
         this.f715h = i4;
         this.f716i = i5;
         Resources resources = context.getResources();
-        this.f714g = Math.max(resources.getDisplayMetrics().widthPixels / 2, resources.getDimensionPixelSize(a.d.f37d));
+        this.f714g = Math.max(resources.getDisplayMetrics().widthPixels / 2, resources.getDimensionPixelSize(pkg_a.d.f37d));
         this.f721n = view;
         this.f717j = new l0(context, null, i4, i5);
         eVar.c(this, context);
@@ -168,7 +168,7 @@ final class l extends h implements PopupWindow.OnDismissListener, View.OnKeyList
         ListView listViewK = this.f717j.k();
         listViewK.setOnKeyListener(this);
         if (this.f729v && this.f711d.x() != null) {
-            FrameLayout frameLayout = (FrameLayout) LayoutInflater.from(this.f710c).inflate(a.g.f109l, (ViewGroup) listViewK, false);
+            FrameLayout frameLayout = (FrameLayout) LayoutInflater.from(this.f710c).inflate(pkg_a.g.f109l, (ViewGroup) listViewK, false);
             TextView textView = (TextView) frameLayout.findViewById(R.id.title);
             if (textView != null) {
                 textView.setText(this.f711d.x());
@@ -187,7 +187,7 @@ final class l extends h implements PopupWindow.OnDismissListener, View.OnKeyList
             return;
         }
         dismiss();
-        j.a aVar = this.f723p;
+        pkg_j.a aVar = this.f723p;
         if (aVar != null) {
             aVar.a(eVar, z4);
         }
@@ -211,7 +211,7 @@ final class l extends h implements PopupWindow.OnDismissListener, View.OnKeyList
     }
 
     @Override // androidx.appcompat.view.menu.j
-    public void g(j.a aVar) {
+    public void g(pkg_j.a aVar) {
         this.f723p = aVar;
     }
 
@@ -230,7 +230,7 @@ final class l extends h implements PopupWindow.OnDismissListener, View.OnKeyList
                 iE += this.f721n.getWidth();
             }
             if (iVar.n(iE, iG)) {
-                j.a aVar = this.f723p;
+                pkg_j.a aVar = this.f723p;
                 if (aVar == null) {
                     return true;
                 }

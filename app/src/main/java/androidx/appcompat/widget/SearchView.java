@@ -41,7 +41,7 @@ import android.widget.TextView;
 import java.lang.reflect.Method;
 import java.util.WeakHashMap;
 
-public class SearchView extends i0 implements f.c {
+public class SearchView extends i0 implements pkg_f.c {
 
     /* JADX INFO: renamed from: r0, reason: collision with root package name */
     static final k f814r0 = new k();
@@ -175,7 +175,7 @@ public class SearchView extends i0 implements f.c {
         }
 
         public SearchAutoComplete(Context context, AttributeSet attributeSet) {
-            this(context, attributeSet, a.a.f15p);
+            this(context, attributeSet, pkg_a.a.f15p);
         }
 
         public SearchAutoComplete(Context context, AttributeSet attributeSet, int i4) {
@@ -534,7 +534,7 @@ public class SearchView extends i0 implements f.c {
         boolean b(int i4);
     }
 
-    static class o extends b0.a {
+    static class o extends pkg_b0.a {
         public static final Parcelable.Creator<o> CREATOR = new a();
 
         /* JADX INFO: renamed from: d, reason: collision with root package name */
@@ -677,7 +677,7 @@ public class SearchView extends i0 implements f.c {
     }
 
     public SearchView(Context context, AttributeSet attributeSet) {
-        this(context, attributeSet, a.a.H);
+        this(context, attributeSet, pkg_a.a.H);
     }
 
     public SearchView(Context context, AttributeSet attributeSet, int i4) {
@@ -699,38 +699,38 @@ public class SearchView extends i0 implements f.c {
         j jVar = new j();
         this.f830p0 = jVar;
         this.f832q0 = new a();
-        w0 w0VarU = w0.u(context, attributeSet, a.j.f176i2, i4, 0);
-        LayoutInflater.from(context).inflate(w0VarU.n(a.j.f226s2, a.g.f115r), (ViewGroup) this, true);
-        SearchAutoComplete searchAutoComplete = (SearchAutoComplete) findViewById(a.f.D);
+        w0 w0VarU = w0.u(context, attributeSet, pkg_a.j.f176i2, i4, 0);
+        LayoutInflater.from(context).inflate(w0VarU.n(pkg_a.j.f226s2, pkg_a.g.f115r), (ViewGroup) this, true);
+        SearchAutoComplete searchAutoComplete = (SearchAutoComplete) findViewById(pkg_a.f.D);
         this.f831q = searchAutoComplete;
         searchAutoComplete.setSearchView(this);
-        this.f833r = findViewById(a.f.f97z);
-        View viewFindViewById = findViewById(a.f.C);
+        this.f833r = findViewById(pkg_a.f.f97z);
+        View viewFindViewById = findViewById(pkg_a.f.C);
         this.f834s = viewFindViewById;
-        View viewFindViewById2 = findViewById(a.f.J);
+        View viewFindViewById2 = findViewById(pkg_a.f.J);
         this.f835t = viewFindViewById2;
-        ImageView imageView = (ImageView) findViewById(a.f.f95x);
+        ImageView imageView = (ImageView) findViewById(pkg_a.f.f95x);
         this.f836u = imageView;
-        ImageView imageView2 = (ImageView) findViewById(a.f.A);
+        ImageView imageView2 = (ImageView) findViewById(pkg_a.f.A);
         this.f837v = imageView2;
-        ImageView imageView3 = (ImageView) findViewById(a.f.f96y);
+        ImageView imageView3 = (ImageView) findViewById(pkg_a.f.f96y);
         this.f838w = imageView3;
-        ImageView imageView4 = (ImageView) findViewById(a.f.E);
+        ImageView imageView4 = (ImageView) findViewById(pkg_a.f.E);
         this.f839x = imageView4;
-        ImageView imageView5 = (ImageView) findViewById(a.f.B);
+        ImageView imageView5 = (ImageView) findViewById(pkg_a.f.B);
         this.E = imageView5;
-        y.p.d0(viewFindViewById, w0VarU.g(a.j.f231t2));
-        y.p.d0(viewFindViewById2, w0VarU.g(a.j.f251x2));
-        int i5 = a.j.f246w2;
+        pkg_y.p.d0(viewFindViewById, w0VarU.g(pkg_a.j.f231t2));
+        pkg_y.p.d0(viewFindViewById2, w0VarU.g(pkg_a.j.f251x2));
+        int i5 = pkg_a.j.f246w2;
         imageView.setImageDrawable(w0VarU.g(i5));
-        imageView2.setImageDrawable(w0VarU.g(a.j.f216q2));
-        imageView3.setImageDrawable(w0VarU.g(a.j.f201n2));
-        imageView4.setImageDrawable(w0VarU.g(a.j.f261z2));
+        imageView2.setImageDrawable(w0VarU.g(pkg_a.j.f216q2));
+        imageView3.setImageDrawable(w0VarU.g(pkg_a.j.f201n2));
+        imageView4.setImageDrawable(w0VarU.g(pkg_a.j.f261z2));
         imageView5.setImageDrawable(w0VarU.g(i5));
-        this.F = w0VarU.g(a.j.f241v2);
-        y0.a(imageView, getResources().getString(a.h.f129l));
-        this.G = w0VarU.n(a.j.f256y2, a.g.f114q);
-        this.H = w0VarU.n(a.j.f206o2, 0);
+        this.F = w0VarU.g(pkg_a.j.f241v2);
+        y0.a(imageView, getResources().getString(pkg_a.h.f129l));
+        this.G = w0VarU.n(pkg_a.j.f256y2, pkg_a.g.f114q);
+        this.H = w0VarU.n(pkg_a.j.f206o2, 0);
         imageView.setOnClickListener(fVar);
         imageView3.setOnClickListener(fVar);
         imageView2.setOnClickListener(fVar);
@@ -742,22 +742,22 @@ public class SearchView extends i0 implements f.c {
         searchAutoComplete.setOnItemSelectedListener(jVar);
         searchAutoComplete.setOnKeyListener(this.f827m0);
         searchAutoComplete.setOnFocusChangeListener(new d());
-        setIconifiedByDefault(w0VarU.a(a.j.f221r2, true));
-        int iF = w0VarU.f(a.j.f186k2, -1);
+        setIconifiedByDefault(w0VarU.a(pkg_a.j.f221r2, true));
+        int iF = w0VarU.f(pkg_a.j.f186k2, -1);
         if (iF != -1) {
             setMaxWidth(iF);
         }
-        this.K = w0VarU.p(a.j.f211p2);
-        this.U = w0VarU.p(a.j.f236u2);
-        int iK = w0VarU.k(a.j.f196m2, -1);
+        this.K = w0VarU.p(pkg_a.j.f211p2);
+        this.U = w0VarU.p(pkg_a.j.f236u2);
+        int iK = w0VarU.k(pkg_a.j.f196m2, -1);
         if (iK != -1) {
             setImeOptions(iK);
         }
-        int iK2 = w0VarU.k(a.j.f191l2, -1);
+        int iK2 = w0VarU.k(pkg_a.j.f191l2, -1);
         if (iK2 != -1) {
             setInputType(iK2);
         }
-        setFocusable(w0VarU.a(a.j.f181j2, true));
+        setFocusable(w0VarU.a(pkg_a.j.f181j2, true));
         w0VarU.v();
         Intent intent = new Intent("android.speech.action.WEB_SEARCH");
         this.I = intent;
@@ -974,11 +974,11 @@ public class SearchView extends i0 implements f.c {
     }
 
     private int getPreferredHeight() {
-        return getContext().getResources().getDimensionPixelSize(a.d.f40g);
+        return getContext().getResources().getDimensionPixelSize(pkg_a.d.f40g);
     }
 
     private int getPreferredWidth() {
-        return getContext().getResources().getDimensionPixelSize(a.d.f41h);
+        return getContext().getResources().getDimensionPixelSize(pkg_a.d.f41h);
     }
 
     private void h0() {
@@ -1045,7 +1045,7 @@ public class SearchView extends i0 implements f.c {
             int paddingLeft = this.f834s.getPaddingLeft();
             Rect rect = new Rect();
             boolean zB = c1.b(this);
-            int dimensionPixelSize = this.Q ? resources.getDimensionPixelSize(a.d.f38e) + resources.getDimensionPixelSize(a.d.f39f) : 0;
+            int dimensionPixelSize = this.Q ? resources.getDimensionPixelSize(pkg_a.d.f38e) + resources.getDimensionPixelSize(pkg_a.d.f39f) : 0;
             this.f831q.getDropDownBackground().getPadding(rect);
             int i4 = rect.left;
             this.f831q.setDropDownHorizontalOffset(zB ? -i4 : paddingLeft - (i4 + dimensionPixelSize));

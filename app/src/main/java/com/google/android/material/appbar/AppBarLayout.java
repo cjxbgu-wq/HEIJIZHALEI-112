@@ -24,10 +24,10 @@ import java.lang.ref.WeakReference;
 import java.util.List;
 import m0.j;
 import m0.k;
-import y.i;
-import y.p;
-import y.x;
-import z.f;
+import pkg_y.i;
+import pkg_y.p;
+import pkg_y.x;
+import pkg_z.f;
 
 public class AppBarLayout extends LinearLayout implements CoordinatorLayout.b {
 
@@ -160,7 +160,7 @@ public class AppBarLayout extends LinearLayout implements CoordinatorLayout.b {
             	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.visit(FixTypesVisitor.java:94)
              */
             @Override // z.f
-            public boolean a(View view, f.a aVar) {
+            public boolean a(View view, pkg_f.a aVar) {
                 BaseBehavior.this.q(this.f2692a, this.f2693b, this.f2694c, 0, this.f2695d, new int[]{0, 0}, 1);
                 return true;
             }
@@ -180,13 +180,13 @@ public class AppBarLayout extends LinearLayout implements CoordinatorLayout.b {
             }
 
             @Override // z.f
-            public boolean a(View view, f.a aVar) {
+            public boolean a(View view, pkg_f.a aVar) {
                 this.f2697a.setExpanded(this.f2698b);
                 return true;
             }
         }
 
-        protected static class d extends b0.a {
+        protected static class d extends pkg_b0.a {
             public static final Parcelable.Creator<d> CREATOR = new a();
 
             /* JADX INFO: renamed from: d, reason: collision with root package name */
@@ -252,21 +252,21 @@ public class AppBarLayout extends LinearLayout implements CoordinatorLayout.b {
 
         private void S(CoordinatorLayout coordinatorLayout, T t4, View view) {
             if (M() != (-t4.getTotalScrollRange()) && view.canScrollVertically(1)) {
-                T(coordinatorLayout, t4, z.c.a.f6628q, false);
+                T(coordinatorLayout, t4, pkg_z.c.a.f6628q, false);
             }
             if (M() != 0) {
                 if (!view.canScrollVertically(-1)) {
-                    T(coordinatorLayout, t4, z.c.a.f6629r, true);
+                    T(coordinatorLayout, t4, pkg_z.c.a.f6629r, true);
                     return;
                 }
                 int i4 = -t4.getDownNestedPreScrollRange();
                 if (i4 != 0) {
-                    p.X(coordinatorLayout, z.c.a.f6629r, null, new b(coordinatorLayout, t4, view, i4));
+                    p.X(coordinatorLayout, pkg_z.c.a.f6629r, null, new b(coordinatorLayout, t4, view, i4));
                 }
             }
         }
 
-        private void T(CoordinatorLayout coordinatorLayout, T t4, z.c.a aVar, boolean z4) {
+        private void T(CoordinatorLayout coordinatorLayout, T t4, pkg_z.c.a aVar, boolean z4) {
             p.X(coordinatorLayout, aVar, null, new c(t4, z4));
         }
 
@@ -430,8 +430,8 @@ public class AppBarLayout extends LinearLayout implements CoordinatorLayout.b {
         }
 
         private void r0(CoordinatorLayout coordinatorLayout, T t4) {
-            p.V(coordinatorLayout, z.c.a.f6628q.b());
-            p.V(coordinatorLayout, z.c.a.f6629r.b());
+            p.V(coordinatorLayout, pkg_z.c.a.f6628q.b());
+            p.V(coordinatorLayout, pkg_z.c.a.f6629r.b());
             View viewZ = Z(coordinatorLayout);
             if (viewZ == null || t4.getTotalScrollRange() == 0 || !(((CoordinatorLayout.f) viewZ.getLayoutParams()).f() instanceof ScrollingViewBehavior)) {
                 return;
@@ -819,8 +819,8 @@ public class AppBarLayout extends LinearLayout implements CoordinatorLayout.b {
         @Override // androidx.coordinatorlayout.widget.CoordinatorLayout.c
         public void i(CoordinatorLayout coordinatorLayout, View view, View view2) {
             if (view2 instanceof AppBarLayout) {
-                p.V(coordinatorLayout, z.c.a.f6628q.b());
-                p.V(coordinatorLayout, z.c.a.f6629r.b());
+                p.V(coordinatorLayout, pkg_z.c.a.f6628q.b());
+                p.V(coordinatorLayout, pkg_z.c.a.f6629r.b());
             }
         }
 

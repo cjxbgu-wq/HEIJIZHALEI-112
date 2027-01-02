@@ -16,7 +16,7 @@ import android.widget.CheckedTextView;
 import android.widget.FrameLayout;
 import androidx.appcompat.widget.i0;
 import androidx.appcompat.widget.y0;
-import y.p;
+import pkg_y.p;
 
 public class NavigationMenuItemView extends d implements androidx.appcompat.view.menu.k.a {
     private static final int[] G = {R.attr.state_checked};
@@ -25,7 +25,7 @@ public class NavigationMenuItemView extends d implements androidx.appcompat.view
     private ColorStateList C;
     private boolean D;
     private Drawable E;
-    private final y.a F;
+    private final pkg_y.a F;
 
     /* JADX INFO: renamed from: w, reason: collision with root package name */
     private int f3110w;
@@ -39,12 +39,12 @@ public class NavigationMenuItemView extends d implements androidx.appcompat.view
     /* JADX INFO: renamed from: z, reason: collision with root package name */
     private final CheckedTextView f3113z;
 
-    class a extends y.a {
+    class a extends pkg_y.a {
         a() {
         }
 
         @Override // y.a
-        public void g(View view, z.c cVar) {
+        public void g(View view, pkg_z.c cVar) {
             super.g(view, cVar);
             cVar.U(NavigationMenuItemView.this.f3112y);
         }
@@ -93,7 +93,7 @@ public class NavigationMenuItemView extends d implements androidx.appcompat.view
 
     private StateListDrawable C() {
         TypedValue typedValue = new TypedValue();
-        if (!getContext().getTheme().resolveAttribute(a.a.f21v, typedValue, true)) {
+        if (!getContext().getTheme().resolveAttribute(pkg_a.a.f21v, typedValue, true)) {
             return null;
         }
         StateListDrawable stateListDrawable = new StateListDrawable();
@@ -185,7 +185,7 @@ public class NavigationMenuItemView extends d implements androidx.appcompat.view
             drawable.setBounds(0, 0, i4, i4);
         } else if (this.f3111x) {
             if (this.E == null) {
-                Drawable drawableA = p.b.a(getResources(), m0.e.f4987e, getContext().getTheme());
+                Drawable drawableA = pkg_p.b.a(getResources(), m0.e.f4987e, getContext().getTheme());
                 this.E = drawableA;
                 if (drawableA != null) {
                     int i5 = this.f3110w;

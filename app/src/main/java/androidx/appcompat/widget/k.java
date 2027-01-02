@@ -25,7 +25,7 @@ public class k extends EditText {
     private final x f1080d;
 
     public k(Context context, AttributeSet attributeSet) {
-        this(context, attributeSet, a.a.A);
+        this(context, attributeSet, pkg_a.a.A);
     }
 
     public k(Context context, AttributeSet attributeSet, int i4) {

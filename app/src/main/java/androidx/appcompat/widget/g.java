@@ -19,7 +19,7 @@ public class g extends CheckBox {
     private final y f1000d;
 
     public g(Context context, AttributeSet attributeSet) {
-        this(context, attributeSet, a.a.f17r);
+        this(context, attributeSet, pkg_a.a.f17r);
     }
 
     public g(Context context, AttributeSet attributeSet, int i4) {

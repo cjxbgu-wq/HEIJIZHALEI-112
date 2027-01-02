@@ -145,7 +145,7 @@ public class b extends b.b {
             return i4;
         }
         TypedValue typedValue = new TypedValue();
-        context.getTheme().resolveAttribute(a.a.f14o, typedValue, true);
+        context.getTheme().resolveAttribute(pkg_a.a.f14o, typedValue, true);
         return typedValue.resourceId;
     }
 

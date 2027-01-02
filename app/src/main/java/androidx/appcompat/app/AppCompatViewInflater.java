@@ -1,6 +1,6 @@
 package androidx.appcompat.app;
 
-import a.j;
+import pkg_a.j;
 import android.R;
 import android.content.Context;
 import android.content.ContextWrapper;
@@ -22,7 +22,7 @@ import java.lang.reflect.Constructor;
 import java.lang.reflect.InvocationTargetException;
 import java.lang.reflect.Method;
 import java.util.Map;
-import y.p;
+import pkg_y.p;
 
 public class AppCompatViewInflater {
 
@@ -36,7 +36,7 @@ public class AppCompatViewInflater {
     private static final String[] f406d = {"android.widget.", "android.view.", "android.webkit."};
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    private static final Map<String, Constructor<? extends View>> f407e = new k.a();
+    private static final Map<String, Constructor<? extends View>> f407e = new pkg_k.a();
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
     private final Object[] f408a = new Object[2];
@@ -171,7 +171,7 @@ public class AppCompatViewInflater {
         }
         typedArrayObtainStyledAttributes.recycle();
         if (resourceId != 0) {
-            return ((context instanceof f.d) && ((f.d) context).b() == resourceId) ? context : new f.d(context, resourceId);
+            return ((context instanceof pkg_f.d) && ((pkg_f.d) context).b() == resourceId) ? context : new pkg_f.d(context, resourceId);
         }
         return context;
     }

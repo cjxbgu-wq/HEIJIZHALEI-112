@@ -36,12 +36,12 @@ class e {
         }
         u0 u0Var = this.f975f;
         u0Var.a();
-        ColorStateList colorStateListL = y.p.l(this.f970a);
+        ColorStateList colorStateListL = pkg_y.p.l(this.f970a);
         if (colorStateListL != null) {
             u0Var.f1181d = true;
             u0Var.f1178a = colorStateListL;
         }
-        PorterDuff.Mode modeM = y.p.m(this.f970a);
+        PorterDuff.Mode modeM = pkg_y.p.m(this.f970a);
         if (modeM != null) {
             u0Var.f1180c = true;
             u0Var.f1179b = modeM;
@@ -92,9 +92,9 @@ class e {
     }
 
     void e(AttributeSet attributeSet, int i4) {
-        w0 w0VarU = w0.u(this.f970a.getContext(), attributeSet, a.j.A3, i4, 0);
+        w0 w0VarU = w0.u(this.f970a.getContext(), attributeSet, pkg_a.j.A3, i4, 0);
         try {
-            int i5 = a.j.B3;
+            int i5 = pkg_a.j.B3;
             if (w0VarU.r(i5)) {
                 this.f972c = w0VarU.n(i5, -1);
                 ColorStateList colorStateListF = this.f971b.f(this.f970a.getContext(), this.f972c);
@@ -102,13 +102,13 @@ class e {
                     h(colorStateListF);
                 }
             }
-            int i6 = a.j.C3;
+            int i6 = pkg_a.j.C3;
             if (w0VarU.r(i6)) {
-                y.p.e0(this.f970a, w0VarU.c(i6));
+                pkg_y.p.e0(this.f970a, w0VarU.c(i6));
             }
-            int i7 = a.j.D3;
+            int i7 = pkg_a.j.D3;
             if (w0VarU.r(i7)) {
-                y.p.f0(this.f970a, e0.c(w0VarU.k(i7, -1), null));
+                pkg_y.p.f0(this.f970a, e0.c(w0VarU.k(i7, -1), null));
             }
         } finally {
             w0VarU.v();

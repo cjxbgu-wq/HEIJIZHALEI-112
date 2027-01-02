@@ -55,7 +55,7 @@ class y {
     /* JADX INFO: renamed from: m, reason: collision with root package name */
     private boolean f1252m;
 
-    private static class a extends p.b.a {
+    private static class a extends pkg_p.b.a {
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
         private final WeakReference<y> f1253a;
@@ -127,18 +127,18 @@ class y {
         String strO;
         Typeface typefaceCreate;
         Typeface typeface;
-        this.f1249j = w0Var.k(a.j.M2, this.f1249j);
+        this.f1249j = w0Var.k(pkg_a.j.M2, this.f1249j);
         int i4 = Build.VERSION.SDK_INT;
         if (i4 >= 28) {
-            int iK = w0Var.k(a.j.O2, -1);
+            int iK = w0Var.k(pkg_a.j.O2, -1);
             this.f1250k = iK;
             if (iK != -1) {
                 this.f1249j = (this.f1249j & 2) | 0;
             }
         }
-        int i5 = a.j.N2;
-        if (!w0Var.r(i5) && !w0Var.r(a.j.P2)) {
-            int i6 = a.j.L2;
+        int i5 = pkg_a.j.N2;
+        if (!w0Var.r(i5) && !w0Var.r(pkg_a.j.P2)) {
+            int i6 = pkg_a.j.L2;
             if (w0Var.r(i6)) {
                 this.f1252m = false;
                 int iK2 = w0Var.k(i6, 1);
@@ -157,7 +157,7 @@ class y {
             return;
         }
         this.f1251l = null;
-        int i7 = a.j.P2;
+        int i7 = pkg_a.j.P2;
         if (w0Var.r(i7)) {
             i5 = i7;
         }
@@ -345,42 +345,42 @@ class y {
         String strO2;
         Context context = this.f1240a.getContext();
         j jVarB = j.b();
-        w0 w0VarU = w0.u(context, attributeSet, a.j.f134a0, i4, 0);
-        int iN = w0VarU.n(a.j.f139b0, -1);
-        int i5 = a.j.f154e0;
+        w0 w0VarU = w0.u(context, attributeSet, pkg_a.j.f134a0, i4, 0);
+        int iN = w0VarU.n(pkg_a.j.f139b0, -1);
+        int i5 = pkg_a.j.f154e0;
         if (w0VarU.r(i5)) {
             this.f1241b = d(context, jVarB, w0VarU.n(i5, 0));
         }
-        int i6 = a.j.f144c0;
+        int i6 = pkg_a.j.f144c0;
         if (w0VarU.r(i6)) {
             this.f1242c = d(context, jVarB, w0VarU.n(i6, 0));
         }
-        int i7 = a.j.f159f0;
+        int i7 = pkg_a.j.f159f0;
         if (w0VarU.r(i7)) {
             this.f1243d = d(context, jVarB, w0VarU.n(i7, 0));
         }
-        int i8 = a.j.f149d0;
+        int i8 = pkg_a.j.f149d0;
         if (w0VarU.r(i8)) {
             this.f1244e = d(context, jVarB, w0VarU.n(i8, 0));
         }
         int i9 = Build.VERSION.SDK_INT;
-        int i10 = a.j.f164g0;
+        int i10 = pkg_a.j.f164g0;
         if (w0VarU.r(i10)) {
             this.f1245f = d(context, jVarB, w0VarU.n(i10, 0));
         }
-        int i11 = a.j.f169h0;
+        int i11 = pkg_a.j.f169h0;
         if (w0VarU.r(i11)) {
             this.f1246g = d(context, jVarB, w0VarU.n(i11, 0));
         }
         w0VarU.v();
         boolean z5 = this.f1240a.getTransformationMethod() instanceof PasswordTransformationMethod;
         if (iN != -1) {
-            w0 w0VarS = w0.s(context, iN, a.j.J2);
+            w0 w0VarS = w0.s(context, iN, pkg_a.j.J2);
             if (z5) {
                 zA = false;
                 z4 = false;
             } else {
-                int i12 = a.j.R2;
+                int i12 = pkg_a.j.R2;
                 if (w0VarS.r(i12)) {
                     zA = w0VarS.a(i12, false);
                     z4 = true;
@@ -390,10 +390,10 @@ class y {
                 }
             }
             C(context, w0VarS);
-            int i13 = a.j.S2;
+            int i13 = pkg_a.j.S2;
             strO2 = w0VarS.r(i13) ? w0VarS.o(i13) : null;
             if (i9 >= 26) {
-                int i14 = a.j.Q2;
+                int i14 = pkg_a.j.Q2;
                 if (w0VarS.r(i14)) {
                     strO = w0VarS.o(i14);
                 } else {
@@ -409,26 +409,26 @@ class y {
             strO = null;
             strO2 = null;
         }
-        w0 w0VarU2 = w0.u(context, attributeSet, a.j.J2, i4, 0);
+        w0 w0VarU2 = w0.u(context, attributeSet, pkg_a.j.J2, i4, 0);
         if (!z5) {
-            int i15 = a.j.R2;
+            int i15 = pkg_a.j.R2;
             if (w0VarU2.r(i15)) {
                 zA = w0VarU2.a(i15, false);
                 z4 = true;
             }
         }
-        int i16 = a.j.S2;
+        int i16 = pkg_a.j.S2;
         if (w0VarU2.r(i16)) {
             strO2 = w0VarU2.o(i16);
         }
         if (i9 >= 26) {
-            int i17 = a.j.Q2;
+            int i17 = pkg_a.j.Q2;
             if (w0VarU2.r(i17)) {
                 strO = w0VarU2.o(i17);
             }
         }
         if (i9 >= 28) {
-            int i18 = a.j.K2;
+            int i18 = pkg_a.j.K2;
             if (w0VarU2.r(i18) && w0VarU2.f(i18, -1) == 0) {
                 this.f1240a.setTextSize(0, 0.0f);
             }
@@ -463,30 +463,30 @@ class y {
                 }
             }
         }
-        w0 w0VarT = w0.t(context, attributeSet, a.j.f174i0);
-        int iN2 = w0VarT.n(a.j.f214q0, -1);
+        w0 w0VarT = w0.t(context, attributeSet, pkg_a.j.f174i0);
+        int iN2 = w0VarT.n(pkg_a.j.f214q0, -1);
         Drawable drawableC = iN2 != -1 ? jVarB.c(context, iN2) : null;
-        int iN3 = w0VarT.n(a.j.f239v0, -1);
+        int iN3 = w0VarT.n(pkg_a.j.f239v0, -1);
         Drawable drawableC2 = iN3 != -1 ? jVarB.c(context, iN3) : null;
-        int iN4 = w0VarT.n(a.j.f219r0, -1);
+        int iN4 = w0VarT.n(pkg_a.j.f219r0, -1);
         Drawable drawableC3 = iN4 != -1 ? jVarB.c(context, iN4) : null;
-        int iN5 = w0VarT.n(a.j.f204o0, -1);
+        int iN5 = w0VarT.n(pkg_a.j.f204o0, -1);
         Drawable drawableC4 = iN5 != -1 ? jVarB.c(context, iN5) : null;
-        int iN6 = w0VarT.n(a.j.f224s0, -1);
+        int iN6 = w0VarT.n(pkg_a.j.f224s0, -1);
         Drawable drawableC5 = iN6 != -1 ? jVarB.c(context, iN6) : null;
-        int iN7 = w0VarT.n(a.j.f209p0, -1);
+        int iN7 = w0VarT.n(pkg_a.j.f209p0, -1);
         x(drawableC, drawableC2, drawableC3, drawableC4, drawableC5, iN7 != -1 ? jVarB.c(context, iN7) : null);
-        int i19 = a.j.f229t0;
+        int i19 = pkg_a.j.f229t0;
         if (w0VarT.r(i19)) {
             androidx.core.widget.i.g(this.f1240a, w0VarT.c(i19));
         }
-        int i20 = a.j.f234u0;
+        int i20 = pkg_a.j.f234u0;
         if (w0VarT.r(i20)) {
             androidx.core.widget.i.h(this.f1240a, e0.c(w0VarT.k(i20, -1), null));
         }
-        int iF = w0VarT.f(a.j.f244w0, -1);
-        int iF2 = w0VarT.f(a.j.f249x0, -1);
-        int iF3 = w0VarT.f(a.j.f254y0, -1);
+        int iF = w0VarT.f(pkg_a.j.f244w0, -1);
+        int iF2 = w0VarT.f(pkg_a.j.f249x0, -1);
+        int iF3 = w0VarT.f(pkg_a.j.f254y0, -1);
         w0VarT.v();
         if (iF != -1) {
             androidx.core.widget.i.j(this.f1240a, iF);
@@ -512,19 +512,19 @@ class y {
 
     void p(Context context, int i4) {
         String strO;
-        w0 w0VarS = w0.s(context, i4, a.j.J2);
-        int i5 = a.j.R2;
+        w0 w0VarS = w0.s(context, i4, pkg_a.j.J2);
+        int i5 = pkg_a.j.R2;
         if (w0VarS.r(i5)) {
             r(w0VarS.a(i5, false));
         }
         int i6 = Build.VERSION.SDK_INT;
-        int i7 = a.j.K2;
+        int i7 = pkg_a.j.K2;
         if (w0VarS.r(i7) && w0VarS.f(i7, -1) == 0) {
             this.f1240a.setTextSize(0, 0.0f);
         }
         C(context, w0VarS);
         if (i6 >= 26) {
-            int i8 = a.j.Q2;
+            int i8 = pkg_a.j.Q2;
             if (w0VarS.r(i8) && (strO = w0VarS.o(i8)) != null) {
                 this.f1240a.setFontVariationSettings(strO);
             }

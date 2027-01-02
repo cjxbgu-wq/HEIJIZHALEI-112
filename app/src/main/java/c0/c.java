@@ -10,7 +10,7 @@ import android.view.ViewGroup;
 import android.view.animation.Interpolator;
 import android.widget.OverScroller;
 import java.util.Arrays;
-import y.p;
+import pkg_y.p;
 
 public class c {
 

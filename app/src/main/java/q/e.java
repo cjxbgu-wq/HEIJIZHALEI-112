@@ -122,7 +122,7 @@ public class e extends c {
     }
 
     @Override // q.c, q.h
-    public Typeface a(Context context, p.a.b bVar, Resources resources, int i4) {
+    public Typeface a(Context context, pkg_p.a.b bVar, Resources resources, int i4) {
         if (!p()) {
             return super.a(context, bVar, resources, i4);
         }
@@ -130,7 +130,7 @@ public class e extends c {
         if (objK == null) {
             return null;
         }
-        for (p.a.c cVar : bVar.a()) {
+        for (pkg_p.a.c cVar : bVar.a()) {
             if (!m(context, objK, cVar.a(), cVar.c(), cVar.e(), cVar.f() ? 1 : 0, FontVariationAxis.fromFontVariationSettings(cVar.d()))) {
                 l(objK);
                 return null;

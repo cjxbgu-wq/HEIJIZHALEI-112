@@ -17,9 +17,9 @@ import android.widget.LinearLayout;
 import android.widget.RadioButton;
 import android.widget.TextView;
 import androidx.appcompat.widget.w0;
-import y.p;
+import pkg_y.p;
 
-public class ListMenuItemView extends LinearLayout implements k.a, AbsListView.SelectionBoundsAdjuster {
+public class ListMenuItemView extends LinearLayout implements pkg_k.a, AbsListView.SelectionBoundsAdjuster {
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
     private g f559b;
@@ -76,18 +76,18 @@ public class ListMenuItemView extends LinearLayout implements k.a, AbsListView.S
     private boolean f576s;
 
     public ListMenuItemView(Context context, AttributeSet attributeSet) {
-        this(context, attributeSet, a.a.C);
+        this(context, attributeSet, pkg_a.a.C);
     }
 
     public ListMenuItemView(Context context, AttributeSet attributeSet, int i4) {
         super(context, attributeSet);
-        w0 w0VarU = w0.u(getContext(), attributeSet, a.j.W1, i4, 0);
-        this.f568k = w0VarU.g(a.j.Y1);
-        this.f569l = w0VarU.n(a.j.X1, -1);
-        this.f571n = w0VarU.a(a.j.Z1, false);
+        w0 w0VarU = w0.u(getContext(), attributeSet, pkg_a.j.W1, i4, 0);
+        this.f568k = w0VarU.g(pkg_a.j.Y1);
+        this.f569l = w0VarU.n(pkg_a.j.X1, -1);
+        this.f571n = w0VarU.a(pkg_a.j.Z1, false);
         this.f570m = context;
-        this.f572o = w0VarU.g(a.j.f136a2);
-        TypedArray typedArrayObtainStyledAttributes = context.getTheme().obtainStyledAttributes(null, new int[]{R.attr.divider}, a.a.f25z, 0);
+        this.f572o = w0VarU.g(pkg_a.j.f136a2);
+        TypedArray typedArrayObtainStyledAttributes = context.getTheme().obtainStyledAttributes(null, new int[]{R.attr.divider}, pkg_a.a.f25z, 0);
         this.f573p = typedArrayObtainStyledAttributes.hasValue(0);
         w0VarU.v();
         typedArrayObtainStyledAttributes.recycle();
@@ -107,19 +107,19 @@ public class ListMenuItemView extends LinearLayout implements k.a, AbsListView.S
     }
 
     private void c() {
-        CheckBox checkBox = (CheckBox) getInflater().inflate(a.g.f105h, (ViewGroup) this, false);
+        CheckBox checkBox = (CheckBox) getInflater().inflate(pkg_a.g.f105h, (ViewGroup) this, false);
         this.f563f = checkBox;
         a(checkBox);
     }
 
     private void f() {
-        ImageView imageView = (ImageView) getInflater().inflate(a.g.f106i, (ViewGroup) this, false);
+        ImageView imageView = (ImageView) getInflater().inflate(pkg_a.g.f106i, (ViewGroup) this, false);
         this.f560c = imageView;
         b(imageView, 0);
     }
 
     private void g() {
-        RadioButton radioButton = (RadioButton) getInflater().inflate(a.g.f108k, (ViewGroup) this, false);
+        RadioButton radioButton = (RadioButton) getInflater().inflate(pkg_a.g.f108k, (ViewGroup) this, false);
         this.f561d = radioButton;
         a(radioButton);
     }
@@ -186,20 +186,20 @@ public class ListMenuItemView extends LinearLayout implements k.a, AbsListView.S
     protected void onFinishInflate() {
         super.onFinishInflate();
         p.d0(this, this.f568k);
-        TextView textView = (TextView) findViewById(a.f.M);
+        TextView textView = (TextView) findViewById(pkg_a.f.M);
         this.f562e = textView;
         int i4 = this.f569l;
         if (i4 != -1) {
             textView.setTextAppearance(this.f570m, i4);
         }
-        this.f564g = (TextView) findViewById(a.f.F);
-        ImageView imageView = (ImageView) findViewById(a.f.I);
+        this.f564g = (TextView) findViewById(pkg_a.f.F);
+        ImageView imageView = (ImageView) findViewById(pkg_a.f.I);
         this.f565h = imageView;
         if (imageView != null) {
             imageView.setImageDrawable(this.f572o);
         }
-        this.f566i = (ImageView) findViewById(a.f.f89r);
-        this.f567j = (LinearLayout) findViewById(a.f.f83l);
+        this.f566i = (ImageView) findViewById(pkg_a.f.f89r);
+        this.f567j = (LinearLayout) findViewById(pkg_a.f.f83l);
     }
 
     @Override // android.widget.LinearLayout, android.view.View

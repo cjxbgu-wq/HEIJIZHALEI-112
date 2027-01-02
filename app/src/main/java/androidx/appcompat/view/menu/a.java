@@ -24,7 +24,7 @@ public abstract class a implements j {
     protected LayoutInflater f581f;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    private j.a f582g;
+    private pkg_j.a f582g;
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
     private int f583h;
@@ -47,7 +47,7 @@ public abstract class a implements j {
 
     @Override // androidx.appcompat.view.menu.j
     public void a(e eVar, boolean z4) {
-        j.a aVar = this.f582g;
+        pkg_j.a aVar = this.f582g;
         if (aVar != null) {
             aVar.a(eVar, z4);
         }
@@ -79,13 +79,13 @@ public abstract class a implements j {
     }
 
     @Override // androidx.appcompat.view.menu.j
-    public void g(j.a aVar) {
+    public void g(pkg_j.a aVar) {
         this.f582g = aVar;
     }
 
     @Override // androidx.appcompat.view.menu.j
     public boolean h(m mVar) {
-        j.a aVar = this.f582g;
+        pkg_j.a aVar = this.f582g;
         if (aVar != null) {
             return aVar.b(mVar);
         }
@@ -110,7 +110,7 @@ public abstract class a implements j {
                 g gVar = arrayListE.get(i6);
                 if (q(i5, gVar)) {
                     View childAt = viewGroup.getChildAt(i5);
-                    g itemData = childAt instanceof k.a ? ((k.a) childAt).getItemData() : null;
+                    g itemData = childAt instanceof k.a ? ((pkg_k.a) childAt).getItemData() : null;
                     View viewN = n(gVar, childAt, viewGroup);
                     if (gVar != itemData) {
                         viewN.setPressed(false);
@@ -131,10 +131,10 @@ public abstract class a implements j {
         }
     }
 
-    public abstract void j(g gVar, k.a aVar);
+    public abstract void j(g gVar, pkg_k.a aVar);
 
-    public k.a k(ViewGroup viewGroup) {
-        return (k.a) this.f580e.inflate(this.f584i, viewGroup, false);
+    public pkg_k.a k(ViewGroup viewGroup) {
+        return (pkg_k.a) this.f580e.inflate(this.f584i, viewGroup, false);
     }
 
     protected boolean l(ViewGroup viewGroup, int i4) {
@@ -142,13 +142,13 @@ public abstract class a implements j {
         return true;
     }
 
-    public j.a m() {
+    public pkg_j.a m() {
         return this.f582g;
     }
 
     /* JADX WARN: Multi-variable type inference failed */
     public View n(g gVar, View view, ViewGroup viewGroup) {
-        k.a aVarK = view instanceof k.a ? (k.a) view : k(viewGroup);
+        pkg_k.a aVarK = view instanceof k.a ? (pkg_k.a) view : k(viewGroup);
         j(gVar, aVarK);
         return (View) aVarK;
     }

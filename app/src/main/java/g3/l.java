@@ -37,7 +37,7 @@ public class l extends k {
     public static d g(d dVar, int i4) {
         e3.f.e(dVar, "<this>");
         k.a(i4 > 0, Integer.valueOf(i4));
-        d.a aVar = d.f4044e;
+        pkg_d.a aVar = d.f4044e;
         int iA = dVar.a();
         int iB = dVar.b();
         if (dVar.c() <= 0) {

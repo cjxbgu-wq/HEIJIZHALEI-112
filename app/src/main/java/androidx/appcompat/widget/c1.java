@@ -36,7 +36,7 @@ public class c1 {
     }
 
     public static boolean b(View view) {
-        return y.p.t(view) == 1;
+        return pkg_y.p.t(view) == 1;
     }
 
     public static void c(View view) {

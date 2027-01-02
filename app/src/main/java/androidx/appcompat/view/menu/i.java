@@ -7,7 +7,7 @@ import android.view.Display;
 import android.view.View;
 import android.view.WindowManager;
 import android.widget.PopupWindow;
-import y.p;
+import pkg_y.p;
 
 public class i {
 
@@ -36,7 +36,7 @@ public class i {
     private boolean f703h;
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    private j.a f704i;
+    private pkg_j.a f704i;
 
     /* JADX INFO: renamed from: j, reason: collision with root package name */
     private h f705j;
@@ -76,7 +76,7 @@ public class i {
         Display defaultDisplay = ((WindowManager) this.f696a.getSystemService("window")).getDefaultDisplay();
         Point point = new Point();
         defaultDisplay.getRealSize(point);
-        h bVar = Math.min(point.x, point.y) >= this.f696a.getResources().getDimensionPixelSize(a.d.f36c) ? new b(this.f696a, this.f701f, this.f699d, this.f700e, this.f698c) : new l(this.f696a, this.f697b, this.f701f, this.f699d, this.f700e, this.f698c);
+        h bVar = Math.min(point.x, point.y) >= this.f696a.getResources().getDimensionPixelSize(pkg_a.d.f36c) ? new b(this.f696a, this.f701f, this.f699d, this.f700e, this.f698c) : new l(this.f696a, this.f697b, this.f701f, this.f699d, this.f700e, this.f698c);
         bVar.j(this.f697b);
         bVar.t(this.f707l);
         bVar.o(this.f701f);
@@ -90,7 +90,7 @@ public class i {
         h hVarC = c();
         hVarC.u(z5);
         if (z4) {
-            if ((y.c.b(this.f702g, p.t(this.f701f)) & 7) == 5) {
+            if ((pkg_y.c.b(this.f702g, p.t(this.f701f)) & 7) == 5) {
                 i4 -= this.f701f.getWidth();
             }
             hVarC.s(i4);
@@ -147,7 +147,7 @@ public class i {
         this.f706k = onDismissListener;
     }
 
-    public void j(j.a aVar) {
+    public void j(pkg_j.a aVar) {
         this.f704i = aVar;
         h hVar = this.f705j;
         if (hVar != null) {

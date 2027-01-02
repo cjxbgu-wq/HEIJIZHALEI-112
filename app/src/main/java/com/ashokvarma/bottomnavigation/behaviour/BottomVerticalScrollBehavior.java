@@ -8,7 +8,7 @@ import com.google.android.material.snackbar.Snackbar$SnackbarLayout;
 import d0.b;
 import java.lang.ref.WeakReference;
 import java.util.List;
-import y.p;
+import pkg_y.p;
 
 public class BottomVerticalScrollBehavior<V extends View> extends VerticalScrollingBehavior<V> {
 

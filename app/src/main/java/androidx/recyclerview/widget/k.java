@@ -7,7 +7,7 @@ import android.view.accessibility.AccessibilityEvent;
 import java.util.Map;
 import java.util.WeakHashMap;
 
-public class k extends y.a {
+public class k extends pkg_y.a {
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
     final RecyclerView f2078d;
@@ -15,13 +15,13 @@ public class k extends y.a {
     /* JADX INFO: renamed from: e, reason: collision with root package name */
     private final a f2079e;
 
-    public static class a extends y.a {
+    public static class a extends pkg_y.a {
 
         /* JADX INFO: renamed from: d, reason: collision with root package name */
         final k f2080d;
 
         /* JADX INFO: renamed from: e, reason: collision with root package name */
-        private Map<View, y.a> f2081e = new WeakHashMap();
+        private Map<View, pkg_y.a> f2081e = new WeakHashMap();
 
         public a(k kVar) {
             this.f2080d = kVar;
@@ -29,19 +29,19 @@ public class k extends y.a {
 
         @Override // y.a
         public boolean a(View view, AccessibilityEvent accessibilityEvent) {
-            y.a aVar = this.f2081e.get(view);
+            pkg_y.a aVar = this.f2081e.get(view);
             return aVar != null ? aVar.a(view, accessibilityEvent) : super.a(view, accessibilityEvent);
         }
 
         @Override // y.a
-        public z.d b(View view) {
-            y.a aVar = this.f2081e.get(view);
+        public pkg_z.d b(View view) {
+            pkg_y.a aVar = this.f2081e.get(view);
             return aVar != null ? aVar.b(view) : super.b(view);
         }
 
         @Override // y.a
         public void f(View view, AccessibilityEvent accessibilityEvent) {
-            y.a aVar = this.f2081e.get(view);
+            pkg_y.a aVar = this.f2081e.get(view);
             if (aVar != null) {
                 aVar.f(view, accessibilityEvent);
             } else {
@@ -50,10 +50,10 @@ public class k extends y.a {
         }
 
         @Override // y.a
-        public void g(View view, z.c cVar) {
+        public void g(View view, pkg_z.c cVar) {
             if (!this.f2080d.o() && this.f2080d.f2078d.getLayoutManager() != null) {
                 this.f2080d.f2078d.getLayoutManager().O0(view, cVar);
-                y.a aVar = this.f2081e.get(view);
+                pkg_y.a aVar = this.f2081e.get(view);
                 if (aVar != null) {
                     aVar.g(view, cVar);
                     return;
@@ -64,7 +64,7 @@ public class k extends y.a {
 
         @Override // y.a
         public void h(View view, AccessibilityEvent accessibilityEvent) {
-            y.a aVar = this.f2081e.get(view);
+            pkg_y.a aVar = this.f2081e.get(view);
             if (aVar != null) {
                 aVar.h(view, accessibilityEvent);
             } else {
@@ -74,7 +74,7 @@ public class k extends y.a {
 
         @Override // y.a
         public boolean i(ViewGroup viewGroup, View view, AccessibilityEvent accessibilityEvent) {
-            y.a aVar = this.f2081e.get(viewGroup);
+            pkg_y.a aVar = this.f2081e.get(viewGroup);
             return aVar != null ? aVar.i(viewGroup, view, accessibilityEvent) : super.i(viewGroup, view, accessibilityEvent);
         }
 
@@ -83,7 +83,7 @@ public class k extends y.a {
             if (this.f2080d.o() || this.f2080d.f2078d.getLayoutManager() == null) {
                 return super.j(view, i4, bundle);
             }
-            y.a aVar = this.f2081e.get(view);
+            pkg_y.a aVar = this.f2081e.get(view);
             if (aVar != null) {
                 if (aVar.j(view, i4, bundle)) {
                     return true;
@@ -96,7 +96,7 @@ public class k extends y.a {
 
         @Override // y.a
         public void l(View view, int i4) {
-            y.a aVar = this.f2081e.get(view);
+            pkg_y.a aVar = this.f2081e.get(view);
             if (aVar != null) {
                 aVar.l(view, i4);
             } else {
@@ -106,7 +106,7 @@ public class k extends y.a {
 
         @Override // y.a
         public void m(View view, AccessibilityEvent accessibilityEvent) {
-            y.a aVar = this.f2081e.get(view);
+            pkg_y.a aVar = this.f2081e.get(view);
             if (aVar != null) {
                 aVar.m(view, accessibilityEvent);
             } else {
@@ -114,12 +114,12 @@ public class k extends y.a {
             }
         }
 
-        y.a n(View view) {
+        pkg_y.a n(View view) {
             return this.f2081e.remove(view);
         }
 
         void o(View view) {
-            y.a aVarF = y.p.f(view);
+            pkg_y.a aVarF = pkg_y.p.f(view);
             if (aVarF == null || aVarF == this) {
                 return;
             }
@@ -129,7 +129,7 @@ public class k extends y.a {
 
     public k(RecyclerView recyclerView) {
         this.f2078d = recyclerView;
-        y.a aVarN = n();
+        pkg_y.a aVarN = n();
         this.f2079e = (aVarN == null || !(aVarN instanceof a)) ? new a(this) : (a) aVarN;
     }
 
@@ -146,7 +146,7 @@ public class k extends y.a {
     }
 
     @Override // y.a
-    public void g(View view, z.c cVar) {
+    public void g(View view, pkg_z.c cVar) {
         super.g(view, cVar);
         if (o() || this.f2078d.getLayoutManager() == null) {
             return;
@@ -165,7 +165,7 @@ public class k extends y.a {
         return this.f2078d.getLayoutManager().g1(i4, bundle);
     }
 
-    public y.a n() {
+    public pkg_y.a n() {
         return this.f2079e;
     }
 

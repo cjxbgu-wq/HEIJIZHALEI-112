@@ -15,7 +15,7 @@ import android.text.TextPaint;
 import android.text.TextUtils;
 import android.util.Log;
 import android.view.View;
-import y.p;
+import pkg_y.p;
 
 public final class a {
     private static final boolean Z = false;
@@ -254,7 +254,7 @@ public final class a {
         }
         CharSequence charSequence3 = this.X;
         float fMeasureText = charSequence3 != null ? this.H.measureText(charSequence3, 0, charSequence3.length()) : 0.0f;
-        int iB = y.c.b(this.f3123h, this.f3141z ? 1 : 0);
+        int iB = pkg_y.c.b(this.f3123h, this.f3141z ? 1 : 0);
         StaticLayout staticLayout4 = this.T;
         float height = staticLayout4 != null ? staticLayout4.getHeight() : 0.0f;
         int i7 = iB & 112;
@@ -290,7 +290,7 @@ public final class a {
                     lineLeft = 0.0f;
                 }
                 this.W = lineLeft;
-                int iB2 = y.c.b(this.f3122g, this.f3141z ? 1 : 0);
+                int iB2 = pkg_y.c.b(this.f3122g, this.f3141z ? 1 : 0);
                 i5 = iB2 & 112;
                 if (i5 != 48) {
                     if (i5 != 80) {
@@ -358,7 +358,7 @@ public final class a {
                 lineLeft = 0.0f;
             }
             this.W = lineLeft;
-            int iB3 = y.c.b(this.f3122g, this.f3141z ? 1 : 0);
+            int iB3 = pkg_y.c.b(this.f3122g, this.f3141z ? 1 : 0);
             i5 = iB3 & 112;
             if (i5 != 48) {
                 if (i5 != 80) {
@@ -432,7 +432,7 @@ public final class a {
                 lineLeft = 0.0f;
             }
             this.W = lineLeft;
-            int iB4 = y.c.b(this.f3122g, this.f3141z ? 1 : 0);
+            int iB4 = pkg_y.c.b(this.f3122g, this.f3141z ? 1 : 0);
             i5 = iB4 & 112;
             if (i5 != 48) {
                 if (i5 != 80) {
@@ -500,7 +500,7 @@ public final class a {
             lineLeft = 0.0f;
         }
         this.W = lineLeft;
-        int iB5 = y.c.b(this.f3122g, this.f3141z ? 1 : 0);
+        int iB5 = pkg_y.c.b(this.f3122g, this.f3141z ? 1 : 0);
         i5 = iB5 & 112;
         if (i5 != 48) {
             if (i5 != 80) {
@@ -557,7 +557,7 @@ public final class a {
     }
 
     private boolean e(CharSequence charSequence) {
-        return (A() ? w.d.f6339d : w.d.f6338c).a(charSequence, 0, charSequence.length());
+        return (A() ? pkg_w.d.f6339d : pkg_w.d.f6338c).a(charSequence, 0, charSequence.length());
     }
 
     private void f(float f4) {
@@ -650,11 +650,11 @@ public final class a {
         StaticLayout staticLayoutA;
         try {
             staticLayoutA = g.b(this.f3139x, this.H, (int) f4).d(TextUtils.TruncateAt.END).f(z4).c(Layout.Alignment.ALIGN_NORMAL).e(false).g(i4).a();
-        } catch (g.a e4) {
+        } catch (pkg_g.a e4) {
             Log.e("CollapsingTextHelper", e4.getCause().getMessage(), e4);
             staticLayoutA = null;
         }
-        return (StaticLayout) x.h.c(staticLayoutA);
+        return (StaticLayout) pkg_x.h.c(staticLayoutA);
     }
 
     private void k(Canvas canvas, float f4, float f5, float f6, float f7) {

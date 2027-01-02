@@ -65,7 +65,7 @@ class z0 implements View.OnLongClickListener, View.OnHoverListener, View.OnAttac
     private z0(View view, CharSequence charSequence) {
         this.f1265b = view;
         this.f1266c = charSequence;
-        this.f1267d = y.q.c(ViewConfiguration.get(view.getContext()));
+        this.f1267d = pkg_y.q.c(ViewConfiguration.get(view.getContext()));
         b();
         view.setOnLongClickListener(this);
         view.setOnHoverListener(this);
@@ -145,7 +145,7 @@ class z0 implements View.OnLongClickListener, View.OnHoverListener, View.OnAttac
 
     void g(boolean z4) {
         long longPressTimeout;
-        if (y.p.G(this.f1265b)) {
+        if (pkg_y.p.G(this.f1265b)) {
             e(null);
             z0 z0Var = f1264l;
             if (z0Var != null) {
@@ -160,7 +160,7 @@ class z0 implements View.OnLongClickListener, View.OnHoverListener, View.OnAttac
             if (this.f1273j) {
                 longPressTimeout = 2500;
             } else {
-                longPressTimeout = ((y.p.A(this.f1265b) & 1) == 1 ? 3000L : 15000L) - ((long) ViewConfiguration.getLongPressTimeout());
+                longPressTimeout = ((pkg_y.p.A(this.f1265b) & 1) == 1 ? 3000L : 15000L) - ((long) ViewConfiguration.getLongPressTimeout());
             }
             this.f1265b.removeCallbacks(this.f1269f);
             this.f1265b.postDelayed(this.f1269f, longPressTimeout);

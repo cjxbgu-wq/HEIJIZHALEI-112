@@ -17,13 +17,13 @@ public final class p implements d {
         IOException iOException = null;
         while (!b().g()) {
             try {
-                n.b bVarB = b().b();
+                pkg_n.b bVarB = b().b();
                 if (!bVarB.b()) {
-                    n.a aVarD = bVarB.d();
+                    pkg_n.a aVarD = bVarB.d();
                     if (aVarD.f()) {
                         aVarD = bVarB.e();
                     }
-                    n.b bVarA = aVarD.a();
+                    pkg_n.b bVarA = aVarD.a();
                     Throwable thB = aVarD.b();
                     if (thB != null) {
                         throw thB;

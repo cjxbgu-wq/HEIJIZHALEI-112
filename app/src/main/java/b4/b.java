@@ -3,7 +3,7 @@ package b4;
 public final class b {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static final d.a f2297a = new d.a();
+    private static final pkg_d.a f2297a = new pkg_d.a();
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
     private static final int f2298b = -1234567890;

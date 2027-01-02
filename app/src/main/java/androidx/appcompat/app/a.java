@@ -1,6 +1,6 @@
 package androidx.appcompat.app;
 
-import a.j;
+import pkg_a.j;
 import android.content.Context;
 import android.content.res.Configuration;
 import android.content.res.TypedArray;
@@ -99,5 +99,5 @@ public abstract class a {
 
     public abstract void u(CharSequence charSequence);
 
-    public abstract f.b v(f.b.a aVar);
+    public abstract pkg_f.b v(pkg_f.b.a aVar);
 }

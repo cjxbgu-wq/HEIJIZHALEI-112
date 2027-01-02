@@ -43,7 +43,7 @@ public interface d0 {
 
     int p();
 
-    y.t q(int i4, long j4);
+    pkg_y.t q(int i4, long j4);
 
     void r();
 

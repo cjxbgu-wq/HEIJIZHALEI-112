@@ -3,9 +3,9 @@ package c1;
 import android.os.Bundle;
 import android.os.Parcel;
 import android.os.Parcelable;
-import k.g;
+import pkg_k.g;
 
-public class a extends b0.a {
+public class a extends pkg_b0.a {
     public static final Parcelable.Creator<a> CREATOR = new C0024a();
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */

@@ -8,7 +8,7 @@ import android.view.ViewConfiguration;
 import android.view.animation.AccelerateInterpolator;
 import android.view.animation.AnimationUtils;
 import android.view.animation.Interpolator;
-import y.p;
+import pkg_y.p;
 
 public abstract class a implements View.OnTouchListener {
 

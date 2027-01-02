@@ -22,7 +22,7 @@ import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.Map;
 import m0.j;
-import y.p;
+import pkg_y.p;
 
 public class BottomSheetBehavior<V extends View> extends CoordinatorLayout.c<V> {
     private static final int M = j.f5037c;
@@ -285,7 +285,7 @@ public class BottomSheetBehavior<V extends View> extends CoordinatorLayout.c<V> 
         }
     }
 
-    class d implements z.f {
+    class d implements pkg_z.f {
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
         final /* synthetic */ int f2818a;
@@ -295,7 +295,7 @@ public class BottomSheetBehavior<V extends View> extends CoordinatorLayout.c<V> 
         }
 
         @Override // z.f
-        public boolean a(View view, z.f.a aVar) {
+        public boolean a(View view, pkg_z.f.a aVar) {
             BottomSheetBehavior.this.f0(this.f2818a);
             return true;
         }
@@ -307,7 +307,7 @@ public class BottomSheetBehavior<V extends View> extends CoordinatorLayout.c<V> 
         public abstract void b(View view, int i4);
     }
 
-    protected static class f extends b0.a {
+    protected static class f extends pkg_b0.a {
         public static final Parcelable.Creator<f> CREATOR = new a();
 
         /* JADX INFO: renamed from: d, reason: collision with root package name */
@@ -462,7 +462,7 @@ public class BottomSheetBehavior<V extends View> extends CoordinatorLayout.c<V> 
         this.f2790d = ViewConfiguration.get(context).getScaledMaximumFlingVelocity();
     }
 
-    private void J(V v4, z.c.a aVar, int i4) {
+    private void J(V v4, pkg_z.c.a aVar, int i4) {
         p.X(v4, aVar, null, new d(i4));
     }
 
@@ -563,7 +563,7 @@ public class BottomSheetBehavior<V extends View> extends CoordinatorLayout.c<V> 
     private void l0() {
         V v4;
         int i4;
-        z.c.a aVar;
+        pkg_z.c.a aVar;
         WeakReference<V> weakReference = this.D;
         if (weakReference == null || (v4 = weakReference.get()) == null) {
             return;
@@ -572,23 +572,23 @@ public class BottomSheetBehavior<V extends View> extends CoordinatorLayout.c<V> 
         p.V(v4, 262144);
         p.V(v4, 1048576);
         if (this.f2806t && this.f2809w != 5) {
-            J(v4, z.c.a.f6636y, 5);
+            J(v4, pkg_z.c.a.f6636y, 5);
         }
         int i5 = this.f2809w;
         if (i5 == 3) {
             i4 = this.f2788b ? 4 : 6;
-            aVar = z.c.a.f6635x;
+            aVar = pkg_z.c.a.f6635x;
         } else {
             if (i5 != 4) {
                 if (i5 != 6) {
                     return;
                 }
-                J(v4, z.c.a.f6635x, 4);
-                J(v4, z.c.a.f6634w, 3);
+                J(v4, pkg_z.c.a.f6635x, 4);
+                J(v4, pkg_z.c.a.f6634w, 3);
                 return;
             }
             i4 = this.f2788b ? 3 : 6;
-            aVar = z.c.a.f6634w;
+            aVar = pkg_z.c.a.f6634w;
         }
         J(v4, aVar, i4);
     }

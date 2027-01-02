@@ -82,7 +82,7 @@ public abstract class h0 implements View.OnTouchListener, View.OnAttachStateChan
     private boolean f(MotionEvent motionEvent) {
         f0 f0Var;
         View view = this.f1006e;
-        g.e eVarB = b();
+        pkg_g.e eVarB = b();
         if (eVarB == null || !eVarB.b() || (f0Var = (f0) eVarB.k()) == null || !f0Var.isShown()) {
             return false;
         }
@@ -146,12 +146,12 @@ public abstract class h0 implements View.OnTouchListener, View.OnAttachStateChan
         return true;
     }
 
-    public abstract g.e b();
+    public abstract pkg_g.e b();
 
     protected abstract boolean c();
 
     protected boolean d() {
-        g.e eVarB = b();
+        pkg_g.e eVarB = b();
         if (eVarB == null || !eVarB.b()) {
             return true;
         }

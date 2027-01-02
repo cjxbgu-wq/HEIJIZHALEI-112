@@ -5,8 +5,8 @@ import android.view.View;
 import android.view.ViewGroup;
 import android.view.ViewParent;
 import androidx.coordinatorlayout.widget.CoordinatorLayout;
-import y.p;
-import z.f;
+import pkg_y.p;
+import pkg_z.f;
 
 public class SwipeDismissBehavior<V extends View> extends CoordinatorLayout.c<V> {
 
@@ -192,7 +192,7 @@ public class SwipeDismissBehavior<V extends View> extends CoordinatorLayout.c<V>
         }
 
         @Override // z.f
-        public boolean a(View view, f.a aVar) {
+        public boolean a(View view, pkg_f.a aVar) {
             boolean z4 = false;
             if (!SwipeDismissBehavior.this.E(view)) {
                 return false;
@@ -271,7 +271,7 @@ public class SwipeDismissBehavior<V extends View> extends CoordinatorLayout.c<V>
     private void M(View view) {
         p.V(view, 1048576);
         if (E(view)) {
-            p.X(view, z.c.a.f6636y, null, new b());
+            p.X(view, pkg_z.c.a.f6636y, null, new b());
         }
     }
 

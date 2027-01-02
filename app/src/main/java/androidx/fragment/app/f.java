@@ -19,7 +19,7 @@ public class f {
     }
 
     public static f b(h<?> hVar) {
-        return new f((h) x.h.d(hVar, "callbacks == null"));
+        return new f((h) pkg_x.h.d(hVar, "callbacks == null"));
     }
 
     public void a(Fragment fragment) {

@@ -2,7 +2,7 @@ package o;
 
 import android.content.Context;
 import android.os.Process;
-import n.c;
+import pkg_n.c;
 
 public final class b {
     public static int a(Context context, String str, int i4, int i5, String str2) {

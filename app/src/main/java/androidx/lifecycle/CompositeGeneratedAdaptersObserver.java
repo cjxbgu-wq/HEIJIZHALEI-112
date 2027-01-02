@@ -10,7 +10,7 @@ class CompositeGeneratedAdaptersObserver implements e {
     }
 
     @Override // androidx.lifecycle.e
-    public void d(g gVar, d.a aVar) {
+    public void d(g gVar, pkg_d.a aVar) {
         k kVar = new k();
         for (c cVar : this.f1674a) {
             cVar.a(gVar, aVar, false, kVar);

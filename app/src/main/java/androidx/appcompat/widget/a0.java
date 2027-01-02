@@ -332,18 +332,18 @@ class a0 {
 
     void p(AttributeSet attributeSet, int i4) {
         int resourceId;
-        TypedArray typedArrayObtainStyledAttributes = this.f929j.obtainStyledAttributes(attributeSet, a.j.f174i0, i4, 0);
-        int i5 = a.j.f199n0;
+        TypedArray typedArrayObtainStyledAttributes = this.f929j.obtainStyledAttributes(attributeSet, pkg_a.j.f174i0, i4, 0);
+        int i5 = pkg_a.j.f199n0;
         if (typedArrayObtainStyledAttributes.hasValue(i5)) {
             this.f920a = typedArrayObtainStyledAttributes.getInt(i5, 0);
         }
-        int i6 = a.j.f194m0;
+        int i6 = pkg_a.j.f194m0;
         float dimension = typedArrayObtainStyledAttributes.hasValue(i6) ? typedArrayObtainStyledAttributes.getDimension(i6, -1.0f) : -1.0f;
-        int i7 = a.j.f184k0;
+        int i7 = pkg_a.j.f184k0;
         float dimension2 = typedArrayObtainStyledAttributes.hasValue(i7) ? typedArrayObtainStyledAttributes.getDimension(i7, -1.0f) : -1.0f;
-        int i8 = a.j.f179j0;
+        int i8 = pkg_a.j.f179j0;
         float dimension3 = typedArrayObtainStyledAttributes.hasValue(i8) ? typedArrayObtainStyledAttributes.getDimension(i8, -1.0f) : -1.0f;
-        int i9 = a.j.f189l0;
+        int i9 = pkg_a.j.f189l0;
         if (typedArrayObtainStyledAttributes.hasValue(i9) && (resourceId = typedArrayObtainStyledAttributes.getResourceId(i9, 0)) > 0) {
             TypedArray typedArrayObtainTypedArray = typedArrayObtainStyledAttributes.getResources().obtainTypedArray(resourceId);
             w(typedArrayObtainTypedArray);

@@ -1,6 +1,6 @@
 package androidx.appcompat.app;
 
-import a.j;
+import pkg_a.j;
 import android.R;
 import android.content.Context;
 import android.content.DialogInterface;
@@ -34,7 +34,7 @@ import android.widget.TextView;
 import androidx.appcompat.widget.i0;
 import androidx.core.widget.NestedScrollView;
 import java.lang.ref.WeakReference;
-import y.p;
+import pkg_y.p;
 
 class AlertController {
     NestedScrollView A;
@@ -546,7 +546,7 @@ class AlertController {
         this.f337b = bVar;
         this.f338c = window;
         this.R = new c(bVar);
-        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(null, j.F, a.a.f13n, 0);
+        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(null, j.F, pkg_a.a.f13n, 0);
         this.J = typedArrayObtainStyledAttributes.getResourceId(j.G, 0);
         this.K = typedArrayObtainStyledAttributes.getResourceId(j.I, 0);
         this.L = typedArrayObtainStyledAttributes.getResourceId(j.K, 0);
@@ -609,8 +609,8 @@ class AlertController {
     }
 
     private void p(ViewGroup viewGroup, View view, int i4, int i5) {
-        View viewFindViewById = this.f338c.findViewById(a.f.f93v);
-        View viewFindViewById2 = this.f338c.findViewById(a.f.f92u);
+        View viewFindViewById = this.f338c.findViewById(pkg_a.f.f93v);
+        View viewFindViewById2 = this.f338c.findViewById(pkg_a.f.f92u);
         p.n0(view, i4, i5);
         if (viewFindViewById != null) {
             viewGroup.removeView(viewFindViewById);
@@ -689,7 +689,7 @@ class AlertController {
     }
 
     private void v(ViewGroup viewGroup) {
-        NestedScrollView nestedScrollView = (NestedScrollView) this.f338c.findViewById(a.f.f94w);
+        NestedScrollView nestedScrollView = (NestedScrollView) this.f338c.findViewById(pkg_a.f.f94w);
         this.A = nestedScrollView;
         nestedScrollView.setFocusable(false);
         this.A.setNestedScrollingEnabled(false);
@@ -728,7 +728,7 @@ class AlertController {
             viewGroup.setVisibility(8);
             return;
         }
-        FrameLayout frameLayout = (FrameLayout) this.f338c.findViewById(a.f.f85n);
+        FrameLayout frameLayout = (FrameLayout) this.f338c.findViewById(pkg_a.f.f85n);
         frameLayout.addView(viewInflate, new ViewGroup.LayoutParams(-1, -1));
         if (this.f349n) {
             frameLayout.setPadding(this.f345j, this.f346k, this.f347l, this.f348m);
@@ -741,17 +741,17 @@ class AlertController {
     private void x(ViewGroup viewGroup) {
         if (this.G != null) {
             viewGroup.addView(this.G, 0, new ViewGroup.LayoutParams(-1, -2));
-            this.f338c.findViewById(a.f.O).setVisibility(8);
+            this.f338c.findViewById(pkg_a.f.O).setVisibility(8);
             return;
         }
         this.D = (ImageView) this.f338c.findViewById(R.id.icon);
         if (!(!TextUtils.isEmpty(this.f340e)) || !this.P) {
-            this.f338c.findViewById(a.f.O).setVisibility(8);
+            this.f338c.findViewById(pkg_a.f.O).setVisibility(8);
             this.D.setVisibility(8);
             viewGroup.setVisibility(8);
             return;
         }
-        TextView textView = (TextView) this.f338c.findViewById(a.f.f81j);
+        TextView textView = (TextView) this.f338c.findViewById(pkg_a.f.f81j);
         this.E = textView;
         textView.setText(this.f340e);
         int i4 = this.B;
@@ -773,14 +773,14 @@ class AlertController {
         View viewFindViewById;
         ListAdapter listAdapter;
         View viewFindViewById2;
-        View viewFindViewById3 = this.f338c.findViewById(a.f.f91t);
-        int i4 = a.f.P;
+        View viewFindViewById3 = this.f338c.findViewById(pkg_a.f.f91t);
+        int i4 = pkg_a.f.P;
         View viewFindViewById4 = viewFindViewById3.findViewById(i4);
-        int i5 = a.f.f84m;
+        int i5 = pkg_a.f.f84m;
         View viewFindViewById5 = viewFindViewById3.findViewById(i5);
-        int i6 = a.f.f82k;
+        int i6 = pkg_a.f.f82k;
         View viewFindViewById6 = viewFindViewById3.findViewById(i6);
-        ViewGroup viewGroup = (ViewGroup) viewFindViewById3.findViewById(a.f.f86o);
+        ViewGroup viewGroup = (ViewGroup) viewFindViewById3.findViewById(pkg_a.f.f86o);
         w(viewGroup);
         View viewFindViewById7 = viewGroup.findViewById(i4);
         View viewFindViewById8 = viewGroup.findViewById(i5);
@@ -794,7 +794,7 @@ class AlertController {
         boolean z4 = viewGroup.getVisibility() != 8;
         boolean z5 = (viewGroupI == null || viewGroupI.getVisibility() == 8) ? 0 : 1;
         boolean z6 = (viewGroupI3 == null || viewGroupI3.getVisibility() == 8) ? false : true;
-        if (!z6 && viewGroupI2 != null && (viewFindViewById2 = viewGroupI2.findViewById(a.f.K)) != null) {
+        if (!z6 && viewGroupI2 != null && (viewFindViewById2 = viewGroupI2.findViewById(pkg_a.f.K)) != null) {
             viewFindViewById2.setVisibility(0);
         }
         if (z5 != 0) {
@@ -802,11 +802,11 @@ class AlertController {
             if (nestedScrollView != null) {
                 nestedScrollView.setClipToPadding(true);
             }
-            View viewFindViewById10 = (this.f341f == null && this.f342g == null) ? null : viewGroupI.findViewById(a.f.N);
+            View viewFindViewById10 = (this.f341f == null && this.f342g == null) ? null : viewGroupI.findViewById(pkg_a.f.N);
             if (viewFindViewById10 != null) {
                 viewFindViewById10.setVisibility(0);
             }
-        } else if (viewGroupI2 != null && (viewFindViewById = viewGroupI2.findViewById(a.f.L)) != null) {
+        } else if (viewGroupI2 != null && (viewFindViewById = viewGroupI2.findViewById(pkg_a.f.L)) != null) {
             viewFindViewById.setVisibility(0);
         }
         ListView listView = this.f342g;
@@ -836,7 +836,7 @@ class AlertController {
 
     private static boolean z(Context context) {
         TypedValue typedValue = new TypedValue();
-        context.getTheme().resolveAttribute(a.a.f12m, typedValue, true);
+        context.getTheme().resolveAttribute(pkg_a.a.f12m, typedValue, true);
         return typedValue.data != 0;
     }
 

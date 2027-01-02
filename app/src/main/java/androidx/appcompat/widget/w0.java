@@ -79,7 +79,7 @@ public class w0 {
         return this.f1214b.getFloat(i4, f4);
     }
 
-    public Typeface j(int i4, int i5, p.b.a aVar) {
+    public Typeface j(int i4, int i5, pkg_p.b.a aVar) {
         int resourceId = this.f1214b.getResourceId(i4, 0);
         if (resourceId == 0) {
             return null;
@@ -87,7 +87,7 @@ public class w0 {
         if (this.f1215c == null) {
             this.f1215c = new TypedValue();
         }
-        return p.b.c(this.f1213a, resourceId, this.f1215c, i5, aVar);
+        return pkg_p.b.c(this.f1213a, resourceId, this.f1215c, i5, aVar);
     }
 
     public int k(int i4, int i5) {

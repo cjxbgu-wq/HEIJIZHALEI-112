@@ -11,22 +11,22 @@ import android.view.accessibility.AccessibilityManager;
 import androidx.recyclerview.widget.RecyclerView;
 import java.util.ArrayList;
 import java.util.List;
-import k.h;
-import y.p;
-import y.s;
-import z.d;
-import z.e;
+import pkg_k.h;
+import pkg_y.p;
+import pkg_y.s;
+import pkg_z.d;
+import pkg_z.e;
 
-public abstract class a extends y.a {
+public abstract class a extends pkg_y.a {
 
     /* JADX INFO: renamed from: n, reason: collision with root package name */
     private static final Rect f2402n = new Rect(Integer.MAX_VALUE, Integer.MAX_VALUE, RecyclerView.UNDEFINED_DURATION, RecyclerView.UNDEFINED_DURATION);
 
     /* JADX INFO: renamed from: o, reason: collision with root package name */
-    private static final c0.b.a<z.c> f2403o = new C0021a();
+    private static final c0.b.a<pkg_z.c> f2403o = new C0021a();
 
     /* JADX INFO: renamed from: p, reason: collision with root package name */
-    private static final c0.b.InterfaceC0022b<h<z.c>, z.c> f2404p = new b();
+    private static final c0.b.InterfaceC0022b<h<pkg_z.c>, pkg_z.c> f2404p = new b();
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
     private final AccessibilityManager f2409h;
@@ -59,30 +59,30 @@ public abstract class a extends y.a {
     private int f2414m = RecyclerView.UNDEFINED_DURATION;
 
     /* JADX INFO: renamed from: c0.a$a, reason: collision with other inner class name */
-    static class C0021a implements c0.b.a<z.c> {
+    static class C0021a implements c0.b.a<pkg_z.c> {
         C0021a() {
         }
 
         @Override // c0.b.a
         /* JADX INFO: renamed from: b, reason: merged with bridge method [inline-methods] */
-        public void a(z.c cVar, Rect rect) {
+        public void a(pkg_z.c cVar, Rect rect) {
             cVar.l(rect);
         }
     }
 
-    static class b implements c0.b.InterfaceC0022b<h<z.c>, z.c> {
+    static class b implements c0.b.InterfaceC0022b<h<pkg_z.c>, pkg_z.c> {
         b() {
         }
 
         @Override // c0.b.InterfaceC0022b
         /* JADX INFO: renamed from: c, reason: merged with bridge method [inline-methods] */
-        public z.c b(h<z.c> hVar, int i4) {
+        public pkg_z.c b(h<pkg_z.c> hVar, int i4) {
             return hVar.n(i4);
         }
 
         @Override // c0.b.InterfaceC0022b
         /* JADX INFO: renamed from: d, reason: merged with bridge method [inline-methods] */
-        public int a(h<z.c> hVar) {
+        public int a(h<pkg_z.c> hVar) {
             return hVar.m();
         }
     }
@@ -92,12 +92,12 @@ public abstract class a extends y.a {
         }
 
         @Override // z.d
-        public z.c a(int i4) {
-            return z.c.M(a.this.H(i4));
+        public pkg_z.c a(int i4) {
+            return pkg_z.c.M(a.this.H(i4));
         }
 
         @Override // z.d
-        public z.c c(int i4) {
+        public pkg_z.c c(int i4) {
             int i5 = i4 == 2 ? a.this.f2412k : a.this.f2413l;
             if (i5 == Integer.MIN_VALUE) {
                 return null;
@@ -171,10 +171,10 @@ public abstract class a extends y.a {
 
     private boolean G(int i4, Rect rect) {
         Object objD;
-        h<z.c> hVarY = y();
+        h<pkg_z.c> hVarY = y();
         int i5 = this.f2413l;
         int iJ = RecyclerView.UNDEFINED_DURATION;
-        z.c cVarE = i5 == Integer.MIN_VALUE ? null : hVarY.e(i5);
+        pkg_z.c cVarE = i5 == Integer.MIN_VALUE ? null : hVarY.e(i5);
         if (i4 == 1 || i4 == 2) {
             objD = c0.b.d(hVarY, f2404p, f2403o, cVarE, i4, p.t(this.f2410i) == 1, false);
         } else {
@@ -192,7 +192,7 @@ public abstract class a extends y.a {
             }
             objD = c0.b.c(hVarY, f2404p, f2403o, cVarE, rect2, i4);
         }
-        z.c cVar = (z.c) objD;
+        pkg_z.c cVar = (pkg_z.c) objD;
         if (cVar != null) {
             iJ = hVarY.j(hVarY.h(cVar));
         }
@@ -261,7 +261,7 @@ public abstract class a extends y.a {
 
     private AccessibilityEvent r(int i4, int i5) {
         AccessibilityEvent accessibilityEventObtain = AccessibilityEvent.obtain(i5);
-        z.c cVarH = H(i4);
+        pkg_z.c cVarH = H(i4);
         accessibilityEventObtain.getText().add(cVarH.v());
         accessibilityEventObtain.setContentDescription(cVarH.q());
         accessibilityEventObtain.setScrollable(cVarH.H());
@@ -284,8 +284,8 @@ public abstract class a extends y.a {
         return accessibilityEventObtain;
     }
 
-    private z.c t(int i4) {
-        z.c cVarK = z.c.K();
+    private pkg_z.c t(int i4) {
+        pkg_z.c cVarK = pkg_z.c.K();
         cVarK.b0(true);
         cVarK.d0(true);
         cVarK.W("android.view.View");
@@ -329,7 +329,7 @@ public abstract class a extends y.a {
         if (this.f2405d.equals(rect)) {
             cVarK.l(this.f2405d);
             if (cVarK.f6614b != -1) {
-                z.c cVarK2 = z.c.K();
+                pkg_z.c cVarK2 = pkg_z.c.K();
                 for (int i5 = cVarK.f6614b; i5 != -1; i5 = cVarK2.f6614b) {
                     cVarK2.l0(this.f2410i, -1);
                     cVarK2.S(f2402n);
@@ -355,8 +355,8 @@ public abstract class a extends y.a {
         return cVarK;
     }
 
-    private z.c u() {
-        z.c cVarL = z.c.L(this.f2410i);
+    private pkg_z.c u() {
+        pkg_z.c cVarL = pkg_z.c.L(this.f2410i);
         p.P(this.f2410i, cVarL);
         ArrayList arrayList = new ArrayList();
         C(arrayList);
@@ -370,10 +370,10 @@ public abstract class a extends y.a {
         return cVarL;
     }
 
-    private h<z.c> y() {
+    private h<pkg_z.c> y() {
         ArrayList arrayList = new ArrayList();
         C(arrayList);
-        h<z.c> hVar = new h<>();
+        h<pkg_z.c> hVar = new h<>();
         for (int i4 = 0; i4 < arrayList.size(); i4++) {
             hVar.k(i4, t(i4));
         }
@@ -392,7 +392,7 @@ public abstract class a extends y.a {
 
     protected abstract void C(List<Integer> list);
 
-    z.c H(int i4) {
+    pkg_z.c H(int i4) {
         return i4 == -1 ? u() : t(i4);
     }
 
@@ -414,10 +414,10 @@ public abstract class a extends y.a {
     protected void L(int i4, AccessibilityEvent accessibilityEvent) {
     }
 
-    protected void M(z.c cVar) {
+    protected void M(pkg_z.c cVar) {
     }
 
-    protected abstract void N(int i4, z.c cVar);
+    protected abstract void N(int i4, pkg_z.c cVar);
 
     protected void O(int i4, boolean z4) {
     }
@@ -463,7 +463,7 @@ public abstract class a extends y.a {
     }
 
     @Override // y.a
-    public void g(View view, z.c cVar) {
+    public void g(View view, pkg_z.c cVar) {
         super.g(view, cVar);
         M(cVar);
     }

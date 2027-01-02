@@ -22,15 +22,15 @@ class a {
     static class C0012a {
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        final Map<d.a, List<b>> f1702a = new HashMap();
+        final Map<pkg_d.a, List<b>> f1702a = new HashMap();
 
         /* JADX INFO: renamed from: b, reason: collision with root package name */
-        final Map<b, d.a> f1703b;
+        final Map<b, pkg_d.a> f1703b;
 
-        C0012a(Map<b, d.a> map) {
+        C0012a(Map<b, pkg_d.a> map) {
             this.f1703b = map;
-            for (Map.Entry<b, d.a> entry : map.entrySet()) {
-                d.a value = entry.getValue();
+            for (Map.Entry<b, pkg_d.a> entry : map.entrySet()) {
+                pkg_d.a value = entry.getValue();
                 List<b> arrayList = this.f1702a.get(value);
                 if (arrayList == null) {
                     arrayList = new ArrayList<>();
@@ -40,7 +40,7 @@ class a {
             }
         }
 
-        private static void b(List<b> list, g gVar, d.a aVar, Object obj) {
+        private static void b(List<b> list, g gVar, pkg_d.a aVar, Object obj) {
             if (list != null) {
                 for (int size = list.size() - 1; size >= 0; size--) {
                     list.get(size).a(gVar, aVar, obj);
@@ -48,9 +48,9 @@ class a {
             }
         }
 
-        void a(g gVar, d.a aVar, Object obj) {
+        void a(g gVar, pkg_d.a aVar, Object obj) {
             b(this.f1702a.get(aVar), gVar, aVar, obj);
-            b(this.f1702a.get(d.a.ON_ANY), gVar, aVar, obj);
+            b(this.f1702a.get(pkg_d.a.ON_ANY), gVar, aVar, obj);
         }
     }
 
@@ -68,7 +68,7 @@ class a {
             method.setAccessible(true);
         }
 
-        void a(g gVar, d.a aVar, Object obj) {
+        void a(g gVar, pkg_d.a aVar, Object obj) {
             try {
                 int i4 = this.f1704a;
                 if (i4 == 0) {
@@ -116,7 +116,7 @@ class a {
             map.putAll(c0012aC.f1703b);
         }
         for (Class<?> cls2 : cls.getInterfaces()) {
-            for (Map.Entry<b, d.a> entry : c(cls2).f1703b.entrySet()) {
+            for (Map.Entry<b, pkg_d.a> entry : c(cls2).f1703b.entrySet()) {
                 e(map, entry.getKey(), entry.getValue(), cls);
             }
         }
@@ -136,12 +136,12 @@ class a {
                     }
                     i4 = 1;
                 }
-                d.a aVarValue = nVar.value();
+                pkg_d.a aVarValue = nVar.value();
                 if (parameterTypes.length > 1) {
-                    if (!parameterTypes[1].isAssignableFrom(d.a.class)) {
+                    if (!parameterTypes[1].isAssignableFrom(pkg_d.a.class)) {
                         throw new IllegalArgumentException("invalid parameter type. second arg must be an event");
                     }
-                    if (aVarValue != d.a.ON_ANY) {
+                    if (aVarValue != pkg_d.a.ON_ANY) {
                         throw new IllegalArgumentException("Second arg is supported only for ON_ANY value");
                     }
                     i4 = 2;
@@ -167,8 +167,8 @@ class a {
         }
     }
 
-    private void e(Map<b, d.a> map, b bVar, d.a aVar, Class cls) {
-        d.a aVar2 = map.get(bVar);
+    private void e(Map<b, pkg_d.a> map, b bVar, pkg_d.a aVar, Class cls) {
+        pkg_d.a aVar2 = map.get(bVar);
         if (aVar2 == null || aVar == aVar2) {
             if (aVar2 == null) {
                 map.put(bVar, aVar);

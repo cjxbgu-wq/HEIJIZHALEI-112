@@ -22,16 +22,16 @@ public final class m0 {
     private static m0 f1088i;
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private WeakHashMap<Context, k.h<ColorStateList>> f1090a;
+    private WeakHashMap<Context, pkg_k.h<ColorStateList>> f1090a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private k.a<String, b> f1091b;
+    private pkg_k.a<String, b> f1091b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private k.h<String> f1092c;
+    private pkg_k.h<String> f1092c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    private final WeakHashMap<Context, k.d<WeakReference<Drawable.ConstantState>>> f1093d = new WeakHashMap<>(0);
+    private final WeakHashMap<Context, pkg_k.d<WeakReference<Drawable.ConstantState>>> f1093d = new WeakHashMap<>(0);
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
     private TypedValue f1094e;
@@ -48,7 +48,7 @@ public final class m0 {
     /* JADX INFO: renamed from: j, reason: collision with root package name */
     private static final a f1089j = new a(6);
 
-    private static class a extends k.e<Integer, PorterDuffColorFilter> {
+    private static class a extends pkg_k.e<Integer, PorterDuffColorFilter> {
         public a(int i4) {
             super(i4);
         }
@@ -86,9 +86,9 @@ public final class m0 {
         boolean z4;
         Drawable.ConstantState constantState = drawable.getConstantState();
         if (constantState != null) {
-            k.d<WeakReference<Drawable.ConstantState>> dVar = this.f1093d.get(context);
+            pkg_k.d<WeakReference<Drawable.ConstantState>> dVar = this.f1093d.get(context);
             if (dVar == null) {
-                dVar = new k.d<>();
+                dVar = new pkg_k.d<>();
                 this.f1093d.put(context, dVar);
             }
             dVar.j(j4, new WeakReference<>(constantState));
@@ -103,9 +103,9 @@ public final class m0 {
         if (this.f1090a == null) {
             this.f1090a = new WeakHashMap<>();
         }
-        k.h<ColorStateList> hVar = this.f1090a.get(context);
+        pkg_k.h<ColorStateList> hVar = this.f1090a.get(context);
         if (hVar == null) {
-            hVar = new k.h<>();
+            hVar = new pkg_k.h<>();
             this.f1090a.put(context, hVar);
         }
         hVar.a(i4, colorStateList);
@@ -164,7 +164,7 @@ public final class m0 {
     }
 
     private synchronized Drawable h(Context context, long j4) {
-        k.d<WeakReference<Drawable.ConstantState>> dVar = this.f1093d.get(context);
+        pkg_k.d<WeakReference<Drawable.ConstantState>> dVar = this.f1093d.get(context);
         if (dVar == null) {
             return null;
         }
@@ -191,8 +191,8 @@ public final class m0 {
     }
 
     private ColorStateList m(Context context, int i4) {
-        k.h<ColorStateList> hVar;
-        WeakHashMap<Context, k.h<ColorStateList>> weakHashMap = this.f1090a;
+        pkg_k.h<ColorStateList> hVar;
+        WeakHashMap<Context, pkg_k.h<ColorStateList>> weakHashMap = this.f1090a;
         if (weakHashMap == null || (hVar = weakHashMap.get(context)) == null) {
             return null;
         }
@@ -208,18 +208,18 @@ public final class m0 {
 
     private Drawable q(Context context, int i4) {
         int next;
-        k.a<String, b> aVar = this.f1091b;
+        pkg_k.a<String, b> aVar = this.f1091b;
         if (aVar == null || aVar.isEmpty()) {
             return null;
         }
-        k.h<String> hVar = this.f1092c;
+        pkg_k.h<String> hVar = this.f1092c;
         if (hVar != null) {
             String strE = hVar.e(i4);
             if ("appcompat_skip_skip".equals(strE) || (strE != null && this.f1091b.get(strE) == null)) {
                 return null;
             }
         } else {
-            this.f1092c = new k.h<>();
+            this.f1092c = new pkg_k.h<>();
         }
         if (this.f1094e == null) {
             this.f1094e = new TypedValue();
@@ -346,7 +346,7 @@ public final class m0 {
     }
 
     public synchronized void r(Context context) {
-        k.d<WeakReference<Drawable.ConstantState>> dVar = this.f1093d.get(context);
+        pkg_k.d<WeakReference<Drawable.ConstantState>> dVar = this.f1093d.get(context);
         if (dVar != null) {
             dVar.a();
         }

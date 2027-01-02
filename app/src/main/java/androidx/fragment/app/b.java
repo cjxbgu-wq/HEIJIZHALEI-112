@@ -103,7 +103,7 @@ final class b implements Parcelable {
         int i4 = 0;
         int i5 = 0;
         while (i4 < size) {
-            n.a aVar2 = aVar.f1584a.get(i4);
+            pkg_n.a aVar2 = aVar.f1584a.get(i4);
             int i6 = i5 + 1;
             this.f1458b[i5] = aVar2.f1602a;
             ArrayList<String> arrayList = this.f1459c;
@@ -145,7 +145,7 @@ final class b implements Parcelable {
         int i4 = 0;
         int i5 = 0;
         while (i4 < this.f1458b.length) {
-            n.a aVar2 = new n.a();
+            pkg_n.a aVar2 = new pkg_n.a();
             int i6 = i4 + 1;
             aVar2.f1602a = this.f1458b[i4];
             if (j.I) {

@@ -14,10 +14,10 @@ import java.util.List;
 public class h {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private final k.g<String, i> f5251a = new k.g<>();
+    private final pkg_k.g<String, i> f5251a = new pkg_k.g<>();
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private final k.g<String, PropertyValuesHolder[]> f5252b = new k.g<>();
+    private final pkg_k.g<String, PropertyValuesHolder[]> f5252b = new pkg_k.g<>();
 
     private static void a(h hVar, Animator animator) {
         if (animator instanceof ObjectAnimator) {

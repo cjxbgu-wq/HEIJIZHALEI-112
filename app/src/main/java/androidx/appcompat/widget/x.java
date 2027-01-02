@@ -13,7 +13,7 @@ final class x {
     private TextClassifier f1217b;
 
     x(TextView textView) {
-        this.f1216a = (TextView) x.h.c(textView);
+        this.f1216a = (TextView) pkg_x.h.c(textView);
     }
 
     public TextClassifier a() {

@@ -28,8 +28,8 @@ public abstract class h<E> extends e {
     h(Activity activity, Context context, Handler handler, int i4) {
         this.f1501f = new j();
         this.f1497b = activity;
-        this.f1498c = (Context) x.h.d(context, "context == null");
-        this.f1499d = (Handler) x.h.d(handler, "handler == null");
+        this.f1498c = (Context) pkg_x.h.d(context, "context == null");
+        this.f1499d = (Handler) pkg_x.h.d(handler, "handler == null");
         this.f1500e = i4;
     }
 

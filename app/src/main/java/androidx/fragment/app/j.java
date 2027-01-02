@@ -318,7 +318,7 @@ final class j extends androidx.fragment.app.i implements LayoutInflater.Factory2
             }
             if (!super.getTransformation(j4, transformation)) {
                 this.f1546d = true;
-                y.o.a(this.f1544b, this);
+                pkg_y.o.a(this.f1544b, this);
             }
             return true;
         }
@@ -331,7 +331,7 @@ final class j extends androidx.fragment.app.i implements LayoutInflater.Factory2
             }
             if (!super.getTransformation(j4, transformation, f4)) {
                 this.f1546d = true;
-                y.o.a(this.f1544b, this);
+                pkg_y.o.a(this.f1544b, this);
             }
             return true;
         }
@@ -475,7 +475,7 @@ final class j extends androidx.fragment.app.i implements LayoutInflater.Factory2
         return new g(animationSet);
     }
 
-    private void M0(k.b<Fragment> bVar) {
+    private void M0(pkg_k.b<Fragment> bVar) {
         int size = bVar.size();
         for (int i4 = 0; i4 < size; i4++) {
             Fragment fragmentH = bVar.h(i4);
@@ -518,7 +518,7 @@ final class j extends androidx.fragment.app.i implements LayoutInflater.Factory2
         fragment.S0();
     }
 
-    private int V0(ArrayList<androidx.fragment.app.a> arrayList, ArrayList<Boolean> arrayList2, int i4, int i5, k.b<Fragment> bVar) {
+    private int V0(ArrayList<androidx.fragment.app.a> arrayList, ArrayList<Boolean> arrayList2, int i4, int i5, pkg_k.b<Fragment> bVar) {
         int i6 = i5;
         for (int i7 = i5 - 1; i7 >= i4; i7--) {
             androidx.fragment.app.a aVar = arrayList.get(i7);
@@ -620,7 +620,7 @@ final class j extends androidx.fragment.app.i implements LayoutInflater.Factory2
         }
     }
 
-    private void h(k.b<Fragment> bVar) {
+    private void h(pkg_k.b<Fragment> bVar) {
         int i4 = this.f1517q;
         if (i4 < 1) {
             return;
@@ -702,7 +702,7 @@ final class j extends androidx.fragment.app.i implements LayoutInflater.Factory2
         }
         k0(arrayList, arrayList2, i4, i5);
         if (z4) {
-            k.b<Fragment> bVar = new k.b<>();
+            pkg_k.b<Fragment> bVar = new pkg_k.b<>();
             h(bVar);
             int iV0 = V0(arrayList, arrayList2, i4, i5, bVar);
             M0(bVar);
@@ -778,7 +778,7 @@ final class j extends androidx.fragment.app.i implements LayoutInflater.Factory2
     private void m1(RuntimeException runtimeException) {
         Log.e("FragmentManager", runtimeException.getMessage());
         Log.e("FragmentManager", "Activity state:");
-        PrintWriter printWriter = new PrintWriter(new x.b("FragmentManager"));
+        PrintWriter printWriter = new PrintWriter(new pkg_x.b("FragmentManager"));
         androidx.fragment.app.h hVar = this.f1518r;
         try {
             if (hVar != null) {
@@ -2168,7 +2168,7 @@ final class j extends androidx.fragment.app.i implements LayoutInflater.Factory2
                 androidx.fragment.app.a aVarF = bVarArr[i4].f(this);
                 if (I) {
                     Log.v("FragmentManager", "restoreAllState: back stack #" + i4 + " (index " + aVarF.f1457u + "): " + aVarF);
-                    PrintWriter printWriter = new PrintWriter(new x.b("FragmentManager"));
+                    PrintWriter printWriter = new PrintWriter(new pkg_x.b("FragmentManager"));
                     aVarF.l("  ", printWriter, false);
                     printWriter.close();
                 }
@@ -2834,7 +2834,7 @@ final class j extends androidx.fragment.app.i implements LayoutInflater.Factory2
         if (obj == null) {
             obj = this.f1518r;
         }
-        x.a.a(obj, sb);
+        pkg_x.a.a(obj, sb);
         sb.append("}}");
         return sb.toString();
     }

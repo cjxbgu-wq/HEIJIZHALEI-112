@@ -38,7 +38,7 @@ import com.google.android.material.internal.i;
 import java.util.Iterator;
 import java.util.LinkedHashSet;
 import m0.j;
-import y.p;
+import pkg_y.p;
 
 public class TextInputLayout extends LinearLayout {
     private static final int I0 = j.f5040f;
@@ -284,7 +284,7 @@ public class TextInputLayout extends LinearLayout {
         }
     }
 
-    public static class e extends y.a {
+    public static class e extends pkg_y.a {
 
         /* JADX INFO: renamed from: d, reason: collision with root package name */
         private final TextInputLayout f3262d;
@@ -294,7 +294,7 @@ public class TextInputLayout extends LinearLayout {
         }
 
         @Override // y.a
-        public void g(View view, z.c cVar) {
+        public void g(View view, pkg_z.c cVar) {
             super.g(view, cVar);
             EditText editText = this.f3262d.getEditText();
             CharSequence text = editText != null ? editText.getText() : null;
@@ -359,7 +359,7 @@ public class TextInputLayout extends LinearLayout {
         void a(TextInputLayout textInputLayout, int i4);
     }
 
-    static class h extends b0.a {
+    static class h extends pkg_b0.a {
         public static final Parcelable.Creator<h> CREATOR = new a();
 
         /* JADX INFO: renamed from: d, reason: collision with root package name */
@@ -484,7 +484,7 @@ public class TextInputLayout extends LinearLayout {
         float fD2 = w0VarI.d(m0.k.E3, -1.0f);
         float fD3 = w0VarI.d(m0.k.C3, -1.0f);
         float fD4 = w0VarI.d(m0.k.D3, -1.0f);
-        k.b bVarV = this.E.v();
+        pkg_k.b bVarV = this.E.v();
         if (fD >= 0.0f) {
             bVarV.z(fD);
         }
@@ -1020,7 +1020,7 @@ public class TextInputLayout extends LinearLayout {
             int measuredWidth2 = this.f3254y.getMeasuredWidth() - this.f3216f.getPaddingRight();
             CheckableImageButton endIconToUpdateDummyDrawable = getEndIconToUpdateDummyDrawable();
             if (endIconToUpdateDummyDrawable != null) {
-                measuredWidth2 = measuredWidth2 + endIconToUpdateDummyDrawable.getMeasuredWidth() + y.f.b((ViewGroup.MarginLayoutParams) endIconToUpdateDummyDrawable.getLayoutParams());
+                measuredWidth2 = measuredWidth2 + endIconToUpdateDummyDrawable.getMeasuredWidth() + pkg_y.f.b((ViewGroup.MarginLayoutParams) endIconToUpdateDummyDrawable.getLayoutParams());
             }
             Drawable[] drawableArrA3 = androidx.core.widget.i.a(this.f3216f);
             Drawable drawable3 = this.f3229l0;
@@ -1954,7 +1954,7 @@ public class TextInputLayout extends LinearLayout {
                 }
                 this.f3228l.setMaxLines(1);
                 this.f3220h.d(this.f3228l, 2);
-                y.f.c((ViewGroup.MarginLayoutParams) this.f3228l.getLayoutParams(), getResources().getDimensionPixelOffset(m0.d.f4982s));
+                pkg_y.f.c((ViewGroup.MarginLayoutParams) this.f3228l.getLayoutParams(), getResources().getDimensionPixelOffset(m0.d.f4982s));
                 i0();
                 f0();
             } else {

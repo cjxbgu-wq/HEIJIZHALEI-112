@@ -24,10 +24,10 @@ import androidx.appcompat.widget.l0;
 import java.util.ArrayList;
 import java.util.Iterator;
 import java.util.List;
-import y.p;
+import pkg_y.p;
 
 final class b extends h implements View.OnKeyListener, PopupWindow.OnDismissListener {
-    private static final int C = a.g.f102e;
+    private static final int C = pkg_a.g.f102e;
     private PopupWindow.OnDismissListener A;
     boolean B;
 
@@ -71,7 +71,7 @@ final class b extends h implements View.OnKeyListener, PopupWindow.OnDismissList
     private boolean f608x;
 
     /* JADX INFO: renamed from: y, reason: collision with root package name */
-    private j.a f609y;
+    private pkg_j.a f609y;
 
     /* JADX INFO: renamed from: z, reason: collision with root package name */
     ViewTreeObserver f610z;
@@ -240,7 +240,7 @@ final class b extends h implements View.OnKeyListener, PopupWindow.OnDismissList
         this.f590f = i5;
         this.f591g = z4;
         Resources resources = context.getResources();
-        this.f588d = Math.max(resources.getDisplayMetrics().widthPixels / 2, resources.getDimensionPixelSize(a.d.f37d));
+        this.f588d = Math.max(resources.getDisplayMetrics().widthPixels / 2, resources.getDimensionPixelSize(pkg_a.d.f37d));
         this.f592h = new Handler();
     }
 
@@ -386,7 +386,7 @@ final class b extends h implements View.OnKeyListener, PopupWindow.OnDismissList
         ListView listViewK = l0VarY.k();
         listViewK.setOnKeyListener(this);
         if (dVar == null && this.f608x && eVar.x() != null) {
-            FrameLayout frameLayout = (FrameLayout) layoutInflaterFrom.inflate(a.g.f109l, (ViewGroup) listViewK, false);
+            FrameLayout frameLayout = (FrameLayout) layoutInflaterFrom.inflate(pkg_a.g.f109l, (ViewGroup) listViewK, false);
             TextView textView = (TextView) frameLayout.findViewById(R.id.title);
             frameLayout.setEnabled(false);
             textView.setText(eVar.x());
@@ -444,7 +444,7 @@ final class b extends h implements View.OnKeyListener, PopupWindow.OnDismissList
             return;
         }
         dismiss();
-        j.a aVar = this.f609y;
+        pkg_j.a aVar = this.f609y;
         if (aVar != null) {
             aVar.a(eVar, true);
         }
@@ -484,7 +484,7 @@ final class b extends h implements View.OnKeyListener, PopupWindow.OnDismissList
     }
 
     @Override // androidx.appcompat.view.menu.j
-    public void g(j.a aVar) {
+    public void g(pkg_j.a aVar) {
         this.f609y = aVar;
     }
 
@@ -500,7 +500,7 @@ final class b extends h implements View.OnKeyListener, PopupWindow.OnDismissList
             return false;
         }
         j(mVar);
-        j.a aVar = this.f609y;
+        pkg_j.a aVar = this.f609y;
         if (aVar != null) {
             aVar.b(mVar);
         }
@@ -543,7 +543,7 @@ final class b extends h implements View.OnKeyListener, PopupWindow.OnDismissList
     public void o(View view) {
         if (this.f600p != view) {
             this.f600p = view;
-            this.f599o = y.c.b(this.f598n, p.t(view));
+            this.f599o = pkg_y.c.b(this.f598n, p.t(view));
         }
     }
 
@@ -587,7 +587,7 @@ final class b extends h implements View.OnKeyListener, PopupWindow.OnDismissList
     public void r(int i4) {
         if (this.f598n != i4) {
             this.f598n = i4;
-            this.f599o = y.c.b(i4, p.t(this.f600p));
+            this.f599o = pkg_y.c.b(i4, p.t(this.f600p));
         }
     }
 

@@ -15,7 +15,7 @@ public class b {
     private static final h f5504a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private static final k.e<String, Typeface> f5505b;
+    private static final pkg_k.e<String, Typeface> f5505b;
 
     static {
         h dVar;
@@ -30,7 +30,7 @@ public class b {
             dVar = d.i() ? new d() : new c();
         }
         f5504a = dVar;
-        f5505b = new k.e<>(16);
+        f5505b = new pkg_k.e<>(16);
     }
 
     public static Typeface a(Context context, Typeface typeface, int i4) {
@@ -44,17 +44,17 @@ public class b {
         return f5504a.b(context, cancellationSignal, fVarArr, i4);
     }
 
-    public static Typeface c(Context context, p.a.InterfaceC0065a interfaceC0065a, Resources resources, int i4, int i5, p.b.a aVar, Handler handler, boolean z4) {
+    public static Typeface c(Context context, pkg_p.a.InterfaceC0065a interfaceC0065a, Resources resources, int i4, int i5, pkg_p.b.a aVar, Handler handler, boolean z4) {
         Typeface typefaceA;
-        if (interfaceC0065a instanceof p.a.d) {
-            p.a.d dVar = (p.a.d) interfaceC0065a;
+        if (interfaceC0065a instanceof pkg_p.a.d) {
+            pkg_p.a.d dVar = (pkg_p.a.d) interfaceC0065a;
             boolean z5 = false;
             if (!z4 ? aVar == null : dVar.a() == 0) {
                 z5 = true;
             }
             typefaceA = v.b.g(context, dVar.b(), aVar, handler, z5, z4 ? dVar.c() : -1, i5);
         } else {
-            typefaceA = f5504a.a(context, (p.a.b) interfaceC0065a, resources, i5);
+            typefaceA = f5504a.a(context, (pkg_p.a.b) interfaceC0065a, resources, i5);
             if (aVar != null) {
                 if (typefaceA != null) {
                     aVar.b(typefaceA, handler);

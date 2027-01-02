@@ -977,7 +977,7 @@ public class a extends g implements Drawable.Callback, h.b {
 
     public void U1(CharSequence charSequence) {
         if (this.R != charSequence) {
-            this.R = w.a.c().h(charSequence);
+            this.R = pkg_w.a.c().h(charSequence);
             invalidateSelf();
         }
     }

@@ -21,12 +21,12 @@ import java.util.List;
 import java.util.Map;
 import java.util.concurrent.Callable;
 import q.i;
-import x.h;
+import pkg_x.h;
 
 public class b {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    static final k.e<String, Typeface> f6233a = new k.e<>(16);
+    static final pkg_k.e<String, Typeface> f6233a = new pkg_k.e<>(16);
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
     private static final v.c f6234b = new v.c("fonts", 10, 10000);
@@ -35,7 +35,7 @@ public class b {
     static final Object f6235c = new Object();
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    static final k.g<String, ArrayList<v.c.d<g>>> f6236d = new k.g<>();
+    static final pkg_k.g<String, ArrayList<v.c.d<g>>> f6236d = new pkg_k.g<>();
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
     private static final Comparator<byte[]> f6237e = new d();
@@ -77,12 +77,12 @@ public class b {
     static class C0082b implements v.c.d<g> {
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        final /* synthetic */ p.b.a f6242a;
+        final /* synthetic */ pkg_p.b.a f6242a;
 
         /* JADX INFO: renamed from: b, reason: collision with root package name */
         final /* synthetic */ Handler f6243b;
 
-        C0082b(p.b.a aVar, Handler handler) {
+        C0082b(pkg_p.b.a aVar, Handler handler) {
             this.f6242a = aVar;
             this.f6243b = handler;
         }
@@ -91,7 +91,7 @@ public class b {
         /* JADX INFO: renamed from: b, reason: merged with bridge method [inline-methods] */
         public void a(g gVar) {
             int i4;
-            p.b.a aVar;
+            pkg_p.b.a aVar;
             if (gVar == null) {
                 aVar = this.f6242a;
                 i4 = 1;
@@ -120,7 +120,7 @@ public class b {
         /* JADX INFO: renamed from: b, reason: merged with bridge method [inline-methods] */
         public void a(g gVar) {
             synchronized (b.f6235c) {
-                k.g<String, ArrayList<v.c.d<g>>> gVar2 = b.f6236d;
+                pkg_k.g<String, ArrayList<v.c.d<g>>> gVar2 = b.f6236d;
                 ArrayList<v.c.d<g>> arrayList = gVar2.get(this.f6244a);
                 if (arrayList == null) {
                     return;
@@ -265,7 +265,7 @@ public class b {
     }
 
     private static List<List<byte[]>> d(v.a aVar, Resources resources) {
-        return aVar.a() != null ? aVar.a() : p.a.c(resources, aVar.b());
+        return aVar.a() != null ? aVar.a() : pkg_p.a.c(resources, aVar.b());
     }
 
     static f[] e(Context context, v.a aVar, String str, CancellationSignal cancellationSignal) {
@@ -310,7 +310,7 @@ public class b {
         }
     }
 
-    public static Typeface g(Context context, v.a aVar, p.b.a aVar2, Handler handler, boolean z4, int i4, int i5) {
+    public static Typeface g(Context context, v.a aVar, pkg_p.b.a aVar2, Handler handler, boolean z4, int i4, int i5) {
         String str = aVar.c() + "-" + i5;
         Typeface typefaceC = f6233a.c(str);
         if (typefaceC != null) {
@@ -341,7 +341,7 @@ public class b {
         }
         C0082b c0082b = aVar2 == null ? null : new C0082b(aVar2, handler);
         synchronized (f6235c) {
-            k.g<String, ArrayList<v.c.d<g>>> gVar = f6236d;
+            pkg_k.g<String, ArrayList<v.c.d<g>>> gVar = f6236d;
             ArrayList<v.c.d<g>> arrayList = gVar.get(str);
             if (arrayList != null) {
                 if (c0082b != null) {

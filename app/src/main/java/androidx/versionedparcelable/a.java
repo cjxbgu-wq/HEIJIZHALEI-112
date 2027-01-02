@@ -7,15 +7,15 @@ import java.lang.reflect.Method;
 public abstract class a {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    protected final k.a<String, Method> f2111a;
+    protected final pkg_k.a<String, Method> f2111a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    protected final k.a<String, Method> f2112b;
+    protected final pkg_k.a<String, Method> f2112b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    protected final k.a<String, Class> f2113c;
+    protected final pkg_k.a<String, Class> f2113c;
 
-    public a(k.a<String, Method> aVar, k.a<String, Method> aVar2, k.a<String, Class> aVar3) {
+    public a(pkg_k.a<String, Method> aVar, pkg_k.a<String, Method> aVar2, pkg_k.a<String, Class> aVar3) {
         this.f2111a = aVar;
         this.f2112b = aVar2;
         this.f2113c = aVar3;

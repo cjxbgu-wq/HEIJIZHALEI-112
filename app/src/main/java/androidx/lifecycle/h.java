@@ -11,7 +11,7 @@ public class h extends d {
     private final WeakReference<g> f1715d;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private i.a<f, b> f1713b = new i.a<>();
+    private pkg_i.a<f, b> f1713b = new pkg_i.a<>();
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
     private int f1716e = 0;
@@ -59,34 +59,34 @@ public class h extends d {
                 f1721b[d.b.DESTROYED.ordinal()] = 5;
             } catch (NoSuchFieldError unused5) {
             }
-            int[] iArr2 = new int[d.a.values().length];
+            int[] iArr2 = new int[pkg_d.a.values().length];
             f1720a = iArr2;
             try {
-                iArr2[d.a.ON_CREATE.ordinal()] = 1;
+                iArr2[pkg_d.a.ON_CREATE.ordinal()] = 1;
             } catch (NoSuchFieldError unused6) {
             }
             try {
-                f1720a[d.a.ON_STOP.ordinal()] = 2;
+                f1720a[pkg_d.a.ON_STOP.ordinal()] = 2;
             } catch (NoSuchFieldError unused7) {
             }
             try {
-                f1720a[d.a.ON_START.ordinal()] = 3;
+                f1720a[pkg_d.a.ON_START.ordinal()] = 3;
             } catch (NoSuchFieldError unused8) {
             }
             try {
-                f1720a[d.a.ON_PAUSE.ordinal()] = 4;
+                f1720a[pkg_d.a.ON_PAUSE.ordinal()] = 4;
             } catch (NoSuchFieldError unused9) {
             }
             try {
-                f1720a[d.a.ON_RESUME.ordinal()] = 5;
+                f1720a[pkg_d.a.ON_RESUME.ordinal()] = 5;
             } catch (NoSuchFieldError unused10) {
             }
             try {
-                f1720a[d.a.ON_DESTROY.ordinal()] = 6;
+                f1720a[pkg_d.a.ON_DESTROY.ordinal()] = 6;
             } catch (NoSuchFieldError unused11) {
             }
             try {
-                f1720a[d.a.ON_ANY.ordinal()] = 7;
+                f1720a[pkg_d.a.ON_ANY.ordinal()] = 7;
             } catch (NoSuchFieldError unused12) {
             }
         }
@@ -105,7 +105,7 @@ public class h extends d {
             this.f1722a = bVar;
         }
 
-        void a(g gVar, d.a aVar) {
+        void a(g gVar, pkg_d.a aVar) {
             d.b bVarH = h.h(aVar);
             this.f1722a = h.l(this.f1722a, bVarH);
             this.f1723b.d(gVar, aVar);
@@ -123,7 +123,7 @@ public class h extends d {
             Map.Entry<f, b> next = itA.next();
             b value = next.getValue();
             while (value.f1722a.compareTo(this.f1714c) > 0 && !this.f1718g && this.f1713b.contains(next.getKey())) {
-                d.a aVarF = f(value.f1722a);
+                pkg_d.a aVarF = f(value.f1722a);
                 o(h(aVarF));
                 value.a(gVar, aVarF);
                 n();
@@ -142,19 +142,19 @@ public class h extends d {
         return l(l(this.f1714c, bVar2), bVar);
     }
 
-    private static d.a f(d.b bVar) {
+    private static pkg_d.a f(d.b bVar) {
         int i4 = a.f1721b[bVar.ordinal()];
         if (i4 == 1) {
             throw new IllegalArgumentException();
         }
         if (i4 == 2) {
-            return d.a.ON_DESTROY;
+            return pkg_d.a.ON_DESTROY;
         }
         if (i4 == 3) {
-            return d.a.ON_STOP;
+            return pkg_d.a.ON_STOP;
         }
         if (i4 == 4) {
-            return d.a.ON_PAUSE;
+            return pkg_d.a.ON_PAUSE;
         }
         if (i4 == 5) {
             throw new IllegalArgumentException();
@@ -163,7 +163,7 @@ public class h extends d {
     }
 
     private void g(g gVar) {
-        i.b<f, b>.d dVarD = this.f1713b.d();
+        pkg_i.b<f, b>.d dVarD = this.f1713b.d();
         while (dVarD.hasNext() && !this.f1718g) {
             Map.Entry next = dVarD.next();
             b bVar = (b) next.getValue();
@@ -175,7 +175,7 @@ public class h extends d {
         }
     }
 
-    static d.b h(d.a aVar) {
+    static d.b h(pkg_d.a aVar) {
         switch (a.f1720a[aVar.ordinal()]) {
             case 1:
             case 2:
@@ -249,14 +249,14 @@ public class h extends d {
         }
     }
 
-    private static d.a r(d.b bVar) {
+    private static pkg_d.a r(d.b bVar) {
         int i4 = a.f1721b[bVar.ordinal()];
         if (i4 != 1) {
             if (i4 == 2) {
-                return d.a.ON_START;
+                return pkg_d.a.ON_START;
             }
             if (i4 == 3) {
-                return d.a.ON_RESUME;
+                return pkg_d.a.ON_RESUME;
             }
             if (i4 == 4) {
                 throw new IllegalArgumentException();
@@ -265,7 +265,7 @@ public class h extends d {
                 throw new IllegalArgumentException("Unexpected state value " + bVar);
             }
         }
-        return d.a.ON_CREATE;
+        return pkg_d.a.ON_CREATE;
     }
 
     @Override // androidx.lifecycle.d
@@ -304,7 +304,7 @@ public class h extends d {
         this.f1713b.g(fVar);
     }
 
-    public void i(d.a aVar) {
+    public void i(pkg_d.a aVar) {
         m(h(aVar));
     }
 

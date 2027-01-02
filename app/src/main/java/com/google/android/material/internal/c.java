@@ -5,7 +5,7 @@ import android.content.res.TypedArray;
 import android.util.AttributeSet;
 import android.view.View;
 import android.view.ViewGroup;
-import y.p;
+import pkg_y.p;
 
 public class c extends ViewGroup {
 
@@ -93,8 +93,8 @@ public class c extends ViewGroup {
                 ViewGroup.LayoutParams layoutParams = childAt.getLayoutParams();
                 if (layoutParams instanceof ViewGroup.MarginLayoutParams) {
                     ViewGroup.MarginLayoutParams marginLayoutParams = (ViewGroup.MarginLayoutParams) layoutParams;
-                    iB = y.f.b(marginLayoutParams);
-                    iA = y.f.a(marginLayoutParams);
+                    iB = pkg_y.f.b(marginLayoutParams);
+                    iA = pkg_y.f.a(marginLayoutParams);
                 } else {
                     iA = 0;
                     iB = 0;

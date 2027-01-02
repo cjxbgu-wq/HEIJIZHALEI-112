@@ -42,7 +42,7 @@ import java.util.ArrayList;
 import java.util.Collections;
 import java.util.List;
 
-public class RecyclerView extends ViewGroup implements y.i {
+public class RecyclerView extends ViewGroup implements pkg_y.i {
     static final boolean DEBUG = false;
     static final int DEFAULT_ORIENTATION = 1;
     static final boolean DISPATCH_TEMP_DETACH = false;
@@ -133,7 +133,7 @@ public class RecyclerView extends ViewGroup implements y.i {
     private final int[] mScrollOffset;
     private int mScrollPointerId;
     private int mScrollState;
-    private y.j mScrollingChildHelper;
+    private pkg_y.j mScrollingChildHelper;
     final a0 mState;
     final Rect mTempRect;
     private final Rect mTempRect2;
@@ -353,7 +353,7 @@ public class RecyclerView extends ViewGroup implements y.i {
 
         private void d() {
             RecyclerView.this.removeCallbacks(this);
-            y.p.T(RecyclerView.this, this);
+            pkg_y.p.T(RecyclerView.this, this);
         }
 
         public void c(int i4, int i5) {
@@ -655,7 +655,7 @@ public class RecyclerView extends ViewGroup implements y.i {
         void B(RecyclerView recyclerView) {
             int iR = this.f1825q;
             if (iR == -1) {
-                iR = y.p.r(this.f1809a);
+                iR = pkg_y.p.r(this.f1809a);
             }
             this.f1824p = iR;
             recyclerView.setChildImportantForAccessibilityInternal(this, 4);
@@ -767,7 +767,7 @@ public class RecyclerView extends ViewGroup implements y.i {
         }
 
         boolean h() {
-            return (this.f1818j & 16) == 0 && y.p.E(this.f1809a);
+            return (this.f1818j & 16) == 0 && pkg_y.p.E(this.f1809a);
         }
 
         void i(int i4, int i5, boolean z4) {
@@ -867,7 +867,7 @@ public class RecyclerView extends ViewGroup implements y.i {
         }
 
         public final boolean u() {
-            return (this.f1818j & 16) == 0 && !y.p.E(this.f1809a);
+            return (this.f1818j & 16) == 0 && !pkg_y.p.E(this.f1809a);
         }
 
         boolean v() {
@@ -1966,7 +1966,7 @@ public class RecyclerView extends ViewGroup implements y.i {
             return recyclerView != null && recyclerView.mClipToPadding;
         }
 
-        public void M0(v vVar, a0 a0Var, z.c cVar) {
+        public void M0(v vVar, a0 a0Var, pkg_z.c cVar) {
             if (this.f1843b.canScrollVertically(-1) || this.f1843b.canScrollHorizontally(-1)) {
                 cVar.a(8192);
                 cVar.n0(true);
@@ -1975,7 +1975,7 @@ public class RecyclerView extends ViewGroup implements y.i {
                 cVar.a(4096);
                 cVar.n0(true);
             }
-            cVar.Y(z.c.b.a(k0(vVar, a0Var), N(vVar, a0Var), v0(vVar, a0Var), l0(vVar, a0Var)));
+            cVar.Y(pkg_z.c.b.a(k0(vVar, a0Var), N(vVar, a0Var), v0(vVar, a0Var), l0(vVar, a0Var)));
         }
 
         public int N(v vVar, a0 a0Var) {
@@ -1986,7 +1986,7 @@ public class RecyclerView extends ViewGroup implements y.i {
             return this.f1843b.mAdapter.c();
         }
 
-        void N0(z.c cVar) {
+        void N0(pkg_z.c cVar) {
             RecyclerView recyclerView = this.f1843b;
             M0(recyclerView.mRecycler, recyclerView.mState, cVar);
         }
@@ -1995,7 +1995,7 @@ public class RecyclerView extends ViewGroup implements y.i {
             return view.getBottom() + H(view);
         }
 
-        void O0(View view, z.c cVar) {
+        void O0(View view, pkg_z.c cVar) {
             d0 childViewHolderInt = RecyclerView.getChildViewHolderInt(view);
             if (childViewHolderInt == null || childViewHolderInt.v() || this.f1842a.n(childViewHolderInt.f1809a)) {
                 return;
@@ -2008,8 +2008,8 @@ public class RecyclerView extends ViewGroup implements y.i {
             RecyclerView.getDecoratedBoundsWithMarginsInt(view, rect);
         }
 
-        public void P0(v vVar, a0 a0Var, View view, z.c cVar) {
-            cVar.Z(z.c.C0097c.a(l() ? h0(view) : 0, 1, k() ? h0(view) : 0, 1, false, false));
+        public void P0(v vVar, a0 a0Var, View view, pkg_z.c cVar) {
+            cVar.Z(pkg_z.c.C0097c.a(l() ? h0(view) : 0, 1, k() ? h0(view) : 0, 1, false, false));
         }
 
         public int Q(View view) {
@@ -2091,7 +2091,7 @@ public class RecyclerView extends ViewGroup implements y.i {
         }
 
         public int Z() {
-            return y.p.t(this.f1843b);
+            return pkg_y.p.t(this.f1843b);
         }
 
         public void Z0(v vVar, a0 a0Var, int i4, int i5) {
@@ -2112,7 +2112,7 @@ public class RecyclerView extends ViewGroup implements y.i {
         }
 
         public int b0() {
-            return y.p.u(this.f1843b);
+            return pkg_y.p.u(this.f1843b);
         }
 
         public boolean b1(RecyclerView recyclerView, a0 a0Var, View view, View view2) {
@@ -2124,7 +2124,7 @@ public class RecyclerView extends ViewGroup implements y.i {
         }
 
         public int c0() {
-            return y.p.v(this.f1843b);
+            return pkg_y.p.v(this.f1843b);
         }
 
         public void c1(Parcelable parcelable) {
@@ -2781,18 +2781,18 @@ public class RecyclerView extends ViewGroup implements y.i {
         private void b(d0 d0Var) {
             if (RecyclerView.this.isAccessibilityEnabled()) {
                 View view = d0Var.f1809a;
-                if (y.p.r(view) == 0) {
-                    y.p.j0(view, 1);
+                if (pkg_y.p.r(view) == 0) {
+                    pkg_y.p.j0(view, 1);
                 }
                 androidx.recyclerview.widget.k kVar = RecyclerView.this.mAccessibilityDelegate;
                 if (kVar == null) {
                     return;
                 }
-                y.a aVarN = kVar.n();
+                pkg_y.a aVarN = kVar.n();
                 if (aVarN instanceof androidx.recyclerview.widget.k.a) {
                     ((androidx.recyclerview.widget.k.a) aVarN).o(view);
                 }
-                y.p.a0(view, aVarN);
+                pkg_y.p.a0(view, aVarN);
             }
         }
 
@@ -3196,8 +3196,8 @@ public class RecyclerView extends ViewGroup implements y.i {
             View view = d0Var.f1809a;
             androidx.recyclerview.widget.k kVar = RecyclerView.this.mAccessibilityDelegate;
             if (kVar != null) {
-                y.a aVarN = kVar.n();
-                y.p.a0(view, aVarN instanceof androidx.recyclerview.widget.k.a ? ((androidx.recyclerview.widget.k.a) aVarN).n(view) : null);
+                pkg_y.a aVarN = kVar.n();
+                pkg_y.p.a0(view, aVarN instanceof androidx.recyclerview.widget.k.a ? ((androidx.recyclerview.widget.k.a) aVarN).n(view) : null);
             }
             if (z4) {
                 g(d0Var);
@@ -3510,7 +3510,7 @@ public class RecyclerView extends ViewGroup implements y.i {
         }
     }
 
-    public static class y extends b0.a {
+    public static class y extends pkg_b0.a {
         public static final Parcelable.Creator<y> CREATOR = new a();
 
         /* JADX INFO: renamed from: d, reason: collision with root package name */
@@ -3862,8 +3862,8 @@ public class RecyclerView extends ViewGroup implements y.i {
         setFocusableInTouchMode(true);
         ViewConfiguration viewConfiguration = ViewConfiguration.get(context);
         this.mTouchSlop = viewConfiguration.getScaledTouchSlop();
-        this.mScaledHorizontalScrollFactor = y.q.b(viewConfiguration, context);
-        this.mScaledVerticalScrollFactor = y.q.d(viewConfiguration, context);
+        this.mScaledHorizontalScrollFactor = pkg_y.q.b(viewConfiguration, context);
+        this.mScaledVerticalScrollFactor = pkg_y.q.d(viewConfiguration, context);
         this.mMinFlingVelocity = viewConfiguration.getScaledMinimumFlingVelocity();
         this.mMaxFlingVelocity = viewConfiguration.getScaledMaximumFlingVelocity();
         setWillNotDraw(getOverScrollMode() == 2);
@@ -3871,8 +3871,8 @@ public class RecyclerView extends ViewGroup implements y.i {
         initAdapterManager();
         initChildrenHelper();
         initAutofill();
-        if (y.p.r(this) == 0) {
-            y.p.j0(this, 1);
+        if (pkg_y.p.r(this) == 0) {
+            pkg_y.p.j0(this, 1);
         }
         this.mAccessibilityManager = (AccessibilityManager) getContext().getSystemService("accessibility");
         setAccessibilityDelegateCompat(new androidx.recyclerview.widget.k(this));
@@ -4024,7 +4024,7 @@ public class RecyclerView extends ViewGroup implements y.i {
         }
         AccessibilityEvent accessibilityEventObtain = AccessibilityEvent.obtain();
         accessibilityEventObtain.setEventType(2048);
-        z.b.b(accessibilityEventObtain, i4);
+        pkg_z.b.b(accessibilityEventObtain, i4);
         sendAccessibilityEventUnchecked(accessibilityEventObtain);
     }
 
@@ -4307,9 +4307,9 @@ public class RecyclerView extends ViewGroup implements y.i {
         return RecyclerView.class.getPackage().getName() + '.' + str;
     }
 
-    private y.j getScrollingChildHelper() {
+    private pkg_y.j getScrollingChildHelper() {
         if (this.mScrollingChildHelper == null) {
-            this.mScrollingChildHelper = new y.j(this);
+            this.mScrollingChildHelper = new pkg_y.j(this);
         }
         return this.mScrollingChildHelper;
     }
@@ -4342,8 +4342,8 @@ public class RecyclerView extends ViewGroup implements y.i {
 
     @SuppressLint({"InlinedApi"})
     private void initAutofill() {
-        if (y.p.s(this) == 0) {
-            y.p.k0(this, 8);
+        if (pkg_y.p.s(this) == 0) {
+            pkg_y.p.k0(this, 8);
         }
     }
 
@@ -4480,7 +4480,7 @@ public class RecyclerView extends ViewGroup implements y.i {
             if (z5 && f5 == 0.0f && f7 == 0.0f) {
                 return;
             }
-            y.p.S(this);
+            pkg_y.p.S(this);
         }
         ensureLeftGlow();
         edgeEffect = this.mLeftGlow;
@@ -4499,7 +4499,7 @@ public class RecyclerView extends ViewGroup implements y.i {
         }
         if (z5) {
         }
-        y.p.S(this);
+        pkg_y.p.S(this);
     }
 
     private void recoverFocusFromState() {
@@ -4562,7 +4562,7 @@ public class RecyclerView extends ViewGroup implements y.i {
             zIsFinished |= this.mBottomGlow.isFinished();
         }
         if (zIsFinished) {
-            y.p.S(this);
+            pkg_y.p.S(this);
         }
     }
 
@@ -4681,7 +4681,7 @@ public class RecyclerView extends ViewGroup implements y.i {
         if (i4 == 0 && i5 == 0) {
             return;
         }
-        y.p.S(this);
+        pkg_y.p.S(this);
     }
 
     @Override // android.view.ViewGroup, android.view.View
@@ -4882,7 +4882,7 @@ public class RecyclerView extends ViewGroup implements y.i {
             zIsFinished |= this.mBottomGlow.isFinished();
         }
         if (zIsFinished) {
-            y.p.S(this);
+            pkg_y.p.S(this);
         }
     }
 
@@ -4920,7 +4920,7 @@ public class RecyclerView extends ViewGroup implements y.i {
     }
 
     void defaultOnMeasure(int i4, int i5) {
-        setMeasuredDimension(o.n(i4, getPaddingLeft() + getPaddingRight(), y.p.v(this)), o.n(i5, getPaddingTop() + getPaddingBottom(), y.p.u(this)));
+        setMeasuredDimension(o.n(i4, getPaddingLeft() + getPaddingRight(), pkg_y.p.v(this)), o.n(i5, getPaddingTop() + getPaddingBottom(), pkg_y.p.u(this)));
     }
 
     void dispatchChildAttached(View view) {
@@ -5053,7 +5053,7 @@ public class RecyclerView extends ViewGroup implements y.i {
         for (int size = this.mPendingAccessibilityImportanceChange.size() - 1; size >= 0; size--) {
             d0 d0Var = this.mPendingAccessibilityImportanceChange.get(size);
             if (d0Var.f1809a.getParent() == this && !d0Var.J() && (i4 = d0Var.f1825q) != -1) {
-                y.p.j0(d0Var.f1809a, i4);
+                pkg_y.p.j0(d0Var.f1809a, i4);
                 d0Var.f1825q = -1;
             }
         }
@@ -5140,7 +5140,7 @@ public class RecyclerView extends ViewGroup implements y.i {
             canvas.restoreToCount(iSave4);
         }
         if ((z4 || this.mItemAnimator == null || this.mItemDecorations.size() <= 0 || !this.mItemAnimator.p()) ? z4 : true) {
-            y.p.S(this);
+            pkg_y.p.S(this);
         }
     }
 
@@ -5851,7 +5851,7 @@ public class RecyclerView extends ViewGroup implements y.i {
             this.mGapWorker = eVar;
             if (eVar == null) {
                 this.mGapWorker = new androidx.recyclerview.widget.e();
-                Display displayO = y.p.o(this);
+                Display displayO = pkg_y.p.o(this);
                 float f4 = 60.0f;
                 if (!isInEditMode() && displayO != null) {
                     float refreshRate = displayO.getRefreshRate();
@@ -6322,7 +6322,7 @@ public class RecyclerView extends ViewGroup implements y.i {
         if (this.mPostedAnimatorRunner || !this.mIsAttached) {
             return;
         }
-        y.p.T(this, this.mItemAnimatorRunner);
+        pkg_y.p.T(this, this.mItemAnimatorRunner);
         this.mPostedAnimatorRunner = true;
     }
 
@@ -6548,7 +6548,7 @@ public class RecyclerView extends ViewGroup implements y.i {
         iArr6[0] = iArr6[0] + iArr5[0];
         iArr6[1] = iArr6[1] + iArr5[1];
         if (getOverScrollMode() != 2) {
-            if (motionEvent != null && !y.h.a(motionEvent, 8194)) {
+            if (motionEvent != null && !pkg_y.h.a(motionEvent, 8194)) {
                 pullGlows(motionEvent.getX(), i12, motionEvent.getY(), i13);
             }
             considerReleasingGlowsOnScroll(i4, i5);
@@ -6608,7 +6608,7 @@ public class RecyclerView extends ViewGroup implements y.i {
 
     public void setAccessibilityDelegateCompat(androidx.recyclerview.widget.k kVar) {
         this.mAccessibilityDelegate = kVar;
-        y.p.a0(this, kVar);
+        pkg_y.p.a0(this, kVar);
     }
 
     public void setAdapter(g gVar) {
@@ -6628,7 +6628,7 @@ public class RecyclerView extends ViewGroup implements y.i {
 
     boolean setChildImportantForAccessibilityInternal(d0 d0Var, int i4) {
         if (!isComputingLayout()) {
-            y.p.j0(d0Var.f1809a, i4);
+            pkg_y.p.j0(d0Var.f1809a, i4);
             return true;
         }
         d0Var.f1825q = i4;
@@ -6649,7 +6649,7 @@ public class RecyclerView extends ViewGroup implements y.i {
     }
 
     public void setEdgeEffectFactory(k kVar) {
-        x.h.c(kVar);
+        pkg_x.h.c(kVar);
         this.mEdgeEffectFactory = kVar;
         invalidateGlows();
     }
@@ -6783,7 +6783,7 @@ public class RecyclerView extends ViewGroup implements y.i {
         if (!isComputingLayout()) {
             return false;
         }
-        int iA = accessibilityEvent != null ? z.b.a(accessibilityEvent) : 0;
+        int iA = accessibilityEvent != null ? pkg_z.b.a(accessibilityEvent) : 0;
         this.mEatenAccessibilityChangeFlags |= iA != 0 ? iA : 0;
         return true;
     }

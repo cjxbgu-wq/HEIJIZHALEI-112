@@ -105,9 +105,9 @@ class c extends h {
     }
 
     @Override // q.h
-    public Typeface a(Context context, p.a.b bVar, Resources resources, int i4) throws NoSuchMethodException {
+    public Typeface a(Context context, pkg_p.a.b bVar, Resources resources, int i4) throws NoSuchMethodException {
         Object objK = k();
-        for (p.a.c cVar : bVar.a()) {
+        for (pkg_p.a.c cVar : bVar.a()) {
             File fileE = i.e(context);
             if (fileE == null) {
                 return null;

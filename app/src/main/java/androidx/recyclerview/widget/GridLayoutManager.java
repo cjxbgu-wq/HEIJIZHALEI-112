@@ -735,7 +735,7 @@ public class GridLayoutManager extends LinearLayoutManager {
     }
 
     @Override // androidx.recyclerview.widget.RecyclerView.o
-    public void P0(RecyclerView.v vVar, RecyclerView.a0 a0Var, View view, z.c cVar) {
+    public void P0(RecyclerView.v vVar, RecyclerView.a0 a0Var, View view, pkg_z.c cVar) {
         int iF;
         int iE;
         int iF2;
@@ -764,7 +764,7 @@ public class GridLayoutManager extends LinearLayoutManager {
             z5 = false;
             iE2 = iY2;
         }
-        cVar.Z(z.c.C0097c.a(iE2, iF, iE, iF2, z4, z5));
+        cVar.Z(pkg_z.c.C0097c.a(iE2, iF, iE, iF2, z4, z5));
     }
 
     @Override // androidx.recyclerview.widget.RecyclerView.o

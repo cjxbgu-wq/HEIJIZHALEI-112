@@ -75,9 +75,9 @@ public class i0 extends ViewGroup {
         public a(Context context, AttributeSet attributeSet) {
             super(context, attributeSet);
             this.f1036b = -1;
-            TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, a.j.f190l1);
-            this.f1035a = typedArrayObtainStyledAttributes.getFloat(a.j.f200n1, 0.0f);
-            this.f1036b = typedArrayObtainStyledAttributes.getInt(a.j.f195m1, -1);
+            TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, pkg_a.j.f190l1);
+            this.f1035a = typedArrayObtainStyledAttributes.getFloat(pkg_a.j.f200n1, 0.0f);
+            this.f1036b = typedArrayObtainStyledAttributes.getInt(pkg_a.j.f195m1, -1);
             typedArrayObtainStyledAttributes.recycle();
         }
 
@@ -101,25 +101,25 @@ public class i0 extends ViewGroup {
         this.f1021c = -1;
         this.f1022d = 0;
         this.f1024f = 8388659;
-        w0 w0VarU = w0.u(context, attributeSet, a.j.f140b1, i4, 0);
-        int iK = w0VarU.k(a.j.f150d1, -1);
+        w0 w0VarU = w0.u(context, attributeSet, pkg_a.j.f140b1, i4, 0);
+        int iK = w0VarU.k(pkg_a.j.f150d1, -1);
         if (iK >= 0) {
             setOrientation(iK);
         }
-        int iK2 = w0VarU.k(a.j.f145c1, -1);
+        int iK2 = w0VarU.k(pkg_a.j.f145c1, -1);
         if (iK2 >= 0) {
             setGravity(iK2);
         }
-        boolean zA = w0VarU.a(a.j.f155e1, true);
+        boolean zA = w0VarU.a(pkg_a.j.f155e1, true);
         if (!zA) {
             setBaselineAligned(zA);
         }
-        this.f1026h = w0VarU.i(a.j.f165g1, -1.0f);
-        this.f1021c = w0VarU.k(a.j.f160f1, -1);
-        this.f1027i = w0VarU.a(a.j.f180j1, false);
-        setDividerDrawable(w0VarU.g(a.j.f170h1));
-        this.f1033o = w0VarU.k(a.j.f185k1, 0);
-        this.f1034p = w0VarU.f(a.j.f175i1, 0);
+        this.f1026h = w0VarU.i(pkg_a.j.f165g1, -1.0f);
+        this.f1021c = w0VarU.k(pkg_a.j.f160f1, -1);
+        this.f1027i = w0VarU.a(pkg_a.j.f180j1, false);
+        setDividerDrawable(w0VarU.g(pkg_a.j.f170h1));
+        this.f1033o = w0VarU.k(pkg_a.j.f185k1, 0);
+        this.f1034p = w0VarU.f(pkg_a.j.f175i1, 0);
         w0VarU.v();
     }
 
@@ -512,7 +512,7 @@ public class i0 extends ViewGroup {
         boolean z5 = this.f1020b;
         int[] iArr = this.f1028j;
         int[] iArr2 = this.f1029k;
-        int iB = y.c.b(8388615 & i13, y.p.t(this));
+        int iB = pkg_y.c.b(8388615 & i13, pkg_y.p.t(this));
         boolean z6 = true;
         if (iB != 1) {
             paddingLeft = iB != 5 ? getPaddingLeft() : ((getPaddingLeft() + i6) - i4) - this.f1025g;
@@ -665,7 +665,7 @@ public class i0 extends ViewGroup {
                     if (i15 < 0) {
                         i15 = i14;
                     }
-                    int iB = y.c.b(i15, y.p.t(this)) & 7;
+                    int iB = pkg_y.c.b(i15, pkg_y.p.t(this)) & 7;
                     if (iB != 1) {
                         if (iB != 5) {
                             i9 = ((ViewGroup.MarginLayoutParams) aVar).leftMargin + paddingLeft;

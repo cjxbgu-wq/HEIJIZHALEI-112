@@ -17,7 +17,7 @@ public abstract class d {
     private static int f419b = -100;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private static final k.b<WeakReference<d>> f420c = new k.b<>();
+    private static final pkg_k.b<WeakReference<d>> f420c = new pkg_k.b<>();
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
     private static final Object f421d = new Object();

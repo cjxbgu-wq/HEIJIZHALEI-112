@@ -133,7 +133,7 @@ public class p0 extends HorizontalScrollView implements AdapterView.OnItemSelect
 
         /* JADX WARN: Illegal instructions before constructor call */
         public d(Context context, androidx.appcompat.app.a.c cVar, boolean z4) {
-            int i4 = a.a.f3d;
+            int i4 = pkg_a.a.f3d;
             super(context, null, i4);
             int[] iArr = {R.attr.background};
             this.f1129b = iArr;
@@ -210,7 +210,7 @@ public class p0 extends HorizontalScrollView implements AdapterView.OnItemSelect
             boolean z4 = !TextUtils.isEmpty(charSequenceD);
             if (z4) {
                 if (this.f1131d == null) {
-                    z zVar = new z(getContext(), null, a.a.f4e);
+                    z zVar = new z(getContext(), null, pkg_a.a.f4e);
                     zVar.setEllipsize(TextUtils.TruncateAt.END);
                     LinearLayout.LayoutParams layoutParams2 = new LinearLayout.LayoutParams(-2, -2);
                     layoutParams2.gravity = 16;
@@ -269,7 +269,7 @@ public class p0 extends HorizontalScrollView implements AdapterView.OnItemSelect
     }
 
     private Spinner b() {
-        w wVar = new w(getContext(), null, a.a.f7h);
+        w wVar = new w(getContext(), null, pkg_a.a.f7h);
         wVar.setLayoutParams(new i0.a(-2, -1));
         wVar.setOnItemSelectedListener(this);
         return wVar;
@@ -348,7 +348,7 @@ public class p0 extends HorizontalScrollView implements AdapterView.OnItemSelect
     @Override // android.view.View
     protected void onConfigurationChanged(Configuration configuration) {
         super.onConfigurationChanged(configuration);
-        f.a aVarB = f.a.b(getContext());
+        pkg_f.a aVarB = pkg_f.a.b(getContext());
         setContentHeight(aVarB.f());
         this.f1122h = aVarB.e();
     }

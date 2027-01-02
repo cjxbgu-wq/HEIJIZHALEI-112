@@ -277,7 +277,7 @@ class d extends RecyclerView.n implements RecyclerView.s {
     }
 
     private boolean s() {
-        return y.p.t(this.f2027s) == 1;
+        return pkg_y.p.t(this.f2027s) == 1;
     }
 
     private void w(int i4) {

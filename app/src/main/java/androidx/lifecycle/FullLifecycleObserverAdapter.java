@@ -14,34 +14,34 @@ class FullLifecycleObserverAdapter implements e {
         static final /* synthetic */ int[] f1677a;
 
         static {
-            int[] iArr = new int[d.a.values().length];
+            int[] iArr = new int[pkg_d.a.values().length];
             f1677a = iArr;
             try {
-                iArr[d.a.ON_CREATE.ordinal()] = 1;
+                iArr[pkg_d.a.ON_CREATE.ordinal()] = 1;
             } catch (NoSuchFieldError unused) {
             }
             try {
-                f1677a[d.a.ON_START.ordinal()] = 2;
+                f1677a[pkg_d.a.ON_START.ordinal()] = 2;
             } catch (NoSuchFieldError unused2) {
             }
             try {
-                f1677a[d.a.ON_RESUME.ordinal()] = 3;
+                f1677a[pkg_d.a.ON_RESUME.ordinal()] = 3;
             } catch (NoSuchFieldError unused3) {
             }
             try {
-                f1677a[d.a.ON_PAUSE.ordinal()] = 4;
+                f1677a[pkg_d.a.ON_PAUSE.ordinal()] = 4;
             } catch (NoSuchFieldError unused4) {
             }
             try {
-                f1677a[d.a.ON_STOP.ordinal()] = 5;
+                f1677a[pkg_d.a.ON_STOP.ordinal()] = 5;
             } catch (NoSuchFieldError unused5) {
             }
             try {
-                f1677a[d.a.ON_DESTROY.ordinal()] = 6;
+                f1677a[pkg_d.a.ON_DESTROY.ordinal()] = 6;
             } catch (NoSuchFieldError unused6) {
             }
             try {
-                f1677a[d.a.ON_ANY.ordinal()] = 7;
+                f1677a[pkg_d.a.ON_ANY.ordinal()] = 7;
             } catch (NoSuchFieldError unused7) {
             }
         }
@@ -53,7 +53,7 @@ class FullLifecycleObserverAdapter implements e {
     }
 
     @Override // androidx.lifecycle.e
-    public void d(g gVar, d.a aVar) {
+    public void d(g gVar, pkg_d.a aVar) {
         switch (a.f1677a[aVar.ordinal()]) {
             case 1:
                 this.f1675a.c(gVar);

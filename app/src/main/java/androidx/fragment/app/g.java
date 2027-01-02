@@ -5,7 +5,7 @@ import java.lang.reflect.InvocationTargetException;
 public class g {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static final k.g<String, Class<?>> f1496a = new k.g<>();
+    private static final pkg_k.g<String, Class<?>> f1496a = new pkg_k.g<>();
 
     static boolean b(ClassLoader classLoader, String str) {
         try {
@@ -16,7 +16,7 @@ public class g {
     }
 
     private static Class<?> c(ClassLoader classLoader, String str) throws ClassNotFoundException {
-        k.g<String, Class<?>> gVar = f1496a;
+        pkg_k.g<String, Class<?>> gVar = f1496a;
         Class<?> cls = gVar.get(str);
         if (cls != null) {
             return cls;

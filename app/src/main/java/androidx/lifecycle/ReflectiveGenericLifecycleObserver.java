@@ -14,7 +14,7 @@ class ReflectiveGenericLifecycleObserver implements e {
     }
 
     @Override // androidx.lifecycle.e
-    public void d(g gVar, d.a aVar) {
+    public void d(g gVar, pkg_d.a aVar) {
         this.f1697b.a(gVar, aVar, this.f1696a);
     }
 }

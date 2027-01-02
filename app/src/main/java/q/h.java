@@ -11,7 +11,7 @@ import java.util.concurrent.ConcurrentHashMap;
 class h {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private ConcurrentHashMap<Long, p.a.b> f5522a = new ConcurrentHashMap<>();
+    private ConcurrentHashMap<Long, pkg_p.a.b> f5522a = new ConcurrentHashMap<>();
 
     class a implements b<v.b.f> {
         a() {
@@ -54,7 +54,7 @@ class h {
         return t4;
     }
 
-    public Typeface a(Context context, p.a.b bVar, Resources resources, int i4) {
+    public Typeface a(Context context, pkg_p.a.b bVar, Resources resources, int i4) {
         throw null;
     }
 

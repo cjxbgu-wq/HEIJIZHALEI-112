@@ -27,10 +27,10 @@ import android.widget.OverScroller;
 import android.widget.ScrollView;
 import androidx.recyclerview.widget.RecyclerView;
 import java.util.ArrayList;
-import y.j;
-import y.l;
-import y.m;
-import y.p;
+import pkg_y.j;
+import pkg_y.l;
+import pkg_y.m;
+import pkg_y.p;
 
 public class NestedScrollView extends FrameLayout implements l, y.i {
     private static final a B = new a();
@@ -112,7 +112,7 @@ public class NestedScrollView extends FrameLayout implements l, y.i {
     /* JADX INFO: renamed from: z, reason: collision with root package name */
     private float f1369z;
 
-    static class a extends y.a {
+    static class a extends pkg_y.a {
         a() {
         }
 
@@ -124,12 +124,12 @@ public class NestedScrollView extends FrameLayout implements l, y.i {
             accessibilityEvent.setScrollable(nestedScrollView.getScrollRange() > 0);
             accessibilityEvent.setScrollX(nestedScrollView.getScrollX());
             accessibilityEvent.setScrollY(nestedScrollView.getScrollY());
-            z.e.a(accessibilityEvent, nestedScrollView.getScrollX());
-            z.e.b(accessibilityEvent, nestedScrollView.getScrollRange());
+            pkg_z.e.a(accessibilityEvent, nestedScrollView.getScrollX());
+            pkg_z.e.b(accessibilityEvent, nestedScrollView.getScrollRange());
         }
 
         @Override // y.a
-        public void g(View view, z.c cVar) {
+        public void g(View view, pkg_z.c cVar) {
             int scrollRange;
             super.g(view, cVar);
             NestedScrollView nestedScrollView = (NestedScrollView) view;
@@ -139,12 +139,12 @@ public class NestedScrollView extends FrameLayout implements l, y.i {
             }
             cVar.n0(true);
             if (nestedScrollView.getScrollY() > 0) {
-                cVar.b(z.c.a.f6629r);
-                cVar.b(z.c.a.C);
+                cVar.b(pkg_z.c.a.f6629r);
+                cVar.b(pkg_z.c.a.C);
             }
             if (nestedScrollView.getScrollY() < scrollRange) {
-                cVar.b(z.c.a.f6628q);
-                cVar.b(z.c.a.E);
+                cVar.b(pkg_z.c.a.f6628q);
+                cVar.b(pkg_z.c.a.E);
             }
         }
 

@@ -49,7 +49,7 @@ class f0 extends ListView {
     private boolean f992l;
 
     /* JADX INFO: renamed from: m, reason: collision with root package name */
-    private y.t f993m;
+    private pkg_y.t f993m;
 
     /* JADX INFO: renamed from: n, reason: collision with root package name */
     private androidx.core.widget.f f994n;
@@ -57,7 +57,7 @@ class f0 extends ListView {
     /* JADX INFO: renamed from: o, reason: collision with root package name */
     b f995o;
 
-    private static class a extends d.a {
+    private static class a extends pkg_d.a {
 
         /* JADX INFO: renamed from: c, reason: collision with root package name */
         private boolean f996c;
@@ -132,7 +132,7 @@ class f0 extends ListView {
     }
 
     f0(Context context, boolean z4) {
-        super(context, null, a.a.f25z);
+        super(context, null, pkg_a.a.f25z);
         this.f982b = new Rect();
         this.f983c = 0;
         this.f984d = 0;
@@ -157,7 +157,7 @@ class f0 extends ListView {
         if (childAt != null) {
             childAt.setPressed(false);
         }
-        y.t tVar = this.f993m;
+        pkg_y.t tVar = this.f993m;
         if (tVar != null) {
             tVar.b();
             this.f993m = null;

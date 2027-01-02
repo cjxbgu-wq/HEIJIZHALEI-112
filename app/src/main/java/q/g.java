@@ -13,8 +13,8 @@ import java.io.IOException;
 
 public class g extends h {
     @Override // q.h
-    public Typeface a(Context context, p.a.b bVar, Resources resources, int i4) {
-        p.a.c[] cVarArrA = bVar.a();
+    public Typeface a(Context context, pkg_p.a.b bVar, Resources resources, int i4) {
+        pkg_p.a.c[] cVarArrA = bVar.a();
         int length = cVarArrA.length;
         FontFamily.Builder builder = null;
         int i5 = 0;
@@ -23,7 +23,7 @@ public class g extends h {
             if (i5 >= length) {
                 break;
             }
-            p.a.c cVar = cVarArrA[i5];
+            pkg_p.a.c cVar = cVarArrA[i5];
             try {
                 Font.Builder weight = new Font.Builder(resources, cVar.b()).setWeight(cVar.e());
                 if (!cVar.f()) {

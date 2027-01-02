@@ -12,7 +12,7 @@ public class t extends RatingBar {
     private final r f1172b;
 
     public t(Context context, AttributeSet attributeSet) {
-        this(context, attributeSet, a.a.G);
+        this(context, attributeSet, pkg_a.a.G);
     }
 
     public t(Context context, AttributeSet attributeSet, int i4) {

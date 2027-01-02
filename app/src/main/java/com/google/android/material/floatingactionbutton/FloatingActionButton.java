@@ -23,7 +23,7 @@ import com.google.android.material.internal.k;
 import java.util.List;
 import m0.j;
 import n0.h;
-import y.p;
+import pkg_y.p;
 
 public class FloatingActionButton extends k implements v0.a, n, CoordinatorLayout.b {
 
@@ -477,7 +477,7 @@ public class FloatingActionButton extends k implements v0.a, n, CoordinatorLayou
     }
 
     public b1.k getShapeAppearanceModel() {
-        return (b1.k) x.h.c(getImpl().t());
+        return (b1.k) pkg_x.h.c(getImpl().t());
     }
 
     public h getShowMotionSpec() {

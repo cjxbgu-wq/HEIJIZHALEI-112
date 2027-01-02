@@ -3,10 +3,10 @@ package androidx.recyclerview.widget;
 import java.util.ArrayList;
 import java.util.List;
 
-class a implements i.a {
+class a implements pkg_i.a {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private x.e<b> f1941a;
+    private pkg_x.e<b> f1941a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
     final ArrayList<b> f1942b;
@@ -127,7 +127,7 @@ class a implements i.a {
     }
 
     a(InterfaceC0015a interfaceC0015a, boolean z4) {
-        this.f1941a = new x.f(30);
+        this.f1941a = new pkg_x.f(30);
         this.f1942b = new ArrayList<>();
         this.f1943c = new ArrayList<>();
         this.f1948h = 0;

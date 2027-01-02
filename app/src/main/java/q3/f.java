@@ -22,21 +22,21 @@ public final class f implements d {
     private long f5669d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    private final CopyOnWriteArrayList<n.b> f5670e;
+    private final CopyOnWriteArrayList<pkg_n.b> f5670e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    private final BlockingQueue<n.a> f5671f;
+    private final BlockingQueue<pkg_n.a> f5671f;
 
     public static final class a extends p3.a {
 
         /* JADX INFO: renamed from: e, reason: collision with root package name */
-        final /* synthetic */ n.b f5672e;
+        final /* synthetic */ pkg_n.b f5672e;
 
         /* JADX INFO: renamed from: f, reason: collision with root package name */
         final /* synthetic */ f f5673f;
 
         /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-        a(String str, n.b bVar, f fVar) {
+        a(String str, pkg_n.b bVar, f fVar) {
             super(str, false, 2, null);
             this.f5672e = bVar;
             this.f5673f = fVar;
@@ -44,11 +44,11 @@ public final class f implements d {
 
         @Override // p3.a
         public long f() throws InterruptedException {
-            n.a aVar;
+            pkg_n.a aVar;
             try {
                 aVar = this.f5672e.d();
             } catch (Throwable th) {
-                aVar = new n.a(this.f5672e, null, th, 2, null);
+                aVar = new pkg_n.a(this.f5672e, null, th, 2, null);
             }
             if (!this.f5673f.f5670e.contains(this.f5672e)) {
                 return -1L;
@@ -69,8 +69,8 @@ public final class f implements d {
         this.f5671f = dVar.f().d(new LinkedBlockingDeque());
     }
 
-    private final n.a e(long j4, TimeUnit timeUnit) {
-        n.a aVarPoll;
+    private final pkg_n.a e(long j4, TimeUnit timeUnit) {
+        pkg_n.a aVarPoll;
         if (this.f5670e.isEmpty() || (aVarPoll = this.f5671f.poll(j4, timeUnit)) == null) {
             return null;
         }
@@ -79,9 +79,9 @@ public final class f implements d {
     }
 
     private final void f() {
-        for (n.b bVar : this.f5670e) {
+        for (pkg_n.b bVar : this.f5670e) {
             bVar.cancel();
-            n.b bVarA = bVar.a();
+            pkg_n.b bVarA = bVar.a();
             if (bVarA != null) {
                 b().a().d(bVarA);
             }
@@ -89,8 +89,8 @@ public final class f implements d {
         this.f5670e.clear();
     }
 
-    private final n.a g() {
-        n.b eVar;
+    private final pkg_n.a g() {
+        pkg_n.b eVar;
         if (n.d(b(), null, 1, null)) {
             try {
                 eVar = b().b();
@@ -98,7 +98,7 @@ public final class f implements d {
                 eVar = new e(th);
             }
             if (eVar.b()) {
-                return new n.a(eVar, null, null, 6, null);
+                return new pkg_n.a(eVar, null, null, 6, null);
             }
             if (eVar instanceof e) {
                 return ((e) eVar).g();
@@ -111,7 +111,7 @@ public final class f implements d {
 
     @Override // q3.d
     public i a() throws IOException {
-        n.a aVarG;
+        pkg_n.a aVarG;
         long j4;
         IOException iOException = null;
         while (true) {
@@ -157,7 +157,7 @@ public final class f implements d {
                             u2.b.a(iOException, thE);
                         }
                     }
-                    n.b bVarC = aVarG.c();
+                    pkg_n.b bVarC = aVarG.c();
                     if (bVarC != null) {
                         b().a().c(bVarC);
                     }

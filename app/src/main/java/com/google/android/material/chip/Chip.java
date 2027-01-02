@@ -39,7 +39,7 @@ import m0.i;
 import m0.j;
 import m0.k;
 import n0.h;
-import y.p;
+import pkg_y.p;
 import y0.d;
 import y0.f;
 
@@ -170,7 +170,7 @@ public class Chip extends g implements com.google.android.material.chip.a.Interf
         }
 
         @Override // c0.a
-        protected void M(z.c cVar) {
+        protected void M(pkg_z.c cVar) {
             String str;
             cVar.U(Chip.this.r());
             cVar.X(Chip.this.isClickable());
@@ -184,7 +184,7 @@ public class Chip extends g implements com.google.android.material.chip.a.Interf
         }
 
         @Override // c0.a
-        protected void N(int i4, z.c cVar) {
+        protected void N(int i4, pkg_z.c cVar) {
             if (i4 != 1) {
                 cVar.a0("");
                 cVar.S(Chip.f2872v);
@@ -201,7 +201,7 @@ public class Chip extends g implements com.google.android.material.chip.a.Interf
             }
             cVar.a0(closeIconContentDescription);
             cVar.S(Chip.this.getCloseIconTouchBoundsInt());
-            cVar.b(z.c.a.f6620i);
+            cVar.b(pkg_z.c.a.f6620i);
             cVar.b0(Chip.this.isEnabled());
         }
 
@@ -831,7 +831,7 @@ public class Chip extends g implements com.google.android.material.chip.a.Interf
         accessibilityNodeInfo.setClickable(isClickable());
         if (getParent() instanceof ChipGroup) {
             ChipGroup chipGroup = (ChipGroup) getParent();
-            z.c.t0(accessibilityNodeInfo).Z(z.c.C0097c.a(chipGroup.b(this), 1, chipGroup.c() ? chipGroup.n(this) : -1, 1, false, isChecked()));
+            pkg_z.c.t0(accessibilityNodeInfo).Z(pkg_z.c.C0097c.a(chipGroup.b(this), 1, chipGroup.c() ? chipGroup.n(this) : -1, 1, false, isChecked()));
         }
     }
 

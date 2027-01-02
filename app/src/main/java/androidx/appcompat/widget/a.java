@@ -29,7 +29,7 @@ abstract class a extends ViewGroup {
     protected int f910f;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    protected y.t f911g;
+    protected pkg_y.t f911g;
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
     private boolean f912h;
@@ -38,7 +38,7 @@ abstract class a extends ViewGroup {
     private boolean f913i;
 
     /* JADX INFO: renamed from: androidx.appcompat.widget.a$a, reason: collision with other inner class name */
-    protected class C0007a implements y.u {
+    protected class C0007a implements pkg_y.u {
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
         private boolean f914a = false;
@@ -70,7 +70,7 @@ abstract class a extends ViewGroup {
             this.f914a = true;
         }
 
-        public C0007a d(y.t tVar, int i4) {
+        public C0007a d(pkg_y.t tVar, int i4) {
             a.this.f911g = tVar;
             this.f915b = i4;
             return this;
@@ -85,7 +85,7 @@ abstract class a extends ViewGroup {
         super(context, attributeSet, i4);
         this.f906b = new C0007a();
         TypedValue typedValue = new TypedValue();
-        if (!context.getTheme().resolveAttribute(a.a.f0a, typedValue, true) || typedValue.resourceId == 0) {
+        if (!context.getTheme().resolveAttribute(pkg_a.a.f0a, typedValue, true) || typedValue.resourceId == 0) {
             this.f907c = context;
         } else {
             this.f907c = new ContextThemeWrapper(context, typedValue.resourceId);
@@ -113,9 +113,9 @@ abstract class a extends ViewGroup {
         return z4 ? -measuredWidth : measuredWidth;
     }
 
-    public y.t f(int i4, long j4) {
-        y.t tVarA;
-        y.t tVar = this.f911g;
+    public pkg_y.t f(int i4, long j4) {
+        pkg_y.t tVarA;
+        pkg_y.t tVar = this.f911g;
         if (tVar != null) {
             tVar.b();
         }
@@ -123,9 +123,9 @@ abstract class a extends ViewGroup {
             if (getVisibility() != 0) {
                 setAlpha(0.0f);
             }
-            tVarA = y.p.c(this).a(1.0f);
+            tVarA = pkg_y.p.c(this).a(1.0f);
         } else {
-            tVarA = y.p.c(this).a(0.0f);
+            tVarA = pkg_y.p.c(this).a(0.0f);
         }
         tVarA.d(j4);
         tVarA.f(this.f906b.d(tVarA, i4));
@@ -143,8 +143,8 @@ abstract class a extends ViewGroup {
     @Override // android.view.View
     protected void onConfigurationChanged(Configuration configuration) {
         super.onConfigurationChanged(configuration);
-        TypedArray typedArrayObtainStyledAttributes = getContext().obtainStyledAttributes(null, a.j.f133a, a.a.f2c, 0);
-        setContentHeight(typedArrayObtainStyledAttributes.getLayoutDimension(a.j.f178j, 0));
+        TypedArray typedArrayObtainStyledAttributes = getContext().obtainStyledAttributes(null, pkg_a.j.f133a, pkg_a.a.f2c, 0);
+        setContentHeight(typedArrayObtainStyledAttributes.getLayoutDimension(pkg_a.j.f178j, 0));
         typedArrayObtainStyledAttributes.recycle();
         c cVar = this.f909e;
         if (cVar != null) {
@@ -196,7 +196,7 @@ abstract class a extends ViewGroup {
     @Override // android.view.View
     public void setVisibility(int i4) {
         if (i4 != getVisibility()) {
-            y.t tVar = this.f911g;
+            pkg_y.t tVar = this.f911g;
             if (tVar != null) {
                 tVar.b();
             }

@@ -208,11 +208,11 @@ public final class i {
         }
     }
 
-    public static w.b.a f(TextView textView) {
+    public static pkg_w.b.a f(TextView textView) {
         if (Build.VERSION.SDK_INT >= 28) {
-            return new w.b.a(textView.getTextMetricsParams());
+            return new pkg_w.b.a(textView.getTextMetricsParams());
         }
-        w.b.a.C0087a c0087a = new w.b.a.C0087a(new TextPaint(textView.getPaint()));
+        pkg_w.b.a.C0087a c0087a = new pkg_w.b.a.C0087a(new TextPaint(textView.getPaint()));
         c0087a.b(textView.getBreakStrategy());
         c0087a.c(textView.getHyphenationFrequency());
         c0087a.d(e(textView));
@@ -220,12 +220,12 @@ public final class i {
     }
 
     public static void g(TextView textView, ColorStateList colorStateList) {
-        x.h.c(textView);
+        pkg_x.h.c(textView);
         textView.setCompoundDrawableTintList(colorStateList);
     }
 
     public static void h(TextView textView, PorterDuff.Mode mode) {
-        x.h.c(textView);
+        pkg_x.h.c(textView);
         textView.setCompoundDrawableTintMode(mode);
     }
 
@@ -234,7 +234,7 @@ public final class i {
     }
 
     public static void j(TextView textView, int i4) {
-        x.h.b(i4);
+        pkg_x.h.b(i4);
         if (Build.VERSION.SDK_INT >= 28) {
             textView.setFirstBaselineToTopHeight(i4);
             return;
@@ -247,7 +247,7 @@ public final class i {
     }
 
     public static void k(TextView textView, int i4) {
-        x.h.b(i4);
+        pkg_x.h.b(i4);
         Paint.FontMetricsInt fontMetricsInt = textView.getPaint().getFontMetricsInt();
         int i5 = textView.getIncludeFontPadding() ? fontMetricsInt.bottom : fontMetricsInt.descent;
         if (i4 > Math.abs(i5)) {
@@ -256,15 +256,15 @@ public final class i {
     }
 
     public static void l(TextView textView, int i4) {
-        x.h.b(i4);
+        pkg_x.h.b(i4);
         int fontMetricsInt = textView.getPaint().getFontMetricsInt(null);
         if (i4 != fontMetricsInt) {
             textView.setLineSpacing(i4 - fontMetricsInt, 1.0f);
         }
     }
 
-    public static void m(TextView textView, w.b bVar) {
-        w.b bVarB;
+    public static void m(TextView textView, pkg_w.b bVar) {
+        pkg_w.b bVarB;
         if (Build.VERSION.SDK_INT >= 29) {
             bVarB = bVar.b();
         } else if (!f(textView).a(bVar.a())) {
@@ -279,7 +279,7 @@ public final class i {
         textView.setTextAppearance(i4);
     }
 
-    public static void o(TextView textView, w.b.a aVar) {
+    public static void o(TextView textView, pkg_w.b.a aVar) {
         textView.setTextDirection(d(aVar.d()));
         textView.getPaint().set(aVar.e());
         textView.setBreakStrategy(aVar.b());

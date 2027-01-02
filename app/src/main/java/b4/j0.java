@@ -10,7 +10,7 @@ public final class j0 extends j {
     private static final a f2366i = new a(null);
 
     /* JADX INFO: renamed from: j, reason: collision with root package name */
-    private static final y f2367j = y.a.d(y.f2393c, "/", false, 1, null);
+    private static final y f2367j = pkg_y.a.d(y.f2393c, "/", false, 1, null);
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
     private final y f2368e;

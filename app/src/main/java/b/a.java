@@ -1,9 +1,9 @@
 package b;
 
 public interface a {
-    void e(f.b bVar);
+    void e(pkg_f.b bVar);
 
-    f.b i(f.b.a aVar);
+    pkg_f.b i(pkg_f.b.a aVar);
 
-    void j(f.b bVar);
+    void j(pkg_f.b bVar);
 }

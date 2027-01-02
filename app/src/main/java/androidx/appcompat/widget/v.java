@@ -58,18 +58,18 @@ class v extends r {
     @Override // androidx.appcompat.widget.r
     void c(AttributeSet attributeSet, int i4) {
         super.c(attributeSet, i4);
-        w0 w0VarU = w0.u(this.f1182d.getContext(), attributeSet, a.j.V, i4, 0);
-        Drawable drawableH = w0VarU.h(a.j.W);
+        w0 w0VarU = w0.u(this.f1182d.getContext(), attributeSet, pkg_a.j.V, i4, 0);
+        Drawable drawableH = w0VarU.h(pkg_a.j.W);
         if (drawableH != null) {
             this.f1182d.setThumb(drawableH);
         }
-        j(w0VarU.g(a.j.X));
-        int i5 = a.j.Z;
+        j(w0VarU.g(pkg_a.j.X));
+        int i5 = pkg_a.j.Z;
         if (w0VarU.r(i5)) {
             this.f1185g = e0.c(w0VarU.k(i5, -1), this.f1185g);
             this.f1187i = true;
         }
-        int i6 = a.j.Y;
+        int i6 = pkg_a.j.Y;
         if (w0VarU.r(i6)) {
             this.f1184f = w0VarU.c(i6);
             this.f1186h = true;
@@ -121,7 +121,7 @@ class v extends r {
         this.f1183e = drawable;
         if (drawable != null) {
             drawable.setCallback(this.f1182d);
-            r.a.h(drawable, y.p.t(this.f1182d));
+            r.a.h(drawable, pkg_y.p.t(this.f1182d));
             if (drawable.isStateful()) {
                 drawable.setState(this.f1182d.getDrawableState());
             }

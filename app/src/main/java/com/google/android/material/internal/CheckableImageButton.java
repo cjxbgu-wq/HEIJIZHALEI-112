@@ -10,7 +10,7 @@ import android.view.accessibility.AccessibilityEvent;
 import android.widget.Checkable;
 import android.widget.ImageButton;
 import androidx.appcompat.widget.m;
-import y.p;
+import pkg_y.p;
 
 public class CheckableImageButton extends m implements Checkable {
 
@@ -26,7 +26,7 @@ public class CheckableImageButton extends m implements Checkable {
     /* JADX INFO: renamed from: f, reason: collision with root package name */
     private boolean f3107f;
 
-    class a extends y.a {
+    class a extends pkg_y.a {
         a() {
         }
 
@@ -37,14 +37,14 @@ public class CheckableImageButton extends m implements Checkable {
         }
 
         @Override // y.a
-        public void g(View view, z.c cVar) {
+        public void g(View view, pkg_z.c cVar) {
             super.g(view, cVar);
             cVar.U(CheckableImageButton.this.a());
             cVar.V(CheckableImageButton.this.isChecked());
         }
     }
 
-    static class b extends b0.a {
+    static class b extends pkg_b0.a {
         public static final Parcelable.Creator<b> CREATOR = new a();
 
         /* JADX INFO: renamed from: d, reason: collision with root package name */
@@ -94,7 +94,7 @@ public class CheckableImageButton extends m implements Checkable {
     }
 
     public CheckableImageButton(Context context, AttributeSet attributeSet) {
-        this(context, attributeSet, a.a.B);
+        this(context, attributeSet, pkg_a.a.B);
     }
 
     public CheckableImageButton(Context context, AttributeSet attributeSet, int i4) {

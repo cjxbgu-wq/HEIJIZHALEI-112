@@ -3,9 +3,9 @@ package androidx.coordinatorlayout.widget;
 import java.util.ArrayList;
 import java.util.HashSet;
 import java.util.List;
-import k.g;
-import x.e;
-import x.f;
+import pkg_k.g;
+import pkg_x.e;
+import pkg_x.f;
 
 public final class a<T> {
 

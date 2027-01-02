@@ -22,7 +22,7 @@ public class p extends MultiAutoCompleteTextView {
     private final y f1114c;
 
     public p(Context context, AttributeSet attributeSet) {
-        this(context, attributeSet, a.a.f15p);
+        this(context, attributeSet, pkg_a.a.f15p);
     }
 
     public p(Context context, AttributeSet attributeSet, int i4) {

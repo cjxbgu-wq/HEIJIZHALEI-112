@@ -12,7 +12,7 @@ import android.widget.ListAdapter;
 import android.widget.PopupWindow;
 
 /* JADX INFO: Access modifiers changed from: package-private */
-public abstract class h implements g.e, j, AdapterView.OnItemClickListener {
+public abstract class h implements pkg_g.e, j, AdapterView.OnItemClickListener {
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
     private Rect f695b;

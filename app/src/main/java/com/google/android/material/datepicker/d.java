@@ -6,7 +6,7 @@ import java.util.Collection;
 public interface d<S> extends Parcelable {
     S a();
 
-    Collection<x.d<Long, Long>> b();
+    Collection<pkg_x.d<Long, Long>> b();
 
     void d(long j4);
 

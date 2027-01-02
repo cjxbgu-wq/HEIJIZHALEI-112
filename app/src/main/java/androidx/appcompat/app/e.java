@@ -55,15 +55,15 @@ import androidx.appcompat.widget.w0;
 import java.util.List;
 import java.util.Map;
 import org.xmlpull.v1.XmlPullParser;
-import y.p;
-import y.t;
-import y.v;
-import y.x;
+import pkg_y.p;
+import pkg_y.t;
+import pkg_y.v;
+import pkg_y.x;
 
 class e extends androidx.appcompat.app.d implements androidx.appcompat.view.menu.e.a, LayoutInflater.Factory2 {
 
     /* JADX INFO: renamed from: b0, reason: collision with root package name */
-    private static final Map<Class<?>, Integer> f422b0 = new k.a();
+    private static final Map<Class<?>, Integer> f422b0 = new pkg_k.a();
 
     /* JADX INFO: renamed from: c0, reason: collision with root package name */
     private static final boolean f423c0;
@@ -137,7 +137,7 @@ class e extends androidx.appcompat.app.d implements androidx.appcompat.view.menu
     private n f437o;
 
     /* JADX INFO: renamed from: p, reason: collision with root package name */
-    f.b f438p;
+    pkg_f.b f438p;
 
     /* JADX INFO: renamed from: q, reason: collision with root package name */
     ActionBarContextView f439q;
@@ -189,7 +189,7 @@ class e extends androidx.appcompat.app.d implements androidx.appcompat.view.menu
         }
     }
 
-    class b implements y.n {
+    class b implements pkg_y.n {
         b() {
         }
 
@@ -299,10 +299,10 @@ class e extends androidx.appcompat.app.d implements androidx.appcompat.view.menu
         }
     }
 
-    class g implements f.b.a {
+    class g implements pkg_f.b.a {
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        private f.b.a f456a;
+        private pkg_f.b.a f456a;
 
         class a extends v {
             a() {
@@ -324,22 +324,22 @@ class e extends androidx.appcompat.app.d implements androidx.appcompat.view.menu
             }
         }
 
-        public g(f.b.a aVar) {
+        public g(pkg_f.b.a aVar) {
             this.f456a = aVar;
         }
 
         @Override // f.b.a
-        public boolean a(f.b bVar, MenuItem menuItem) {
+        public boolean a(pkg_f.b bVar, MenuItem menuItem) {
             return this.f456a.a(bVar, menuItem);
         }
 
         @Override // f.b.a
-        public boolean b(f.b bVar, Menu menu) {
+        public boolean b(pkg_f.b bVar, Menu menu) {
             return this.f456a.b(bVar, menu);
         }
 
         @Override // f.b.a
-        public void c(f.b bVar) {
+        public void c(pkg_f.b bVar) {
             this.f456a.c(bVar);
             e eVar = e.this;
             if (eVar.f440r != null) {
@@ -361,19 +361,19 @@ class e extends androidx.appcompat.app.d implements androidx.appcompat.view.menu
         }
 
         @Override // f.b.a
-        public boolean d(f.b bVar, Menu menu) {
+        public boolean d(pkg_f.b bVar, Menu menu) {
             return this.f456a.d(bVar, menu);
         }
     }
 
-    class h extends f.i {
+    class h extends pkg_f.i {
         h(Window.Callback callback) {
             super(callback);
         }
 
         final ActionMode b(ActionMode.Callback callback) {
-            f.f.a aVar = new f.f.a(e.this.f428f, callback);
-            f.b bVarC0 = e.this.C0(aVar);
+            pkg_f.f.a aVar = new pkg_f.f.a(e.this.f428f, callback);
+            pkg_f.b bVarC0 = e.this.C0(aVar);
             if (bVarC0 != null) {
                 return aVar.e(bVarC0);
             }
@@ -656,7 +656,7 @@ class e extends androidx.appcompat.app.d implements androidx.appcompat.view.menu
                 return null;
             }
             if (this.f478k == null) {
-                androidx.appcompat.view.menu.c cVar = new androidx.appcompat.view.menu.c(this.f479l, a.g.f107j);
+                androidx.appcompat.view.menu.c cVar = new androidx.appcompat.view.menu.c(this.f479l, pkg_a.g.f107j);
                 this.f478k = cVar;
                 cVar.g(aVar);
                 this.f477j.b(this.f478k);
@@ -691,23 +691,23 @@ class e extends androidx.appcompat.app.d implements androidx.appcompat.view.menu
             TypedValue typedValue = new TypedValue();
             Resources.Theme themeNewTheme = context.getResources().newTheme();
             themeNewTheme.setTo(context.getTheme());
-            themeNewTheme.resolveAttribute(a.a.f0a, typedValue, true);
+            themeNewTheme.resolveAttribute(pkg_a.a.f0a, typedValue, true);
             int i4 = typedValue.resourceId;
             if (i4 != 0) {
                 themeNewTheme.applyStyle(i4, true);
             }
-            themeNewTheme.resolveAttribute(a.a.E, typedValue, true);
+            themeNewTheme.resolveAttribute(pkg_a.a.E, typedValue, true);
             int i5 = typedValue.resourceId;
             if (i5 == 0) {
-                i5 = a.i.f131b;
+                i5 = pkg_a.i.f131b;
             }
             themeNewTheme.applyStyle(i5, true);
-            f.d dVar = new f.d(context, 0);
+            pkg_f.d dVar = new pkg_f.d(context, 0);
             dVar.getTheme().setTo(themeNewTheme);
             this.f479l = dVar;
-            TypedArray typedArrayObtainStyledAttributes = dVar.obtainStyledAttributes(a.j.f259z0);
-            this.f469b = typedArrayObtainStyledAttributes.getResourceId(a.j.C0, 0);
-            this.f473f = typedArrayObtainStyledAttributes.getResourceId(a.j.B0, 0);
+            TypedArray typedArrayObtainStyledAttributes = dVar.obtainStyledAttributes(pkg_a.j.f259z0);
+            this.f469b = typedArrayObtainStyledAttributes.getResourceId(pkg_a.j.C0, 0);
+            this.f473f = typedArrayObtainStyledAttributes.getResourceId(pkg_a.j.B0, 0);
             typedArrayObtainStyledAttributes.recycle();
         }
     }
@@ -850,22 +850,22 @@ class e extends androidx.appcompat.app.d implements androidx.appcompat.view.menu
         ContentFrameLayout contentFrameLayout = (ContentFrameLayout) this.f445w.findViewById(R.id.content);
         View decorView = this.f429g.getDecorView();
         contentFrameLayout.b(decorView.getPaddingLeft(), decorView.getPaddingTop(), decorView.getPaddingRight(), decorView.getPaddingBottom());
-        TypedArray typedArrayObtainStyledAttributes = this.f428f.obtainStyledAttributes(a.j.f259z0);
-        typedArrayObtainStyledAttributes.getValue(a.j.L0, contentFrameLayout.getMinWidthMajor());
-        typedArrayObtainStyledAttributes.getValue(a.j.M0, contentFrameLayout.getMinWidthMinor());
-        int i4 = a.j.J0;
+        TypedArray typedArrayObtainStyledAttributes = this.f428f.obtainStyledAttributes(pkg_a.j.f259z0);
+        typedArrayObtainStyledAttributes.getValue(pkg_a.j.L0, contentFrameLayout.getMinWidthMajor());
+        typedArrayObtainStyledAttributes.getValue(pkg_a.j.M0, contentFrameLayout.getMinWidthMinor());
+        int i4 = pkg_a.j.J0;
         if (typedArrayObtainStyledAttributes.hasValue(i4)) {
             typedArrayObtainStyledAttributes.getValue(i4, contentFrameLayout.getFixedWidthMajor());
         }
-        int i5 = a.j.K0;
+        int i5 = pkg_a.j.K0;
         if (typedArrayObtainStyledAttributes.hasValue(i5)) {
             typedArrayObtainStyledAttributes.getValue(i5, contentFrameLayout.getFixedWidthMinor());
         }
-        int i6 = a.j.H0;
+        int i6 = pkg_a.j.H0;
         if (typedArrayObtainStyledAttributes.hasValue(i6)) {
             typedArrayObtainStyledAttributes.getValue(i6, contentFrameLayout.getFixedHeightMajor());
         }
-        int i7 = a.j.I0;
+        int i7 = pkg_a.j.I0;
         if (typedArrayObtainStyledAttributes.hasValue(i7)) {
             typedArrayObtainStyledAttributes.getValue(i7, contentFrameLayout.getFixedHeightMinor());
         }
@@ -898,7 +898,7 @@ class e extends androidx.appcompat.app.d implements androidx.appcompat.view.menu
         if (!z6 && i7 != i5 && z4 && !zI0 && this.K) {
             Object obj = this.f427e;
             if (obj instanceof Activity) {
-                n.a.g((Activity) obj);
+                pkg_n.a.g((Activity) obj);
                 z6 = true;
             }
         }
@@ -984,40 +984,40 @@ class e extends androidx.appcompat.app.d implements androidx.appcompat.view.menu
 
     private ViewGroup O() {
         ViewGroup viewGroup;
-        TypedArray typedArrayObtainStyledAttributes = this.f428f.obtainStyledAttributes(a.j.f259z0);
-        int i4 = a.j.E0;
+        TypedArray typedArrayObtainStyledAttributes = this.f428f.obtainStyledAttributes(pkg_a.j.f259z0);
+        int i4 = pkg_a.j.E0;
         if (!typedArrayObtainStyledAttributes.hasValue(i4)) {
             typedArrayObtainStyledAttributes.recycle();
             throw new IllegalStateException("You need to use a Theme.AppCompat theme (or descendant) with this activity.");
         }
-        if (typedArrayObtainStyledAttributes.getBoolean(a.j.N0, false)) {
+        if (typedArrayObtainStyledAttributes.getBoolean(pkg_a.j.N0, false)) {
             y(1);
         } else if (typedArrayObtainStyledAttributes.getBoolean(i4, false)) {
             y(108);
         }
-        if (typedArrayObtainStyledAttributes.getBoolean(a.j.F0, false)) {
+        if (typedArrayObtainStyledAttributes.getBoolean(pkg_a.j.F0, false)) {
             y(109);
         }
-        if (typedArrayObtainStyledAttributes.getBoolean(a.j.G0, false)) {
+        if (typedArrayObtainStyledAttributes.getBoolean(pkg_a.j.G0, false)) {
             y(10);
         }
-        this.E = typedArrayObtainStyledAttributes.getBoolean(a.j.A0, false);
+        this.E = typedArrayObtainStyledAttributes.getBoolean(pkg_a.j.A0, false);
         typedArrayObtainStyledAttributes.recycle();
         V();
         this.f429g.getDecorView();
         LayoutInflater layoutInflaterFrom = LayoutInflater.from(this.f428f);
         if (this.F) {
-            viewGroup = (ViewGroup) layoutInflaterFrom.inflate(this.D ? a.g.f112o : a.g.f111n, (ViewGroup) null);
+            viewGroup = (ViewGroup) layoutInflaterFrom.inflate(this.D ? pkg_a.g.f112o : pkg_a.g.f111n, (ViewGroup) null);
             p.l0(viewGroup, new b());
         } else if (this.E) {
-            viewGroup = (ViewGroup) layoutInflaterFrom.inflate(a.g.f103f, (ViewGroup) null);
+            viewGroup = (ViewGroup) layoutInflaterFrom.inflate(pkg_a.g.f103f, (ViewGroup) null);
             this.C = false;
             this.B = false;
         } else if (this.B) {
             TypedValue typedValue = new TypedValue();
-            this.f428f.getTheme().resolveAttribute(a.a.f5f, typedValue, true);
-            viewGroup = (ViewGroup) LayoutInflater.from(typedValue.resourceId != 0 ? new f.d(this.f428f, typedValue.resourceId) : this.f428f).inflate(a.g.f113p, (ViewGroup) null);
-            c0 c0Var = (c0) viewGroup.findViewById(a.f.f87p);
+            this.f428f.getTheme().resolveAttribute(pkg_a.a.f5f, typedValue, true);
+            viewGroup = (ViewGroup) LayoutInflater.from(typedValue.resourceId != 0 ? new pkg_f.d(this.f428f, typedValue.resourceId) : this.f428f).inflate(pkg_a.g.f113p, (ViewGroup) null);
+            c0 c0Var = (c0) viewGroup.findViewById(pkg_a.f.f87p);
             this.f435m = c0Var;
             c0Var.setWindowCallback(c0());
             if (this.C) {
@@ -1036,10 +1036,10 @@ class e extends androidx.appcompat.app.d implements androidx.appcompat.view.menu
             throw new IllegalArgumentException("AppCompat does not support the current theme features: { windowActionBar: " + this.B + ", windowActionBarOverlay: " + this.C + ", android:windowIsFloating: " + this.E + ", windowActionModeOverlay: " + this.D + ", windowNoTitle: " + this.F + " }");
         }
         if (this.f435m == null) {
-            this.f446x = (TextView) viewGroup.findViewById(a.f.M);
+            this.f446x = (TextView) viewGroup.findViewById(pkg_a.f.M);
         }
         c1.c(viewGroup);
-        ContentFrameLayout contentFrameLayout = (ContentFrameLayout) viewGroup.findViewById(a.f.f73b);
+        ContentFrameLayout contentFrameLayout = (ContentFrameLayout) viewGroup.findViewById(pkg_a.f.f73b);
         ViewGroup viewGroup2 = (ViewGroup) this.f429g.findViewById(R.id.content);
         if (viewGroup2 != null) {
             while (viewGroup2.getChildCount() > 0) {
@@ -1164,15 +1164,15 @@ class e extends androidx.appcompat.app.d implements androidx.appcompat.view.menu
         if ((i4 == 0 || i4 == 108) && this.f435m != null) {
             TypedValue typedValue = new TypedValue();
             Resources.Theme theme = context.getTheme();
-            theme.resolveAttribute(a.a.f5f, typedValue, true);
+            theme.resolveAttribute(pkg_a.a.f5f, typedValue, true);
             Resources.Theme themeNewTheme = null;
             if (typedValue.resourceId != 0) {
                 themeNewTheme = context.getResources().newTheme();
                 themeNewTheme.setTo(theme);
                 themeNewTheme.applyStyle(typedValue.resourceId, true);
-                themeNewTheme.resolveAttribute(a.a.f6g, typedValue, true);
+                themeNewTheme.resolveAttribute(pkg_a.a.f6g, typedValue, true);
             } else {
-                theme.resolveAttribute(a.a.f6g, typedValue, true);
+                theme.resolveAttribute(pkg_a.a.f6g, typedValue, true);
             }
             if (typedValue.resourceId != 0) {
                 if (themeNewTheme == null) {
@@ -1182,7 +1182,7 @@ class e extends androidx.appcompat.app.d implements androidx.appcompat.view.menu
                 themeNewTheme.applyStyle(typedValue.resourceId, true);
             }
             if (themeNewTheme != null) {
-                f.d dVar = new f.d(context, 0);
+                pkg_f.d dVar = new pkg_f.d(context, 0);
                 dVar.getTheme().setTo(themeNewTheme);
                 context = dVar;
             }
@@ -1503,19 +1503,19 @@ class e extends androidx.appcompat.app.d implements androidx.appcompat.view.menu
         this.P = i4;
     }
 
-    public f.b C0(f.b.a aVar) {
+    public pkg_f.b C0(pkg_f.b.a aVar) {
         b.a aVar2;
         if (aVar == null) {
             throw new IllegalArgumentException("ActionMode callback can not be null.");
         }
-        f.b bVar = this.f438p;
+        pkg_f.b bVar = this.f438p;
         if (bVar != null) {
             bVar.c();
         }
         g gVar = new g(aVar);
         androidx.appcompat.app.a aVarK = k();
         if (aVarK != null) {
-            f.b bVarV = aVarK.v(gVar);
+            pkg_f.b bVarV = aVarK.v(gVar);
             this.f438p = bVarV;
             if (bVarV != null && (aVar2 = this.f431i) != null) {
                 aVar2.j(bVarV);
@@ -1545,12 +1545,12 @@ class e extends androidx.appcompat.app.d implements androidx.appcompat.view.menu
         }
     }
 
-    f.b D0(f.b.a aVar) {
-        f.b bVarI;
+    pkg_f.b D0(pkg_f.b.a aVar) {
+        pkg_f.b bVarI;
         Context dVar;
         b.a aVar2;
         T();
-        f.b bVar = this.f438p;
+        pkg_f.b bVar = this.f438p;
         if (bVar != null) {
             bVar.c();
         }
@@ -1574,28 +1574,28 @@ class e extends androidx.appcompat.app.d implements androidx.appcompat.view.menu
                 if (this.E) {
                     TypedValue typedValue = new TypedValue();
                     Resources.Theme theme = this.f428f.getTheme();
-                    theme.resolveAttribute(a.a.f5f, typedValue, true);
+                    theme.resolveAttribute(pkg_a.a.f5f, typedValue, true);
                     if (typedValue.resourceId != 0) {
                         Resources.Theme themeNewTheme = this.f428f.getResources().newTheme();
                         themeNewTheme.setTo(theme);
                         themeNewTheme.applyStyle(typedValue.resourceId, true);
-                        dVar = new f.d(this.f428f, 0);
+                        dVar = new pkg_f.d(this.f428f, 0);
                         dVar.getTheme().setTo(themeNewTheme);
                     } else {
                         dVar = this.f428f;
                     }
                     this.f439q = new ActionBarContextView(dVar);
-                    PopupWindow popupWindow = new PopupWindow(dVar, (AttributeSet) null, a.a.f8i);
+                    PopupWindow popupWindow = new PopupWindow(dVar, (AttributeSet) null, pkg_a.a.f8i);
                     this.f440r = popupWindow;
                     androidx.core.widget.h.b(popupWindow, 2);
                     this.f440r.setContentView(this.f439q);
                     this.f440r.setWidth(-1);
-                    dVar.getTheme().resolveAttribute(a.a.f1b, typedValue, true);
+                    dVar.getTheme().resolveAttribute(pkg_a.a.f1b, typedValue, true);
                     this.f439q.setContentHeight(TypedValue.complexToDimensionPixelSize(typedValue.data, dVar.getResources().getDisplayMetrics()));
                     this.f440r.setHeight(-2);
                     this.f441s = new d();
                 } else {
-                    ViewStubCompat viewStubCompat = (ViewStubCompat) this.f445w.findViewById(a.f.f79h);
+                    ViewStubCompat viewStubCompat = (ViewStubCompat) this.f445w.findViewById(pkg_a.f.f79h);
                     if (viewStubCompat != null) {
                         viewStubCompat.setLayoutInflater(LayoutInflater.from(X()));
                         this.f439q = (ActionBarContextView) viewStubCompat.a();
@@ -1605,7 +1605,7 @@ class e extends androidx.appcompat.app.d implements androidx.appcompat.view.menu
             if (this.f439q != null) {
                 T();
                 this.f439q.k();
-                f.e eVar = new f.e(this.f439q.getContext(), this.f439q, aVar, this.f440r == null);
+                pkg_f.e eVar = new pkg_f.e(this.f439q.getContext(), this.f439q, aVar, this.f440r == null);
                 if (aVar.b(eVar, eVar.e())) {
                     eVar.k();
                     this.f439q.h(eVar);
@@ -1631,7 +1631,7 @@ class e extends androidx.appcompat.app.d implements androidx.appcompat.view.menu
                 }
             }
         }
-        f.b bVar2 = this.f438p;
+        pkg_f.b bVar2 = this.f438p;
         if (bVar2 != null && (aVar2 = this.f431i) != null) {
             aVar2.j(bVar2);
         }
@@ -1666,7 +1666,7 @@ class e extends androidx.appcompat.app.d implements androidx.appcompat.view.menu
                     if (view == null) {
                         View view2 = new View(this.f428f);
                         this.f447y = view2;
-                        view2.setBackgroundColor(this.f428f.getResources().getColor(a.c.f27a));
+                        view2.setBackgroundColor(this.f428f.getResources().getColor(pkg_a.c.f27a));
                         this.f445w.addView(this.f447y, -1, new ViewGroup.LayoutParams(-1, i4));
                     } else {
                         ViewGroup.LayoutParams layoutParams = view.getLayoutParams();
@@ -1767,7 +1767,7 @@ class e extends androidx.appcompat.app.d implements androidx.appcompat.view.menu
         AppCompatViewInflater appCompatViewInflater;
         boolean zB0 = false;
         if (this.f426a0 == null) {
-            String string = this.f428f.obtainStyledAttributes(a.j.f259z0).getString(a.j.D0);
+            String string = this.f428f.obtainStyledAttributes(pkg_a.j.f259z0).getString(pkg_a.j.D0);
             if (string == null || AppCompatViewInflater.class.getName().equals(string)) {
                 appCompatViewInflater = new AppCompatViewInflater();
             } else {
@@ -1819,7 +1819,7 @@ class e extends androidx.appcompat.app.d implements androidx.appcompat.view.menu
     boolean R(KeyEvent keyEvent) {
         View decorView;
         Object obj = this.f427e;
-        if (((obj instanceof y.d.a) || (obj instanceof b.b)) && (decorView = this.f429g.getDecorView()) != null && y.d.d(decorView, keyEvent)) {
+        if (((obj instanceof pkg_y.d.a) || (obj instanceof b.b)) && (decorView = this.f429g.getDecorView()) != null && pkg_y.d.d(decorView, keyEvent)) {
             return true;
         }
         if (keyEvent.getKeyCode() == 82 && this.f430h.a().dispatchKeyEvent(keyEvent)) {
@@ -1954,7 +1954,7 @@ class e extends androidx.appcompat.app.d implements androidx.appcompat.view.menu
         if (this.f433k == null) {
             d0();
             androidx.appcompat.app.a aVar = this.f432j;
-            this.f433k = new f.g(aVar != null ? aVar.k() : this.f428f);
+            this.f433k = new pkg_f.g(aVar != null ? aVar.k() : this.f428f);
         }
         return this.f433k;
     }
@@ -1997,7 +1997,7 @@ class e extends androidx.appcompat.app.d implements androidx.appcompat.view.menu
     public void l() {
         LayoutInflater layoutInflaterFrom = LayoutInflater.from(this.f428f);
         if (layoutInflaterFrom.getFactory() == null) {
-            y.e.a(layoutInflaterFrom, this);
+            pkg_y.e.a(layoutInflaterFrom, this);
         } else {
             if (layoutInflaterFrom.getFactory2() instanceof e) {
                 return;
@@ -2007,7 +2007,7 @@ class e extends androidx.appcompat.app.d implements androidx.appcompat.view.menu
     }
 
     boolean l0() {
-        f.b bVar = this.f438p;
+        pkg_f.b bVar = this.f438p;
         if (bVar != null) {
             bVar.c();
             return true;
@@ -2109,7 +2109,7 @@ class e extends androidx.appcompat.app.d implements androidx.appcompat.view.menu
         if (obj instanceof Activity) {
             String strC = null;
             try {
-                strC = n.e.c((Activity) obj);
+                strC = pkg_n.e.c((Activity) obj);
             } catch (IllegalArgumentException unused) {
             }
             if (strC != null) {

@@ -234,7 +234,7 @@ public class e {
             if (this.f3450n) {
                 return;
             }
-            n.a.h(this.f3437a, new String[]{"android.permission.CAMERA"}, f3436p);
+            pkg_n.a.h(this.f3437a, new String[]{"android.permission.CAMERA"}, f3436p);
             this.f3450n = true;
         }
     }

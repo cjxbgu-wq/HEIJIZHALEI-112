@@ -56,7 +56,7 @@ public class d {
     /* JADX INFO: renamed from: o, reason: collision with root package name */
     private Typeface f6584o;
 
-    class a extends p.b.a {
+    class a extends pkg_p.b.a {
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
         final /* synthetic */ f f6585a;
@@ -155,7 +155,7 @@ public class d {
         }
         if (!context.isRestricted()) {
             try {
-                Typeface typefaceB = p.b.b(context, this.f6582m);
+                Typeface typefaceB = pkg_p.b.b(context, this.f6582m);
                 this.f6584o = typefaceB;
                 if (typefaceB != null) {
                     this.f6584o = Typeface.create(typefaceB, this.f6574e);
@@ -190,7 +190,7 @@ public class d {
             return;
         }
         try {
-            p.b.d(context, i4, new a(fVar), null);
+            pkg_p.b.d(context, i4, new a(fVar), null);
         } catch (Resources.NotFoundException unused) {
             this.f6583n = true;
             fVar.a(1);

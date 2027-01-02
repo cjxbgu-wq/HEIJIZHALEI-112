@@ -67,9 +67,9 @@ class i {
         boolean z4;
         int resourceId;
         int resourceId2;
-        TypedArray typedArrayObtainStyledAttributes = this.f1014a.getContext().obtainStyledAttributes(attributeSet, a.j.R0, i4, 0);
+        TypedArray typedArrayObtainStyledAttributes = this.f1014a.getContext().obtainStyledAttributes(attributeSet, pkg_a.j.R0, i4, 0);
         try {
-            int i5 = a.j.T0;
+            int i5 = pkg_a.j.T0;
             if (!typedArrayObtainStyledAttributes.hasValue(i5) || (resourceId2 = typedArrayObtainStyledAttributes.getResourceId(i5, 0)) == 0) {
                 z4 = false;
             } else {
@@ -82,17 +82,17 @@ class i {
                 }
             }
             if (!z4) {
-                int i6 = a.j.S0;
+                int i6 = pkg_a.j.S0;
                 if (typedArrayObtainStyledAttributes.hasValue(i6) && (resourceId = typedArrayObtainStyledAttributes.getResourceId(i6, 0)) != 0) {
                     CompoundButton compoundButton2 = this.f1014a;
                     compoundButton2.setButtonDrawable(c.a.b(compoundButton2.getContext(), resourceId));
                 }
             }
-            int i7 = a.j.U0;
+            int i7 = pkg_a.j.U0;
             if (typedArrayObtainStyledAttributes.hasValue(i7)) {
                 androidx.core.widget.c.c(this.f1014a, typedArrayObtainStyledAttributes.getColorStateList(i7));
             }
-            int i8 = a.j.V0;
+            int i8 = pkg_a.j.V0;
             if (typedArrayObtainStyledAttributes.hasValue(i8)) {
                 androidx.core.widget.c.d(this.f1014a, e0.c(typedArrayObtainStyledAttributes.getInt(i8, -1), null));
             }

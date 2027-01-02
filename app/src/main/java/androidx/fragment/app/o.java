@@ -102,7 +102,7 @@ class o {
         final /* synthetic */ boolean f1624d;
 
         /* JADX INFO: renamed from: e, reason: collision with root package name */
-        final /* synthetic */ k.a f1625e;
+        final /* synthetic */ pkg_k.a f1625e;
 
         /* JADX INFO: renamed from: f, reason: collision with root package name */
         final /* synthetic */ View f1626f;
@@ -113,7 +113,7 @@ class o {
         /* JADX INFO: renamed from: h, reason: collision with root package name */
         final /* synthetic */ Rect f1628h;
 
-        c(Fragment fragment, Fragment fragment2, boolean z4, k.a aVar, View view, q qVar, Rect rect) {
+        c(Fragment fragment, Fragment fragment2, boolean z4, pkg_k.a aVar, View view, q qVar, Rect rect) {
             this.f1622b = fragment;
             this.f1623c = fragment2;
             this.f1624d = z4;
@@ -139,7 +139,7 @@ class o {
         final /* synthetic */ q f1629b;
 
         /* JADX INFO: renamed from: c, reason: collision with root package name */
-        final /* synthetic */ k.a f1630c;
+        final /* synthetic */ pkg_k.a f1630c;
 
         /* JADX INFO: renamed from: d, reason: collision with root package name */
         final /* synthetic */ Object f1631d;
@@ -171,7 +171,7 @@ class o {
         /* JADX INFO: renamed from: m, reason: collision with root package name */
         final /* synthetic */ Rect f1640m;
 
-        d(q qVar, k.a aVar, Object obj, e eVar, ArrayList arrayList, View view, Fragment fragment, Fragment fragment2, boolean z4, ArrayList arrayList2, Object obj2, Rect rect) {
+        d(q qVar, pkg_k.a aVar, Object obj, e eVar, ArrayList arrayList, View view, Fragment fragment, Fragment fragment2, boolean z4, ArrayList arrayList2, Object obj2, Rect rect) {
             this.f1629b = qVar;
             this.f1630c = aVar;
             this.f1631d = obj;
@@ -188,7 +188,7 @@ class o {
 
         @Override // java.lang.Runnable
         public void run() {
-            k.a<String, View> aVarH = o.h(this.f1629b, this.f1630c, this.f1631d, this.f1632e);
+            pkg_k.a<String, View> aVarH = o.h(this.f1629b, this.f1630c, this.f1631d, this.f1632e);
             if (aVarH != null) {
                 this.f1633f.addAll(aVarH.values());
                 this.f1633f.add(this.f1634g);
@@ -256,7 +256,7 @@ class o {
             int size = sparseArray.size();
             for (int i7 = 0; i7 < size; i7++) {
                 int iKeyAt = sparseArray.keyAt(i7);
-                k.a<String, String> aVarD = d(iKeyAt, arrayList, arrayList2, i4, i5);
+                pkg_k.a<String, String> aVarD = d(iKeyAt, arrayList, arrayList2, i4, i5);
                 e eVar = (e) sparseArray.valueAt(i7);
                 if (z4) {
                     o(jVar, iKeyAt, eVar, view, aVarD);
@@ -267,10 +267,10 @@ class o {
         }
     }
 
-    private static void a(ArrayList<View> arrayList, k.a<String, View> aVar, Collection<String> collection) {
+    private static void a(ArrayList<View> arrayList, pkg_k.a<String, View> aVar, Collection<String> collection) {
         for (int size = aVar.size() - 1; size >= 0; size--) {
             View viewM = aVar.m(size);
-            if (collection.contains(y.p.z(viewM))) {
+            if (collection.contains(pkg_y.p.z(viewM))) {
                 arrayList.add(viewM);
             }
         }
@@ -284,7 +284,7 @@ class o {
     /* JADX WARN: Code duplicated, block: B:64:0x009f  */
     /* JADX WARN: Code duplicated, block: B:68:0x00a7  */
     /* JADX WARN: Code duplicated, block: B:69:0x00ab  */
-    private static void b(androidx.fragment.app.a aVar, n.a aVar2, SparseArray<e> sparseArray, boolean z4, boolean z5) {
+    private static void b(androidx.fragment.app.a aVar, pkg_n.a aVar2, SparseArray<e> sparseArray, boolean z4, boolean z5) {
         int i4;
         boolean z6;
         boolean z7;
@@ -405,10 +405,10 @@ class o {
         }
     }
 
-    private static k.a<String, String> d(int i4, ArrayList<androidx.fragment.app.a> arrayList, ArrayList<Boolean> arrayList2, int i5, int i6) {
+    private static pkg_k.a<String, String> d(int i4, ArrayList<androidx.fragment.app.a> arrayList, ArrayList<Boolean> arrayList2, int i5, int i6) {
         ArrayList<String> arrayList3;
         ArrayList<String> arrayList4;
-        k.a<String, String> aVar = new k.a<>();
+        pkg_k.a<String, String> aVar = new pkg_k.a<>();
         for (int i7 = i6 - 1; i7 >= i5; i7--) {
             androidx.fragment.app.a aVar2 = arrayList.get(i7);
             if (aVar2.q(i4)) {
@@ -448,7 +448,7 @@ class o {
         }
     }
 
-    static void f(Fragment fragment, Fragment fragment2, boolean z4, k.a<String, View> aVar, boolean z5) {
+    static void f(Fragment fragment, Fragment fragment2, boolean z4, pkg_k.a<String, View> aVar, boolean z5) {
         if (z4) {
             fragment2.r();
         } else {
@@ -466,7 +466,7 @@ class o {
         return true;
     }
 
-    static k.a<String, View> h(q qVar, k.a<String, String> aVar, Object obj, e eVar) {
+    static pkg_k.a<String, View> h(q qVar, pkg_k.a<String, String> aVar, Object obj, e eVar) {
         ArrayList<String> arrayList;
         Fragment fragment = eVar.f1641a;
         View viewK = fragment.K();
@@ -474,7 +474,7 @@ class o {
             aVar.clear();
             return null;
         }
-        k.a<String, View> aVar2 = new k.a<>();
+        pkg_k.a<String, View> aVar2 = new pkg_k.a<>();
         qVar.j(aVar2, viewK);
         androidx.fragment.app.a aVar3 = eVar.f1643c;
         if (eVar.f1642b) {
@@ -492,14 +492,14 @@ class o {
         return aVar2;
     }
 
-    private static k.a<String, View> i(q qVar, k.a<String, String> aVar, Object obj, e eVar) {
+    private static pkg_k.a<String, View> i(q qVar, pkg_k.a<String, String> aVar, Object obj, e eVar) {
         ArrayList<String> arrayList;
         if (aVar.isEmpty() || obj == null) {
             aVar.clear();
             return null;
         }
         Fragment fragment = eVar.f1644d;
-        k.a<String, View> aVar2 = new k.a<>();
+        pkg_k.a<String, View> aVar2 = new pkg_k.a<>();
         qVar.j(aVar2, fragment.b1());
         androidx.fragment.app.a aVar3 = eVar.f1646f;
         if (eVar.f1645e) {
@@ -581,7 +581,7 @@ class o {
         return arrayList2;
     }
 
-    private static Object l(q qVar, ViewGroup viewGroup, View view, k.a<String, String> aVar, e eVar, ArrayList<View> arrayList, ArrayList<View> arrayList2, Object obj, Object obj2) {
+    private static Object l(q qVar, ViewGroup viewGroup, View view, pkg_k.a<String, String> aVar, e eVar, ArrayList<View> arrayList, ArrayList<View> arrayList2, Object obj, Object obj2) {
         Object obj3;
         Rect rect;
         Fragment fragment = eVar.f1641a;
@@ -591,7 +591,7 @@ class o {
         }
         boolean z4 = eVar.f1642b;
         Object objT = aVar.isEmpty() ? null : t(qVar, fragment, fragment2, z4);
-        k.a<String, View> aVarI = i(qVar, aVar, objT, eVar);
+        pkg_k.a<String, View> aVarI = i(qVar, aVar, objT, eVar);
         if (aVar.isEmpty()) {
             obj3 = null;
         } else {
@@ -612,11 +612,11 @@ class o {
         } else {
             rect = null;
         }
-        y.o.a(viewGroup, new d(qVar, aVar, obj3, eVar, arrayList2, view, fragment, fragment2, z4, arrayList, obj, rect));
+        pkg_y.o.a(viewGroup, new d(qVar, aVar, obj3, eVar, arrayList2, view, fragment, fragment2, z4, arrayList, obj, rect));
         return obj3;
     }
 
-    private static Object m(q qVar, ViewGroup viewGroup, View view, k.a<String, String> aVar, e eVar, ArrayList<View> arrayList, ArrayList<View> arrayList2, Object obj, Object obj2) {
+    private static Object m(q qVar, ViewGroup viewGroup, View view, pkg_k.a<String, String> aVar, e eVar, ArrayList<View> arrayList, ArrayList<View> arrayList2, Object obj, Object obj2) {
         Object obj3;
         View view2;
         Rect rect;
@@ -630,8 +630,8 @@ class o {
         }
         boolean z4 = eVar.f1642b;
         Object objT = aVar.isEmpty() ? null : t(qVar, fragment, fragment2, z4);
-        k.a<String, View> aVarI = i(qVar, aVar, objT, eVar);
-        k.a<String, View> aVarH = h(qVar, aVar, objT, eVar);
+        pkg_k.a<String, View> aVarI = i(qVar, aVar, objT, eVar);
+        pkg_k.a<String, View> aVarH = h(qVar, aVar, objT, eVar);
         if (aVar.isEmpty()) {
             if (aVarI != null) {
                 aVarI.clear();
@@ -664,11 +664,11 @@ class o {
             view2 = null;
             rect = null;
         }
-        y.o.a(viewGroup, new c(fragment, fragment2, z4, aVarH, view2, qVar, rect));
+        pkg_y.o.a(viewGroup, new c(fragment, fragment2, z4, aVarH, view2, qVar, rect));
         return obj3;
     }
 
-    private static void n(j jVar, int i4, e eVar, View view, k.a<String, String> aVar) {
+    private static void n(j jVar, int i4, e eVar, View view, pkg_k.a<String, String> aVar) {
         Fragment fragment;
         Fragment fragment2;
         q qVarJ;
@@ -706,7 +706,7 @@ class o {
         }
     }
 
-    private static void o(j jVar, int i4, e eVar, View view, k.a<String, String> aVar) {
+    private static void o(j jVar, int i4, e eVar, View view, pkg_k.a<String, String> aVar) {
         Fragment fragment;
         Fragment fragment2;
         q qVarJ;
@@ -768,7 +768,7 @@ class o {
         return qVar.g(z4 ? fragment.E() : fragment.s());
     }
 
-    static View s(k.a<String, View> aVar, e eVar, Object obj, boolean z4) {
+    static View s(pkg_k.a<String, View> aVar, e eVar, Object obj, boolean z4) {
         ArrayList<String> arrayList;
         androidx.fragment.app.a aVar2 = eVar.f1643c;
         if (obj == null || aVar == null || (arrayList = aVar2.f1598o) == null || arrayList.isEmpty()) {
@@ -798,19 +798,19 @@ class o {
         if (fragment != null && obj != null && fragment.f1419l && fragment.f1433z && fragment.O) {
             fragment.h1(true);
             qVar.r(obj, fragment.K(), arrayList);
-            y.o.a(fragment.G, new a(arrayList));
+            pkg_y.o.a(fragment.G, new a(arrayList));
         }
     }
 
     private static q w() {
         try {
-            return (q) g0.e.class.getDeclaredConstructor(new Class[0]).newInstance(new Object[0]);
+            return (q) pkg_g0.e.class.getDeclaredConstructor(new Class[0]).newInstance(new Object[0]);
         } catch (Exception unused) {
             return null;
         }
     }
 
-    private static void x(k.a<String, String> aVar, k.a<String, View> aVar2) {
+    private static void x(pkg_k.a<String, String> aVar, pkg_k.a<String, View> aVar2) {
         for (int size = aVar.size() - 1; size >= 0; size--) {
             if (!aVar2.containsKey(aVar.m(size))) {
                 aVar.k(size);
@@ -819,10 +819,10 @@ class o {
     }
 
     private static void y(q qVar, ViewGroup viewGroup, Fragment fragment, View view, ArrayList<View> arrayList, Object obj, ArrayList<View> arrayList2, Object obj2, ArrayList<View> arrayList3) {
-        y.o.a(viewGroup, new b(obj, qVar, view, fragment, arrayList, arrayList2, arrayList3, obj2));
+        pkg_y.o.a(viewGroup, new b(obj, qVar, view, fragment, arrayList, arrayList2, arrayList3, obj2));
     }
 
-    private static void z(q qVar, Object obj, Object obj2, k.a<String, View> aVar, boolean z4, androidx.fragment.app.a aVar2) {
+    private static void z(q qVar, Object obj, Object obj2, pkg_k.a<String, View> aVar, boolean z4, androidx.fragment.app.a aVar2) {
         ArrayList<String> arrayList = aVar2.f1598o;
         if (arrayList == null || arrayList.isEmpty()) {
             return;

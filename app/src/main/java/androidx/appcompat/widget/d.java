@@ -23,7 +23,7 @@ public class d extends AutoCompleteTextView {
     private final y f969c;
 
     public d(Context context, AttributeSet attributeSet) {
-        this(context, attributeSet, a.a.f15p);
+        this(context, attributeSet, pkg_a.a.f15p);
     }
 
     public d(Context context, AttributeSet attributeSet, int i4) {

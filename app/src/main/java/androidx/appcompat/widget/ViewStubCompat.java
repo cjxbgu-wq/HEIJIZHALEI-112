@@ -39,10 +39,10 @@ public final class ViewStubCompat extends View {
     public ViewStubCompat(Context context, AttributeSet attributeSet, int i4) {
         super(context, attributeSet, i4);
         this.f901b = 0;
-        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, a.j.E3, i4, 0);
-        this.f902c = typedArrayObtainStyledAttributes.getResourceId(a.j.H3, -1);
-        this.f901b = typedArrayObtainStyledAttributes.getResourceId(a.j.G3, 0);
-        setId(typedArrayObtainStyledAttributes.getResourceId(a.j.F3, -1));
+        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, pkg_a.j.E3, i4, 0);
+        this.f902c = typedArrayObtainStyledAttributes.getResourceId(pkg_a.j.H3, -1);
+        this.f901b = typedArrayObtainStyledAttributes.getResourceId(pkg_a.j.G3, 0);
+        setId(typedArrayObtainStyledAttributes.getResourceId(pkg_a.j.F3, -1));
         typedArrayObtainStyledAttributes.recycle();
         setVisibility(8);
         setWillNotDraw(true);

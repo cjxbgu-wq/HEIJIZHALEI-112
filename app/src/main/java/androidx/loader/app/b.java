@@ -10,7 +10,7 @@ import androidx.lifecycle.q;
 import androidx.lifecycle.r;
 import java.io.FileDescriptor;
 import java.io.PrintWriter;
-import k.h;
+import pkg_k.h;
 
 class b extends androidx.loader.app.a {
 
@@ -94,7 +94,7 @@ class b extends androidx.loader.app.a {
             sb.append(" #");
             sb.append(this.f1736k);
             sb.append(" : ");
-            x.a.a(null, sb);
+            pkg_x.a.a(null, sb);
             sb.append("}}");
             return sb.toString();
         }
@@ -186,7 +186,7 @@ class b extends androidx.loader.app.a {
         sb.append("LoaderManager{");
         sb.append(Integer.toHexString(System.identityHashCode(this)));
         sb.append(" in ");
-        x.a.a(this.f1734a, sb);
+        pkg_x.a.a(this.f1734a, sb);
         sb.append("}}");
         return sb.toString();
     }

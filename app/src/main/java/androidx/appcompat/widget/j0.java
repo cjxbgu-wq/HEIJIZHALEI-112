@@ -22,7 +22,7 @@ import android.widget.PopupWindow;
 import androidx.recyclerview.widget.RecyclerView;
 import java.lang.reflect.Method;
 
-public class j0 implements g.e {
+public class j0 implements pkg_g.e {
     private static Method I;
     private static Method J;
     private final e A;
@@ -218,7 +218,7 @@ public class j0 implements g.e {
         @Override // java.lang.Runnable
         public void run() {
             f0 f0Var = j0.this.f1048d;
-            if (f0Var == null || !y.p.G(f0Var) || j0.this.f1048d.getCount() <= j0.this.f1048d.getChildCount()) {
+            if (f0Var == null || !pkg_y.p.G(f0Var) || j0.this.f1048d.getCount() <= j0.this.f1048d.getChildCount()) {
                 return;
             }
             int childCount = j0.this.f1048d.getChildCount();
@@ -246,7 +246,7 @@ public class j0 implements g.e {
     }
 
     public j0(Context context) {
-        this(context, null, a.a.D);
+        this(context, null, pkg_a.a.D);
     }
 
     public j0(Context context, AttributeSet attributeSet, int i4) {
@@ -270,9 +270,9 @@ public class j0 implements g.e {
         this.E = new Rect();
         this.f1046b = context;
         this.D = new Handler(context.getMainLooper());
-        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, a.j.f205o1, i4, i5);
-        this.f1051g = typedArrayObtainStyledAttributes.getDimensionPixelOffset(a.j.f210p1, 0);
-        int dimensionPixelOffset = typedArrayObtainStyledAttributes.getDimensionPixelOffset(a.j.f215q1, 0);
+        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, pkg_a.j.f205o1, i4, i5);
+        this.f1051g = typedArrayObtainStyledAttributes.getDimensionPixelOffset(pkg_a.j.f210p1, 0);
+        int dimensionPixelOffset = typedArrayObtainStyledAttributes.getDimensionPixelOffset(pkg_a.j.f215q1, 0);
         this.f1052h = dimensionPixelOffset;
         if (dimensionPixelOffset != 0) {
             this.f1054j = true;
@@ -583,7 +583,7 @@ public class j0 implements g.e {
         boolean z4 = z();
         androidx.core.widget.h.b(this.H, this.f1053i);
         if (this.H.isShowing()) {
-            if (y.p.G(s())) {
+            if (pkg_y.p.G(s())) {
                 int width = this.f1050f;
                 if (width == -1) {
                     width = -1;

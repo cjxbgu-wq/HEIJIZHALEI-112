@@ -68,10 +68,10 @@ public class x0 implements d0 {
     class a implements View.OnClickListener {
 
         /* JADX INFO: renamed from: b, reason: collision with root package name */
-        final g.a f1235b;
+        final pkg_g.a f1235b;
 
         a() {
-            this.f1235b = new g.a(x0.this.f1218a.getContext(), 0, R.id.home, 0, 0, x0.this.f1226i);
+            this.f1235b = new pkg_g.a(x0.this.f1218a.getContext(), 0, R.id.home, 0, 0, x0.this.f1226i);
         }
 
         @Override // android.view.View.OnClickListener
@@ -85,7 +85,7 @@ public class x0 implements d0 {
         }
     }
 
-    class b extends y.v {
+    class b extends pkg_y.v {
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
         private boolean f1237a = false;
@@ -117,7 +117,7 @@ public class x0 implements d0 {
     }
 
     public x0(Toolbar toolbar, boolean z4) {
-        this(toolbar, z4, a.h.f118a, a.e.f59n);
+        this(toolbar, z4, pkg_a.h.f118a, pkg_a.e.f59n);
     }
 
     public x0(Toolbar toolbar, boolean z4, int i4, int i5) {
@@ -129,56 +129,56 @@ public class x0 implements d0 {
         this.f1227j = toolbar.getSubtitle();
         this.f1225h = this.f1226i != null;
         this.f1224g = toolbar.getNavigationIcon();
-        w0 w0VarU = w0.u(toolbar.getContext(), null, a.j.f133a, a.a.f2c, 0);
-        this.f1234q = w0VarU.g(a.j.f188l);
+        w0 w0VarU = w0.u(toolbar.getContext(), null, pkg_a.j.f133a, pkg_a.a.f2c, 0);
+        this.f1234q = w0VarU.g(pkg_a.j.f188l);
         if (z4) {
-            CharSequence charSequenceP = w0VarU.p(a.j.f218r);
+            CharSequence charSequenceP = w0VarU.p(pkg_a.j.f218r);
             if (!TextUtils.isEmpty(charSequenceP)) {
                 E(charSequenceP);
             }
-            CharSequence charSequenceP2 = w0VarU.p(a.j.f208p);
+            CharSequence charSequenceP2 = w0VarU.p(pkg_a.j.f208p);
             if (!TextUtils.isEmpty(charSequenceP2)) {
                 D(charSequenceP2);
             }
-            Drawable drawableG = w0VarU.g(a.j.f198n);
+            Drawable drawableG = w0VarU.g(pkg_a.j.f198n);
             if (drawableG != null) {
                 z(drawableG);
             }
-            Drawable drawableG2 = w0VarU.g(a.j.f193m);
+            Drawable drawableG2 = w0VarU.g(pkg_a.j.f193m);
             if (drawableG2 != null) {
                 setIcon(drawableG2);
             }
             if (this.f1224g == null && (drawable = this.f1234q) != null) {
                 C(drawable);
             }
-            v(w0VarU.k(a.j.f168h, 0));
-            int iN = w0VarU.n(a.j.f163g, 0);
+            v(w0VarU.k(pkg_a.j.f168h, 0));
+            int iN = w0VarU.n(pkg_a.j.f163g, 0);
             if (iN != 0) {
                 x(LayoutInflater.from(this.f1218a.getContext()).inflate(iN, (ViewGroup) this.f1218a, false));
                 v(this.f1219b | 16);
             }
-            int iM = w0VarU.m(a.j.f178j, 0);
+            int iM = w0VarU.m(pkg_a.j.f178j, 0);
             if (iM > 0) {
                 ViewGroup.LayoutParams layoutParams = this.f1218a.getLayoutParams();
                 layoutParams.height = iM;
                 this.f1218a.setLayoutParams(layoutParams);
             }
-            int iE = w0VarU.e(a.j.f158f, -1);
-            int iE2 = w0VarU.e(a.j.f153e, -1);
+            int iE = w0VarU.e(pkg_a.j.f158f, -1);
+            int iE2 = w0VarU.e(pkg_a.j.f153e, -1);
             if (iE >= 0 || iE2 >= 0) {
                 this.f1218a.H(Math.max(iE, 0), Math.max(iE2, 0));
             }
-            int iN2 = w0VarU.n(a.j.f223s, 0);
+            int iN2 = w0VarU.n(pkg_a.j.f223s, 0);
             if (iN2 != 0) {
                 Toolbar toolbar2 = this.f1218a;
                 toolbar2.K(toolbar2.getContext(), iN2);
             }
-            int iN3 = w0VarU.n(a.j.f213q, 0);
+            int iN3 = w0VarU.n(pkg_a.j.f213q, 0);
             if (iN3 != 0) {
                 Toolbar toolbar3 = this.f1218a;
                 toolbar3.J(toolbar3.getContext(), iN3);
             }
-            int iN4 = w0VarU.n(a.j.f203o, 0);
+            int iN4 = w0VarU.n(pkg_a.j.f203o, 0);
             if (iN4 != 0) {
                 this.f1218a.setPopupTheme(iN4);
             }
@@ -274,7 +274,7 @@ public class x0 implements d0 {
         if (this.f1231n == null) {
             c cVar = new c(this.f1218a.getContext());
             this.f1231n = cVar;
-            cVar.p(a.f.f78g);
+            cVar.p(pkg_a.f.f78g);
         }
         this.f1231n.g(aVar);
         this.f1218a.I((androidx.appcompat.view.menu.e) menu, this.f1231n);
@@ -382,8 +382,8 @@ public class x0 implements d0 {
     }
 
     @Override // androidx.appcompat.widget.d0
-    public y.t q(int i4, long j4) {
-        return y.p.c(this.f1218a).a(i4 == 0 ? 1.0f : 0.0f).d(j4).f(new b(i4));
+    public pkg_y.t q(int i4, long j4) {
+        return pkg_y.p.c(this.f1218a).a(i4 == 0 ? 1.0f : 0.0f).d(j4).f(new b(i4));
     }
 
     @Override // androidx.appcompat.widget.d0

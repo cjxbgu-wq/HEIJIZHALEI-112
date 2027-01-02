@@ -6,9 +6,9 @@ import android.view.MenuItem;
 import android.view.View;
 
 public interface b extends MenuItem {
-    y.b a();
+    pkg_y.b a();
 
-    b b(y.b bVar);
+    b b(pkg_y.b bVar);
 
     @Override // android.view.MenuItem
     boolean collapseActionView();

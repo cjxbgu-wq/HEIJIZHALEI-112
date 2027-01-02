@@ -36,8 +36,8 @@ public class e0 {
         if (!(drawable instanceof DrawableContainer)) {
             if (drawable instanceof r.b) {
                 drawable2 = ((r.b) drawable).a();
-            } else if (drawable instanceof d.a) {
-                drawable2 = ((d.a) drawable).a();
+            } else if (drawable instanceof pkg_d.a) {
+                drawable2 = ((pkg_d.a) drawable).a();
             } else {
                 if (!(drawable instanceof ScaleDrawable)) {
                     return true;

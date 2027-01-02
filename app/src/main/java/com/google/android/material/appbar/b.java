@@ -8,8 +8,8 @@ import android.view.ViewGroup;
 import androidx.coordinatorlayout.widget.CoordinatorLayout;
 import androidx.recyclerview.widget.RecyclerView;
 import java.util.List;
-import y.p;
-import y.x;
+import pkg_y.p;
+import pkg_y.x;
 
 abstract class b extends c<View> {
 
@@ -59,7 +59,7 @@ abstract class b extends c<View> {
                 rect.right -= lastWindowInsets.c();
             }
             Rect rect2 = this.f2718e;
-            y.c.a(N(fVar.f1305c), view.getMeasuredWidth(), view.getMeasuredHeight(), rect, rect2, i4);
+            pkg_y.c.a(N(fVar.f1305c), view.getMeasuredWidth(), view.getMeasuredHeight(), rect, rect2, i4);
             int I = I(viewH);
             view.layout(rect2.left, rect2.top - I, rect2.right, rect2.bottom - I);
             bottom = rect2.top - viewH.getBottom();

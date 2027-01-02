@@ -113,7 +113,7 @@ public class g extends Drawable implements n {
         }
     }
 
-    class b implements k.c {
+    class b implements pkg_k.c {
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
         final /* synthetic */ float f2158a;
@@ -417,7 +417,7 @@ public class g extends Drawable implements n {
         if (cVar3.f2180u) {
             this.f2150q.d(cVar3.f2166g.getColorForState(getState(), 0));
         }
-        return (x.c.a(porterDuffColorFilter, this.f2153t) && x.c.a(porterDuffColorFilter2, this.f2154u)) ? false : true;
+        return (pkg_x.c.a(porterDuffColorFilter, this.f2153t) && pkg_x.c.a(porterDuffColorFilter2, this.f2154u)) ? false : true;
     }
 
     private PorterDuffColorFilter f(Paint paint, boolean z4) {

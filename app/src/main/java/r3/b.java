@@ -29,7 +29,7 @@ public final class b implements w {
     }
 
     @Override // l3.w
-    public c0 a(w.a aVar) throws IOException {
+    public c0 a(pkg_w.a aVar) throws IOException {
         boolean hasRequestBody;
         boolean z4 = true;
         c0.a responseBuilder = null;

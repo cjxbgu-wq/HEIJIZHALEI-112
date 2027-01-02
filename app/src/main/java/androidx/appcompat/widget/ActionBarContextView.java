@@ -50,9 +50,9 @@ public class ActionBarContextView extends androidx.appcompat.widget.a {
     class a implements View.OnClickListener {
 
         /* JADX INFO: renamed from: b, reason: collision with root package name */
-        final /* synthetic */ f.b f753b;
+        final /* synthetic */ pkg_f.b f753b;
 
-        a(f.b bVar) {
+        a(pkg_f.b bVar) {
             this.f753b = bVar;
         }
 
@@ -67,27 +67,27 @@ public class ActionBarContextView extends androidx.appcompat.widget.a {
     }
 
     public ActionBarContextView(Context context, AttributeSet attributeSet) {
-        this(context, attributeSet, a.a.f9j);
+        this(context, attributeSet, pkg_a.a.f9j);
     }
 
     public ActionBarContextView(Context context, AttributeSet attributeSet, int i4) {
         super(context, attributeSet, i4);
-        w0 w0VarU = w0.u(context, attributeSet, a.j.f253y, i4, 0);
-        y.p.d0(this, w0VarU.g(a.j.f258z));
-        this.f749q = w0VarU.n(a.j.D, 0);
-        this.f750r = w0VarU.n(a.j.C, 0);
-        this.f910f = w0VarU.m(a.j.B, 0);
-        this.f752t = w0VarU.n(a.j.A, a.g.f101d);
+        w0 w0VarU = w0.u(context, attributeSet, pkg_a.j.f253y, i4, 0);
+        pkg_y.p.d0(this, w0VarU.g(pkg_a.j.f258z));
+        this.f749q = w0VarU.n(pkg_a.j.D, 0);
+        this.f750r = w0VarU.n(pkg_a.j.C, 0);
+        this.f910f = w0VarU.m(pkg_a.j.B, 0);
+        this.f752t = w0VarU.n(pkg_a.j.A, pkg_a.g.f101d);
         w0VarU.v();
     }
 
     private void i() {
         if (this.f746n == null) {
-            LayoutInflater.from(getContext()).inflate(a.g.f98a, this);
+            LayoutInflater.from(getContext()).inflate(pkg_a.g.f98a, this);
             LinearLayout linearLayout = (LinearLayout) getChildAt(getChildCount() - 1);
             this.f746n = linearLayout;
-            this.f747o = (TextView) linearLayout.findViewById(a.f.f76e);
-            this.f748p = (TextView) this.f746n.findViewById(a.f.f75d);
+            this.f747o = (TextView) linearLayout.findViewById(pkg_a.f.f76e);
+            this.f748p = (TextView) this.f746n.findViewById(pkg_a.f.f75d);
             if (this.f749q != 0) {
                 this.f747o.setTextAppearance(getContext(), this.f749q);
             }
@@ -112,7 +112,7 @@ public class ActionBarContextView extends androidx.appcompat.widget.a {
     }
 
     @Override // androidx.appcompat.widget.a
-    public /* bridge */ /* synthetic */ y.t f(int i4, long j4) {
+    public /* bridge */ /* synthetic */ pkg_y.t f(int i4, long j4) {
         return super.f(i4, j4);
     }
 
@@ -151,7 +151,7 @@ public class ActionBarContextView extends androidx.appcompat.widget.a {
     }
 
     /* JADX WARN: Code duplicated, block: B:11:0x0040  */
-    public void h(f.b bVar) {
+    public void h(pkg_f.b bVar) {
         View viewInflate;
         c cVar;
         View view = this.f744l;
@@ -159,7 +159,7 @@ public class ActionBarContextView extends androidx.appcompat.widget.a {
             if (view.getParent() == null) {
                 viewInflate = this.f744l;
             }
-            this.f744l.findViewById(a.f.f80i).setOnClickListener(new a(bVar));
+            this.f744l.findViewById(pkg_a.f.f80i).setOnClickListener(new a(bVar));
             androidx.appcompat.view.menu.e eVar = (androidx.appcompat.view.menu.e) bVar.e();
             cVar = this.f909e;
             if (cVar != null) {
@@ -172,13 +172,13 @@ public class ActionBarContextView extends androidx.appcompat.widget.a {
             eVar.c(this.f909e, this.f907c);
             ActionMenuView actionMenuView = (ActionMenuView) this.f909e.o(this);
             this.f908d = actionMenuView;
-            y.p.d0(actionMenuView, null);
+            pkg_y.p.d0(actionMenuView, null);
             addView(this.f908d, layoutParams);
         }
         viewInflate = LayoutInflater.from(getContext()).inflate(this.f752t, (ViewGroup) this, false);
         this.f744l = viewInflate;
         addView(viewInflate);
-        this.f744l.findViewById(a.f.f80i).setOnClickListener(new a(bVar));
+        this.f744l.findViewById(pkg_a.f.f80i).setOnClickListener(new a(bVar));
         androidx.appcompat.view.menu.e eVar2 = (androidx.appcompat.view.menu.e) bVar.e();
         cVar = this.f909e;
         if (cVar != null) {
@@ -191,7 +191,7 @@ public class ActionBarContextView extends androidx.appcompat.widget.a {
         eVar2.c(this.f909e, this.f907c);
         ActionMenuView actionMenuView2 = (ActionMenuView) this.f909e.o(this);
         this.f908d = actionMenuView2;
-        y.p.d0(actionMenuView2, null);
+        pkg_y.p.d0(actionMenuView2, null);
         addView(this.f908d, layoutParams2);
     }
 

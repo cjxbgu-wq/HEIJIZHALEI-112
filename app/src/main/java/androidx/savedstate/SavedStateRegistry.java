@@ -17,7 +17,7 @@ public final class SavedStateRegistry {
     private boolean f2105c;
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private i.b<String, b> f2103a = new i.b<>();
+    private pkg_i.b<String, b> f2103a = new pkg_i.b<>();
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
     boolean f2106d = true;
@@ -58,14 +58,14 @@ public final class SavedStateRegistry {
         }
         dVar.a(new e() { // from class: androidx.savedstate.SavedStateRegistry.1
             @Override // androidx.lifecycle.e
-            public void d(g gVar, d.a aVar) {
+            public void d(g gVar, pkg_d.a aVar) {
                 SavedStateRegistry savedStateRegistry;
                 boolean z4;
-                if (aVar == d.a.ON_START) {
+                if (aVar == pkg_d.a.ON_START) {
                     savedStateRegistry = SavedStateRegistry.this;
                     z4 = true;
                 } else {
-                    if (aVar != d.a.ON_STOP) {
+                    if (aVar != pkg_d.a.ON_STOP) {
                         return;
                     }
                     savedStateRegistry = SavedStateRegistry.this;
@@ -83,7 +83,7 @@ public final class SavedStateRegistry {
         if (bundle3 != null) {
             bundle2.putAll(bundle3);
         }
-        i.b<String, b>.d dVarD = this.f2103a.d();
+        pkg_i.b<String, b>.d dVarD = this.f2103a.d();
         while (dVarD.hasNext()) {
             Map.Entry next = dVarD.next();
             bundle2.putBundle((String) next.getKey(), ((b) next.getValue()).a());

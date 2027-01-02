@@ -89,12 +89,12 @@ class d extends h {
     }
 
     @Override // q.h
-    public Typeface a(Context context, p.a.b bVar, Resources resources, int i4) {
+    public Typeface a(Context context, pkg_p.a.b bVar, Resources resources, int i4) {
         Object objJ = j();
         if (objJ == null) {
             return null;
         }
-        for (p.a.c cVar : bVar.a()) {
+        for (pkg_p.a.c cVar : bVar.a()) {
             ByteBuffer byteBufferB = i.b(context, resources, cVar.b());
             if (byteBufferB == null || !g(objJ, byteBufferB, cVar.c(), cVar.e(), cVar.f())) {
                 return null;
@@ -109,7 +109,7 @@ class d extends h {
         if (objJ == null) {
             return null;
         }
-        k.g gVar = new k.g();
+        pkg_k.g gVar = new pkg_k.g();
         for (v.b.f fVar : fVarArr) {
             Uri uriC = fVar.c();
             ByteBuffer byteBufferF = (ByteBuffer) gVar.get(uriC);

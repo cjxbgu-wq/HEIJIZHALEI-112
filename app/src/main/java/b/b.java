@@ -15,9 +15,9 @@ public class b extends Dialog implements b.a {
     private d f2124b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private final y.d.a f2125c;
+    private final pkg_y.d.a f2125c;
 
-    class a implements y.d.a {
+    class a implements pkg_y.d.a {
         a() {
         }
 
@@ -40,7 +40,7 @@ public class b extends Dialog implements b.a {
             return i4;
         }
         TypedValue typedValue = new TypedValue();
-        context.getTheme().resolveAttribute(a.a.f24y, typedValue, true);
+        context.getTheme().resolveAttribute(pkg_a.a.f24y, typedValue, true);
         return typedValue.resourceId;
     }
 
@@ -66,11 +66,11 @@ public class b extends Dialog implements b.a {
 
     @Override // android.app.Dialog, android.view.Window.Callback
     public boolean dispatchKeyEvent(KeyEvent keyEvent) {
-        return y.d.e(this.f2125c, getWindow().getDecorView(), this, keyEvent);
+        return pkg_y.d.e(this.f2125c, getWindow().getDecorView(), this, keyEvent);
     }
 
     @Override // b.a
-    public void e(f.b bVar) {
+    public void e(pkg_f.b bVar) {
     }
 
     @Override // android.app.Dialog
@@ -79,7 +79,7 @@ public class b extends Dialog implements b.a {
     }
 
     @Override // b.a
-    public f.b i(f.b.a aVar) {
+    public pkg_f.b i(pkg_f.b.a aVar) {
         return null;
     }
 
@@ -89,7 +89,7 @@ public class b extends Dialog implements b.a {
     }
 
     @Override // b.a
-    public void j(f.b bVar) {
+    public void j(pkg_f.b bVar) {
     }
 
     @Override // android.app.Dialog

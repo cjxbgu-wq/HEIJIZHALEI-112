@@ -11,9 +11,9 @@ import l3.z;
 public final class g implements j {
 
     public static final b f6510a = new b(null);
-    private static final i.a f6511b = new a();
+    private static final pkg_i.a f6511b = new a();
 
-    public static final class a implements i.a {
+    public static final class a implements pkg_i.a {
         a() {
         }
 
@@ -36,7 +36,7 @@ public final class g implements j {
             this();
         }
 
-        public final i.a a() {
+        public final pkg_i.a a() {
             return g.f6511b;
         }
     }

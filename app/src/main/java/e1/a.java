@@ -4,7 +4,7 @@ import android.R;
 import android.content.Context;
 import android.content.res.TypedArray;
 import android.util.AttributeSet;
-import f.d;
+import pkg_f.d;
 import m0.b;
 
 public class a {

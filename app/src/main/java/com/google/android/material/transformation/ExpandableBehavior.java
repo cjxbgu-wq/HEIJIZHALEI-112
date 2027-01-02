@@ -6,7 +6,7 @@ import android.view.View;
 import android.view.ViewTreeObserver;
 import androidx.coordinatorlayout.widget.CoordinatorLayout;
 import java.util.List;
-import y.p;
+import pkg_y.p;
 
 public abstract class ExpandableBehavior extends CoordinatorLayout.c<View> {
 

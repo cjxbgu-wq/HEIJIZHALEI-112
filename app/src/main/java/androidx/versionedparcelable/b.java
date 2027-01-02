@@ -33,10 +33,10 @@ class b extends a {
     private int f2121k;
 
     b(Parcel parcel) {
-        this(parcel, parcel.dataPosition(), parcel.dataSize(), "", new k.a(), new k.a(), new k.a());
+        this(parcel, parcel.dataPosition(), parcel.dataSize(), "", new pkg_k.a(), new pkg_k.a(), new pkg_k.a());
     }
 
-    private b(Parcel parcel, int i4, int i5, String str, k.a<String, Method> aVar, k.a<String, Method> aVar2, k.a<String, Class> aVar3) {
+    private b(Parcel parcel, int i4, int i5, String str, pkg_k.a<String, Method> aVar, pkg_k.a<String, Method> aVar2, pkg_k.a<String, Class> aVar3) {
         super(aVar, aVar2, aVar3);
         this.f2114d = new SparseIntArray();
         this.f2119i = -1;

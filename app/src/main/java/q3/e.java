@@ -1,21 +1,21 @@
 package q3;
 
-public final class e implements n.b {
+public final class e implements pkg_n.b {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private final n.a f5664a;
+    private final pkg_n.a f5664a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
     private final boolean f5665b;
 
     public e(Throwable th) {
         e3.f.e(th, "e");
-        this.f5664a = new n.a(this, null, th, 2, null);
+        this.f5664a = new pkg_n.a(this, null, th, 2, null);
     }
 
     @Override // q3.n.b
-    public /* bridge */ /* synthetic */ n.b a() {
-        return (n.b) i();
+    public /* bridge */ /* synthetic */ pkg_n.b a() {
+        return (pkg_n.b) i();
     }
 
     @Override // q3.n.b
@@ -30,12 +30,12 @@ public final class e implements n.b {
     }
 
     @Override // q3.n.b
-    public n.a d() {
+    public pkg_n.a d() {
         return this.f5664a;
     }
 
     @Override // q3.n.b
-    public n.a e() {
+    public pkg_n.a e() {
         return this.f5664a;
     }
 
@@ -44,7 +44,7 @@ public final class e implements n.b {
         return (i) h();
     }
 
-    public final n.a g() {
+    public final pkg_n.a g() {
         return this.f5664a;
     }
 

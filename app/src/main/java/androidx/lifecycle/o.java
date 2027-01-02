@@ -19,7 +19,7 @@ public class o extends Fragment {
         void c();
     }
 
-    private void a(d.a aVar) {
+    private void a(pkg_d.a aVar) {
         ComponentCallbacks2 activity = getActivity();
         if (activity instanceof i) {
             ((i) activity).a().i(aVar);
@@ -61,39 +61,39 @@ public class o extends Fragment {
     public void onActivityCreated(Bundle bundle) {
         super.onActivityCreated(bundle);
         b(this.f1727b);
-        a(d.a.ON_CREATE);
+        a(pkg_d.a.ON_CREATE);
     }
 
     @Override // android.app.Fragment
     public void onDestroy() {
         super.onDestroy();
-        a(d.a.ON_DESTROY);
+        a(pkg_d.a.ON_DESTROY);
         this.f1727b = null;
     }
 
     @Override // android.app.Fragment
     public void onPause() {
         super.onPause();
-        a(d.a.ON_PAUSE);
+        a(pkg_d.a.ON_PAUSE);
     }
 
     @Override // android.app.Fragment
     public void onResume() {
         super.onResume();
         c(this.f1727b);
-        a(d.a.ON_RESUME);
+        a(pkg_d.a.ON_RESUME);
     }
 
     @Override // android.app.Fragment
     public void onStart() {
         super.onStart();
         d(this.f1727b);
-        a(d.a.ON_START);
+        a(pkg_d.a.ON_START);
     }
 
     @Override // android.app.Fragment
     public void onStop() {
         super.onStop();
-        a(d.a.ON_STOP);
+        a(pkg_d.a.ON_STOP);
     }
 }

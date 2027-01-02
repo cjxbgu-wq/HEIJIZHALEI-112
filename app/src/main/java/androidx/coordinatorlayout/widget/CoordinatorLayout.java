@@ -31,12 +31,12 @@ import java.util.Comparator;
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
-import y.k;
-import y.l;
-import y.m;
-import y.n;
-import y.p;
-import y.x;
+import pkg_y.k;
+import pkg_y.l;
+import pkg_y.m;
+import pkg_y.n;
+import pkg_y.p;
+import pkg_y.x;
 
 public class CoordinatorLayout extends ViewGroup implements k, l {
 
@@ -53,7 +53,7 @@ public class CoordinatorLayout extends ViewGroup implements k, l {
     static final Comparator<View> f1279y;
 
     /* JADX INFO: renamed from: z, reason: collision with root package name */
-    private static final x.e<Rect> f1280z;
+    private static final pkg_x.e<Rect> f1280z;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
     private final List<View> f1281b;
@@ -458,8 +458,8 @@ public class CoordinatorLayout extends ViewGroup implements k, l {
         }
 
         private boolean s(View view, int i4) {
-            int iB = y.c.b(((f) view.getLayoutParams()).f1309g, i4);
-            return iB != 0 && (y.c.b(this.f1310h, i4) & iB) == iB;
+            int iB = pkg_y.c.b(((f) view.getLayoutParams()).f1309g, i4);
+            return iB != 0 && (pkg_y.c.b(this.f1310h, i4) & iB) == iB;
         }
 
         private boolean t(View view, CoordinatorLayout coordinatorLayout) {
@@ -604,7 +604,7 @@ public class CoordinatorLayout extends ViewGroup implements k, l {
         }
     }
 
-    protected static class h extends b0.a {
+    protected static class h extends pkg_b0.a {
         public static final Parcelable.Creator<h> CREATOR = new a();
 
         /* JADX INFO: renamed from: d, reason: collision with root package name */
@@ -688,7 +688,7 @@ public class CoordinatorLayout extends ViewGroup implements k, l {
         f1279y = new i();
         f1277w = new Class[]{Context.class, AttributeSet.class};
         f1278x = new ThreadLocal<>();
-        f1280z = new x.g(12);
+        f1280z = new pkg_x.g(12);
     }
 
     public CoordinatorLayout(Context context, AttributeSet attributeSet) {
@@ -762,7 +762,7 @@ public class CoordinatorLayout extends ViewGroup implements k, l {
             rectA.bottom -= this.f1295p.a();
         }
         Rect rectA2 = a();
-        y.c.a(T(fVar.f1305c), view.getMeasuredWidth(), view.getMeasuredHeight(), rectA, rectA2, i4);
+        pkg_y.c.a(T(fVar.f1305c), view.getMeasuredWidth(), view.getMeasuredHeight(), rectA, rectA2, i4);
         view.layout(rectA2.left, rectA2.top, rectA2.right, rectA2.bottom);
         P(rectA);
         P(rectA2);
@@ -783,7 +783,7 @@ public class CoordinatorLayout extends ViewGroup implements k, l {
 
     private void F(View view, int i4, int i5) {
         f fVar = (f) view.getLayoutParams();
-        int iB = y.c.b(U(fVar.f1305c), i5);
+        int iB = pkg_y.c.b(U(fVar.f1305c), i5);
         int i6 = iB & 7;
         int i7 = iB & 112;
         int width = getWidth();
@@ -837,7 +837,7 @@ public class CoordinatorLayout extends ViewGroup implements k, l {
                 P(rectA);
                 return;
             }
-            int iB = y.c.b(fVar.f1310h, i4);
+            int iB = pkg_y.c.b(fVar.f1310h, i4);
             boolean z6 = true;
             if ((iB & 48) != 48 || (i9 = (rectA.top - ((ViewGroup.MarginLayoutParams) fVar).topMargin) - fVar.f1312j) >= (i10 = rect.top)) {
                 z4 = false;
@@ -1092,8 +1092,8 @@ public class CoordinatorLayout extends ViewGroup implements k, l {
     private void w(View view, int i4, Rect rect, Rect rect2, f fVar, int i5, int i6) {
         int iWidth;
         int iHeight;
-        int iB = y.c.b(S(fVar.f1305c), i4);
-        int iB2 = y.c.b(T(fVar.f1306d), i4);
+        int iB = pkg_y.c.b(S(fVar.f1305c), i4);
+        int iB2 = pkg_y.c.b(T(fVar.f1306d), i4);
         int i7 = iB & 7;
         int i8 = iB & 112;
         int i9 = iB2 & 7;
@@ -1206,7 +1206,7 @@ public class CoordinatorLayout extends ViewGroup implements k, l {
                 }
                 r(view, true, rectA2);
                 if (fVar.f1309g != 0 && !rectA2.isEmpty()) {
-                    int iB = y.c.b(fVar.f1309g, iT);
+                    int iB = pkg_y.c.b(fVar.f1309g, iT);
                     int i8 = iB & 112;
                     if (i8 == 48) {
                         rectA.top = Math.max(rectA.top, rectA2.bottom);
@@ -1298,7 +1298,7 @@ public class CoordinatorLayout extends ViewGroup implements k, l {
     }
 
     final x X(x xVar) {
-        if (x.c.a(this.f1295p, xVar)) {
+        if (pkg_x.c.a(this.f1295p, xVar)) {
             return xVar;
         }
         this.f1295p = xVar;
@@ -1701,7 +1701,7 @@ public class CoordinatorLayout extends ViewGroup implements k, l {
                     i6 = iCombineMeasuredStates;
                 } else {
                     int iX = x(i18);
-                    int iB = y.c.b(U(fVar2.f1305c), iT) & 7;
+                    int iB = pkg_y.c.b(U(fVar2.f1305c), iT) & 7;
                     i6 = iCombineMeasuredStates;
                     if ((iB == 3 && !z4) || (iB == 5 && z4)) {
                         iMax = Math.max(0, (size - paddingRight) - iX);

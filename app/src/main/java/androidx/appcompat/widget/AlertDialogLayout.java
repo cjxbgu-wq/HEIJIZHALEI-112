@@ -16,7 +16,7 @@ public class AlertDialogLayout extends i0 {
     }
 
     private static int B(View view) {
-        int iU = y.p.u(view);
+        int iU = pkg_y.p.u(view);
         if (iU > 0) {
             return iU;
         }
@@ -42,12 +42,12 @@ public class AlertDialogLayout extends i0 {
             View childAt = getChildAt(i6);
             if (childAt.getVisibility() != 8) {
                 int id = childAt.getId();
-                if (id == a.f.P) {
+                if (id == pkg_a.f.P) {
                     view = childAt;
-                } else if (id == a.f.f82k) {
+                } else if (id == pkg_a.f.f82k) {
                     view2 = childAt;
                 } else {
-                    if ((id != a.f.f84m && id != a.f.f86o) || view3 != null) {
+                    if ((id != pkg_a.f.f84m && id != pkg_a.f.f86o) || view3 != null) {
                         return false;
                     }
                     view3 = childAt;
@@ -158,7 +158,7 @@ public class AlertDialogLayout extends i0 {
                 if (i14 < 0) {
                     i14 = i12;
                 }
-                int iB = y.c.b(i14, y.p.t(this)) & 7;
+                int iB = pkg_y.c.b(i14, pkg_y.p.t(this)) & 7;
                 if (iB != 1) {
                     if (iB != 5) {
                         i9 = ((ViewGroup.MarginLayoutParams) aVar).leftMargin + paddingLeft;

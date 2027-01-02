@@ -22,22 +22,22 @@ public final class j {
     static class a implements m0.c {
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        private final int[] f1040a = {a.e.S, a.e.Q, a.e.f46a};
+        private final int[] f1040a = {pkg_a.e.S, pkg_a.e.Q, pkg_a.e.f46a};
 
         /* JADX INFO: renamed from: b, reason: collision with root package name */
-        private final int[] f1041b = {a.e.f60o, a.e.B, a.e.f65t, a.e.f61p, a.e.f62q, a.e.f64s, a.e.f63r};
+        private final int[] f1041b = {pkg_a.e.f60o, pkg_a.e.B, pkg_a.e.f65t, pkg_a.e.f61p, pkg_a.e.f62q, pkg_a.e.f64s, pkg_a.e.f63r};
 
         /* JADX INFO: renamed from: c, reason: collision with root package name */
-        private final int[] f1042c = {a.e.P, a.e.R, a.e.f56k, a.e.I, a.e.J, a.e.L, a.e.N, a.e.K, a.e.M, a.e.O};
+        private final int[] f1042c = {pkg_a.e.P, pkg_a.e.R, pkg_a.e.f56k, pkg_a.e.I, pkg_a.e.J, pkg_a.e.L, pkg_a.e.N, pkg_a.e.K, pkg_a.e.M, pkg_a.e.O};
 
         /* JADX INFO: renamed from: d, reason: collision with root package name */
-        private final int[] f1043d = {a.e.f68w, a.e.f54i, a.e.f67v};
+        private final int[] f1043d = {pkg_a.e.f68w, pkg_a.e.f54i, pkg_a.e.f67v};
 
         /* JADX INFO: renamed from: e, reason: collision with root package name */
-        private final int[] f1044e = {a.e.H, a.e.T};
+        private final int[] f1044e = {pkg_a.e.H, pkg_a.e.T};
 
         /* JADX INFO: renamed from: f, reason: collision with root package name */
-        private final int[] f1045f = {a.e.f48c, a.e.f52g, a.e.f49d, a.e.f53h};
+        private final int[] f1045f = {pkg_a.e.f48c, pkg_a.e.f52g, pkg_a.e.f49d, pkg_a.e.f53h};
 
         a() {
         }
@@ -56,35 +56,35 @@ public final class j {
         }
 
         private ColorStateList h(Context context, int i4) {
-            int iB = r0.b(context, a.a.f21v);
-            return new ColorStateList(new int[][]{r0.f1160b, r0.f1163e, r0.f1161c, r0.f1167i}, new int[]{r0.a(context, a.a.f19t), q.a.b(iB, i4), q.a.b(iB, i4), i4});
+            int iB = r0.b(context, pkg_a.a.f21v);
+            return new ColorStateList(new int[][]{r0.f1160b, r0.f1163e, r0.f1161c, r0.f1167i}, new int[]{r0.a(context, pkg_a.a.f19t), q.a.b(iB, i4), q.a.b(iB, i4), i4});
         }
 
         private ColorStateList i(Context context) {
-            return h(context, r0.b(context, a.a.f18s));
+            return h(context, r0.b(context, pkg_a.a.f18s));
         }
 
         private ColorStateList j(Context context) {
-            return h(context, r0.b(context, a.a.f19t));
+            return h(context, r0.b(context, pkg_a.a.f19t));
         }
 
         private ColorStateList k(Context context) {
             int[][] iArr = new int[3][];
             int[] iArr2 = new int[3];
-            int i4 = a.a.f23x;
+            int i4 = pkg_a.a.f23x;
             ColorStateList colorStateListD = r0.d(context, i4);
             if (colorStateListD == null || !colorStateListD.isStateful()) {
                 iArr[0] = r0.f1160b;
                 iArr2[0] = r0.a(context, i4);
                 iArr[1] = r0.f1164f;
-                iArr2[1] = r0.b(context, a.a.f20u);
+                iArr2[1] = r0.b(context, pkg_a.a.f20u);
                 iArr[2] = r0.f1167i;
                 iArr2[2] = r0.b(context, i4);
             } else {
                 iArr[0] = r0.f1160b;
                 iArr2[0] = colorStateListD.getColorForState(iArr[0], 0);
                 iArr[1] = r0.f1164f;
-                iArr2[1] = r0.b(context, a.a.f20u);
+                iArr2[1] = r0.b(context, pkg_a.a.f20u);
                 iArr[2] = r0.f1167i;
                 iArr2[2] = colorStateListD.getDefaultColor();
             }
@@ -103,8 +103,8 @@ public final class j {
 
         @Override // androidx.appcompat.widget.m0.c
         public Drawable a(m0 m0Var, Context context, int i4) {
-            if (i4 == a.e.f55j) {
-                return new LayerDrawable(new Drawable[]{m0Var.i(context, a.e.f54i), m0Var.i(context, a.e.f56k)});
+            if (i4 == pkg_a.e.f55j) {
+                return new LayerDrawable(new Drawable[]{m0Var.i(context, pkg_a.e.f54i), m0Var.i(context, pkg_a.e.f56k)});
             }
             return null;
         }
@@ -121,16 +121,16 @@ public final class j {
             boolean zF = f(this.f1040a, i4);
             int i5 = R.attr.colorBackground;
             if (zF) {
-                i5 = a.a.f22w;
+                i5 = pkg_a.a.f22w;
             } else if (f(this.f1042c, i4)) {
-                i5 = a.a.f20u;
+                i5 = pkg_a.a.f20u;
             } else {
                 if (!f(this.f1043d, i4)) {
-                    if (i4 == a.e.f66u) {
+                    if (i4 == pkg_a.e.f66u) {
                         i5 = R.attr.colorForeground;
                         iRound = Math.round(40.8f);
                         z4 = true;
-                    } else if (i4 != a.e.f57l) {
+                    } else if (i4 != pkg_a.e.f57l) {
                         iRound = -1;
                         z4 = false;
                         i5 = 0;
@@ -166,38 +166,38 @@ public final class j {
 
         @Override // androidx.appcompat.widget.m0.c
         public ColorStateList c(Context context, int i4) {
-            if (i4 == a.e.f58m) {
-                return c.a.a(context, a.c.f30d);
+            if (i4 == pkg_a.e.f58m) {
+                return c.a.a(context, pkg_a.c.f30d);
             }
-            if (i4 == a.e.G) {
-                return c.a.a(context, a.c.f33g);
+            if (i4 == pkg_a.e.G) {
+                return c.a.a(context, pkg_a.c.f33g);
             }
-            if (i4 == a.e.F) {
+            if (i4 == pkg_a.e.F) {
                 return k(context);
             }
-            if (i4 == a.e.f51f) {
+            if (i4 == pkg_a.e.f51f) {
                 return j(context);
             }
-            if (i4 == a.e.f47b) {
+            if (i4 == pkg_a.e.f47b) {
                 return g(context);
             }
-            if (i4 == a.e.f50e) {
+            if (i4 == pkg_a.e.f50e) {
                 return i(context);
             }
-            if (i4 == a.e.D || i4 == a.e.E) {
-                return c.a.a(context, a.c.f32f);
+            if (i4 == pkg_a.e.D || i4 == pkg_a.e.E) {
+                return c.a.a(context, pkg_a.c.f32f);
             }
             if (f(this.f1041b, i4)) {
-                return r0.d(context, a.a.f22w);
+                return r0.d(context, pkg_a.a.f22w);
             }
             if (f(this.f1044e, i4)) {
-                return c.a.a(context, a.c.f29c);
+                return c.a.a(context, pkg_a.c.f29c);
             }
             if (f(this.f1045f, i4)) {
-                return c.a.a(context, a.c.f28b);
+                return c.a.a(context, pkg_a.c.f28b);
             }
-            if (i4 == a.e.A) {
-                return c.a.a(context, a.c.f31e);
+            if (i4 == pkg_a.e.A) {
+                return c.a.a(context, pkg_a.c.f31e);
             }
             return null;
         }
@@ -206,22 +206,22 @@ public final class j {
         public boolean d(Context context, int i4, Drawable drawable) {
             Drawable drawableFindDrawableByLayerId;
             int iB;
-            if (i4 == a.e.C) {
+            if (i4 == pkg_a.e.C) {
                 LayerDrawable layerDrawable = (LayerDrawable) drawable;
                 Drawable drawableFindDrawableByLayerId2 = layerDrawable.findDrawableByLayerId(R.id.background);
-                int i5 = a.a.f22w;
+                int i5 = pkg_a.a.f22w;
                 l(drawableFindDrawableByLayerId2, r0.b(context, i5), j.f1037b);
                 l(layerDrawable.findDrawableByLayerId(R.id.secondaryProgress), r0.b(context, i5), j.f1037b);
                 drawableFindDrawableByLayerId = layerDrawable.findDrawableByLayerId(R.id.progress);
-                iB = r0.b(context, a.a.f20u);
+                iB = r0.b(context, pkg_a.a.f20u);
             } else {
-                if (i4 != a.e.f70y && i4 != a.e.f69x && i4 != a.e.f71z) {
+                if (i4 != pkg_a.e.f70y && i4 != pkg_a.e.f69x && i4 != pkg_a.e.f71z) {
                     return false;
                 }
                 LayerDrawable layerDrawable2 = (LayerDrawable) drawable;
-                l(layerDrawable2.findDrawableByLayerId(R.id.background), r0.a(context, a.a.f22w), j.f1037b);
+                l(layerDrawable2.findDrawableByLayerId(R.id.background), r0.a(context, pkg_a.a.f22w), j.f1037b);
                 Drawable drawableFindDrawableByLayerId3 = layerDrawable2.findDrawableByLayerId(R.id.secondaryProgress);
-                int i6 = a.a.f20u;
+                int i6 = pkg_a.a.f20u;
                 l(drawableFindDrawableByLayerId3, r0.b(context, i6), j.f1037b);
                 drawableFindDrawableByLayerId = layerDrawable2.findDrawableByLayerId(R.id.progress);
                 iB = r0.b(context, i6);
@@ -232,7 +232,7 @@ public final class j {
 
         @Override // androidx.appcompat.widget.m0.c
         public PorterDuff.Mode e(int i4) {
-            if (i4 == a.e.F) {
+            if (i4 == pkg_a.e.F) {
                 return PorterDuff.Mode.MULTIPLY;
             }
             return null;

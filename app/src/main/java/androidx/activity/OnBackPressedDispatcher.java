@@ -43,13 +43,13 @@ public final class OnBackPressedDispatcher {
         }
 
         @Override // androidx.lifecycle.e
-        public void d(g gVar, d.a aVar) {
-            if (aVar == d.a.ON_START) {
+        public void d(g gVar, pkg_d.a aVar) {
+            if (aVar == pkg_d.a.ON_START) {
                 this.f330c = OnBackPressedDispatcher.this.b(this.f329b);
                 return;
             }
-            if (aVar != d.a.ON_STOP) {
-                if (aVar == d.a.ON_DESTROY) {
+            if (aVar != pkg_d.a.ON_STOP) {
+                if (aVar == pkg_d.a.ON_DESTROY) {
                     cancel();
                 }
             } else {

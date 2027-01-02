@@ -13,7 +13,7 @@ import b1.n;
 import m0.b;
 import m0.j;
 
-public class a extends j.a implements Checkable, n {
+public class a extends pkg_j.a implements Checkable, n {
 
     /* JADX INFO: renamed from: n, reason: collision with root package name */
     private static final int[] f2863n = {R.attr.state_checkable};

@@ -6,7 +6,7 @@ final class Lifecycling$1 implements e {
     final /* synthetic */ e f1678a;
 
     @Override // androidx.lifecycle.e
-    public void d(g gVar, d.a aVar) {
+    public void d(g gVar, pkg_d.a aVar) {
         this.f1678a.d(gVar, aVar);
     }
 }

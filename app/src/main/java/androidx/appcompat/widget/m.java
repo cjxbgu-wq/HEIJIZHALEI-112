@@ -18,7 +18,7 @@ public class m extends ImageButton {
     private final n f1086c;
 
     public m(Context context, AttributeSet attributeSet) {
-        this(context, attributeSet, a.a.B);
+        this(context, attributeSet, pkg_a.a.B);
     }
 
     public m(Context context, AttributeSet attributeSet, int i4) {

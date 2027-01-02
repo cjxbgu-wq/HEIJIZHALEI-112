@@ -11,7 +11,7 @@ import android.view.ViewGroup;
 import androidx.appcompat.view.menu.ActionMenuItemView;
 import java.util.ArrayList;
 
-class c extends androidx.appcompat.view.menu.a implements y.b.a {
+class c extends androidx.appcompat.view.menu.a implements pkg_y.b.a {
     a A;
     RunnableC0008c B;
     private b C;
@@ -65,7 +65,7 @@ class c extends androidx.appcompat.view.menu.a implements y.b.a {
 
     private class a extends androidx.appcompat.view.menu.i {
         public a(Context context, androidx.appcompat.view.menu.m mVar, View view) {
-            super(context, mVar, view, false, a.a.f11l);
+            super(context, mVar, view, false, pkg_a.a.f11l);
             if (!((androidx.appcompat.view.menu.g) mVar.getItem()).l()) {
                 View view2 = c.this.f941l;
                 f(view2 == null ? (View) ((androidx.appcompat.view.menu.a) c.this).f585j : view2);
@@ -87,7 +87,7 @@ class c extends androidx.appcompat.view.menu.a implements y.b.a {
         }
 
         @Override // androidx.appcompat.view.menu.ActionMenuItemView.b
-        public g.e a() {
+        public pkg_g.e a() {
             a aVar = c.this.A;
             if (aVar != null) {
                 return aVar.c();
@@ -136,7 +136,7 @@ class c extends androidx.appcompat.view.menu.a implements y.b.a {
             }
 
             @Override // androidx.appcompat.widget.h0
-            public g.e b() {
+            public pkg_g.e b() {
                 e eVar = c.this.f955z;
                 if (eVar == null) {
                     return null;
@@ -162,7 +162,7 @@ class c extends androidx.appcompat.view.menu.a implements y.b.a {
         }
 
         public d(Context context) {
-            super(context, null, a.a.f10k);
+            super(context, null, pkg_a.a.f10k);
             this.f960d = new float[2];
             setClickable(true);
             setFocusable(true);
@@ -211,7 +211,7 @@ class c extends androidx.appcompat.view.menu.a implements y.b.a {
 
     private class e extends androidx.appcompat.view.menu.i {
         public e(Context context, androidx.appcompat.view.menu.e eVar, View view, boolean z4) {
-            super(context, eVar, view, z4, a.a.f11l);
+            super(context, eVar, view, z4, pkg_a.a.f11l);
             h(8388613);
             j(c.this.D);
         }
@@ -256,7 +256,7 @@ class c extends androidx.appcompat.view.menu.a implements y.b.a {
     }
 
     public c(Context context) {
-        super(context, a.g.f100c, a.g.f99b);
+        super(context, pkg_a.g.f100c, pkg_a.g.f99b);
         this.f954y = new SparseBooleanArray();
         this.D = new f();
     }
@@ -313,7 +313,7 @@ class c extends androidx.appcompat.view.menu.a implements y.b.a {
 
     public void E(Configuration configuration) {
         if (!this.f949t) {
-            this.f948s = f.a.b(this.f578c).d();
+            this.f948s = pkg_f.a.b(this.f578c).d();
         }
         androidx.appcompat.view.menu.e eVar = this.f579d;
         if (eVar != null) {
@@ -510,7 +510,7 @@ class c extends androidx.appcompat.view.menu.a implements y.b.a {
     public void d(Context context, androidx.appcompat.view.menu.e eVar) {
         super.d(context, eVar);
         Resources resources = context.getResources();
-        f.a aVarB = f.a.b(context);
+        pkg_f.a aVarB = pkg_f.a.b(context);
         if (!this.f945p) {
             this.f944o = aVarB.h();
         }
@@ -582,7 +582,7 @@ class c extends androidx.appcompat.view.menu.a implements y.b.a {
             ArrayList<androidx.appcompat.view.menu.g> arrayListS = eVar.s();
             int size = arrayListS.size();
             for (int i4 = 0; i4 < size; i4++) {
-                y.b bVarA = arrayListS.get(i4).a();
+                pkg_y.b bVarA = arrayListS.get(i4).a();
                 if (bVarA != null) {
                     bVarA.i(this);
                 }

@@ -253,7 +253,7 @@ public final class c {
         aVar3.b(aVar);
         f(hVarL == hVar ? aVar2.m() : str.length(), jVarT, hVarL, aVar3);
         aVar3.b(aVar2);
-        j.b bVarF = jVarT.f(fVar);
+        pkg_j.b bVarF = jVarT.f(fVar);
         int iH = jVarT.h() - bVarF.d();
         u(iH, aVar3);
         n1.a aVarR = r(aVar3, jVarT.h(), iH, bVarF.c());

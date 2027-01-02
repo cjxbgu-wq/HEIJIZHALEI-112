@@ -3,15 +3,15 @@ package androidx.recyclerview.widget;
 class p {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    final k.g<RecyclerView.d0, a> f2096a = new k.g<>();
+    final pkg_k.g<RecyclerView.d0, a> f2096a = new pkg_k.g<>();
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    final k.d<RecyclerView.d0> f2097b = new k.d<>();
+    final pkg_k.d<RecyclerView.d0> f2097b = new pkg_k.d<>();
 
     static class a {
 
         /* JADX INFO: renamed from: d, reason: collision with root package name */
-        static x.e<a> f2098d = new x.f(20);
+        static pkg_x.e<a> f2098d = new pkg_x.f(20);
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
         int f2099a;

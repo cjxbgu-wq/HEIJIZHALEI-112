@@ -9,7 +9,7 @@ public abstract class LiveData<T> {
     final Object f1680a = new Object();
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private i.b<m<? super T>, LiveData<T>.b> f1681b = new i.b<>();
+    private pkg_i.b<m<? super T>, LiveData<T>.b> f1681b = new pkg_i.b<>();
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
     int f1682c = 0;
@@ -41,7 +41,7 @@ public abstract class LiveData<T> {
         final /* synthetic */ LiveData f1690f;
 
         @Override // androidx.lifecycle.e
-        public void d(g gVar, d.a aVar) {
+        public void d(g gVar, pkg_d.a aVar) {
             if (this.f1689e.a().b() == d.b.DESTROYED) {
                 this.f1690f.f(this.f1692a);
             } else {
@@ -160,7 +160,7 @@ public abstract class LiveData<T> {
                 b(bVar);
                 bVar = null;
             } else {
-                i.b<m<? super T>, LiveData<T>.b>.d dVarD = this.f1681b.d();
+                pkg_i.b<m<? super T>, LiveData<T>.b>.d dVarD = this.f1681b.d();
                 while (dVarD.hasNext()) {
                     b((b) dVarD.next().getValue());
                     if (this.f1687h) {

@@ -19,7 +19,7 @@ import androidx.activity.OnBackPressedDispatcher;
 import java.io.FileDescriptor;
 import java.io.PrintWriter;
 
-public class d extends ComponentActivity implements n.a.b {
+public class d extends ComponentActivity implements pkg_n.a.b {
 
     /* JADX INFO: renamed from: k, reason: collision with root package name */
     boolean f1486k;
@@ -40,7 +40,7 @@ public class d extends ComponentActivity implements n.a.b {
     int f1492q;
 
     /* JADX INFO: renamed from: r, reason: collision with root package name */
-    k.h<String> f1493r;
+    pkg_k.h<String> f1493r;
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
     final f f1484i = f.b(new a());
@@ -123,7 +123,7 @@ public class d extends ComponentActivity implements n.a.b {
 
         @Override // androidx.fragment.app.h
         public boolean s(String str) {
-            return n.a.i(d.this, str);
+            return pkg_n.a.i(d.this, str);
         }
 
         @Override // androidx.fragment.app.h
@@ -216,7 +216,7 @@ public class d extends ComponentActivity implements n.a.b {
         this.f1484i.v();
         int i6 = i4 >> 16;
         if (i6 == 0) {
-            n.a.InterfaceC0060a interfaceC0060aF = n.a.f();
+            pkg_n.a.InterfaceC0060a interfaceC0060aF = pkg_n.a.f();
             if (interfaceC0060aF == null || !interfaceC0060aF.b(this, i4, i5, intent)) {
                 super.onActivityResult(i4, i5, intent);
                 return;
@@ -257,7 +257,7 @@ public class d extends ComponentActivity implements n.a.b {
                 if (intArray == null || stringArray == null || intArray.length != stringArray.length) {
                     Log.w("FragmentActivity", "Invalid requestCode mapping in savedInstanceState.");
                 } else {
-                    this.f1493r = new k.h<>(intArray.length);
+                    this.f1493r = new pkg_k.h<>(intArray.length);
                     for (int i4 = 0; i4 < intArray.length; i4++) {
                         this.f1493r.k(intArray[i4], stringArray[i4]);
                     }
@@ -265,7 +265,7 @@ public class d extends ComponentActivity implements n.a.b {
             }
         }
         if (this.f1493r == null) {
-            this.f1493r = new k.h<>();
+            this.f1493r = new pkg_k.h<>();
             this.f1492q = 0;
         }
         super.onCreate(bundle);
@@ -490,13 +490,13 @@ public class d extends ComponentActivity implements n.a.b {
 
     void v(Fragment fragment, String[] strArr, int i4) {
         if (i4 == -1) {
-            n.a.h(this, strArr, i4);
+            pkg_n.a.h(this, strArr, i4);
             return;
         }
         n(i4);
         try {
             this.f1489n = true;
-            n.a.h(this, strArr, ((m(fragment) + 1) << 16) + (i4 & 65535));
+            pkg_n.a.h(this, strArr, ((m(fragment) + 1) << 16) + (i4 & 65535));
         } finally {
             this.f1489n = false;
         }

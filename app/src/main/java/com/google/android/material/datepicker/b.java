@@ -30,10 +30,10 @@ final class b {
     private final b1.k f2947f;
 
     private b(ColorStateList colorStateList, ColorStateList colorStateList2, ColorStateList colorStateList3, int i4, b1.k kVar, Rect rect) {
-        x.h.b(rect.left);
-        x.h.b(rect.top);
-        x.h.b(rect.right);
-        x.h.b(rect.bottom);
+        pkg_x.h.b(rect.left);
+        pkg_x.h.b(rect.top);
+        pkg_x.h.b(rect.right);
+        pkg_x.h.b(rect.bottom);
         this.f2942a = rect;
         this.f2943b = colorStateList2;
         this.f2944c = colorStateList;
@@ -43,7 +43,7 @@ final class b {
     }
 
     static b a(Context context, int i4) {
-        x.h.a(i4 != 0, "Cannot create a CalendarItemStyle with a styleResId of 0");
+        pkg_x.h.a(i4 != 0, "Cannot create a CalendarItemStyle with a styleResId of 0");
         TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(i4, m0.k.O1);
         Rect rect = new Rect(typedArrayObtainStyledAttributes.getDimensionPixelOffset(m0.k.P1, 0), typedArrayObtainStyledAttributes.getDimensionPixelOffset(m0.k.R1, 0), typedArrayObtainStyledAttributes.getDimensionPixelOffset(m0.k.Q1, 0), typedArrayObtainStyledAttributes.getDimensionPixelOffset(m0.k.S1, 0));
         ColorStateList colorStateListA = y0.c.a(context, typedArrayObtainStyledAttributes, m0.k.T1);
@@ -73,6 +73,6 @@ final class b {
         textView.setTextColor(this.f2943b);
         RippleDrawable rippleDrawable = new RippleDrawable(this.f2943b.withAlpha(30), gVar, gVar2);
         Rect rect = this.f2942a;
-        y.p.d0(textView, new InsetDrawable((Drawable) rippleDrawable, rect.left, rect.top, rect.right, rect.bottom));
+        pkg_y.p.d0(textView, new InsetDrawable((Drawable) rippleDrawable, rect.left, rect.top, rect.right, rect.bottom));
     }
 }

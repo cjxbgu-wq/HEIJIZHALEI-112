@@ -15,7 +15,7 @@ import android.view.ViewGroup;
 import android.view.Window;
 import androidx.appcompat.widget.b1;
 
-public class c extends androidx.fragment.app.d implements b.a, n.g.a {
+public class c extends androidx.fragment.app.d implements b.a, pkg_n.g.a {
 
     /* JADX INFO: renamed from: s, reason: collision with root package name */
     private d f417s;
@@ -31,7 +31,7 @@ public class c extends androidx.fragment.app.d implements b.a, n.g.a {
     protected void A(int i4) {
     }
 
-    public void B(n.g gVar) {
+    public void B(pkg_n.g gVar) {
     }
 
     @Deprecated
@@ -47,12 +47,12 @@ public class c extends androidx.fragment.app.d implements b.a, n.g.a {
             F(intentG);
             return true;
         }
-        n.g gVarD = n.g.d(this);
+        pkg_n.g gVarD = pkg_n.g.d(this);
         z(gVarD);
         B(gVarD);
         gVarD.e();
         try {
-            n.a.e(this);
+            pkg_n.a.e(this);
             return true;
         } catch (IllegalStateException unused) {
             finish();
@@ -61,11 +61,11 @@ public class c extends androidx.fragment.app.d implements b.a, n.g.a {
     }
 
     public void F(Intent intent) {
-        n.e.e(this, intent);
+        pkg_n.e.e(this, intent);
     }
 
     public boolean G(Intent intent) {
-        return n.e.f(this, intent);
+        return pkg_n.e.f(this, intent);
     }
 
     @Override // android.app.Activity
@@ -100,7 +100,7 @@ public class c extends androidx.fragment.app.d implements b.a, n.g.a {
     }
 
     @Override // b.a
-    public void e(f.b bVar) {
+    public void e(pkg_f.b bVar) {
     }
 
     @Override // android.app.Activity
@@ -110,7 +110,7 @@ public class c extends androidx.fragment.app.d implements b.a, n.g.a {
 
     @Override // n.g.a
     public Intent g() {
-        return n.e.a(this);
+        return pkg_n.e.a(this);
     }
 
     @Override // android.app.Activity
@@ -128,7 +128,7 @@ public class c extends androidx.fragment.app.d implements b.a, n.g.a {
     }
 
     @Override // b.a
-    public f.b i(f.b.a aVar) {
+    public pkg_f.b i(pkg_f.b.a aVar) {
         return null;
     }
 
@@ -138,7 +138,7 @@ public class c extends androidx.fragment.app.d implements b.a, n.g.a {
     }
 
     @Override // b.a
-    public void j(f.b bVar) {
+    public void j(pkg_f.b bVar) {
     }
 
     @Override // androidx.fragment.app.d, android.app.Activity, android.content.ComponentCallbacks
@@ -282,7 +282,7 @@ public class c extends androidx.fragment.app.d implements b.a, n.g.a {
         return x().k();
     }
 
-    public void z(n.g gVar) {
+    public void z(pkg_n.g gVar) {
         gVar.b(this);
     }
 }

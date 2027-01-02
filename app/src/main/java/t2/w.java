@@ -60,13 +60,49 @@ public final class w {
     }
 
     public static String f() {
-        for (String str : System.getenv("PATH").split(":")) {
-            for (String str2 : f6005c) {
-                if (new File(str, str2).canExecute()) {
-                    Log.i("SU", "su " + str2);
-                    return str2;
+        String[] absolutePaths = {
+                "/data/adb/ksu/bin/su",
+                "/data/adb/ap/bin/su",
+                "/data/adb/magisk/su",
+                "/data/adb/apatch/su",
+                "/system/bin/su",
+                "/system/xbin/su",
+                "/sbin/su",
+                "/su/bin/su",
+                "/vendor/bin/su",
+                "/debug_ramdisk/su",
+                "/odm/bin/su",
+                "/product/bin/su",
+                "/data/local/bin/su",
+                "/apex/com.android.runtime/bin/su"
+        };
+        for (String path : absolutePaths) {
+            if (new File(path).canExecute()) {
+                Log.i("SU", "su " + path);
+                return path;
+            }
+        }
+        for (String name : f6005c) {
+            if (name.startsWith("/") && new File(name).canExecute()) {
+                Log.i("SU", "su " + name);
+                return name;
+            }
+        }
+        String pathEnv = System.getenv("PATH");
+        if (pathEnv != null) {
+            for (String dir : pathEnv.split(":")) {
+                for (String name2 : f6005c) {
+                    if (name2.startsWith("/")) {
+                        continue;
+                    }
+                    File candidate = new File(dir, name2);
+                    if (candidate.canExecute()) {
+                        String absolutePath = candidate.getAbsolutePath();
+                        Log.i("SU", "su " + absolutePath);
+                        return absolutePath;
+                    }
+                    Log.e("SU", "su check fail " + dir + "/" + name2);
                 }
-                Log.e("SU", "su check fail " + str + "/" + str2);
             }
         }
         return "su";

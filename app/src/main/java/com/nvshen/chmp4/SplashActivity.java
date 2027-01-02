@@ -72,7 +72,7 @@ public class SplashActivity extends androidx.appcompat.app.c {
     static {
         NativeUtil.classesInit0(39);
         s2.b.f5887c = false;
-        s2.b.N(s2.b.a.a().b(8).c(10L));
+        s2.b.N(s2.b.a.a().b(8).c(60L));
         f3475v = 1;
     }
 
@@ -82,9 +82,17 @@ public class SplashActivity extends androidx.appcompat.app.c {
             File file = new File(string);
             if (file.exists()) {
                 try {
-                    Os.setenv("PATH", Os.getenv("PATH") + ":" + file.getPath(), true);
-                    if (!file.getName().equals("su")) {
-                        s2.b.i(file.getName());
+                    File absoluteFile = file.getAbsoluteFile();
+                    File suDir = absoluteFile.isDirectory() ? absoluteFile : absoluteFile.getParentFile();
+                    String pathEnv = Os.getenv("PATH");
+                    if (suDir != null) {
+                        Os.setenv("PATH", (pathEnv == null ? "" : pathEnv) + ":" + suDir.getAbsolutePath(), true);
+                    }
+                    if (absoluteFile.isFile()) {
+                        s2.b.i(absoluteFile.getAbsolutePath());
+                        if (!absoluteFile.getName().equals("su")) {
+                            s2.b.i(absoluteFile.getName());
+                        }
                     }
                 } catch (Exception e4) {
                     e4.printStackTrace();

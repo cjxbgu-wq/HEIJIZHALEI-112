@@ -9,7 +9,7 @@
 以 `com.telegram.a1064` 2.0.40 的反编译结果为基线，在 `source-rewrite` / `main` 的 `app/` 下维护一套标准 Gradle Android 源码工程：
 
 - UI、布局、图标、颜色、主题、字符串与 `res/` 资源保持原版；
-- 核心功能、Root 请求方式、安装流程、SHELL 启动体与相机替换链路保持原版；
+- 核心功能、安装流程、SHELL 启动体与相机替换链路保持原版；Root 授权入口保留原版，修复 libsu 路径发现与授权等待；
 - 资源 ID、Manifest 组件与权限、原生库和 assets 尽量与原版逐项对齐；
 - 源码可编译、可维护，并由 CI 产出 release APK；
 - 通过真机安装、启动、Root 授权与相机替换验证。
@@ -24,6 +24,7 @@
 - 资源表 2900 个原始资源名全部存在，名称到 ID 映射一致；
 - 补齐 84 个原始隐式 `id/*` 项，恢复 OkHttp 公共后缀数据、NOTICE 与 Kotlin builtins 资源；
 - 4 个 `lib/` 下 native 库、32 位 `assets/bin/*` 与原版逐字节一致；
+- 修复 Root 授权后仍提示 su 路径的问题：覆盖 KernelSU/APatch/Magisk 常见 `su` 绝对路径、支持自定义 su 文件/目录、授权等待延长到 60 秒；
 - 修复 JADX 丢失的异常传播、初始化、分支、HTTP/2/OkHttp 编解码、ZXing 编码解码、Camera2 图片保存和矩阵逻辑；
 - 补齐 `LiveData` 公开 API 与 `SafeIterableMap.putIfAbsent`；
 - 阶段一离线授权桩明确保留，等待阶段二替换。
@@ -33,7 +34,7 @@
 1. ADB 识别手机（USB 调试或无线调试）；
 2. `adb install -r` 安装当前 CI 源码构建 APK，并能启动 `SplashActivity`；
 3. 确认原始 UI、图标、布局、三栏导航与设置页交互正常；
-4. 确认 Root 授权走原版请求方式与原有超时；
+4. 确认权限授予后能发现 KernelSU/APatch/Magisk 的 `su` 并进入主界面，不再误弹 su 路径输入框；
 5. 确认阶段一离线授权流程进入主界面，且不访问 `/camera/device`、`/camera/useTimeCode`；
 6. 确认 `chmp4.sh initchmp4`、`CHMP4 play`、cameraserver 注入成功；
 7. Camera 预览/拍照路径拿到替换帧，并验证 Camera2 预览矩阵与图片保存；
@@ -93,6 +94,6 @@
 
 - 不把清理功能放进 App；
 - 不重写极简 UI 代替原版；
-- 不在阶段一增加 su 路径探测或 60 秒超时；
+- 不绕过 Root 授权、不伪造 Root；只修复 su 路径发现和授权等待超时；
 - 不在阶段一自创卡密服务器、心跳协议或反检测实现；
 - 不删除原版更新/崩溃上报调用；它们的真实接入与完整验证属于阶段三。

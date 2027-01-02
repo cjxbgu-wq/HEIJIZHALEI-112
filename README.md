@@ -55,6 +55,7 @@ APK 静态核对结果：
 - 修复 ZXing 的 Code39/Code93/Codabar/DataMatrix/PDF417、UPC/EAN 选择与 OneDReader 行扫描；
 - 修复 Camera2 Fragment 的图片保存和预览矩阵变换；
 - 补齐 `LiveData` 的 `observe`、`observeForever`、`postValue`、`getValue` 等公开 API，以及 `SafeIterableMap.putIfAbsent`；
+- 修复 Root 发现：探测 KernelSU/APatch/Magisk 常见 `su` 绝对路径，接受手动填写的 su 文件或目录并正确加入 PATH，Root 授权等待由 10 秒改为 60 秒；
 - 补齐缺失的 84 个原始隐式 `id/*` 资源项（`values/ids.xml`）；
 - 恢复被构建遗漏的 OkHttp 公共后缀数据 `/okhttp3/internal/publicsuffix/a.gz`、NOTICE 和 Kotlin builtins 资源；
 - 为阶段一 release 构建关闭 `lintVitalRelease` 的致命阻断，保留手动 lint 能力。原版资源的 style cycle、重复 ID 和 `targetSdk 30` 均未改动。
